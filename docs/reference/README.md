@@ -2,7 +2,7 @@
 
 先读 [从零理解设计](../DESIGN.md)，再按下方目录查文件。接口调用从 [API](../guides/API.md) 开始，论文见 [研究参考](../REFERENCES.md)。
 
-本次清点 215 个文件、3841 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
+本次清点 216 个文件、3841 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
 
 每页提供：文件中文职责、依赖、完整声明目录、签名与默认值、参数解释、直接返回路径、直接异常和调用对象。没有方法的文件明确写出用途。
 
@@ -141,6 +141,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 | [`ARCHITECTURE.md`](files/docs/ARCHITECTURE.md.md) | 说明文档：架构、职责与调用链。没有运行方法；章节结构见下方。 | 0 |
 | [`DESIGN.md`](files/docs/DESIGN.md.md) | 说明文档：从零理解 dsh-vcontext 的设计。没有运行方法；章节结构见下方。 | 0 |
 | [`INSTALL.md`](files/docs/INSTALL.md.md) | 说明文档：安装、升级与回退。没有运行方法；章节结构见下方。 | 0 |
+| [`READER-GUIDE.md`](files/docs/READER-GUIDE.md.md) | 说明文档：不写代码也能读懂：关键角色、主流程与设计取舍。没有运行方法；章节结构见下方。 | 0 |
 | [`README.md`](files/docs/README.md.md) | 说明文档：文档阅读入口。没有运行方法；章节结构见下方。 | 0 |
 | [`REFERENCES.md`](files/docs/REFERENCES.md.md) | 说明文档：论文参考与实现对应。没有运行方法；章节结构见下方。 | 0 |
 | [`VALIDATION.md`](files/docs/VALIDATION.md.md) | 说明文档：v0.18.2 验证记录。没有运行方法；章节结构见下方。 | 0 |

@@ -40,7 +40,7 @@
     {
       "path": "README.md",
       "page": "docs/reference/files/README.md.md",
-      "sha256": "a9c4d3246805941d3f26faa3966883ff1b43735cf3a3ab1cc6f7fa5ddf5f9e69",
+      "sha256": "8fc2c643198fbb4b5804c2d3746c42dd682b816f40f398608b059648ba657c75",
       "declarations": []
     },
     {
@@ -9429,13 +9429,13 @@
     {
       "path": "docs/ARCHITECTURE.md",
       "page": "docs/reference/files/docs/ARCHITECTURE.md.md",
-      "sha256": "ed9b1c3a520f77e92cf85c04d50d47b267a60adb65d1387399f74b18d7c43c38",
+      "sha256": "d04dcf195bf92dc6c206038689bdf92cca9e057deada1f6252e79bfceca00118",
       "declarations": []
     },
     {
       "path": "docs/DESIGN.md",
       "page": "docs/reference/files/docs/DESIGN.md.md",
-      "sha256": "6afabf3b21a2e2c9f2b2b5935c214af32ebb20f8932de627e656ec8cd3df5e75",
+      "sha256": "c14ec9234bdaf409ad5bd8b731ba77570ccf921f6f99a33e05dab37257d465c9",
       "declarations": []
     },
     {
@@ -9445,9 +9445,15 @@
       "declarations": []
     },
     {
+      "path": "docs/READER-GUIDE.md",
+      "page": "docs/reference/files/docs/READER-GUIDE.md.md",
+      "sha256": "300f3a1ae76b07687b94b268b9bdb87ae370188d997678cfea4a3921fd2ef3d3",
+      "declarations": []
+    },
+    {
       "path": "docs/README.md",
       "page": "docs/reference/files/docs/README.md.md",
-      "sha256": "86ba42656ab5ccc4246280ad6891a5bb953db501e2e8699da194af6e3d826d74",
+      "sha256": "9a76db2654c99759f72dfcbab000477e716acb3a0a95ca2686d0aac015de39a4",
       "declarations": []
     },
     {
@@ -32181,9 +32187,9 @@
     }
   ],
   "totals": {
-    "files": 215,
+    "files": 216,
     "declarations": 3841,
-    "generated_files": 235
+    "generated_files": 236
   },
   "outputs": [
     "docs/reference/files/.github/workflows/test.yml.md",
@@ -32258,6 +32264,7 @@
     "docs/reference/files/docs/ARCHITECTURE.md.md",
     "docs/reference/files/docs/DESIGN.md.md",
     "docs/reference/files/docs/INSTALL.md.md",
+    "docs/reference/files/docs/READER-GUIDE.md.md",
     "docs/reference/files/docs/README.md.md",
     "docs/reference/files/docs/REFERENCES.md.md",
     "docs/reference/files/docs/VALIDATION.md.md",

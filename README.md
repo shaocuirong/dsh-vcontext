@@ -73,7 +73,7 @@ npm run preview:dashboard
 
 ## 文档
 
-[从零理解设计](docs/DESIGN.md) · [每个目录、文件与方法](docs/reference/README.md) · [方法总索引](docs/reference/SYMBOLS.md) · [论文参考与代码对应](docs/REFERENCES.md)
+[从零理解设计](docs/DESIGN.md) · [不写代码也能读懂的读本](docs/READER-GUIDE.md) · [每个目录、文件与方法](docs/reference/README.md) · [方法总索引](docs/reference/SYMBOLS.md) · [论文参考与代码对应](docs/REFERENCES.md)
 
 [架构](docs/ARCHITECTURE.md) · [界面](docs/guides/UI.md) · [当前验证记录](docs/VALIDATION.md) · [文档索引](docs/README.md) · [贡献说明](CONTRIBUTING.md)
 
