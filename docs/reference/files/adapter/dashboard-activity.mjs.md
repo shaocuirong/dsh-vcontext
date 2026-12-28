@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs)
 
 ## 这个文件解决什么问题
 
@@ -36,7 +36,7 @@
 <a id="s-2-15-2-75"></a>
 ### `amount`
 
-[源码 2–2 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L2) · ArrowFunctionExpression
+[源码 2–2 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L2) · ArrowFunctionExpression
 
 从活动数据中选出有效数量。
 
@@ -57,7 +57,7 @@ amount(value)
 <a id="s-3-15-3-106"></a>
 ### `millis`
 
-[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L3) · ArrowFunctionExpression
+[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L3) · ArrowFunctionExpression
 
 将事件时间规范化为可比较的毫秒数。
 
@@ -78,7 +78,7 @@ millis(value)
 <a id="s-5-7-67-1"></a>
 ### `buildDashboardActivity`
 
-[源码 5–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L5) · FunctionDeclaration
+[源码 5–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L5) · FunctionDeclaration
 
 将多类操作回执合并成时间有序的工作台活动。
 
@@ -103,7 +103,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-7-39-7-90"></a>
 ### `buildDashboardActivity.回调:ops.filter@7:39`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L7) · ArrowFunctionExpression
 
 筛选保留项。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -122,7 +122,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-8-9-8-44"></a>
 ### `buildDashboardActivity.回调:ops.filter(…).map@8:9`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L8) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -141,7 +141,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-9-43-9-94"></a>
 ### `buildDashboardActivity.回调:ops.filter@9:43`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L9) · ArrowFunctionExpression
 
 筛选保留项。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -160,7 +160,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-9-100-9-125"></a>
 ### `buildDashboardActivity.回调:ops.filter(…).map@9:100`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L9) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -179,7 +179,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-11-46-11-134"></a>
 ### `buildDashboardActivity.回调:ops.filter@11:46`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L11) · ArrowFunctionExpression
 
 筛选保留项。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -198,7 +198,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-12-9-12-34"></a>
 ### `buildDashboardActivity.回调:ops.filter(…).map@12:9`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L12) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -217,7 +217,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-60-14-60-140"></a>
 ### `buildDashboardActivity.回调:events.sort@60:14`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L60) · ArrowFunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L60) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -239,7 +239,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-62-35-62-158"></a>
 ### `buildDashboardActivity.回调:limited.filter@62:35`
 
-[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L62) · ArrowFunctionExpression
+[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L62) · ArrowFunctionExpression
 
 筛选保留项。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -258,7 +258,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-64-67-64-109"></a>
 ### `buildDashboardActivity.回调:confirmed.reduce@64:67`
 
-[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L64) · ArrowFunctionExpression
+[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L64) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -278,7 +278,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-65-66-65-121"></a>
 ### `buildDashboardActivity.回调:limited.filter@65:66`
 
-[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L65) · ArrowFunctionExpression
+[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L65) · ArrowFunctionExpression
 
 筛选保留项。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -297,7 +297,7 @@ buildDashboardActivity({ history, automation, results = [], residency = [], comp
 <a id="s-66-27-66-77"></a>
 ### `buildDashboardActivity.回调:limited.filter@66:27`
 
-[源码 66–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/dashboard-activity.mjs#L66) · ArrowFunctionExpression
+[源码 66–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/dashboard-activity.mjs#L66) · ArrowFunctionExpression
 
 筛选保留项。它属于 buildDashboardActivity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

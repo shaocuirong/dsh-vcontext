@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -15,13 +15,13 @@
 - `import test from 'node:test';`
 - `import assert from 'node:assert/strict';`
 - `import { Context } from '@deepseek-ai/cordis';`
-- `import { SessionStore } from '@deepseek-ai/dsh-session';`
+- `import { SessionStore } from './session-fixture.mjs';`
 - `import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';`
 - `import * as dshContext from 'dsh-context';`
 - `import { readContextIntegration } from '../adapter/context-integration.mjs';`
 - `import { createLiveContext } from '../adapter/live-context.mjs';`
 
-本仓库依赖：[`adapter/context-integration.mjs`](../adapter/context-integration.mjs.md)、[`adapter/live-context.mjs`](../adapter/live-context.mjs.md)。
+本仓库依赖：[`tests/session-fixture.mjs`](session-fixture.mjs.md)、[`adapter/context-integration.mjs`](../adapter/context-integration.mjs.md)、[`adapter/live-context.mjs`](../adapter/live-context.mjs.md)。
 
 ## 验证场景（原始用例名）
 
@@ -46,7 +46,7 @@
 <a id="s-10-93-36-1"></a>
 ### `回调:test@10:93`
 
-[源码 10–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L10) · ArrowFunctionExpression
+[源码 10–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L10) · ArrowFunctionExpression
 
 验证场景：native dsh-context 0.74 projection connects, follows replacement and unloads cleanly。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -67,7 +67,7 @@ async 回调:test@10:93()
 <a id="s-38-91-49-1"></a>
 ### `回调:test@38:91`
 
-[源码 38–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L38) · ArrowFunctionExpression
+[源码 38–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L38) · ArrowFunctionExpression
 
 验证场景：integration prefers official pressure and keeps disjoint cumulative usage separate。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -88,7 +88,7 @@ async 回调:test@10:93()
 <a id="s-39-21-43-9"></a>
 ### `回调:test@38:91.get`
 
-[源码 39–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L39) · ArrowFunctionExpression
+[源码 39–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L39) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -107,7 +107,7 @@ get()
 <a id="s-39-40-43-6"></a>
 ### `回调:test@38:91.get.snapshot`
 
-[源码 39–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L39) · ArrowFunctionExpression
+[源码 39–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L39) · ArrowFunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 
@@ -126,7 +126,7 @@ snapshot()
 <a id="s-51-91-57-1"></a>
 ### `回调:test@51:91`
 
-[源码 51–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L51) · ArrowFunctionExpression
+[源码 51–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L51) · ArrowFunctionExpression
 
 验证场景：integration gracefully degrades for absent, disabled, unsupported and broken hosts。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -147,7 +147,7 @@ snapshot()
 <a id="s-54-45-54-55"></a>
 ### `回调:test@51:91.get`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L54) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -166,7 +166,7 @@ get()
 <a id="s-55-45-55-150"></a>
 ### `回调:test@51:91.get`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L55) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -185,7 +185,7 @@ get()
 <a id="s-55-64-55-147"></a>
 ### `回调:test@51:91.get.snapshot`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L55) · ArrowFunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 
@@ -204,7 +204,7 @@ snapshot()
 <a id="s-56-43-56-76"></a>
 ### `回调:test@51:91.get`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-integration.test.mjs#L56) · FunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-integration.test.mjs#L56) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 

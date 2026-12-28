@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -75,7 +75,7 @@
 <a id="s-5-16-6-47"></a>
 ### `session`
 
-[源码 5–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L5) · ArrowFunctionExpression
+[源码 5–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L5) · ArrowFunctionExpression
 
 内部辅助声明 session，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -96,7 +96,7 @@ session()
 <a id="s-6-16-6-44"></a>
 ### `session.deriveMessages`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L6) · FunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L6) · FunctionExpression
 
 内部辅助声明 deriveMessages，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -115,7 +115,7 @@ deriveMessages()
 <a id="s-7-15-14-1"></a>
 ### `finish`
 
-[源码 7–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L7) · ArrowFunctionExpression
+[源码 7–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L7) · ArrowFunctionExpression
 
 完成读取响应或当前操作结算。
 
@@ -140,7 +140,7 @@ async finish(replacement)
 <a id="s-11-22-11-54"></a>
 ### `finish.匿名函数@11`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L11) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -161,7 +161,7 @@ async finish(replacement)
 <a id="s-16-89-37-1"></a>
 ### `回调:test@16:89`
 
-[源码 16–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L16) · ArrowFunctionExpression
+[源码 16–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L16) · ArrowFunctionExpression
 
 验证场景：real context replacement changes session metrics and does not call page eviction。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -182,7 +182,7 @@ async 回调:test@16:89(t)
 <a id="s-20-36-20-47"></a>
 ### `回调:test@16:89.get`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L20) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -201,7 +201,7 @@ get()
 <a id="s-20-81-24-3"></a>
 ### `回调:test@16:89.compactNow`
 
-[源码 20–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L20) · FunctionExpression
+[源码 20–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L20) · FunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -227,7 +227,7 @@ async compactNow(target, signal)
 <a id="s-25-47-25-67"></a>
 ### `回调:test@16:89.get`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L25) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -246,7 +246,7 @@ get(key)
 <a id="s-26-10-26-37"></a>
 ### `回调:test@16:89.回调:t.after@26:10`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L26) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@16:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -267,7 +267,7 @@ get(key)
 <a id="s-39-93-52-1"></a>
 ### `回调:test@39:93`
 
-[源码 39–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L39) · ArrowFunctionExpression
+[源码 39–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L39) · ArrowFunctionExpression
 
 验证场景：cold sessions use the public host controller and leave Agent ownership with the host。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -288,7 +288,7 @@ async 回调:test@39:93(t)
 <a id="s-42-36-42-46"></a>
 ### `回调:test@39:93.get`
 
-[源码 42–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L42) · ArrowFunctionExpression
+[源码 42–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L42) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -307,7 +307,7 @@ get()
 <a id="s-43-22-43-83"></a>
 ### `回调:test@39:93.resolveAgent`
 
-[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L43) · FunctionExpression
+[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L43) · FunctionExpression
 
 内部辅助声明 resolveAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -332,7 +332,7 @@ async resolveAgent(id)
 <a id="s-44-31-44-92"></a>
 ### `回调:test@39:93.compactNow`
 
-[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L44) · ArrowFunctionExpression
+[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L44) · ArrowFunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -357,7 +357,7 @@ async compactNow(target)
 <a id="s-45-47-45-67"></a>
 ### `回调:test@39:93.get`
 
-[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L45) · ArrowFunctionExpression
+[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L45) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -376,7 +376,7 @@ get(key)
 <a id="s-46-10-46-37"></a>
 ### `回调:test@39:93.回调:t.after@46:10`
 
-[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L46) · ArrowFunctionExpression
+[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L46) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@39:93 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -397,7 +397,7 @@ get(key)
 <a id="s-54-75-68-1"></a>
 ### `回调:test@54:75`
 
-[源码 54–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L54) · ArrowFunctionExpression
 
 验证场景：isolated preset compaction is resolved through the public registry。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -418,7 +418,7 @@ async 回调:test@54:75(t)
 <a id="s-55-50-55-65"></a>
 ### `回调:test@54:75.get`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L55) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -437,7 +437,7 @@ get()
 <a id="s-57-36-57-47"></a>
 ### `回调:test@54:75.get`
 
-[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L57) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -456,7 +456,7 @@ get()
 <a id="s-58-14-61-5"></a>
 ### `回调:test@54:75.serviceFor`
 
-[源码 58–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L58) · FunctionExpression
+[源码 58–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L58) · FunctionExpression
 
 内部辅助声明 serviceFor，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -482,7 +482,7 @@ serviceFor(target, name)
 <a id="s-60-27-60-68"></a>
 ### `回调:test@54:75.serviceFor.compactNow`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L60) · ArrowFunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L60) · ArrowFunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -505,7 +505,7 @@ async compactNow()
 <a id="s-63-47-63-67"></a>
 ### `回调:test@54:75.get`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L63) · ArrowFunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L63) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -524,7 +524,7 @@ get(key)
 <a id="s-64-10-64-37"></a>
 ### `回调:test@54:75.回调:t.after@64:10`
 
-[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L64) · ArrowFunctionExpression
+[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L64) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@54:75 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -545,7 +545,7 @@ get(key)
 <a id="s-71-83-81-3"></a>
 ### `回调:test@71:83`
 
-[源码 71–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L71) · ArrowFunctionExpression
+[源码 71–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L71) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@71:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -566,7 +566,7 @@ async 回调:test@71:83(t)
 <a id="s-72-38-72-68"></a>
 ### `回调:test@71:83.get`
 
-[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L72) · ArrowFunctionExpression
+[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L72) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -587,7 +587,7 @@ get()
 <a id="s-73-36-73-101"></a>
 ### `回调:test@71:83.compactNow`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L73) · FunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L73) · FunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -612,7 +612,7 @@ async compactNow()
 <a id="s-74-49-74-69"></a>
 ### `回调:test@71:83.get`
 
-[源码 74–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L74) · ArrowFunctionExpression
+[源码 74–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L74) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -631,7 +631,7 @@ get(key)
 <a id="s-75-12-75-39"></a>
 ### `回调:test@71:83.回调:t.after@75:12`
 
-[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L75) · ArrowFunctionExpression
+[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L75) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@71:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -652,7 +652,7 @@ get(key)
 <a id="s-84-83-94-1"></a>
 ### `回调:test@84:83`
 
-[源码 84–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L84) · ArrowFunctionExpression
 
 验证场景：missing native compaction is reported and a later manual retry can recover。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -673,7 +673,7 @@ async 回调:test@84:83(t)
 <a id="s-85-36-85-66"></a>
 ### `回调:test@84:83.get`
 
-[源码 85–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L85) · ArrowFunctionExpression
+[源码 85–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L85) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -694,7 +694,7 @@ get()
 <a id="s-86-47-86-67"></a>
 ### `回调:test@84:83.get`
 
-[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L86) · ArrowFunctionExpression
+[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L86) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -713,7 +713,7 @@ get(key)
 <a id="s-87-10-87-37"></a>
 ### `回调:test@84:83.回调:t.after@87:10`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L87) · ArrowFunctionExpression
+[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L87) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@84:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -734,7 +734,7 @@ get(key)
 <a id="s-90-27-90-57"></a>
 ### `回调:test@84:83.get`
 
-[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L90) · ArrowFunctionExpression
+[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L90) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -755,7 +755,7 @@ get()
 <a id="s-91-38-91-54"></a>
 ### `回调:test@84:83.compactNow`
 
-[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L91) · ArrowFunctionExpression
+[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L91) · ArrowFunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -774,7 +774,7 @@ async compactNow()
 <a id="s-96-80-110-1"></a>
 ### `回调:test@96:80`
 
-[源码 96–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L96) · ArrowFunctionExpression
+[源码 96–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L96) · ArrowFunctionExpression
 
 验证场景：plugin disposal aborts pending native work and waits for its settlement。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -795,7 +795,7 @@ async 回调:test@96:80()
 <a id="s-98-28-98-61"></a>
 ### `回调:test@96:80.匿名函数@98`
 
-[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L98) · ArrowFunctionExpression
+[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L98) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -814,7 +814,7 @@ async 回调:test@96:80()
 <a id="s-99-36-99-66"></a>
 ### `回调:test@96:80.get`
 
-[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L99) · ArrowFunctionExpression
+[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L99) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -835,7 +835,7 @@ get()
 <a id="s-100-14-103-5"></a>
 ### `回调:test@96:80.compactNow`
 
-[源码 100–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L100) · FunctionExpression
+[源码 100–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L100) · FunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -857,7 +857,7 @@ compactNow(_agent, signal)
 <a id="s-102-25-102-124"></a>
 ### `回调:test@96:80.compactNow.匿名函数@102`
 
-[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L102) · ArrowFunctionExpression
+[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L102) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -879,7 +879,7 @@ compactNow(_agent, signal)
 <a id="s-102-80-102-107"></a>
 ### `回调:test@96:80.compactNow.匿名函数@102.回调:signal.addEventListener@102:80`
 
-[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L102) · ArrowFunctionExpression
+[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L102) · ArrowFunctionExpression
 
 执行 signal.addEventListener 在此位置委托的工作。它属于 回调:test@96:80.compactNow.匿名函数@102 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -900,7 +900,7 @@ compactNow(_agent, signal)
 <a id="s-105-47-105-67"></a>
 ### `回调:test@96:80.get`
 
-[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L105) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -919,7 +919,7 @@ get(key)
 <a id="s-109-16-109-44"></a>
 ### `回调:test@96:80.回调:assert.throws@109:16`
 
-[源码 109–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/replacement.test.mjs#L109) · ArrowFunctionExpression
+[源码 109–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/replacement.test.mjs#L109) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@96:80 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

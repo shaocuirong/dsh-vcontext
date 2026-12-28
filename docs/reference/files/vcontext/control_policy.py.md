@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/control_policy.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_policy.py)
 
 ## 这个文件解决什么问题
 
@@ -24,7 +24,7 @@ Python 侧读取共享保护策略，生成带版本依据和解除条件的保�
 <a id="s-10-0-13-50"></a>
 ### `protection_basis`
 
-[源码 10–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/control_policy.py#L10) · FunctionDef
+[源码 10–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_policy.py#L10) · FunctionDef
 
 按共享策略生成 Python 侧保护依据。
 

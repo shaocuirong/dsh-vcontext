@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py)
 
 ## 这个文件解决什么问题
 
@@ -42,7 +42,7 @@
 <a id="s-12-0-136-66"></a>
 ### `RetrievalTests`
 
-[源码 12–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L12) · ClassDef · 继承 `unittest.TestCase`
+[源码 12–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L12) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 RetrievalTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -61,7 +61,7 @@ RetrievalTests()
 <a id="s-13-4-18-71"></a>
 ### `RetrievalTests.setUp`
 
-[源码 13–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L13) · FunctionDef
+[源码 13–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L13) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -82,7 +82,7 @@ setUp(self)
 <a id="s-20-4-22-26"></a>
 ### `RetrievalTests.tearDown`
 
-[源码 20–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L20) · FunctionDef
+[源码 20–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L20) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -103,7 +103,7 @@ tearDown(self)
 <a id="s-24-4-25-44"></a>
 ### `RetrievalTests.call`
 
-[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L24) · FunctionDef
+[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L24) · FunctionDef
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -126,7 +126,7 @@ call(self, op, **args)
 <a id="s-27-4-28-99"></a>
 ### `RetrievalTests.resource`
 
-[源码 27–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L27) · FunctionDef
+[源码 27–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L27) · FunctionDef
 
 内部辅助声明 resource，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -149,7 +149,7 @@ resource(self, content, path='a.py')
 <a id="s-30-4-42-43"></a>
 ### `RetrievalTests.test_unicode_and_json_escaping_bound_the_whole_response_and_continue_exactly`
 
-[源码 30–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L30) · FunctionDef
+[源码 30–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L30) · FunctionDef
 
 验证 unicode and json escaping bound the whole response and continue exactly 场景；输入与期望由该测试方法内的断言定义。
 
@@ -170,7 +170,7 @@ test_unicode_and_json_escaping_bound_the_whole_response_and_continue_exactly(sel
 <a id="s-44-4-52-101"></a>
 ### `RetrievalTests.test_metadata_lookup_is_read_only_and_never_contains_the_body`
 
-[源码 44–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L44) · FunctionDef
+[源码 44–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L44) · FunctionDef
 
 验证 metadata lookup is read only and never contains the body 场景；输入与期望由该测试方法内的断言定义。
 
@@ -191,7 +191,7 @@ test_metadata_lookup_is_read_only_and_never_contains_the_body(self)
 <a id="s-54-4-67-94"></a>
 ### `RetrievalTests.test_page_preview_is_paginated_versioned_and_does_not_change_storage`
 
-[源码 54–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L54) · FunctionDef
+[源码 54–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L54) · FunctionDef
 
 验证 page preview is paginated versioned and does not change storage 场景；输入与期望由该测试方法内的断言定义。
 
@@ -212,7 +212,7 @@ test_page_preview_is_paginated_versioned_and_does_not_change_storage(self)
 <a id="s-69-4-79-54"></a>
 ### `RetrievalTests.test_fixed_page_version_survives_new_versions_and_does_not_become_resident`
 
-[源码 69–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L69) · FunctionDef
+[源码 69–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L69) · FunctionDef
 
 验证 fixed page version survives new versions and does not become resident 场景；输入与期望由该测试方法内的断言定义。
 
@@ -233,7 +233,7 @@ test_fixed_page_version_survives_new_versions_and_does_not_become_resident(self)
 <a id="s-81-4-99-89"></a>
 ### `RetrievalTests.test_summary_links_are_paginated_exact_refs_without_source_text`
 
-[源码 81–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L81) · FunctionDef
+[源码 81–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L81) · FunctionDef
 
 验证 summary links are paginated exact refs without source text 场景；输入与期望由该测试方法内的断言定义。
 
@@ -254,7 +254,7 @@ test_summary_links_are_paginated_exact_refs_without_source_text(self)
 <a id="s-101-4-112-85"></a>
 ### `RetrievalTests.test_retrieval_does_not_bypass_online_admission_or_discard_protected_data`
 
-[源码 101–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L101) · FunctionDef
+[源码 101–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L101) · FunctionDef
 
 验证 retrieval does not bypass online admission or discard protected data 场景；输入与期望由该测试方法内的断言定义。
 
@@ -275,7 +275,7 @@ test_retrieval_does_not_bypass_online_admission_or_discard_protected_data(self)
 <a id="s-114-4-124-25"></a>
 ### `RetrievalTests.test_scope_ownership_is_checked_even_for_fixed_refs`
 
-[源码 114–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L114) · FunctionDef
+[源码 114–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L114) · FunctionDef
 
 验证 scope ownership is checked even for fixed refs 场景；输入与期望由该测试方法内的断言定义。
 
@@ -296,7 +296,7 @@ test_scope_ownership_is_checked_even_for_fixed_refs(self)
 <a id="s-126-4-136-66"></a>
 ### `RetrievalTests.test_empty_and_metadata_only_budget_boundaries_do_not_loop_or_split_codepoints`
 
-[源码 126–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L126) · FunctionDef
+[源码 126–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L126) · FunctionDef
 
 验证 empty and metadata only budget boundaries do not loop or split codepoints 场景；输入与期望由该测试方法内的断言定义。
 
@@ -317,7 +317,7 @@ test_empty_and_metadata_only_budget_boundaries_do_not_loop_or_split_codepoints(s
 <a id="s-132-40-132-105"></a>
 ### `RetrievalTests.test_empty_and_metadata_only_budget_boundaries_do_not_loop_or_split_codepoints.lambda@132`
 
-[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_retrieval.py#L132) · Lambda
+[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_retrieval.py#L132) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

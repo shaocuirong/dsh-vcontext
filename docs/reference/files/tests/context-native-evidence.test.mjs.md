@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -62,7 +62,7 @@
 <a id="s-8-13-9-74"></a>
 ### `user`
 
-[源码 8–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L8) · ArrowFunctionExpression
+[源码 8–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L8) · ArrowFunctionExpression
 
 内部辅助声明 user，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -82,7 +82,7 @@ user(seq, text)
 <a id="s-10-0-20-1"></a>
 ### `fixture`
 
-[源码 10–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L10) · FunctionDeclaration
+[源码 10–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L10) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -107,7 +107,7 @@ fixture(events)
 <a id="s-12-79-12-87"></a>
 ### `fixture.snapshotEvents`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L12) · ArrowFunctionExpression
 
 在控制基准中取得当前合成事件快照。
 
@@ -126,7 +126,7 @@ snapshotEvents()
 <a id="s-13-36-17-3"></a>
 ### `fixture.withLiveCut`
 
-[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L13) · FunctionExpression
+[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L13) · FunctionExpression
 
 取得活跃会话的固定日志切面，并验证前缀或精确一致性。
 
@@ -149,7 +149,7 @@ async withLiveCut(actual, { signal }, use)
 <a id="s-15-66-15-98"></a>
 ### `fixture.withLiveCut.check`
 
-[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L15) · FunctionExpression
+[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L15) · FunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -170,7 +170,7 @@ check()
 <a id="s-19-36-19-66"></a>
 ### `fixture.events`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L19) · FunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L19) · FunctionExpression
 
 内部辅助声明 events，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -189,7 +189,7 @@ events(value)
 <a id="s-19-77-19-97"></a>
 ### `fixture.calls`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L19) · FunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L19) · FunctionExpression
 
 内部辅助声明 calls，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -208,7 +208,7 @@ calls()
 <a id="s-22-47-36-1"></a>
 ### `回调:test@22:47`
 
-[源码 22–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L22) · ArrowFunctionExpression
 
 验证场景：事件属于原始页成员：同文不同出现不合并，拒绝外会话、指令、投影及错误调用身份。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -229,7 +229,7 @@ async 回调:test@22:47()
 <a id="s-38-50-48-1"></a>
 ### `回调:test@38:50`
 
-[源码 38–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L38) · ArrowFunctionExpression
+[源码 38–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L38) · ArrowFunctionExpression
 
 验证场景：恢复只含公开证据字段，不序列化宿主流、调试元数据或 provider replay。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -250,7 +250,7 @@ async 回调:test@38:50()
 <a id="s-50-52-66-1"></a>
 ### `回调:test@50:52`
 
-[源码 50–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L50) · ArrowFunctionExpression
+[源码 50–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L50) · ArrowFunctionExpression
 
 验证场景：Unicode 分页限制完整封套，固定 hash 在宿主源改变后拒绝继续，取消不读来源。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -271,7 +271,7 @@ async 回调:test@50:52()
 <a id="s-68-38-77-1"></a>
 ### `回调:test@68:38`
 
-[源码 68–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L68) · ArrowFunctionExpression
+[源码 68–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L68) · ArrowFunctionExpression
 
 验证场景：单源/聚合证明有扫描上限，不能靠大量小输出触发无界正文扫描。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -292,7 +292,7 @@ async 回调:test@68:38()
 <a id="s-70-34-70-115"></a>
 ### `回调:test@68:38.回调:[0, 1].map@70:34`
 
-[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L70) · ArrowFunctionExpression
+[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L70) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@68:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -313,7 +313,7 @@ async 回调:test@68:38()
 <a id="s-79-44-92-1"></a>
 ### `回调:test@79:44`
 
-[源码 79–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L79) · ArrowFunctionExpression
+[源码 79–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L79) · ArrowFunctionExpression
 
 验证场景：TLB 仅缓存元数据，实际 event 读取重新校验来源并消费正文额度。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -334,7 +334,7 @@ async 回调:test@79:44()
 <a id="s-81-55-81-96"></a>
 ### `回调:test@79:44.call`
 
-[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L81) · FunctionExpression
+[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L81) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -359,7 +359,7 @@ call()
 <a id="s-82-48-82-58"></a>
 ### `回调:test@79:44.get`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L82) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -378,7 +378,7 @@ get()
 <a id="s-82-62-82-77"></a>
 ### `回调:test@79:44.回调:createContextResolver@82:62`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L82) · ArrowFunctionExpression
 
 执行 createContextResolver 在此位置委托的工作。它属于 回调:test@79:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -397,7 +397,7 @@ get()
 <a id="s-94-42-110-1"></a>
 ### `回调:test@94:42`
 
-[源码 94–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L94) · ArrowFunctionExpression
+[源码 94–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L94) · ArrowFunctionExpression
 
 验证场景：宿主原文不可用或失配时撤销当前投影；元数据证明不能让旧摘要继续注入。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -418,7 +418,7 @@ async 回调:test@94:42()
 <a id="s-98-55-98-66"></a>
 ### `回调:test@94:42.getAgent`
 
-[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L98) · ArrowFunctionExpression
+[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L98) · ArrowFunctionExpression
 
 从已附着的 Agent 中找到当前会话实例。
 
@@ -437,7 +437,7 @@ getAgent()
 <a id="s-98-91-100-3"></a>
 ### `回调:test@94:42.call`
 
-[源码 98–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L98) · FunctionExpression
+[源码 98–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L98) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -460,7 +460,7 @@ async call()
 <a id="s-100-28-100-102"></a>
 ### `回调:test@94:42.prove`
 
-[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L100) · FunctionExpression
+[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L100) · FunctionExpression
 
 从宿主读取的原始内容生成来源覆盖证明。
 
@@ -485,7 +485,7 @@ async prove()
 <a id="s-105-51-106-52"></a>
 ### `回调:test@94:42.call`
 
-[源码 105–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L105) · FunctionExpression
+[源码 105–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L105) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -508,7 +508,7 @@ async call()
 <a id="s-106-68-106-117"></a>
 ### `回调:test@94:42.scan`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-native-evidence.test.mjs#L106) · FunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-native-evidence.test.mjs#L106) · FunctionExpression
 
 在限定范围内扫描候选来源。
 

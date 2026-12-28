@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../../README.md) · [方法总索引](../../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/skills/dsh-session-access/scripts/verify.mjs)
+[全部目录](../../../../README.md) · [方法总索引](../../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-session-access/scripts/verify.mjs)
 
 ## 这个文件解决什么问题
 
@@ -28,7 +28,7 @@
 <a id="s-26-6-26-53"></a>
 ### `回调:[ 'session-access', 'session-bridge', 'live-context', 'existing-session', 'conte.map@26:6`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/skills/dsh-session-access/scripts/verify.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-session-access/scripts/verify.mjs#L26) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:[ 'session-access', 'session-bridge', 'live-context', 'existing-session', 'conte.map@26:6 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -49,7 +49,7 @@
 <a id="s-27-15-27-40"></a>
 ### `回调:tests.some@27:15`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/skills/dsh-session-access/scripts/verify.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-session-access/scripts/verify.mjs#L27) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:tests.some@27:15 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

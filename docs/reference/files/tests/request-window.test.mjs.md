@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/request-window.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/request-window.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -38,7 +38,7 @@
 <a id="s-5-29-18-1"></a>
 ### `回调:test@5:29`
 
-[源码 5–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/request-window.test.mjs#L5) · ArrowFunctionExpression
+[源码 5–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/request-window.test.mjs#L5) · ArrowFunctionExpression
 
 验证场景：请求窗口字节守恒，工具结果保留在请求页内。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -59,7 +59,7 @@
 <a id="s-16-33-16-54"></a>
 ### `回调:test@5:29.回调:view.pages.reduce@16:33`
 
-[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/request-window.test.mjs#L16) · ArrowFunctionExpression
+[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/request-window.test.mjs#L16) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 回调:test@5:29 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -79,7 +79,7 @@
 <a id="s-20-32-27-1"></a>
 ### `回调:test@20:32`
 
-[源码 20–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/request-window.test.mjs#L20) · ArrowFunctionExpression
+[源码 20–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/request-window.test.mjs#L20) · ArrowFunctionExpression
 
 验证场景：请求目录和正文节选有界，超限内容计入未展开部分。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -100,7 +100,7 @@
 <a id="s-21-47-21-99"></a>
 ### `回调:test@20:32.回调:Array.from@21:47`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/request-window.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/request-window.test.mjs#L21) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@20:32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -121,7 +121,7 @@
 <a id="s-25-30-25-72"></a>
 ### `回调:test@20:32.回调:view.pages.reduce@25:30`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/request-window.test.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/request-window.test.mjs#L25) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 回调:test@20:32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

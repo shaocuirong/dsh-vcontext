@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs)
 
 ## 这个文件解决什么问题
 
@@ -60,7 +60,7 @@
 <a id="s-18-17-19-94"></a>
 ### `identity`
 
-[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L18) · ArrowFunctionExpression
+[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L18) · ArrowFunctionExpression
 
 取得当前模块所需的会话、来源或传输身份。
 
@@ -83,7 +83,7 @@ identity(value, maximum = 256, empty = false)
 <a id="s-20-12-20-98"></a>
 ### `ref`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L20) · ArrowFunctionExpression
 
 校验并返回符合当前快照或来源类型的固定引用。
 
@@ -104,7 +104,7 @@ ref(value)
 <a id="s-21-16-21-66"></a>
 ### `integer`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L21) · ArrowFunctionExpression
 
 验证输入为指定范围内的安全整数。
 
@@ -125,7 +125,7 @@ integer(value)
 <a id="s-22-13-22-80"></a>
 ### `fail`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L22) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -150,7 +150,7 @@ fail(code)
 <a id="s-23-0-33-1"></a>
 ### `abortable`
 
-[源码 23–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L23) · FunctionDeclaration
+[源码 23–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L23) · FunctionDeclaration
 
 使异步操作能够响应取消。
 
@@ -172,7 +172,7 @@ abortable(task, signal)
 <a id="s-24-21-32-3"></a>
 ### `abortable.匿名函数@24`
 
-[源码 24–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L24) · ArrowFunctionExpression
+[源码 24–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L24) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -194,7 +194,7 @@ abortable(task, signal)
 <a id="s-25-20-25-99"></a>
 ### `abortable.匿名函数@24.aborted`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L25) · ArrowFunctionExpression
 
 生成统一取消异常或拒绝结果。
 
@@ -215,7 +215,7 @@ aborted()
 <a id="s-31-56-31-106"></a>
 ### `abortable.匿名函数@24.回调:Promise.resolve(…).then(…).finally@31:56`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L31) · ArrowFunctionExpression
 
 在异步操作结束时清理。它属于 abortable.匿名函数@24 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -236,7 +236,7 @@ aborted()
 <a id="s-34-0-42-1"></a>
 ### `target`
 
-[源码 34–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L34) · FunctionDeclaration
+[源码 34–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L34) · FunctionDeclaration
 
 规范化并校验当前资源目标。
 
@@ -263,7 +263,7 @@ target(value)
 <a id="s-43-0-51-1"></a>
 ### `metadata`
 
-[源码 43–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L43) · FunctionDeclaration
+[源码 43–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L43) · FunctionDeclaration
 
 提取不包含完整正文的结构化元数据。
 
@@ -284,7 +284,7 @@ metadata(value)
 <a id="s-50-57-50-81"></a>
 ### `metadata.回调:['ref', 'manifest_hash', 'entry_count', 'namespace', 'project_id', 'session_id',.map@50:57`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L50) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 metadata 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -303,7 +303,7 @@ metadata(value)
 <a id="s-52-0-66-1"></a>
 ### `status`
 
-[源码 52–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L52) · FunctionDeclaration
+[源码 52–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L52) · FunctionDeclaration
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -328,7 +328,7 @@ status(value)
 <a id="s-62-14-62-60"></a>
 ### `status.回调:['namespace', 'session_id', 'project_id', 'root_path', 'target_commit', 'process.filter@62:14`
 
-[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L62) · ArrowFunctionExpression
+[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L62) · ArrowFunctionExpression
 
 筛选保留项。它属于 status 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -349,7 +349,7 @@ status(value)
 <a id="s-62-66-62-98"></a>
 ### `status.回调:['namespace', 'session_id', 'project_id', 'root_path', 'target_commit', 'process.filter(…).map@62:66`
 
-[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L62) · ArrowFunctionExpression
+[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L62) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 status 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -368,7 +368,7 @@ status(value)
 <a id="s-67-0-75-1"></a>
 ### `inputFor`
 
-[源码 67–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L67) · FunctionDeclaration
+[源码 67–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L67) · FunctionDeclaration
 
 按具体动作的白名单规范化输入，拒绝未知或无效字段。
 
@@ -390,7 +390,7 @@ inputFor(action, input)
 <a id="s-71-31-71-60"></a>
 ### `inputFor.回调:Object.keys(…).some@71:31`
 
-[源码 71–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L71) · ArrowFunctionExpression
+[源码 71–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L71) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 inputFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -411,7 +411,7 @@ inputFor(action, input)
 <a id="s-76-0-83-1"></a>
 ### `storageCode`
 
-[源码 76–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L76) · FunctionDeclaration
+[源码 76–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L76) · FunctionDeclaration
 
 将内核错误转换为稳定的存储错误码。
 
@@ -440,7 +440,7 @@ storageCode(error)
 <a id="s-86-7-208-1"></a>
 ### `createSessionSnapshots`
 
-[源码 86–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L86) · FunctionDeclaration
+[源码 86–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L86) · FunctionDeclaration
 
 创建资源快照的宿主入口和写入状态跟踪。
 
@@ -468,7 +468,7 @@ createSessionSnapshots(ctx, transport, sessionBridge, diagnostics)
 <a id="s-92-16-92-100"></a>
 ### `createSessionSnapshots.check`
 
-[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L92) · ArrowFunctionExpression
+[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L92) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -489,7 +489,7 @@ check(signal)
 <a id="s-93-14-97-3"></a>
 ### `createSessionSnapshots.log`
 
-[源码 93–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L93) · ArrowFunctionExpression
+[源码 93–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L93) · ArrowFunctionExpression
 
 记录筛选后的状态和错误码，避免泄漏完整正文。
 
@@ -513,7 +513,7 @@ log(event, id, operation, fields = {})
 <a id="s-98-2-111-3"></a>
 ### `createSessionSnapshots.resolve`
 
-[源码 98–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L98) · FunctionDeclaration
+[源码 98–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L98) · FunctionDeclaration
 
 定位当前模块所需的固定来源或合法会话入口。
 
@@ -539,7 +539,7 @@ async resolve(sessionId, signal)
 <a id="s-112-2-123-3"></a>
 ### `createSessionSnapshots.sync`
 
-[源码 112–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L112) · FunctionDeclaration
+[源码 112–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L112) · FunctionDeclaration
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -561,7 +561,7 @@ async sync(agent, signal)
 <a id="s-124-2-128-3"></a>
 ### `createSessionSnapshots.call`
 
-[源码 124–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L124) · FunctionDeclaration
+[源码 124–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L124) · FunctionDeclaration
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -589,7 +589,7 @@ async call(sessionId, operation, input, signal)
 <a id="s-129-2-163-3"></a>
 ### `createSessionSnapshots.track`
 
-[源码 129–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L129) · FunctionDeclaration
+[源码 129–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L129) · FunctionDeclaration
 
 包裹异步操作并记录其执行状态或诊断。
 
@@ -612,7 +612,7 @@ async track(sessionId, action, work)
 <a id="s-138-50-152-5"></a>
 ### `createSessionSnapshots.track.回调:Promise.resolve(…).then@138:50`
 
-[源码 138–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L138) · ArrowFunctionExpression
+[源码 138–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L138) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createSessionSnapshots.track 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -638,7 +638,7 @@ async 回调:Promise.resolve(…).then@138:50()
 <a id="s-143-42-147-9"></a>
 ### `createSessionSnapshots.track.回调:Promise.resolve(…).then@138:50.回调:agent.runMaintenance@143:42`
 
-[源码 143–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L143) · ArrowFunctionExpression
+[源码 143–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L143) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 createSessionSnapshots.track 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -659,7 +659,7 @@ async 回调:agent.runMaintenance@143:42(hostSignal)
 <a id="s-164-2-179-3"></a>
 ### `createSessionSnapshots.mutate`
 
-[源码 164–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L164) · FunctionDeclaration
+[源码 164–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L164) · FunctionDeclaration
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -683,7 +683,7 @@ mutate(sessionId, action, input)
 <a id="s-168-36-178-5"></a>
 ### `createSessionSnapshots.mutate.回调:track@168:36`
 
-[源码 168–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L168) · ArrowFunctionExpression
+[源码 168–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L168) · ArrowFunctionExpression
 
 执行 track 在此位置委托的工作。它属于 createSessionSnapshots.mutate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -705,7 +705,7 @@ async 回调:track@168:36(agent, signal)
 <a id="s-181-11-196-5"></a>
 ### `createSessionSnapshots.inspect`
 
-[源码 181–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L181) · FunctionExpression
+[源码 181–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L181) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -726,7 +726,7 @@ inspect(sessionId)
 <a id="s-182-41-195-7"></a>
 ### `createSessionSnapshots.inspect.回调:track@182:41`
 
-[源码 182–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L182) · ArrowFunctionExpression
+[源码 182–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L182) · ArrowFunctionExpression
 
 执行 track 在此位置委托的工作。它属于 createSessionSnapshots.inspect 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -752,7 +752,7 @@ async 回调:track@182:41(agent, signal)
 <a id="s-197-10-197-75"></a>
 ### `createSessionSnapshots.create`
 
-[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L197) · FunctionExpression
+[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L197) · FunctionExpression
 
 执行本模块的显式创建动作。
 
@@ -774,7 +774,7 @@ create(sessionId, input)
 <a id="s-198-12-198-79"></a>
 ### `createSessionSnapshots.checkout`
 
-[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L198) · FunctionExpression
+[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L198) · FunctionExpression
 
 切换到固定资源清单视图，磁盘文件不变。
 
@@ -796,7 +796,7 @@ checkout(sessionId, input)
 <a id="s-199-10-199-75"></a>
 ### `createSessionSnapshots.detach`
 
-[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L199) · FunctionExpression
+[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L199) · FunctionExpression
 
 离开固定资源清单并恢复工作资源视图。
 
@@ -818,7 +818,7 @@ detach(sessionId, input)
 <a id="s-200-10-200-75"></a>
 ### `createSessionSnapshots.branch`
 
-[源码 200–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L200) · FunctionExpression
+[源码 200–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L200) · FunctionExpression
 
 从固定资源清单创建独立工作资源集合。
 
@@ -840,7 +840,7 @@ branch(sessionId, input)
 <a id="s-201-11-206-5"></a>
 ### `createSessionSnapshots.dispose`
 
-[源码 201–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L201) · FunctionExpression
+[源码 201–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L201) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -861,7 +861,7 @@ dispose()
 <a id="s-204-55-204-100"></a>
 ### `createSessionSnapshots.dispose.回调:Promise.allSettled(…).then@204:55`
 
-[源码 204–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session-snapshots.mjs#L204) · ArrowFunctionExpression
+[源码 204–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session-snapshots.mjs#L204) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createSessionSnapshots.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

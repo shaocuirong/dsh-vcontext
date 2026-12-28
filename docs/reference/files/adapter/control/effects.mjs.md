@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs)
 
 ## 这个文件解决什么问题
 
@@ -33,7 +33,7 @@
 <a id="s-6-13-6-93"></a>
 ### `fail`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L6) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -58,7 +58,7 @@ fail()
 <a id="s-8-7-20-1"></a>
 ### `normalizeEffectPath`
 
-[源码 8–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L8) · FunctionDeclaration
+[源码 8–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L8) · FunctionDeclaration
 
 规范化工具影响的路径，排除无法可靠定位的值。
 
@@ -85,7 +85,7 @@ normalizeEffectPath(value, projectRoot)
 <a id="s-18-29-18-75"></a>
 ### `normalizeEffectPath.回调:result.split(…).some@18:29`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L18) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 normalizeEffectPath 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -104,7 +104,7 @@ normalizeEffectPath(value, projectRoot)
 <a id="s-22-7-62-1"></a>
 ### `extractEffect`
 
-[源码 22–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L22) · FunctionDeclaration
+[源码 22–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L22) · FunctionDeclaration
 
 从公开工具调用和结果中提取有依据的资源影响。
 
@@ -141,7 +141,7 @@ extractEffect(event, inherited, projectRoot)
 <a id="s-48-50-48-86"></a>
 ### `extractEffect.回调:['file_path', 'path'].filter@48:50`
 
-[源码 48–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L48) · ArrowFunctionExpression
+[源码 48–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L48) · ArrowFunctionExpression
 
 筛选保留项。它属于 extractEffect 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -162,7 +162,7 @@ extractEffect(event, inherited, projectRoot)
 <a id="s-55-103-55-120"></a>
 ### `extractEffect.回调:[...patch.matchAll(/^\*\*\* (?:Add File&#124;Update File&#124;Delete File&#124;Move to): (.+)$/.map@55:103`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L55) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 extractEffect 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -181,7 +181,7 @@ extractEffect(event, inherited, projectRoot)
 <a id="s-58-32-58-80"></a>
 ### `extractEffect.回调:paths.map@58:32`
 
-[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L58) · ArrowFunctionExpression
+[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L58) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 extractEffect 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -202,7 +202,7 @@ extractEffect(event, inherited, projectRoot)
 <a id="s-64-7-89-1"></a>
 ### `createEffectsObserver`
 
-[源码 64–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L64) · FunctionDeclaration
+[源码 64–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L64) · FunctionDeclaration
 
 创建影响同步器，跟踪日志切面和资源变更。
 
@@ -225,7 +225,7 @@ createEffectsObserver(transport)
 <a id="s-66-17-87-5"></a>
 ### `createEffectsObserver.syncCut`
 
-[源码 66–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/effects.mjs#L66) · FunctionExpression
+[源码 66–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/effects.mjs#L66) · FunctionExpression
 
 同步一个已经验证的宿主日志切面。
 

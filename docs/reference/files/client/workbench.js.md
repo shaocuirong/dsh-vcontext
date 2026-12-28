@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js)
 
 ## 这个文件解决什么问题
 
@@ -63,7 +63,7 @@
 <a id="s-7-19-7-222"></a>
 ### `sourceName`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L7) · ArrowFunctionExpression
 
 把来源类别转换成用户能读懂的名称。
 
@@ -82,7 +82,7 @@ sourceName(page)
 <a id="s-8-18-13-1"></a>
 ### `pageTitle`
 
-[源码 8–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L8) · ArrowFunctionExpression
+[源码 8–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L8) · ArrowFunctionExpression
 
 生成页的展示标题并避免只靠重复标题区分对象。
 
@@ -103,7 +103,7 @@ pageTitle(page)
 <a id="s-16-7-107-1"></a>
 ### `createWorkbench`
 
-[源码 16–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L16) · FunctionDeclaration
+[源码 16–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L16) · FunctionDeclaration
 
 创建上下文画布组件工厂。
 
@@ -126,7 +126,7 @@ createWorkbench({ React, h, request, formatSize, timeLabel })
 <a id="s-17-2-104-3"></a>
 ### `createWorkbench.ContextCanvas`
 
-[源码 17–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L17) · FunctionDeclaration
+[源码 17–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L17) · FunctionDeclaration
 
 维护选择、分页和版本交互，生成画布视图参数。
 
@@ -147,7 +147,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-27-20-34-5"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@27:20`
 
-[源码 27–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L27) · ArrowFunctionExpression
+[源码 27–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L27) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -173,7 +173,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-29-42-32-7"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@27:20.匿名函数@29`
 
-[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L29) · ArrowFunctionExpression
+[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L29) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -194,7 +194,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-33-47-33-74"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@27:20.匿名函数@33`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L33) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -215,7 +215,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-35-20-39-5"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@35:20`
 
-[源码 35–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L35) · ArrowFunctionExpression
+[源码 35–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L35) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -236,7 +236,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-42-35-44-101"></a>
 ### `createWorkbench.ContextCanvas.回调:all.filter@42:35`
 
-[源码 42–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L42) · ArrowFunctionExpression
+[源码 42–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L42) · ArrowFunctionExpression
 
 筛选保留项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -255,7 +255,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-49-10-49-260"></a>
 ### `createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@49:10`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L49) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -276,7 +276,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-49-183-49-201"></a>
 ### `createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@49:10.回调:actualPages.filter@49:183`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L49) · ArrowFunctionExpression
 
 筛选保留项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -295,7 +295,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-49-210-49-235"></a>
 ### `createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@49:10.回调:actualPages.filter(…).reduce@49:210`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L49) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -315,7 +315,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-49-269-49-285"></a>
 ### `createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map(…).filter@49:269`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L49) · ArrowFunctionExpression
 
 筛选保留项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -334,7 +334,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-51-46-51-79"></a>
 ### `createWorkbench.ContextCanvas.回调:meter.items.map@51:46`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L51) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -353,7 +353,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-52-76-52-100"></a>
 ### `createWorkbench.ContextCanvas.回调:actualPages.filter@52:76`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L52) · ArrowFunctionExpression
 
 筛选保留项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -372,7 +372,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-52-106-52-156"></a>
 ### `createWorkbench.ContextCanvas.回调:actualPages.filter(…).map@52:106`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L52) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -391,7 +391,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-52-201-52-261"></a>
 ### `createWorkbench.ContextCanvas.回调:virtualRows.slice(…).map@52:201`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L52) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -412,7 +412,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-54-53-54-76"></a>
 ### `createWorkbench.ContextCanvas.回调:mode === 'actual' ? actualPages : all.find@54:53`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L54) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -431,7 +431,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-54-131-54-154"></a>
 ### `createWorkbench.ContextCanvas.回调:mode === 'actual' ? actualPages : all.find@54:131`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L54) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -450,7 +450,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-54-224-54-247"></a>
 ### `createWorkbench.ContextCanvas.回调:all.find@54:224`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L54) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -469,7 +469,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-56-75-56-102"></a>
 ### `createWorkbench.ContextCanvas.回调:baselineRequest?.window?.pages ?? [].map@56:75`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L56) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -488,7 +488,7 @@ ContextCanvas({ sessionId, live, directory, pages = [], initialMode = 'actual' }
 <a id="s-59-26-59-66"></a>
 ### `createWorkbench.ContextCanvas.normalizeHash`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L59) · ArrowFunctionExpression
 
 规范化来源版本哈希，便于核对读取是否变化。
 
@@ -509,7 +509,7 @@ normalizeHash(value)
 <a id="s-60-4-67-5"></a>
 ### `createWorkbench.ContextCanvas.change`
 
-[源码 60–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L60) · FunctionDeclaration
+[源码 60–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L60) · FunctionDeclaration
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -537,7 +537,7 @@ change(page)
 <a id="s-68-22-68-127"></a>
 ### `createWorkbench.ContextCanvas.resetRead`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L68) · ArrowFunctionExpression
+[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L68) · ArrowFunctionExpression
 
 清空旧来源的正文和分页状态。
 
@@ -558,7 +558,7 @@ resetRead()
 <a id="s-69-4-76-5"></a>
 ### `createWorkbench.ContextCanvas.select`
 
-[源码 69–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L69) · FunctionDeclaration
+[源码 69–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L69) · FunctionDeclaration
 
 选择当前对象或路径，并清理相关旧交互状态。
 
@@ -579,7 +579,7 @@ select(page)
 <a id="s-72-42-72-71"></a>
 ### `createWorkbench.ContextCanvas.select.回调:actualPages.some@72:42`
 
-[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L72) · ArrowFunctionExpression
+[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L72) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createWorkbench.ContextCanvas.select 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -598,7 +598,7 @@ select(page)
 <a id="s-78-20-87-5"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@78:20`
 
-[源码 78–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L78) · ArrowFunctionExpression
+[源码 78–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L78) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -624,7 +624,7 @@ select(page)
 <a id="s-84-50-84-127"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@78:20.回调:request(…).then@84:50`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L84) · ArrowFunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L84) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -645,7 +645,7 @@ select(page)
 <a id="s-85-8-85-83"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@78:20.回调:request(…).then@85:8`
 
-[源码 85–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L85) · ArrowFunctionExpression
+[源码 85–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L85) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -666,7 +666,7 @@ select(page)
 <a id="s-86-13-86-37"></a>
 ### `createWorkbench.ContextCanvas.回调:React.useEffect@78:20.匿名函数@86`
 
-[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L86) · ArrowFunctionExpression
+[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L86) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -685,7 +685,7 @@ select(page)
 <a id="s-89-25-95-5"></a>
 ### `createWorkbench.ContextCanvas.loadVersions`
 
-[源码 89–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L89) · ArrowFunctionExpression
+[源码 89–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L89) · ArrowFunctionExpression
 
 加载当前页或资源的固定历史版本入口。
 
@@ -706,7 +706,7 @@ async loadVersions()
 <a id="s-96-20-96-144"></a>
 ### `createWorkbench.ContextCanvas.measure`
 
-[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L96) · ArrowFunctionExpression
+[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L96) · ArrowFunctionExpression
 
 观察容器尺寸并更新画布布局依据。
 
@@ -727,7 +727,7 @@ measure(value)
 <a id="s-97-36-97-103"></a>
 ### `createWorkbench.ContextCanvas.回调:all.reduce@97:36`
 
-[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L97) · ArrowFunctionExpression
+[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L97) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -749,7 +749,7 @@ measure(value)
 <a id="s-98-19-98-134"></a>
 ### `createWorkbench.ContextCanvas.button`
 
-[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L98) · ArrowFunctionExpression
+[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L98) · ArrowFunctionExpression
 
 创建画布内带当前状态的操作按钮。
 
@@ -772,7 +772,7 @@ button(title, click, props = {})
 <a id="s-99-22-99-109"></a>
 ### `createWorkbench.ContextCanvas.tileLabel`
 
-[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L99) · ArrowFunctionExpression
+[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L99) · ArrowFunctionExpression
 
 生成包含来源和大小信息的页块标签。
 
@@ -791,7 +791,7 @@ tileLabel(page)
 <a id="s-101-194-101-215"></a>
 ### `createWorkbench.ContextCanvas.回调:items.reduce@101:194`
 
-[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L101) · ArrowFunctionExpression
+[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L101) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 createWorkbench.ContextCanvas 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -811,7 +811,7 @@ tileLabel(page)
 <a id="s-103-50-103-132"></a>
 ### `createWorkbench.ContextCanvas.layoutTiles`
 
-[源码 103–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/workbench.js#L103) · ArrowFunctionExpression
+[源码 103–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/workbench.js#L103) · ArrowFunctionExpression
 
 根据可用矩形和有效权重递归分配页块。
 

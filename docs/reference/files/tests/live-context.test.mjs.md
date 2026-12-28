@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -17,11 +17,11 @@
 - `import test from 'node:test';`
 - `import assert from 'node:assert/strict';`
 - `import { Context } from '@deepseek-ai/cordis';`
-- `import { SessionStore } from '@deepseek-ai/dsh-session';`
+- `import { SessionStore } from './session-fixture.mjs';`
 - `import { markAgentLoopRequest } from '@deepseek-ai/dsh-llm';`
 - `import { createLiveContext, describeContext } from '../adapter/live-context.mjs';`
 
-本仓库依赖：[`adapter/live-context.mjs`](../adapter/live-context.mjs.md)。
+本仓库依赖：[`tests/session-fixture.mjs`](session-fixture.mjs.md)、[`adapter/live-context.mjs`](../adapter/live-context.mjs.md)。
 
 ## 验证场景（原始用例名）
 
@@ -62,7 +62,7 @@
 <a id="s-8-36-28-1"></a>
 ### `回调:test@8:36`
 
-[源码 8–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L8) · ArrowFunctionExpression
+[源码 8–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L8) · ArrowFunctionExpression
 
 验证场景：只有正常结束的主请求推进比较基准，失败与辅助调用不推进。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -83,7 +83,7 @@ async 回调:test@8:36()
 <a id="s-10-2-15-3"></a>
 ### `回调:test@8:36.send`
 
-[源码 10–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L10) · FunctionDeclaration
+[源码 10–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L10) · FunctionDeclaration
 
 序列化 JSON 并写入状态码、长度和禁止缓存的响应头。
 
@@ -106,7 +106,7 @@ async send(text, main, finish)
 <a id="s-13-6-13-102"></a>
 ### `回调:test@8:36.send.回调:root.waterfall@13:6`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L13) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:test@8:36.send 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -127,7 +127,7 @@ async send(text, main, finish)
 <a id="s-13-13-13-99"></a>
 ### `回调:test@8:36.send.回调:root.waterfall@13:6.回调:IIFE@13:13`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L13) · FunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L13) · FunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 回调:test@8:36.send 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -146,7 +146,7 @@ async *回调:IIFE@13:13()
 <a id="s-30-93-47-1"></a>
 ### `回调:test@30:93`
 
-[源码 30–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L30) · ArrowFunctionExpression
+[源码 30–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L30) · ArrowFunctionExpression
 
 验证场景：observed trends are bounded, metadata-only and do not invent repeated refresh points。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -167,7 +167,7 @@ async 回调:test@30:93()
 <a id="s-33-36-33-97"></a>
 ### `回调:test@30:93.deriveMessages`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L33) · ArrowFunctionExpression
 
 内部辅助声明 deriveMessages，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -188,7 +188,7 @@ deriveMessages()
 <a id="s-34-30-34-63"></a>
 ### `回调:test@30:93.get`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L34) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -207,7 +207,7 @@ get(id)
 <a id="s-44-111-44-121"></a>
 ### `回调:test@30:93.回调:root.waterfall@44:111`
 
-[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L44) · ArrowFunctionExpression
+[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L44) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:test@30:93 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -226,7 +226,7 @@ get(id)
 <a id="s-49-85-75-1"></a>
 ### `回调:test@49:85`
 
-[源码 49–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L49) · ArrowFunctionExpression
+[源码 49–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L49) · ArrowFunctionExpression
 
 验证场景：reads current derived history each time and captures each request separately。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -247,7 +247,7 @@ async 回调:test@49:85()
 <a id="s-53-30-55-15"></a>
 ### `回调:test@49:85.get`
 
-[源码 53–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L53) · ArrowFunctionExpression
+[源码 53–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L53) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -266,7 +266,7 @@ get(id)
 <a id="s-54-20-54-34"></a>
 ### `回调:test@49:85.get.deriveMessages`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L54) · ArrowFunctionExpression
 
 内部辅助声明 deriveMessages，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -285,7 +285,7 @@ deriveMessages()
 <a id="s-54-51-54-103"></a>
 ### `回调:test@49:85.get.requestHeader`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L54) · ArrowFunctionExpression
 
 内部辅助声明 requestHeader，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -304,7 +304,7 @@ requestHeader()
 <a id="s-59-17-59-148"></a>
 ### `回调:test@49:85.send`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L59) · ArrowFunctionExpression
 
 序列化 JSON 并写入状态码、长度和禁止缓存的响应头。
 
@@ -325,7 +325,7 @@ send()
 <a id="s-59-133-59-147"></a>
 ### `回调:test@49:85.send.回调:root.waterfall@59:133`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L59) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:test@49:85.send 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -344,7 +344,7 @@ send()
 <a id="s-77-89-91-1"></a>
 ### `回调:test@77:89`
 
-[源码 77–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L77) · ArrowFunctionExpression
+[源码 77–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L77) · ArrowFunctionExpression
 
 验证场景：auxiliary LLM calls never overwrite the last main AgentLoop request or its trend。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -365,7 +365,7 @@ async 回调:test@77:89()
 <a id="s-80-112-80-122"></a>
 ### `回调:test@77:89.回调:root.waterfall@80:112`
 
-[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L80) · ArrowFunctionExpression
+[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L80) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:test@77:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -384,7 +384,7 @@ async 回调:test@77:89()
 <a id="s-82-135-82-145"></a>
 ### `回调:test@77:89.回调:root.waterfall@82:135`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L82) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:test@77:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -403,7 +403,7 @@ async 回调:test@77:89()
 <a id="s-84-112-84-122"></a>
 ### `回调:test@77:89.回调:root.waterfall@84:112`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L84) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:test@77:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -422,7 +422,7 @@ async 回调:test@77:89()
 <a id="s-87-43-87-68"></a>
 ### `回调:test@77:89.回调:after.observations.filter@87:43`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L87) · ArrowFunctionExpression
+[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L87) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@77:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -441,7 +441,7 @@ async 回调:test@77:89()
 <a id="s-93-91-112-1"></a>
 ### `回调:test@93:91`
 
-[源码 93–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L93) · ArrowFunctionExpression
+[源码 93–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L93) · ArrowFunctionExpression
 
 验证场景：native SessionStore append and surface compaction are reflected without restarting。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -462,7 +462,7 @@ async 回调:test@93:91()
 <a id="s-98-15-98-112"></a>
 ### `回调:test@93:91.user`
 
-[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L98) · ArrowFunctionExpression
+[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L98) · ArrowFunctionExpression
 
 内部辅助声明 user，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -482,7 +482,7 @@ user(id, text)
 <a id="s-114-65-122-1"></a>
 ### `回调:test@114:65`
 
-[源码 114–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/live-context.test.mjs#L114) · ArrowFunctionExpression
+[源码 114–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/live-context.test.mjs#L114) · ArrowFunctionExpression
 
 验证场景：previews are bounded and adapter replay data is excluded。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 

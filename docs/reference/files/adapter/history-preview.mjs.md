@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-preview.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-preview.mjs)
 
 ## 这个文件解决什么问题
 
@@ -27,7 +27,7 @@
 <a id="s-2-7-18-1"></a>
 ### `historyPreviewText`
 
-[源码 2–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-preview.mjs#L2) · FunctionDeclaration
+[源码 2–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-preview.mjs#L2) · FunctionDeclaration
 
 把归档证据转成供界面阅读的消息文本。
 
@@ -48,7 +48,7 @@ historyPreviewText(source)
 <a id="s-4-15-10-3"></a>
 ### `historyPreviewText.text`
 
-[源码 4–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-preview.mjs#L4) · ArrowFunctionExpression
+[源码 4–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-preview.mjs#L4) · ArrowFunctionExpression
 
 规范化或读取文本值；所处模块决定是校验、展示还是 AST 源码切片。
 
@@ -73,7 +73,7 @@ text(part)
 <a id="s-11-20-17-3"></a>
 ### `historyPreviewText.回调:source.map@11:20`
 
-[源码 11–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-preview.mjs#L11) · ArrowFunctionExpression
+[源码 11–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-preview.mjs#L11) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 historyPreviewText 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js)
 
 ## 这个文件解决什么问题
 
@@ -57,7 +57,7 @@
 <a id="s-9-15-71-1"></a>
 ### `createClient`
 
-[源码 9–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L9) · FunctionDeclaration
+[源码 9–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L9) · FunctionDeclaration
 
 连接宿主 UI 能力，组合客户端组件并登记入口。
 
@@ -82,7 +82,7 @@ createClient(resolve)
 <a id="s-18-17-18-79"></a>
 ### `createClient.notify`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L18) · ArrowFunctionExpression
 
 通知当前订阅者状态发生变化。
 
@@ -103,7 +103,7 @@ notify()
 <a id="s-19-2-23-3"></a>
 ### `createClient.usePreferences`
 
-[源码 19–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L19) · FunctionDeclaration
+[源码 19–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L19) · FunctionDeclaration
 
 订阅当前浏览器偏好并触发视图更新。
 
@@ -124,7 +124,7 @@ usePreferences()
 <a id="s-21-20-21-55"></a>
 ### `createClient.usePreferences.回调:React.useEffect@21:20`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L21) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createClient.usePreferences 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -145,7 +145,7 @@ usePreferences()
 <a id="s-24-2-41-3"></a>
 ### `createClient.useSession`
 
-[源码 24–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L24) · FunctionDeclaration
+[源码 24–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L24) · FunctionDeclaration
 
 观察宿主当前会话身份变化。
 
@@ -170,7 +170,7 @@ useSession(sessionId)
 <a id="s-26-20-26-152"></a>
 ### `createClient.useSession.回调:React.useEffect@26:20`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L26) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createClient.useSession 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -195,7 +195,7 @@ useSession(sessionId)
 <a id="s-26-45-26-69"></a>
 ### `createClient.useSession.回调:React.useEffect@26:20.listener`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L26) · ArrowFunctionExpression
 
 接收宿主会话变化通知并更新当前观察。
 
@@ -216,7 +216,7 @@ listener()
 <a id="s-26-58-26-68"></a>
 ### `createClient.useSession.回调:React.useEffect@26:20.listener.回调:update@26:58`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L26) · ArrowFunctionExpression
 
 执行 update 在此位置委托的工作。它属于 createClient.useSession 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -235,7 +235,7 @@ listener()
 <a id="s-26-110-26-149"></a>
 ### `createClient.useSession.回调:React.useEffect@26:20.匿名函数@26`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L26) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -256,7 +256,7 @@ listener()
 <a id="s-29-20-33-5"></a>
 ### `createClient.useSession.回调:React.useEffect@29:20`
 
-[源码 29–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L29) · ArrowFunctionExpression
+[源码 29–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L29) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createClient.useSession 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -277,7 +277,7 @@ listener()
 <a id="s-32-73-32-134"></a>
 ### `createClient.useSession.回调:React.useEffect@29:20.回调:post(…).then@32:73`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L32) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createClient.useSession 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -298,7 +298,7 @@ listener()
 <a id="s-32-136-32-157"></a>
 ### `createClient.useSession.回调:React.useEffect@29:20.回调:post(…).then@32:136`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L32) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createClient.useSession 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -319,7 +319,7 @@ listener()
 <a id="s-36-18-40-7"></a>
 ### `createClient.useSession.toggle`
 
-[源码 36–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L36) · FunctionExpression
+[源码 36–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L36) · FunctionExpression
 
 切换当前布尔状态并提交对应入口。
 
@@ -340,7 +340,7 @@ async toggle()
 <a id="s-42-2-47-3"></a>
 ### `createClient.SessionToggle`
 
-[源码 42–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L42) · FunctionDeclaration
+[源码 42–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L42) · FunctionDeclaration
 
 显示当前会话的上下文工作台开关。
 
@@ -361,7 +361,7 @@ SessionToggle({ sessionId })
 <a id="s-45-15-45-166"></a>
 ### `createClient.SessionToggle.onClick`
 
-[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L45) · ArrowFunctionExpression
+[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L45) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -382,7 +382,7 @@ async onClick()
 <a id="s-48-112-48-144"></a>
 ### `createClient.savePreferences`
 
-[源码 48–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L48) · ArrowFunctionExpression
+[源码 48–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L48) · ArrowFunctionExpression
 
 保存显式展示偏好并通知当前客户端订阅者。
 
@@ -403,7 +403,7 @@ savePreferences(patch)
 <a id="s-49-2-55-3"></a>
 ### `createClient.Surface`
 
-[源码 49–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L49) · FunctionDeclaration
+[源码 49–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L49) · FunctionDeclaration
 
 渲染宿主指定槽位中的工作台内容。
 
@@ -429,7 +429,7 @@ Surface({ sessionId, sidebar = false })
 <a id="s-56-2-59-3"></a>
 ### `createClient.Settings`
 
-[源码 56–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L56) · FunctionDeclaration
+[源码 56–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L56) · FunctionDeclaration
 
 渲染宿主设置入口中的插件配置。
 
@@ -450,7 +450,7 @@ Settings()
 <a id="s-58-114-58-146"></a>
 ### `createClient.Settings.save`
 
-[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L58) · ArrowFunctionExpression
+[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L58) · ArrowFunctionExpression
 
 保存当前面板或偏好中的显式修改。
 
@@ -471,7 +471,7 @@ save(patch)
 <a id="s-60-2-69-3"></a>
 ### `createClient.apply`
 
-[源码 60–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L60) · FunctionDeclaration
+[源码 60–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L60) · FunctionDeclaration
 
 将已经验证的候选应用到当前模块拥有的投影。
 
@@ -492,7 +492,7 @@ apply(ctx)
 <a id="s-63-21-63-160"></a>
 ### `createClient.apply.register`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L63) · ArrowFunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L63) · ArrowFunctionExpression
 
 将客户端入口登记到宿主 UI 槽位。
 
@@ -515,7 +515,7 @@ register(name, options, Component)
 <a id="s-63-62-63-141"></a>
 ### `createClient.apply.register.回调:ctx.effect@63:62`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L63) · ArrowFunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L63) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 createClient.apply.register 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -536,7 +536,7 @@ register(name, options, Component)
 <a id="s-63-87-63-140"></a>
 ### `createClient.apply.register.回调:ctx.effect@63:62.回调:slots.inject@63:87`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L63) · ArrowFunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L63) · ArrowFunctionExpression
 
 在宿主依赖就绪时登记服务。它属于 createClient.apply.register 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -557,7 +557,7 @@ register(name, options, Component)
 <a id="s-64-70-64-84"></a>
 ### `createClient.apply.label`
 
-[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L64) · ArrowFunctionExpression
+[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L64) · ArrowFunctionExpression
 
 生成宿主入口或 UI 项目的展示标签。
 
@@ -576,7 +576,7 @@ label()
 <a id="s-64-88-64-114"></a>
 ### `createClient.apply.回调:register@64:88`
 
-[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L64) · ArrowFunctionExpression
+[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L64) · ArrowFunctionExpression
 
 执行 register 在此位置委托的工作。它属于 createClient.apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -597,7 +597,7 @@ label()
 <a id="s-65-60-65-108"></a>
 ### `createClient.apply.回调:register@65:60`
 
-[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L65) · ArrowFunctionExpression
+[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L65) · ArrowFunctionExpression
 
 执行 register 在此位置委托的工作。它属于 createClient.apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -618,7 +618,7 @@ label()
 <a id="s-66-66-66-80"></a>
 ### `createClient.apply.回调:register@66:66`
 
-[源码 66–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L66) · ArrowFunctionExpression
+[源码 66–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L66) · ArrowFunctionExpression
 
 执行 register 在此位置委托的工作。它属于 createClient.apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -637,7 +637,7 @@ label()
 <a id="s-68-69-68-82"></a>
 ### `createClient.apply.label`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/create-client.js#L68) · ArrowFunctionExpression
+[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/create-client.js#L68) · ArrowFunctionExpression
 
 生成宿主入口或 UI 项目的展示标签。
 

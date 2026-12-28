@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -58,7 +58,7 @@
 <a id="s-10-16-11-85"></a>
 ### `history`
 
-[源码 10–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L10) · ArrowFunctionExpression
+[源码 10–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L10) · ArrowFunctionExpression
 
 返回指定对象已保存的历史修订。
 
@@ -78,7 +78,7 @@ history(seq, excerpt = '矛盾陈述 A')
 <a id="s-12-17-12-84"></a>
 ### `evidence`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L12) · ArrowFunctionExpression
 
 内部辅助声明 evidence，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -97,7 +97,7 @@ evidence(items)
 <a id="s-13-17-15-73"></a>
 ### `resource`
 
-[源码 13–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L13) · ArrowFunctionExpression
+[源码 13–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L13) · ArrowFunctionExpression
 
 内部辅助声明 resource，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -117,7 +117,7 @@ resource(path, ref = 'vctx://resource/' + 'b'.repeat(32))
 <a id="s-16-18-17-90"></a>
 ### `resources`
 
-[源码 16–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L16) · ArrowFunctionExpression
+[源码 16–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L16) · ArrowFunctionExpression
 
 内部辅助声明 resources，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -136,7 +136,7 @@ resources(items)
 <a id="s-19-41-37-1"></a>
 ### `回调:test@19:41`
 
-[源码 19–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L19) · ArrowFunctionExpression
+[源码 19–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L19) · ArrowFunctionExpression
 
 验证场景：两种来源共用契约，同文事件不合并，工具结果是页成员，笔记只是表示。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -157,7 +157,7 @@ resources(items)
 <a id="s-22-28-22-83"></a>
 ### `回调:test@19:41.回调:[h, other].map@22:28`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L22) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@19:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -176,7 +176,7 @@ resources(items)
 <a id="s-24-39-24-50"></a>
 ### `回调:test@19:41.回调:catalog.entries.map@24:39`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L24) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@19:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -195,7 +195,7 @@ resources(items)
 <a id="s-29-34-29-84"></a>
 ### `回调:test@19:41.回调:catalog.entries.every@29:34`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L29) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 回调:test@19:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -216,7 +216,7 @@ resources(items)
 <a id="s-39-37-49-1"></a>
 ### `回调:test@39:37`
 
-[源码 39–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L39) · ArrowFunctionExpression
+[源码 39–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L39) · ArrowFunctionExpression
 
 验证场景：字节与条目预算独立，叶条目折叠为模块和仓库后仍有恢复入口。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -237,7 +237,7 @@ resources(items)
 <a id="s-40-98-40-136"></a>
 ### `回调:test@39:37.回调:Array.from@40:98`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L40) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@39:37 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -259,7 +259,7 @@ resources(items)
 <a id="s-51-47-62-1"></a>
 ### `回调:test@51:47`
 
-[源码 51–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L51) · ArrowFunctionExpression
+[源码 51–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L51) · ArrowFunctionExpression
 
 验证场景：逻辑资源身份跨内容版本稳定；delta 不把扫描退出当删除，也不杜撰修改原因。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -280,7 +280,7 @@ resources(items)
 <a id="s-64-36-73-1"></a>
 ### `回调:test@64:36`
 
-[源码 64–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L64) · ArrowFunctionExpression
+[源码 64–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L64) · ArrowFunctionExpression
 
 验证场景：缺失来源链显式降级；重复摘要表示有界且原始证据不被替换。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -301,7 +301,7 @@ resources(items)
 <a id="s-66-44-67-73"></a>
 ### `回调:test@64:36.回调:Array.from@66:44`
 
-[源码 66–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L66) · ArrowFunctionExpression
+[源码 66–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L66) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@64:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -321,7 +321,7 @@ resources(items)
 <a id="s-75-47-106-1"></a>
 ### `回调:test@75:47`
 
-[源码 75–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L75) · ArrowFunctionExpression
+[源码 75–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L75) · ArrowFunctionExpression
 
 验证场景：真实存储：准备视图无写入、成功交付 CAS 持久化、资源深分页与固定快照独立。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -342,7 +342,7 @@ async 回调:test@75:47(t)
 <a id="s-79-10-79-105"></a>
 ### `回调:test@75:47.回调:t.after@79:10`
 
-[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L79) · ArrowFunctionExpression
+[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L79) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@75:47 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -363,7 +363,7 @@ async 回调:t.after@79:10()
 <a id="s-80-15-80-63"></a>
 ### `回调:test@75:47.call`
 
-[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L80) · ArrowFunctionExpression
+[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L80) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -385,7 +385,7 @@ call(op, input = {})
 <a id="s-84-43-84-105"></a>
 ### `回调:test@75:47.call`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L84) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -409,7 +409,7 @@ call(id, op, input, signal)
 <a id="s-84-117-84-141"></a>
 ### `回调:test@75:47.scan`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-catalog.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-catalog.test.mjs#L84) · ArrowFunctionExpression
 
 在限定范围内扫描候选来源。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs)
 
 ## 这个文件解决什么问题
 
@@ -15,8 +15,10 @@
 ## 依赖与阅读顺序
 
 - `import { isAgentLoopRequest } from '@deepseek-ai/dsh-llm';`
+- `import { checkSessionLog } from '@deepseek-ai/dsh-session';`
+- `import { ArraySessionData } from '@deepseek-ai/dsh-session-data';`
+- `import { Session } from '@deepseek-ai/dsh-session-store';`
 - `import { readContextIntegration } from '../context-integration.mjs';`
-- `import { Session } from '@deepseek-ai/dsh-session';`
 
 本仓库依赖：[`adapter/context-integration.mjs`](../context-integration.mjs.md)。
 
@@ -24,21 +26,21 @@
 
 本文件共 10 个声明。签名保留默认值；返回和异常是静态提取的直接路径，不是运行时类型推断。异步函数返回 Promise，生成器的 yield 不等于普通返回；类的继承方法请沿继承关系阅读。
 
-- [`unavailable`](admission.mjs.md#s-5-20-5-93)（5 行）
-- [`measureAdmission`](admission.mjs.md#s-8-7-35-1)（8 行）
-- [`createRequestAdmission`](admission.mjs.md#s-37-7-89-1)（37 行）
-- [`createRequestAdmission.remember`](admission.mjs.md#s-40-2-44-3)（40 行）
-- [`createRequestAdmission.回调:ctx.on@45:69`](admission.mjs.md#s-45-69-66-3)（45 行）
-- [`createRequestAdmission.回调:ctx.on@45:69.回调:derived.every@53:26`](admission.mjs.md#s-53-26-53-61)（53 行）
-- [`createRequestAdmission.status`](admission.mjs.md#s-68-10-68-89)（68 行）
-- [`createRequestAdmission.previewReplacement`](admission.mjs.md#s-69-22-85-5)（69 行）
-- [`createRequestAdmission.forget`](admission.mjs.md#s-86-10-86-37)（86 行）
-- [`createRequestAdmission.dispose`](admission.mjs.md#s-87-11-87-94)（87 行）
+- [`unavailable`](admission.mjs.md#s-7-20-7-93)（7 行）
+- [`measureAdmission`](admission.mjs.md#s-10-7-37-1)（10 行）
+- [`createRequestAdmission`](admission.mjs.md#s-39-7-98-1)（39 行）
+- [`createRequestAdmission.remember`](admission.mjs.md#s-42-2-46-3)（42 行）
+- [`createRequestAdmission.回调:ctx.on@47:69`](admission.mjs.md#s-47-69-68-3)（47 行）
+- [`createRequestAdmission.回调:ctx.on@47:69.回调:derived.every@55:26`](admission.mjs.md#s-55-26-55-61)（55 行）
+- [`createRequestAdmission.status`](admission.mjs.md#s-70-10-70-89)（70 行）
+- [`createRequestAdmission.previewReplacement`](admission.mjs.md#s-71-22-94-5)（71 行）
+- [`createRequestAdmission.forget`](admission.mjs.md#s-95-10-95-37)（95 行）
+- [`createRequestAdmission.dispose`](admission.mjs.md#s-96-11-96-94)（96 行）
 
-<a id="s-5-20-5-93"></a>
+<a id="s-7-20-7-93"></a>
 ### `unavailable`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L5) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L7) · ArrowFunctionExpression
 
 生成明确的能力或计量不可用结果，避免用零值冒充已测量。
 
@@ -54,10 +56,10 @@ unavailable(reason)
 
 - `{ available: false, enforced: false, blocked: false, reason }`
 
-<a id="s-8-7-35-1"></a>
+<a id="s-10-7-37-1"></a>
 ### `measureAdmission`
 
-[源码 8–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L8) · FunctionDeclaration
+[源码 10–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L10) · FunctionDeclaration
 
 根据宿主计量与候选请求测量可用输入容量。
 
@@ -86,10 +88,10 @@ measureAdmission(ctx, session, options = {}, { enabled = true, integration = tru
 
 **直接调用**：`unavailable`、`session.requestContext`、`Number.isSafeInteger`、`readContextIntegration`、`Number.isFinite`、`Math.max`。
 
-<a id="s-37-7-89-1"></a>
+<a id="s-39-7-98-1"></a>
 ### `createRequestAdmission`
 
-[源码 37–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L37) · FunctionDeclaration
+[源码 39–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L39) · FunctionDeclaration
 
 创建请求准入检查及最近一次观察记录。
 
@@ -104,7 +106,7 @@ createRequestAdmission(ctx, { enabled = true, integration = true, diagnostics } 
 
 **返回路径（源码直接表达式）**
 
-- `{ status(id) { return structuredClone(states.get(id) ?? unavailable('not_observed')); }, previewReplacement(agent, cut, surfaceSeq, data, signal) { signal?.throwIfAborted(); try { if (disposed &#124;&#124; typeof Session.fromRestore !== 'function') r …（表达式较长，请沿源码位置查看）`
+- `{ status(id) { return structuredClone(states.get(id) ?? unavailable('not_observed')); }, previewReplacement(agent, cut, surfaceSeq, data, signal) { signal?.throwIfAborted(); try { // DSH 0.3：Session 值导出迁到 dsh-session-store，detached 构造改为从可写  …（表达式较长，请沿源码位置查看）`
 
 静态可见返回形状（不含被调方法及展开字段的完整类型）：
 
@@ -112,10 +114,10 @@ createRequestAdmission(ctx, { enabled = true, integration = true, diagnostics } 
 
 **直接调用**：`Map`、`ctx.on`。
 
-<a id="s-40-2-44-3"></a>
+<a id="s-42-2-46-3"></a>
 ### `createRequestAdmission.remember`
 
-[源码 40–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L40) · FunctionDeclaration
+[源码 42–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L42) · FunctionDeclaration
 
 保存本模块可重用的观察或缓存，并遵守容量边界。
 
@@ -134,15 +136,15 @@ remember(id, state)
 
 **直接调用**：`states.delete`、`states.set`、`structuredClone`、`states.keys(…).next`、`states.keys`。
 
-<a id="s-45-69-66-3"></a>
-### `createRequestAdmission.回调:ctx.on@45:69`
+<a id="s-47-69-68-3"></a>
+### `createRequestAdmission.回调:ctx.on@47:69`
 
-[源码 45–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L45) · ArrowFunctionExpression
+[源码 47–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L47) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createRequestAdmission 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:ctx.on@45:69(options, next)
+回调:ctx.on@47:69(options, next)
 ```
 
 **输入**
@@ -160,15 +162,15 @@ remember(id, state)
 
 **直接调用**：`isAgentLoopRequest`、`next`、`ctx.get(…).get`、`ctx.get`、`agent.session.deriveMessages`、`agent.session.requestHeader`、`Array.isArray`、`derived.every`、`JSON.stringify`、`unavailable`、`measureAdmission`、`remember`、`Number.isSafeInteger`、`diagnostics.record`、`state.reason.toUpperCase`、`Object.assign`、`Error`、`Math.ceil`。
 
-<a id="s-53-26-53-61"></a>
-### `createRequestAdmission.回调:ctx.on@45:69.回调:derived.every@53:26`
+<a id="s-55-26-55-61"></a>
+### `createRequestAdmission.回调:ctx.on@47:69.回调:derived.every@55:26`
 
-[源码 53–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L53) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L55) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 createRequestAdmission 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:derived.every@53:26(m, i)
+回调:derived.every@55:26(m, i)
 ```
 
 **输入**
@@ -180,10 +182,10 @@ remember(id, state)
 
 - `m === options.messages[i]`
 
-<a id="s-68-10-68-89"></a>
+<a id="s-70-10-70-89"></a>
 ### `createRequestAdmission.status`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L68) · FunctionExpression
+[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L70) · FunctionExpression
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -201,10 +203,10 @@ status(id)
 
 **直接调用**：`structuredClone`、`states.get`、`unavailable`。
 
-<a id="s-69-22-85-5"></a>
+<a id="s-71-22-94-5"></a>
 ### `createRequestAdmission.previewReplacement`
 
-[源码 69–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L69) · FunctionExpression
+[源码 71–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L71) · FunctionExpression
 
 预估替换候选对实际请求容量的影响。
 
@@ -230,12 +232,12 @@ previewReplacement(agent, cut, surfaceSeq, data, signal)
 
 - `对象字段：...展开来源、enforced、seam、basis、basis_seq`
 
-**直接调用**：`signal.throwIfAborted`、`unavailable`、`Session.fromRestore`、`structuredClone`、`JSON.stringify`、`candidate.deriveMessages`、`agent.session.deriveMessages`、`candidate.append`、`agent.session.requestHeader`、`agent.session.requestContext`、`measureAdmission`。
+**直接调用**：`signal.throwIfAborted`、`ctx.get`、`unavailable`、`checkSessionLog`、`structuredClone`、`ArraySessionData`、`Session.fromData`、`JSON.stringify`、`candidate.deriveMessages`、`agent.session.deriveMessages`、`candidate.append`、`agent.session.requestHeader`、`agent.session.requestContext`、`measureAdmission`。
 
-<a id="s-86-10-86-37"></a>
+<a id="s-95-10-95-37"></a>
 ### `createRequestAdmission.forget`
 
-[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L86) · FunctionExpression
+[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L95) · FunctionExpression
 
 移除指定会话的缓存或统计状态。
 
@@ -253,10 +255,10 @@ forget(id)
 
 **直接调用**：`states.delete`。
 
-<a id="s-87-11-87-94"></a>
+<a id="s-96-11-96-94"></a>
 ### `createRequestAdmission.dispose`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/admission.mjs#L87) · FunctionExpression
+[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L96) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

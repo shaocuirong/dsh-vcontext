@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py)
 
 ## 这个文件解决什么问题
 
@@ -64,7 +64,7 @@
 <a id="s-33-0-39-16"></a>
 ### `_task_text`
 
-[源码 33–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L33) · FunctionDef
+[源码 33–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L33) · FunctionDef
 
 验证与宿主控制器一致的任务显示文本约束。
 
@@ -93,7 +93,7 @@ _task_text(value, label, maximum, empty=False, multiline=False)
 <a id="s-42-0-77-60"></a>
 ### `install_task_schema`
 
-[源码 42–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L42) · FunctionDef
+[源码 42–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L42) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -118,7 +118,7 @@ install_task_schema(db)
 <a id="s-80-0-762-21"></a>
 ### `TaskState`
 
-[源码 80–762 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L80) · ClassDef · 继承 `SnapshotState`
+[源码 80–762 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L80) · ClassDef · 继承 `SnapshotState`
 
 在快照状态上增加任务路径、进度和评估。
 
@@ -137,7 +137,7 @@ TaskState()
 <a id="s-81-4-89-77"></a>
 ### `TaskState.dispatch`
 
-[源码 81–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L81) · FunctionDef
+[源码 81–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L81) · FunctionDef
 
 将操作名映射到允许的方法，拒绝未知操作和无效参数。
 
@@ -166,7 +166,7 @@ dispatch(self, operation, arguments)
 <a id="s-91-4-95-47"></a>
 ### `TaskState._execution`
 
-[源码 91–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L91) · FunctionDef
+[源码 91–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L91) · FunctionDef
 
 读取任务焦点和任务修订。
 
@@ -187,7 +187,7 @@ _execution(self)
 <a id="s-97-4-108-18"></a>
 ### `TaskState._task`
 
-[源码 97–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L97) · FunctionDef
+[源码 97–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L97) · FunctionDef
 
 在当前会话内定位任务记录。
 
@@ -214,7 +214,7 @@ _task(self, ref)
 <a id="s-110-4-123-23"></a>
 ### `TaskState._version`
 
-[源码 110–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L110) · FunctionDef
+[源码 110–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L110) · FunctionDef
 
 校验内容哈希后读取指定任务版本。
 
@@ -242,7 +242,7 @@ _version(self, ref, version)
 <a id="s-125-4-130-35"></a>
 ### `TaskState._fingerprint`
 
-[源码 125–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L125) · FunctionDef
+[源码 125–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L125) · FunctionDef
 
 计算当前资源清单指纹，作为任务评估依据。
 
@@ -263,7 +263,7 @@ _fingerprint(self)
 <a id="s-132-4-144-23"></a>
 ### `TaskState._review`
 
-[源码 132–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L132) · FunctionDef
+[源码 132–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L132) · FunctionDef
 
 校验并读取任务人工评估记录。
 
@@ -290,7 +290,7 @@ _review(self, row)
 <a id="s-146-4-151-82"></a>
 ### `TaskState._activity`
 
-[源码 146–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L146) · FunctionDef
+[源码 146–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L146) · FunctionDef
 
 统计任务对应的工具操作活动。
 
@@ -312,7 +312,7 @@ _activity(self, ref)
 <a id="s-153-4-162-17"></a>
 ### `TaskState._review_basis`
 
-[源码 153–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L153) · FunctionDef
+[源码 153–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L153) · FunctionDef
 
 构造任务版本和资源版本的评估依据。
 
@@ -340,7 +340,7 @@ _review_basis(self, ref)
 <a id="s-164-4-172-9"></a>
 ### `TaskState._effective_review`
 
-[源码 164–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L164) · FunctionDef
+[源码 164–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L164) · FunctionDef
 
 判断历史评估与当前任务/资源版本是否仍一致。
 
@@ -363,7 +363,7 @@ _effective_review(self, row, task)
 <a id="s-174-4-190-21"></a>
 ### `TaskState._meta`
 
-[源码 174–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L174) · FunctionDef
+[源码 174–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L174) · FunctionDef
 
 构造任务对外元数据。
 
@@ -385,7 +385,7 @@ _meta(self, row)
 <a id="s-192-4-200-35"></a>
 ### `TaskState._path`
 
-[源码 192–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L192) · FunctionDef
+[源码 192–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L192) · FunctionDef
 
 规范化并验证相对项目路径或构造当前任务路径；以所在文件为准。
 
@@ -411,7 +411,7 @@ _path(self, ref)
 <a id="s-202-4-214-23"></a>
 ### `TaskState._put`
 
-[源码 202–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L202) · FunctionDef
+[源码 202–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L202) · FunctionDef
 
 追加不可变任务版本并更新头指针。
 
@@ -434,7 +434,7 @@ _put(self, row, document)
 <a id="s-216-4-233-32"></a>
 ### `TaskState._start_task`
 
-[源码 216–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L216) · FunctionDef
+[源码 216–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L216) · FunctionDef
 
 检查任务写请求的预期修订和幂等身份。
 
@@ -464,7 +464,7 @@ _start_task(self, kind, request_id, expected_revision, payload)
 <a id="s-235-4-255-21"></a>
 ### `TaskState._finish_task`
 
-[源码 235–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L235) · FunctionDef
+[源码 235–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L235) · FunctionDef
 
 保存任务写请求结果并返回新修订。
 
@@ -490,7 +490,7 @@ _finish_task(self, kind, request_id, fingerprint, result, focus='unchanged')
 <a id="s-257-4-262-18"></a>
 ### `TaskState._expected`
 
-[源码 257–262 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L257) · FunctionDef
+[源码 257–262 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L257) · FunctionDef
 
 核对任务预期版本，拒绝过期修改。
 
@@ -517,7 +517,7 @@ _expected(self, ref, expected_version)
 <a id="s-265-4-274-9"></a>
 ### `TaskState.task_status`
 
-[源码 265–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L265) · FunctionDef
+[源码 265–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L265) · FunctionDef
 
 返回任务焦点、修订及活动路径概况。
 
@@ -544,7 +544,7 @@ task_status(self)
 <a id="s-277-4-328-21"></a>
 ### `TaskState.task_context`
 
-[源码 277–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L277) · FunctionDef
+[源码 277–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L277) · FunctionDef
 
 生成有界的当前执行路径和进度投影。
 
@@ -567,7 +567,7 @@ task_context(self)
 <a id="s-330-4-361-9"></a>
 ### `TaskState._new_task`
 
-[源码 330–361 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L330) · FunctionDef
+[源码 330–361 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L330) · FunctionDef
 
 建立任务身份及第一版内容。
 
@@ -598,7 +598,7 @@ _new_task(self, title, goal, parent_ref, source_ref=None)
 <a id="s-364-4-378-9"></a>
 ### `TaskState.task_create`
 
-[源码 364–378 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L364) · FunctionDef
+[源码 364–378 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L364) · FunctionDef
 
 创建一个任务，并按输入更新焦点。
 
@@ -627,7 +627,7 @@ task_create(self, request_id, expected_revision, title, goal='', parent_ref=None
 <a id="s-381-4-443-9"></a>
 ### `TaskState.task_update`
 
-[源码 381–443 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L381) · FunctionDef
+[源码 381–443 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L381) · FunctionDef
 
 在预期任务版本上追加进度、状态或下一步。
 
@@ -665,7 +665,7 @@ task_update(self, request_id, expected_revision, ref, expected_version, status=N
 <a id="s-446-4-456-67"></a>
 ### `TaskState.task_select`
 
-[源码 446–456 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L446) · FunctionDef
+[源码 446–456 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L446) · FunctionDef
 
 选择一个可继续的任务路径作为当前焦点。
 
@@ -696,7 +696,7 @@ task_select(self, request_id, expected_revision, ref)
 <a id="s-459-4-474-9"></a>
 ### `TaskState.task_fork`
 
-[源码 459–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L459) · FunctionDef
+[源码 459–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L459) · FunctionDef
 
 从原任务建立保留来源指针的新同级任务。
 
@@ -724,7 +724,7 @@ task_fork(self, request_id, expected_revision, ref, title=None)
 <a id="s-476-4-485-20"></a>
 ### `TaskState._ids`
 
-[源码 476–485 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L476) · FunctionDef
+[源码 476–485 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L476) · FunctionDef
 
 验证并去重一组操作或资源身份。
 
@@ -752,7 +752,7 @@ _ids(self, items, label, maximum)
 <a id="s-488-4-551-9"></a>
 ### `TaskState.task_attach`
 
-[源码 488–551 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L488) · FunctionDef
+[源码 488–551 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L488) · FunctionDef
 
 将显式工具操作或资源来源绑定到任务。
 
@@ -791,7 +791,7 @@ task_attach(self, request_id, expected_revision, ref, expected_version, operatio
 <a id="s-554-4-580-9"></a>
 ### `TaskState.task_list`
 
-[源码 554–580 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L554) · FunctionDef
+[源码 554–580 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L554) · FunctionDef
 
 按父任务或状态分页列出任务。
 
@@ -826,7 +826,7 @@ task_list(self, parent_ref=None, status=None, offset=0, limit=50)
 <a id="s-583-4-625-9"></a>
 ### `TaskState.task_read`
 
-[源码 583–625 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L583) · FunctionDef
+[源码 583–625 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L583) · FunctionDef
 
 分页读取一个固定任务内容。
 
@@ -856,7 +856,7 @@ task_read(self, ref, offset=0, limit=50)
 <a id="s-628-4-635-77"></a>
 ### `TaskState.task_history`
 
-[源码 628–635 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L628) · FunctionDef
+[源码 628–635 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L628) · FunctionDef
 
 列出任务追加版本和历史元数据。
 
@@ -885,7 +885,7 @@ task_history(self, ref, limit=20)
 <a id="s-638-4-735-9"></a>
 ### `TaskState.task_review`
 
-[源码 638–735 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L638) · FunctionDef
+[源码 638–735 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L638) · FunctionDef
 
 保存宿主人工评估及其任务/资源版本依据，模型不可自行调用。
 
@@ -927,7 +927,7 @@ task_review(self, request_id, expected_revision, ref, expected_version, outcome,
 <a id="s-738-4-762-21"></a>
 ### `TaskState.state_sync`
 
-[源码 738–762 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L738) · FunctionDef
+[源码 738–762 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L738) · FunctionDef
 
 按宿主事件序列同步结构化状态，并保持确认游标一致。
 
@@ -952,7 +952,7 @@ state_sync(self, events, through_seq)
 <a id="s-765-0-773-18"></a>
 ### `_api_cut`
 
-[源码 765–773 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L765) · FunctionDef
+[源码 765–773 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L765) · FunctionDef
 
 确定任务操作与已同步宿主事件的对应水位。
 
@@ -971,7 +971,7 @@ _api_cut(method)
 <a id="s-766-4-771-39"></a>
 ### `_api_cut.execute`
 
-[源码 766–771 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/task_state.py#L766) · FunctionDef
+[源码 766–771 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/task_state.py#L766) · FunctionDef
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 

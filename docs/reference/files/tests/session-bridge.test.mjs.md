@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -18,16 +18,18 @@
 - `import os from 'node:os';`
 - `import path from 'node:path';`
 - `import { Context } from '@deepseek-ai/cordis';`
-- `import { SessionStore } from '@deepseek-ai/dsh-session';`
+- `import { SessionStore } from './session-fixture.mjs';`
 - `import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';`
 - `import { ToolRuntime, defineTool } from '@deepseek-ai/dsh-tools';`
+- `import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';`
+- `import * as PtcRegistry from '@deepseek-ai/dsh-tool-registry-ptc';`
 - `import { HarnessError } from '@deepseek-ai/dsh-llm';`
 - `import { createSessionBridge } from '../adapter/session-bridge.mjs';`
 - `import { createSessionAccess } from '../adapter/session/access.mjs';`
 - `import { createLiveContext } from '../adapter/live-context.mjs';`
 - `import { Service } from '../adapter/service.mjs';`
 
-本仓库依赖：[`adapter/session-bridge.mjs`](../adapter/session-bridge.mjs.md)、[`adapter/session/access.mjs`](../adapter/session/access.mjs.md)、[`adapter/live-context.mjs`](../adapter/live-context.mjs.md)、[`adapter/service.mjs`](../adapter/service.mjs.md)。
+本仓库依赖：[`tests/session-fixture.mjs`](session-fixture.mjs.md)、[`adapter/session-bridge.mjs`](../adapter/session-bridge.mjs.md)、[`adapter/session/access.mjs`](../adapter/session/access.mjs.md)、[`adapter/live-context.mjs`](../adapter/live-context.mjs.md)、[`adapter/service.mjs`](../adapter/service.mjs.md)。
 
 ## 验证场景（原始用例名）
 
@@ -58,105 +60,106 @@
 
 ## 声明与方法
 
-本文件共 92 个声明。签名保留默认值；返回和异常是静态提取的直接路径，不是运行时类型推断。异步函数返回 Promise，生成器的 yield 不等于普通返回；类的继承方法请沿继承关系阅读。
+本文件共 93 个声明。签名保留默认值；返回和异常是静态提取的直接路径，不是运行时类型推断。异步函数返回 Promise，生成器的 yield 不等于普通返回；类的继承方法请沿继承关系阅读。
 
-- [`tick`](session-bridge.test.mjs.md#s-16-13-16-64)（16 行）
-- [`tick.匿名函数@16`](session-bridge.test.mjs.md#s-16-31-16-63)（16 行）
-- [`fixture`](session-bridge.test.mjs.md#s-18-0-70-1)（18 行）
-- [`fixture.observeSession`](session-bridge.test.mjs.md#s-28-38-35-3)（28 行）
-- [`fixture.observeSession.Symbol.dispose`](session-bridge.test.mjs.md#s-34-57-34-75)（34 行）
-- [`fixture.call`](session-bridge.test.mjs.md#s-38-32-61-3)（38 行）
-- [`fixture.record`](session-bridge.test.mjs.md#s-63-62-63-99)（63 行）
-- [`fixture.回调:t.after@64:10`](session-bridge.test.mjs.md#s-64-10-67-3)（64 行）
-- [`fixture.reads`](session-bridge.test.mjs.md#s-69-13-69-33)（69 行）
-- [`fixture.released`](session-bridge.test.mjs.md#s-69-47-69-70)（69 行）
-- [`call`](session-bridge.test.mjs.md#s-72-0-75-1)（72 行）
-- [`result`](session-bridge.test.mjs.md#s-76-0-83-1)（76 行）
-- [`回调:test@85:101`](session-bridge.test.mjs.md#s-85-101-104-1)（85 行）
-- [`回调:test@85:101.回调:f.calls.filter@93:33`](session-bridge.test.mjs.md#s-93-33-93-66)（93 行）
-- [`回调:test@85:101.回调:batches.map@94:31`](session-bridge.test.mjs.md#s-94-31-94-57)（94 行）
-- [`回调:test@106:88`](session-bridge.test.mjs.md#s-106-88-119-1)（106 行）
-- [`回调:test@106:88.回调:Array.from@108:45`](session-bridge.test.mjs.md#s-108-45-108-73)（108 行）
-- [`回调:test@106:88.回调:promises.every@109:27`](session-bridge.test.mjs.md#s-109-27-109-49)（109 行）
-- [`回调:test@106:88.回调:f.calls.filter@111:30`](session-bridge.test.mjs.md#s-111-30-111-63)（111 行）
-- [`回调:test@106:88.回调:f.calls.filter@115:32`](session-bridge.test.mjs.md#s-115-32-115-65)（115 行）
-- [`回调:test@106:88.回调:f.calls.filter@116:36`](session-bridge.test.mjs.md#s-116-36-116-69)（116 行）
-- [`回调:test@121:91`](session-bridge.test.mjs.md#s-121-91-138-1)（121 行）
-- [`回调:test@121:91.匿名函数@125`](session-bridge.test.mjs.md#s-125-21-130-3)（125 行）
-- [`回调:test@140:81`](session-bridge.test.mjs.md#s-140-81-153-1)（140 行）
-- [`回调:test@140:81.匿名函数@143`](session-bridge.test.mjs.md#s-143-27-146-3)（143 行）
-- [`回调:test@140:81.匿名函数@143.回调:lease.events.map@145:48`](session-bridge.test.mjs.md#s-145-48-145-108)（145 行）
-- [`回调:test@155:86`](session-bridge.test.mjs.md#s-155-86-171-1)（155 行）
-- [`回调:test@155:86.匿名函数@159`](session-bridge.test.mjs.md#s-159-21-166-3)（159 行）
-- [`回调:test@173:101`](session-bridge.test.mjs.md#s-173-101-186-1)（173 行）
-- [`回调:test@173:101.回调:[...f.rows.values()].flatMap@185:41`](session-bridge.test.mjs.md#s-185-41-185-54)（185 行）
-- [`回调:test@173:101.回调:[...f.rows.values()].flatMap(…).every@185:62`](session-bridge.test.mjs.md#s-185-62-185-98)（185 行）
-- [`回调:test@188:101`](session-bridge.test.mjs.md#s-188-101-193-1)（188 行）
-- [`回调:test@195:99`](session-bridge.test.mjs.md#s-195-99-205-1)（195 行）
-- [`回调:test@195:99.get`](session-bridge.test.mjs.md#s-198-76-198-89)（198 行）
-- [`回调:test@207:96`](session-bridge.test.mjs.md#s-207-96-220-1)（207 行）
-- [`回调:test@207:96.回调:f.rows.get(…).events.slice(…).every@219:53`](session-bridge.test.mjs.md#s-219-53-219-79)（219 行）
-- [`回调:test@222:99`](session-bridge.test.mjs.md#s-222-99-230-1)（222 行）
-- [`回调:test@222:99.匿名函数@225`](session-bridge.test.mjs.md#s-225-27-225-98)（225 行）
-- [`回调:test@232:87`](session-bridge.test.mjs.md#s-232-87-241-1)（232 行）
-- [`回调:test@243:84`](session-bridge.test.mjs.md#s-243-84-253-1)（243 行）
-- [`回调:test@243:84.serviceFor`](session-bridge.test.mjs.md#s-246-41-249-3)（246 行）
-- [`回调:test@243:84.serviceFor.get`](session-bridge.test.mjs.md#s-248-16-248-83)（248 行）
-- [`回调:test@255:105`](session-bridge.test.mjs.md#s-255-105-269-1)（255 行）
-- [`回调:test@255:105.匿名函数@259`](session-bridge.test.mjs.md#s-259-21-263-3)（259 行）
-- [`回调:test@255:105.回调:f.calls.filter@268:30`](session-bridge.test.mjs.md#s-268-30-268-63)（268 行）
-- [`回调:test@271:94`](session-bridge.test.mjs.md#s-271-94-296-1)（271 行）
-- [`回调:test@271:94.匿名函数@274`](session-bridge.test.mjs.md#s-274-30-274-63)（274 行）
-- [`回调:test@271:94.匿名函数@275`](session-bridge.test.mjs.md#s-275-27-281-3)（275 行）
-- [`回调:test@271:94.匿名函数@275.匿名函数@277`](session-bridge.test.mjs.md#s-277-22-280-5)（277 行）
-- [`回调:test@271:94.匿名函数@275.匿名函数@277.回调:signal.addEventListener@279:44`](session-bridge.test.mjs.md#s-279-44-279-71)（279 行）
-- [`回调:test@271:94.回调:results.every@294:26`](session-bridge.test.mjs.md#s-294-26-294-67)（294 行）
-- [`回调:test@298:92`](session-bridge.test.mjs.md#s-298-92-306-1)（298 行）
-- [`回调:test@298:92.匿名函数@300`](session-bridge.test.mjs.md#s-300-21-300-79)（300 行）
-- [`回调:test@308:96`](session-bridge.test.mjs.md#s-308-96-322-1)（308 行）
-- [`回调:test@324:104`](session-bridge.test.mjs.md#s-324-104-355-1)（324 行）
-- [`回调:test@357:111`](session-bridge.test.mjs.md#s-357-111-427-1)（357 行）
-- [`回调:test@357:111.resolve`](session-bridge.test.mjs.md#s-366-59-366-77)（366 行）
-- [`回调:test@357:111.run`](session-bridge.test.mjs.md#s-367-13-373-5)（367 行）
-- [`回调:test@357:111.run.回调:spec.bindings.find@368:43`](session-bridge.test.mjs.md#s-368-43-368-80)（368 行）
-- [`回调:test@357:111.render`](session-bridge.test.mjs.md#s-377-52-377-101)（377 行）
-- [`回调:test@357:111.execute`](session-bridge.test.mjs.md#s-378-19-381-7)（378 行）
-- [`回调:test@357:111.回调:hostEvents.filter@399:33`](session-bridge.test.mjs.md#s-399-33-399-82)（399 行）
-- [`回调:test@357:111.回调:hostEvents.filter@400:33`](session-bridge.test.mjs.md#s-400-33-400-76)（400 行）
-- [`回调:test@357:111.回调:operations.map@409:53`](session-bridge.test.mjs.md#s-409-53-409-93)（409 行）
-- [`回调:test@357:111.回调:operations.every@418:31`](session-bridge.test.mjs.md#s-418-31-418-83)（418 行）
-- [`回调:test@357:111.回调:sources.map@420:33`](session-bridge.test.mjs.md#s-420-33-420-54)（420 行）
-- [`回调:test@429:98`](session-bridge.test.mjs.md#s-429-98-461-1)（429 行）
-- [`回调:test@429:98.匿名函数@436`](session-bridge.test.mjs.md#s-436-27-452-3)（436 行）
-- [`回调:test@429:98.匿名函数@436.get`](session-bridge.test.mjs.md#s-441-9-450-7)（441 行）
-- [`回调:test@429:98.匿名函数@436.get.get`](session-bridge.test.mjs.md#s-444-53-447-11)（444 行）
-- [`回调:test@463:95`](session-bridge.test.mjs.md#s-463-95-478-1)（463 行）
-- [`回调:test@463:95.匿名函数@468`](session-bridge.test.mjs.md#s-468-27-471-3)（468 行）
-- [`回调:test@463:95.匿名函数@468.回调:lease.events.map@470:48`](session-bridge.test.mjs.md#s-470-48-470-113)（470 行）
-- [`回调:test@480:100`](session-bridge.test.mjs.md#s-480-100-517-1)（480 行）
-- [`回调:test@480:100.匿名函数@488`](session-bridge.test.mjs.md#s-488-19-491-3)（488 行）
-- [`回调:test@480:100.回调:batches.map@495:33`](session-bridge.test.mjs.md#s-495-33-495-61)（495 行）
-- [`回调:test@480:100.回调:operations.find@511:33`](session-bridge.test.mjs.md#s-511-33-511-81)（511 行）
-- [`回调:test@480:100.回调:operations.find@512:33`](session-bridge.test.mjs.md#s-512-33-512-83)（512 行）
-- [`回调:test@480:100.回调:operations.every@513:31`](session-bridge.test.mjs.md#s-513-31-513-119)（513 行）
-- [`回调:test@480:100.回调:batches.flatMap@514:30`](session-bridge.test.mjs.md#s-514-30-514-51)（514 行）
-- [`回调:test@480:100.回调:batches.flatMap(…).filter@514:60`](session-bridge.test.mjs.md#s-514-60-514-97)（514 行）
-- [`回调:test@480:100.回调:batches.flatMap(…).filter(…).every@515:13`](session-bridge.test.mjs.md#s-515-13-515-51)（515 行）
-- [`回调:test@519:38`](session-bridge.test.mjs.md#s-519-38-529-1)（519 行）
-- [`回调:test@519:38.回调:f.access.withLiveCut@528:55`](session-bridge.test.mjs.md#s-528-55-528-79)（528 行）
-- [`回调:test@531:39`](session-bridge.test.mjs.md#s-531-39-552-1)（531 行）
-- [`回调:test@531:39.匿名函数@534`](session-bridge.test.mjs.md#s-534-30-534-63)（534 行）
-- [`回调:test@531:39.匿名函数@536`](session-bridge.test.mjs.md#s-536-27-541-3)（536 行）
-- [`回调:test@531:39.匿名函数@536.匿名函数@539`](session-bridge.test.mjs.md#s-539-22-539-66)（539 行）
-- [`回调:test@554:40`](session-bridge.test.mjs.md#s-554-40-573-1)（554 行）
-- [`回调:test@554:40.匿名函数@557`](session-bridge.test.mjs.md#s-557-30-557-63)（557 行）
-- [`回调:test@554:40.匿名函数@559`](session-bridge.test.mjs.md#s-559-21-564-3)（559 行）
-- [`回调:test@554:40.匿名函数@559.匿名函数@562`](session-bridge.test.mjs.md#s-562-22-562-55)（562 行）
+- [`tick`](session-bridge.test.mjs.md#s-18-13-18-64)（18 行）
+- [`tick.匿名函数@18`](session-bridge.test.mjs.md#s-18-31-18-63)（18 行）
+- [`fixture`](session-bridge.test.mjs.md#s-20-0-72-1)（20 行）
+- [`fixture.observeSession`](session-bridge.test.mjs.md#s-30-38-37-3)（30 行）
+- [`fixture.observeSession.Symbol.dispose`](session-bridge.test.mjs.md#s-36-57-36-75)（36 行）
+- [`fixture.call`](session-bridge.test.mjs.md#s-40-32-63-3)（40 行）
+- [`fixture.record`](session-bridge.test.mjs.md#s-65-62-65-99)（65 行）
+- [`fixture.回调:t.after@66:10`](session-bridge.test.mjs.md#s-66-10-69-3)（66 行）
+- [`fixture.reads`](session-bridge.test.mjs.md#s-71-13-71-33)（71 行）
+- [`fixture.released`](session-bridge.test.mjs.md#s-71-47-71-70)（71 行）
+- [`call`](session-bridge.test.mjs.md#s-74-0-77-1)（74 行）
+- [`result`](session-bridge.test.mjs.md#s-78-0-85-1)（78 行）
+- [`回调:test@87:101`](session-bridge.test.mjs.md#s-87-101-106-1)（87 行）
+- [`回调:test@87:101.回调:f.calls.filter@95:33`](session-bridge.test.mjs.md#s-95-33-95-66)（95 行）
+- [`回调:test@87:101.回调:batches.map@96:31`](session-bridge.test.mjs.md#s-96-31-96-57)（96 行）
+- [`回调:test@108:88`](session-bridge.test.mjs.md#s-108-88-121-1)（108 行）
+- [`回调:test@108:88.回调:Array.from@110:45`](session-bridge.test.mjs.md#s-110-45-110-73)（110 行）
+- [`回调:test@108:88.回调:promises.every@111:27`](session-bridge.test.mjs.md#s-111-27-111-49)（111 行）
+- [`回调:test@108:88.回调:f.calls.filter@113:30`](session-bridge.test.mjs.md#s-113-30-113-63)（113 行）
+- [`回调:test@108:88.回调:f.calls.filter@117:32`](session-bridge.test.mjs.md#s-117-32-117-65)（117 行）
+- [`回调:test@108:88.回调:f.calls.filter@118:36`](session-bridge.test.mjs.md#s-118-36-118-69)（118 行）
+- [`回调:test@123:91`](session-bridge.test.mjs.md#s-123-91-140-1)（123 行）
+- [`回调:test@123:91.匿名函数@127`](session-bridge.test.mjs.md#s-127-21-132-3)（127 行）
+- [`回调:test@142:81`](session-bridge.test.mjs.md#s-142-81-155-1)（142 行）
+- [`回调:test@142:81.匿名函数@145`](session-bridge.test.mjs.md#s-145-27-148-3)（145 行）
+- [`回调:test@142:81.匿名函数@145.回调:lease.events.map@147:48`](session-bridge.test.mjs.md#s-147-48-147-108)（147 行）
+- [`回调:test@157:86`](session-bridge.test.mjs.md#s-157-86-173-1)（157 行）
+- [`回调:test@157:86.匿名函数@161`](session-bridge.test.mjs.md#s-161-21-168-3)（161 行）
+- [`回调:test@175:101`](session-bridge.test.mjs.md#s-175-101-188-1)（175 行）
+- [`回调:test@175:101.回调:[...f.rows.values()].flatMap@187:41`](session-bridge.test.mjs.md#s-187-41-187-54)（187 行）
+- [`回调:test@175:101.回调:[...f.rows.values()].flatMap(…).every@187:62`](session-bridge.test.mjs.md#s-187-62-187-98)（187 行）
+- [`回调:test@190:101`](session-bridge.test.mjs.md#s-190-101-195-1)（190 行）
+- [`回调:test@197:99`](session-bridge.test.mjs.md#s-197-99-207-1)（197 行）
+- [`回调:test@197:99.get`](session-bridge.test.mjs.md#s-200-76-200-89)（200 行）
+- [`回调:test@209:96`](session-bridge.test.mjs.md#s-209-96-222-1)（209 行）
+- [`回调:test@209:96.回调:f.rows.get(…).events.slice(…).every@221:53`](session-bridge.test.mjs.md#s-221-53-221-79)（221 行）
+- [`回调:test@224:99`](session-bridge.test.mjs.md#s-224-99-232-1)（224 行）
+- [`回调:test@224:99.匿名函数@227`](session-bridge.test.mjs.md#s-227-27-227-98)（227 行）
+- [`回调:test@234:87`](session-bridge.test.mjs.md#s-234-87-243-1)（234 行）
+- [`回调:test@245:84`](session-bridge.test.mjs.md#s-245-84-255-1)（245 行）
+- [`回调:test@245:84.serviceFor`](session-bridge.test.mjs.md#s-248-41-251-3)（248 行）
+- [`回调:test@245:84.serviceFor.get`](session-bridge.test.mjs.md#s-250-16-250-83)（250 行）
+- [`回调:test@257:105`](session-bridge.test.mjs.md#s-257-105-271-1)（257 行）
+- [`回调:test@257:105.匿名函数@261`](session-bridge.test.mjs.md#s-261-21-265-3)（261 行）
+- [`回调:test@257:105.回调:f.calls.filter@270:30`](session-bridge.test.mjs.md#s-270-30-270-63)（270 行）
+- [`回调:test@273:94`](session-bridge.test.mjs.md#s-273-94-298-1)（273 行）
+- [`回调:test@273:94.匿名函数@276`](session-bridge.test.mjs.md#s-276-30-276-63)（276 行）
+- [`回调:test@273:94.匿名函数@277`](session-bridge.test.mjs.md#s-277-27-283-3)（277 行）
+- [`回调:test@273:94.匿名函数@277.匿名函数@279`](session-bridge.test.mjs.md#s-279-22-282-5)（279 行）
+- [`回调:test@273:94.匿名函数@277.匿名函数@279.回调:signal.addEventListener@281:44`](session-bridge.test.mjs.md#s-281-44-281-71)（281 行）
+- [`回调:test@273:94.回调:results.every@296:26`](session-bridge.test.mjs.md#s-296-26-296-67)（296 行）
+- [`回调:test@300:92`](session-bridge.test.mjs.md#s-300-92-308-1)（300 行）
+- [`回调:test@300:92.匿名函数@302`](session-bridge.test.mjs.md#s-302-21-302-79)（302 行）
+- [`回调:test@310:96`](session-bridge.test.mjs.md#s-310-96-324-1)（310 行）
+- [`回调:test@326:104`](session-bridge.test.mjs.md#s-326-104-357-1)（326 行）
+- [`回调:test@359:111`](session-bridge.test.mjs.md#s-359-111-440-1)（359 行）
+- [`回调:test@359:111.resolve`](session-bridge.test.mjs.md#s-369-13-369-75)（369 行）
+- [`回调:test@359:111.run`](session-bridge.test.mjs.md#s-370-13-376-5)（370 行）
+- [`回调:test@359:111.run.回调:spec.bindings.find@371:43`](session-bridge.test.mjs.md#s-371-43-371-80)（371 行）
+- [`回调:test@359:111.ensure`](session-bridge.test.mjs.md#s-380-43-380-66)（380 行）
+- [`回调:test@359:111.render`](session-bridge.test.mjs.md#s-389-52-389-101)（389 行）
+- [`回调:test@359:111.execute`](session-bridge.test.mjs.md#s-390-19-393-7)（390 行）
+- [`回调:test@359:111.回调:hostEvents.filter@412:33`](session-bridge.test.mjs.md#s-412-33-412-82)（412 行）
+- [`回调:test@359:111.回调:hostEvents.filter@413:33`](session-bridge.test.mjs.md#s-413-33-413-76)（413 行）
+- [`回调:test@359:111.回调:operations.map@422:53`](session-bridge.test.mjs.md#s-422-53-422-93)（422 行）
+- [`回调:test@359:111.回调:operations.every@431:31`](session-bridge.test.mjs.md#s-431-31-431-83)（431 行）
+- [`回调:test@359:111.回调:sources.map@433:33`](session-bridge.test.mjs.md#s-433-33-433-54)（433 行）
+- [`回调:test@442:98`](session-bridge.test.mjs.md#s-442-98-474-1)（442 行）
+- [`回调:test@442:98.匿名函数@449`](session-bridge.test.mjs.md#s-449-27-465-3)（449 行）
+- [`回调:test@442:98.匿名函数@449.get`](session-bridge.test.mjs.md#s-454-9-463-7)（454 行）
+- [`回调:test@442:98.匿名函数@449.get.get`](session-bridge.test.mjs.md#s-457-53-460-11)（457 行）
+- [`回调:test@476:95`](session-bridge.test.mjs.md#s-476-95-491-1)（476 行）
+- [`回调:test@476:95.匿名函数@481`](session-bridge.test.mjs.md#s-481-27-484-3)（481 行）
+- [`回调:test@476:95.匿名函数@481.回调:lease.events.map@483:48`](session-bridge.test.mjs.md#s-483-48-483-113)（483 行）
+- [`回调:test@493:100`](session-bridge.test.mjs.md#s-493-100-530-1)（493 行）
+- [`回调:test@493:100.匿名函数@501`](session-bridge.test.mjs.md#s-501-19-504-3)（501 行）
+- [`回调:test@493:100.回调:batches.map@508:33`](session-bridge.test.mjs.md#s-508-33-508-61)（508 行）
+- [`回调:test@493:100.回调:operations.find@524:33`](session-bridge.test.mjs.md#s-524-33-524-81)（524 行）
+- [`回调:test@493:100.回调:operations.find@525:33`](session-bridge.test.mjs.md#s-525-33-525-83)（525 行）
+- [`回调:test@493:100.回调:operations.every@526:31`](session-bridge.test.mjs.md#s-526-31-526-119)（526 行）
+- [`回调:test@493:100.回调:batches.flatMap@527:30`](session-bridge.test.mjs.md#s-527-30-527-51)（527 行）
+- [`回调:test@493:100.回调:batches.flatMap(…).filter@527:60`](session-bridge.test.mjs.md#s-527-60-527-97)（527 行）
+- [`回调:test@493:100.回调:batches.flatMap(…).filter(…).every@528:13`](session-bridge.test.mjs.md#s-528-13-528-51)（528 行）
+- [`回调:test@532:38`](session-bridge.test.mjs.md#s-532-38-542-1)（532 行）
+- [`回调:test@532:38.回调:f.access.withLiveCut@541:55`](session-bridge.test.mjs.md#s-541-55-541-79)（541 行）
+- [`回调:test@544:39`](session-bridge.test.mjs.md#s-544-39-565-1)（544 行）
+- [`回调:test@544:39.匿名函数@547`](session-bridge.test.mjs.md#s-547-30-547-63)（547 行）
+- [`回调:test@544:39.匿名函数@549`](session-bridge.test.mjs.md#s-549-27-554-3)（549 行）
+- [`回调:test@544:39.匿名函数@549.匿名函数@552`](session-bridge.test.mjs.md#s-552-22-552-66)（552 行）
+- [`回调:test@567:40`](session-bridge.test.mjs.md#s-567-40-586-1)（567 行）
+- [`回调:test@567:40.匿名函数@570`](session-bridge.test.mjs.md#s-570-30-570-63)（570 行）
+- [`回调:test@567:40.匿名函数@572`](session-bridge.test.mjs.md#s-572-21-577-3)（572 行）
+- [`回调:test@567:40.匿名函数@572.匿名函数@575`](session-bridge.test.mjs.md#s-575-22-575-55)（575 行）
 
-<a id="s-16-13-16-64"></a>
+<a id="s-18-13-18-64"></a>
 ### `tick`
 
-[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L16) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L18) · ArrowFunctionExpression
 
 在当前合法边界驱动一次调度处理。
 
@@ -174,15 +177,15 @@ tick()
 
 **直接调用**：`Promise`。
 
-<a id="s-16-31-16-63"></a>
-### `tick.匿名函数@16`
+<a id="s-18-31-18-63"></a>
+### `tick.匿名函数@18`
 
-[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L16) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L18) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@16(resolve)
+匿名函数@18(resolve)
 ```
 
 **输入**
@@ -195,10 +198,10 @@ tick()
 
 **直接调用**：`setImmediate`。
 
-<a id="s-18-0-70-1"></a>
+<a id="s-20-0-72-1"></a>
 ### `fixture`
 
-[源码 18–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L18) · FunctionDeclaration
+[源码 20–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L20) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -221,10 +224,10 @@ async fixture(t, { eventCount = 0, cwd = true, sharedAccess = false } = {})
 
 **直接调用**：`mkdtemp`、`path.join`、`os.tmpdir`、`Context`、`SessionStore`、`store.create`、`session.append`、`Map`、`root.provide`、`root.set`、`createSessionAccess`、`createSessionBridge`、`t.after`。
 
-<a id="s-28-38-35-3"></a>
+<a id="s-30-38-37-3"></a>
 ### `fixture.observeSession`
 
-[源码 28–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L28) · FunctionExpression
+[源码 30–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L30) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -247,10 +250,10 @@ async observeSession(id, options)
 
 **直接调用**：`assert.equal`、`options.signal.throwIfAborted`、`agents.get`、`live.snapshotEvents`。
 
-<a id="s-34-57-34-75"></a>
+<a id="s-36-57-36-75"></a>
 ### `fixture.observeSession.Symbol.dispose`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L34) · FunctionExpression
+[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L36) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -266,10 +269,10 @@ Symbol.dispose()
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-38-32-61-3"></a>
+<a id="s-40-32-63-3"></a>
 ### `fixture.call`
 
-[源码 38–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L38) · FunctionExpression
+[源码 40–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L40) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -302,10 +305,10 @@ async call(id, operation, input, signal)
 
 **直接调用**：`signal.throwIfAborted`、`calls.push`、`structuredClone`、`rows.get`、`rows.set`、`Error`、`assert.equal`、`assert.ok`、`input.events.at`、`assert.deepEqual`、`row.events.push`。
 
-<a id="s-63-62-63-99"></a>
+<a id="s-65-62-65-99"></a>
 ### `fixture.record`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L63) · FunctionExpression
+[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L65) · FunctionExpression
 
 记录当前模块的已观察事件或回执。
 
@@ -323,15 +326,15 @@ record(...args)
 
 **直接调用**：`diagnostics.push`。
 
-<a id="s-64-10-67-3"></a>
-### `fixture.回调:t.after@64:10`
+<a id="s-66-10-69-3"></a>
+### `fixture.回调:t.after@66:10`
 
-[源码 64–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L64) · ArrowFunctionExpression
+[源码 66–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L66) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-async 回调:t.after@64:10()
+async 回调:t.after@66:10()
 ```
 
 **输入**
@@ -344,10 +347,10 @@ async 回调:t.after@64:10()
 
 **直接调用**：`bridge.dispose`、`access.dispose`、`root.fiber.dispose`、`rm`。
 
-<a id="s-69-13-69-33"></a>
+<a id="s-71-13-71-33"></a>
 ### `fixture.reads`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L69) · FunctionExpression
+[源码 71–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L71) · FunctionExpression
 
 内部辅助声明 reads，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -363,10 +366,10 @@ reads()
 
 - `reads`
 
-<a id="s-69-47-69-70"></a>
+<a id="s-71-47-71-70"></a>
 ### `fixture.released`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L69) · FunctionExpression
+[源码 71–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L71) · FunctionExpression
 
 内部辅助声明 released，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -382,10 +385,10 @@ released()
 
 - `released`
 
-<a id="s-72-0-75-1"></a>
+<a id="s-74-0-77-1"></a>
 ### `call`
 
-[源码 72–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L72) · FunctionDeclaration
+[源码 74–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L74) · FunctionDeclaration
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -405,10 +408,10 @@ call(session, id = 'call-1', name = 'read_file')
 
 **直接调用**：`session.append`、`JSON.stringify`。
 
-<a id="s-76-0-83-1"></a>
+<a id="s-78-0-85-1"></a>
 ### `result`
 
-[源码 76–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L76) · FunctionDeclaration
+[源码 78–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L78) · FunctionDeclaration
 
 内部辅助声明 result，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -428,15 +431,15 @@ result(session, id = 'call-1', error)
 
 **直接调用**：`session.append`。
 
-<a id="s-85-101-104-1"></a>
-### `回调:test@85:101`
+<a id="s-87-101-106-1"></a>
+### `回调:test@87:101`
 
-[源码 85–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L85) · ArrowFunctionExpression
+[源码 87–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L87) · ArrowFunctionExpression
 
 验证场景：real SDK existing logs replay into bounded white-list metadata without mutating host history。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@85:101(t)
+async 回调:test@87:101(t)
 ```
 
 **输入**
@@ -449,15 +452,15 @@ async 回调:test@85:101(t)
 
 **直接调用**：`fixture`、`call`、`result`、`JSON.stringify`、`f.session.snapshotEvents`、`f.bridge.sync`、`assert.equal`、`f.calls.filter`、`assert.deepEqual`、`batches.map`、`f.rows.get`、`row.events.at`、`assert.doesNotMatch`、`f.bridge.status`。
 
-<a id="s-93-33-93-66"></a>
-### `回调:test@85:101.回调:f.calls.filter@93:33`
+<a id="s-95-33-95-66"></a>
+### `回调:test@87:101.回调:f.calls.filter@95:33`
 
-[源码 93–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L93) · ArrowFunctionExpression
+[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L95) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@85:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@87:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.calls.filter@93:33(c)
+回调:f.calls.filter@95:33(c)
 ```
 
 **输入**
@@ -468,15 +471,15 @@ async 回调:test@85:101(t)
 
 - `c.operation === 'state_sync'`
 
-<a id="s-94-31-94-57"></a>
-### `回调:test@85:101.回调:batches.map@94:31`
+<a id="s-96-31-96-57"></a>
+### `回调:test@87:101.回调:batches.map@96:31`
 
-[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L94) · ArrowFunctionExpression
+[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L96) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@85:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@87:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:batches.map@94:31(c)
+回调:batches.map@96:31(c)
 ```
 
 **输入**
@@ -487,15 +490,15 @@ async 回调:test@85:101(t)
 
 - `c.input.events.length`
 
-<a id="s-106-88-119-1"></a>
-### `回调:test@106:88`
+<a id="s-108-88-121-1"></a>
+### `回调:test@108:88`
 
-[源码 106–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L106) · ArrowFunctionExpression
+[源码 108–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L108) · ArrowFunctionExpression
 
 验证场景：same session concurrent sync coalesces and repeated enable reads durable cursor。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@106:88(t)
+async 回调:test@108:88(t)
 ```
 
 **输入**
@@ -508,15 +511,15 @@ async 回调:test@106:88(t)
 
 **直接调用**：`fixture`、`Array.from`、`assert.ok`、`promises.every`、`Promise.all`、`assert.equal`、`f.calls.filter`、`createSessionBridge`、`another.sync`、`assert.deepEqual`、`f.calls.filter(…).at`、`f.rows.get(…).events.at`、`f.rows.get`、`another.dispose`。
 
-<a id="s-108-45-108-73"></a>
-### `回调:test@106:88.回调:Array.from@108:45`
+<a id="s-110-45-110-73"></a>
+### `回调:test@108:88.回调:Array.from@110:45`
 
-[源码 108–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L108) · ArrowFunctionExpression
+[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L110) · ArrowFunctionExpression
 
-执行 Array.from 在此位置委托的工作。它属于 回调:test@106:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+执行 Array.from 在此位置委托的工作。它属于 回调:test@108:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:Array.from@108:45()
+回调:Array.from@110:45()
 ```
 
 **输入**
@@ -529,15 +532,15 @@ async 回调:test@106:88(t)
 
 **直接调用**：`f.bridge.sync`。
 
-<a id="s-109-27-109-49"></a>
-### `回调:test@106:88.回调:promises.every@109:27`
+<a id="s-111-27-111-49"></a>
+### `回调:test@108:88.回调:promises.every@111:27`
 
-[源码 109–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L109) · ArrowFunctionExpression
+[源码 111–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L111) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@106:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@108:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:promises.every@109:27(p)
+回调:promises.every@111:27(p)
 ```
 
 **输入**
@@ -548,15 +551,15 @@ async 回调:test@106:88(t)
 
 - `p === promises[0]`
 
-<a id="s-111-30-111-63"></a>
-### `回调:test@106:88.回调:f.calls.filter@111:30`
+<a id="s-113-30-113-63"></a>
+### `回调:test@108:88.回调:f.calls.filter@113:30`
 
-[源码 111–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L111) · ArrowFunctionExpression
+[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L113) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@106:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@108:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.calls.filter@111:30(c)
+回调:f.calls.filter@113:30(c)
 ```
 
 **输入**
@@ -567,15 +570,15 @@ async 回调:test@106:88(t)
 
 - `c.operation === 'state_sync'`
 
-<a id="s-115-32-115-65"></a>
-### `回调:test@106:88.回调:f.calls.filter@115:32`
+<a id="s-117-32-117-65"></a>
+### `回调:test@108:88.回调:f.calls.filter@117:32`
 
-[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L115) · ArrowFunctionExpression
+[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L117) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@106:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@108:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.calls.filter@115:32(c)
+回调:f.calls.filter@117:32(c)
 ```
 
 **输入**
@@ -586,15 +589,15 @@ async 回调:test@106:88(t)
 
 - `c.operation === 'state_sync'`
 
-<a id="s-116-36-116-69"></a>
-### `回调:test@106:88.回调:f.calls.filter@116:36`
+<a id="s-118-36-118-69"></a>
+### `回调:test@108:88.回调:f.calls.filter@118:36`
 
-[源码 116–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L116) · ArrowFunctionExpression
+[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L118) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@106:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@108:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.calls.filter@116:36(c)
+回调:f.calls.filter@118:36(c)
 ```
 
 **输入**
@@ -605,15 +608,15 @@ async 回调:test@106:88(t)
 
 - `c.operation === 'state_sync'`
 
-<a id="s-121-91-138-1"></a>
-### `回调:test@121:91`
+<a id="s-123-91-140-1"></a>
+### `回调:test@123:91`
 
-[源码 121–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L121) · ArrowFunctionExpression
+[源码 123–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L123) · ArrowFunctionExpression
 
 验证场景：failed batches leave durable cursor intact and retry from last acknowledged prefix。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@121:91(t)
+async 回调:test@123:91(t)
 ```
 
 **输入**
@@ -626,15 +629,15 @@ async 回调:test@121:91(t)
 
 **直接调用**：`fixture`、`f.transport.call.bind`、`f.bridge.sync`、`assert.equal`、`f.rows.get`、`assert.doesNotMatch`、`JSON.stringify`。
 
-<a id="s-125-21-130-3"></a>
-### `回调:test@121:91.匿名函数@125`
+<a id="s-127-21-132-3"></a>
+### `回调:test@123:91.匿名函数@127`
 
-[源码 125–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L125) · ArrowFunctionExpression
+[源码 127–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L127) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@125(id, operation, input, signal)
+async 匿名函数@127(id, operation, input, signal)
 ```
 
 **输入**
@@ -654,15 +657,15 @@ async 匿名函数@125(id, operation, input, signal)
 
 **直接调用**：`Error`、`original`。
 
-<a id="s-140-81-153-1"></a>
-### `回调:test@140:81`
+<a id="s-142-81-155-1"></a>
+### `回调:test@142:81`
 
-[源码 140–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L140) · ArrowFunctionExpression
+[源码 142–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L142) · ArrowFunctionExpression
 
 验证场景：a gap never advances the metadata cursor and retry can repair the source。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@140:81(t)
+async 回调:test@142:81(t)
 ```
 
 **输入**
@@ -675,15 +678,15 @@ async 回调:test@140:81(t)
 
 **直接调用**：`fixture`、`f.query.observeSession.bind`、`f.bridge.sync`、`assert.equal`、`f.rows.get`。
 
-<a id="s-143-27-146-3"></a>
-### `回调:test@140:81.匿名函数@143`
+<a id="s-145-27-148-3"></a>
+### `回调:test@142:81.匿名函数@145`
 
-[源码 143–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L143) · ArrowFunctionExpression
+[源码 145–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L145) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@143(...args)
+async 匿名函数@145(...args)
 ```
 
 **输入**
@@ -700,15 +703,15 @@ async 匿名函数@143(...args)
 
 **直接调用**：`original`、`lease.events.map`。
 
-<a id="s-145-48-145-108"></a>
-### `回调:test@140:81.匿名函数@143.回调:lease.events.map@145:48`
+<a id="s-147-48-147-108"></a>
+### `回调:test@142:81.匿名函数@145.回调:lease.events.map@147:48`
 
-[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L145) · ArrowFunctionExpression
+[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L147) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@140:81.匿名函数@143 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@142:81.匿名函数@145 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:lease.events.map@145:48(event, index)
+回调:lease.events.map@147:48(event, index)
 ```
 
 **输入**
@@ -720,15 +723,15 @@ async 匿名函数@143(...args)
 
 - `index === 2 ? { ...event, seq: 9 } : event`
 
-<a id="s-155-86-171-1"></a>
-### `回调:test@155:86`
+<a id="s-157-86-173-1"></a>
+### `回调:test@157:86`
 
-[源码 155–171 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L155) · ArrowFunctionExpression
+[源码 157–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L157) · ArrowFunctionExpression
 
 验证场景：appends during an outstanding RPC dirty the job and replay the next exact cut。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@155:86(t)
+async 回调:test@157:86(t)
 ```
 
 **输入**
@@ -741,15 +744,15 @@ async 回调:test@155:86(t)
 
 **直接调用**：`fixture`、`f.transport.call.bind`、`f.bridge.sync`、`assert.equal`、`f.rows.get`。
 
-<a id="s-159-21-166-3"></a>
-### `回调:test@155:86.匿名函数@159`
+<a id="s-161-21-168-3"></a>
+### `回调:test@157:86.匿名函数@161`
 
-[源码 159–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L159) · ArrowFunctionExpression
+[源码 161–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L161) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@159(...args)
+async 匿名函数@161(...args)
 ```
 
 **输入**
@@ -762,15 +765,15 @@ async 匿名函数@159(...args)
 
 **直接调用**：`f.session.append`、`tick`、`original`。
 
-<a id="s-173-101-186-1"></a>
-### `回调:test@173:101`
+<a id="s-175-101-188-1"></a>
+### `回调:test@175:101`
 
-[源码 173–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L173) · ArrowFunctionExpression
+[源码 175–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L175) · ArrowFunctionExpression
 
 验证场景：two sessions with the same call id stay isolated, errors and cancellation are never verified。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@173:101(t)
+async 回调:test@175:101(t)
 ```
 
 **输入**
@@ -783,15 +786,15 @@ async 回调:test@173:101(t)
 
 **直接调用**：`fixture`、`f.store.create`、`f.agents.set`、`call`、`result`、`Promise.all`、`f.bridge.sync`、`assert.equal`、`f.rows.get(…).events.at`、`f.rows.get`、`assert.ok`、`[...f.rows.values()].flatMap(…).every`、`[...f.rows.values()].flatMap`、`f.rows.values`。
 
-<a id="s-185-41-185-54"></a>
-### `回调:test@173:101.回调:[...f.rows.values()].flatMap@185:41`
+<a id="s-187-41-187-54"></a>
+### `回调:test@175:101.回调:[...f.rows.values()].flatMap@187:41`
 
-[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L185) · ArrowFunctionExpression
+[源码 187–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L187) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@173:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@175:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:[...f.rows.values()].flatMap@185:41(r)
+回调:[...f.rows.values()].flatMap@187:41(r)
 ```
 
 **输入**
@@ -802,15 +805,15 @@ async 回调:test@173:101(t)
 
 - `r.events`
 
-<a id="s-185-62-185-98"></a>
-### `回调:test@173:101.回调:[...f.rows.values()].flatMap(…).every@185:62`
+<a id="s-187-62-187-98"></a>
+### `回调:test@175:101.回调:[...f.rows.values()].flatMap(…).every@187:62`
 
-[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L185) · ArrowFunctionExpression
+[源码 187–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L187) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@173:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@175:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:[...f.rows.values()].flatMap(…).every@185:62(e)
+回调:[...f.rows.values()].flatMap(…).every@187:62(e)
 ```
 
 **输入**
@@ -821,15 +824,15 @@ async 回调:test@173:101(t)
 
 - `e.verification === 'not_tested'`
 
-<a id="s-188-101-193-1"></a>
-### `回调:test@188:101`
+<a id="s-190-101-195-1"></a>
+### `回调:test@190:101`
 
-[源码 188–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L188) · ArrowFunctionExpression
+[源码 190–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L190) · ArrowFunctionExpression
 
 验证场景：missing directory is explicitly unbound and never falls back to the plugin working directory。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@188:101(t)
+async 回调:test@190:101(t)
 ```
 
 **输入**
@@ -842,15 +845,15 @@ async 回调:test@188:101(t)
 
 **直接调用**：`fixture`、`f.bridge.sync`、`assert.equal`。
 
-<a id="s-195-99-205-1"></a>
-### `回调:test@195:99`
+<a id="s-197-99-207-1"></a>
+### `回调:test@197:99`
 
-[源码 195–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L195) · ArrowFunctionExpression
+[源码 197–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L197) · ArrowFunctionExpression
 
 验证场景：current workingDirectory service wins and project changes stop rather than silently rebind。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@195:99(t)
+async 回调:test@197:99(t)
 ```
 
 **输入**
@@ -863,10 +866,10 @@ async 回调:test@195:99(t)
 
 **直接调用**：`fixture`、`f.root.provide`、`f.root.set`、`assert.equal`、`f.bridge.sync`、`os.tmpdir`。
 
-<a id="s-198-76-198-89"></a>
-### `回调:test@195:99.get`
+<a id="s-200-76-200-89"></a>
+### `回调:test@197:99.get`
 
-[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L198) · ArrowFunctionExpression
+[源码 200–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L200) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -882,15 +885,15 @@ get()
 
 - `current`
 
-<a id="s-207-96-220-1"></a>
-### `回调:test@207:96`
+<a id="s-209-96-222-1"></a>
+### `回调:test@209:96`
 
-[源码 207–220 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L207) · ArrowFunctionExpression
+[源码 209–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L209) · ArrowFunctionExpression
 
 验证场景：fork inherited tool events keep stitched seq evidence without becoming child operations。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@207:96(t)
+async 回调:test@209:96(t)
 ```
 
 **输入**
@@ -903,15 +906,15 @@ async 回调:test@207:96(t)
 
 **直接调用**：`fixture`、`call`、`result`、`f.session.snapshotEvents`、`f.store.create`、`f.agents.set`、`f.bridge.sync`、`assert.equal`、`assert.deepEqual`、`f.rows.get(…).events.slice`、`f.rows.get`、`assert.ok`、`f.rows.get(…).events.slice(…).every`。
 
-<a id="s-219-53-219-79"></a>
-### `回调:test@207:96.回调:f.rows.get(…).events.slice(…).every@219:53`
+<a id="s-221-53-221-79"></a>
+### `回调:test@209:96.回调:f.rows.get(…).events.slice(…).every@221:53`
 
-[源码 219–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L219) · ArrowFunctionExpression
+[源码 221–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L221) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@207:96 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@209:96 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.rows.get(…).events.slice(…).every@219:53(e)
+回调:f.rows.get(…).events.slice(…).every@221:53(e)
 ```
 
 **输入**
@@ -922,15 +925,15 @@ async 回调:test@207:96(t)
 
 - `e.inherited === false`
 
-<a id="s-222-99-230-1"></a>
-### `回调:test@222:99`
+<a id="s-224-99-232-1"></a>
+### `回调:test@224:99`
 
-[源码 222–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L222) · ArrowFunctionExpression
+[源码 224–232 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L224) · ArrowFunctionExpression
 
 验证场景：cold synthetic observations and unavailable query are explicit failures with lease release。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@222:99(t)
+async 回调:test@224:99(t)
 ```
 
 **输入**
@@ -943,15 +946,15 @@ async 回调:test@222:99(t)
 
 **直接调用**：`fixture`、`f.query.observeSession.bind`、`assert.equal`、`f.bridge.sync`、`f.root.set`。
 
-<a id="s-225-27-225-98"></a>
-### `回调:test@222:99.匿名函数@225`
+<a id="s-227-27-227-98"></a>
+### `回调:test@224:99.匿名函数@227`
 
-[源码 225–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L225) · ArrowFunctionExpression
+[源码 227–227 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L227) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@225(...args)
+async 匿名函数@227(...args)
 ```
 
 **输入**
@@ -964,15 +967,15 @@ async 匿名函数@225(...args)
 
 **直接调用**：`original`。
 
-<a id="s-232-87-241-1"></a>
-### `回调:test@232:87`
+<a id="s-234-87-243-1"></a>
+### `回调:test@234:87`
 
-[源码 232–241 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L232) · ArrowFunctionExpression
+[源码 234–243 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L234) · ArrowFunctionExpression
 
 验证场景：dispose aborts queued work, removes event observers, and clears bounded status。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@232:87(t)
+async 回调:test@234:87(t)
 ```
 
 **输入**
@@ -985,15 +988,15 @@ async 回调:test@232:87(t)
 
 **直接调用**：`fixture`、`f.bridge.sync`、`f.bridge.dispose`、`f.session.append`、`tick`、`assert.equal`、`f.bridge.status`。
 
-<a id="s-243-84-253-1"></a>
-### `回调:test@243:84`
+<a id="s-245-84-255-1"></a>
+### `回调:test@245:84`
 
-[源码 243–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L243) · ArrowFunctionExpression
+[源码 245–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L245) · ArrowFunctionExpression
 
 验证场景：a preset-isolated working directory is resolved through the public registry。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@243:84(t)
+async 回调:test@245:84(t)
 ```
 
 **输入**
@@ -1006,10 +1009,10 @@ async 回调:test@243:84(t)
 
 **直接调用**：`fixture`、`f.root.provide`、`f.root.set`、`f.bridge.sync`、`assert.equal`、`f.rows.get`、`realpath`。
 
-<a id="s-246-41-249-3"></a>
-### `回调:test@243:84.serviceFor`
+<a id="s-248-41-251-3"></a>
+### `回调:test@245:84.serviceFor`
 
-[源码 246–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L246) · FunctionExpression
+[源码 248–251 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L248) · FunctionExpression
 
 内部辅助声明 serviceFor，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1032,10 +1035,10 @@ serviceFor(agent, name)
 
 **直接调用**：`assert.equal`。
 
-<a id="s-248-16-248-83"></a>
-### `回调:test@243:84.serviceFor.get`
+<a id="s-250-16-250-83"></a>
+### `回调:test@245:84.serviceFor.get`
 
-[源码 248–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L248) · FunctionExpression
+[源码 250–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L250) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1053,15 +1056,15 @@ get(session)
 
 **直接调用**：`assert.equal`。
 
-<a id="s-255-105-269-1"></a>
-### `回调:test@255:105`
+<a id="s-257-105-271-1"></a>
+### `回调:test@257:105`
 
-[源码 255–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L255) · ArrowFunctionExpression
+[源码 257–271 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L257) · ArrowFunctionExpression
 
 验证场景：an ambiguous RPC acknowledgement retries against the persisted cursor without duplicate metadata。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@255:105(t)
+async 回调:test@257:105(t)
 ```
 
 **输入**
@@ -1074,15 +1077,15 @@ async 回调:test@255:105(t)
 
 **直接调用**：`fixture`、`f.transport.call.bind`、`assert.equal`、`f.bridge.sync`、`f.rows.get`、`f.calls.filter`。
 
-<a id="s-259-21-263-3"></a>
-### `回调:test@255:105.匿名函数@259`
+<a id="s-261-21-265-3"></a>
+### `回调:test@257:105.匿名函数@261`
 
-[源码 259–263 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L259) · ArrowFunctionExpression
+[源码 261–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L261) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@259(...args)
+async 匿名函数@261(...args)
 ```
 
 **输入**
@@ -1099,15 +1102,15 @@ async 匿名函数@259(...args)
 
 **直接调用**：`original`、`Error`。
 
-<a id="s-268-30-268-63"></a>
-### `回调:test@255:105.回调:f.calls.filter@268:30`
+<a id="s-270-30-270-63"></a>
+### `回调:test@257:105.回调:f.calls.filter@270:30`
 
-[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L268) · ArrowFunctionExpression
+[源码 270–270 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L270) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@255:105 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@257:105 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.calls.filter@268:30(c)
+回调:f.calls.filter@270:30(c)
 ```
 
 **输入**
@@ -1118,15 +1121,15 @@ async 匿名函数@259(...args)
 
 - `c.operation === 'state_sync'`
 
-<a id="s-271-94-296-1"></a>
-### `回调:test@271:94`
+<a id="s-273-94-298-1"></a>
+### `回调:test@273:94`
 
-[源码 271–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L271) · ArrowFunctionExpression
+[源码 273–298 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L273) · ArrowFunctionExpression
 
 验证场景：a full bounded pending queue rejects excess work and disposal drains every queued job。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@271:94(t)
+async 回调:test@273:94(t)
 ```
 
 **输入**
@@ -1139,15 +1142,15 @@ async 回调:test@271:94(t)
 
 **直接调用**：`fixture`、`Promise`、`f.bridge.sync`、`f.store.create`、`f.agents.set`、`pending.push`、`assert.equal`、`f.bridge.dispose`、`Promise.all`、`assert.ok`、`results.every`、`f.bridge.status`。
 
-<a id="s-274-30-274-63"></a>
-### `回调:test@271:94.匿名函数@274`
+<a id="s-276-30-276-63"></a>
+### `回调:test@273:94.匿名函数@276`
 
-[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L274) · ArrowFunctionExpression
+[源码 276–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L276) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@274(resolve)
+匿名函数@276(resolve)
 ```
 
 **输入**
@@ -1158,15 +1161,15 @@ async 回调:test@271:94(t)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-275-27-281-3"></a>
-### `回调:test@271:94.匿名函数@275`
+<a id="s-277-27-283-3"></a>
+### `回调:test@273:94.匿名函数@277`
 
-[源码 275–281 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L275) · ArrowFunctionExpression
+[源码 277–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L277) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@275(_id, { signal })
+async 匿名函数@277(_id, { signal })
 ```
 
 **输入**
@@ -1180,15 +1183,15 @@ async 匿名函数@275(_id, { signal })
 
 **直接调用**：`reached`、`Promise`。
 
-<a id="s-277-22-280-5"></a>
-### `回调:test@271:94.匿名函数@275.匿名函数@277`
+<a id="s-279-22-282-5"></a>
+### `回调:test@273:94.匿名函数@277.匿名函数@279`
 
-[源码 277–280 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L277) · ArrowFunctionExpression
+[源码 279–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L279) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@277(resolve, reject)
+匿名函数@279(resolve, reject)
 ```
 
 **输入**
@@ -1202,15 +1205,15 @@ async 匿名函数@275(_id, { signal })
 
 **直接调用**：`reject`、`signal.addEventListener`。
 
-<a id="s-279-44-279-71"></a>
-### `回调:test@271:94.匿名函数@275.匿名函数@277.回调:signal.addEventListener@279:44`
+<a id="s-281-44-281-71"></a>
+### `回调:test@273:94.匿名函数@277.匿名函数@279.回调:signal.addEventListener@281:44`
 
-[源码 279–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L279) · ArrowFunctionExpression
+[源码 281–281 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L281) · ArrowFunctionExpression
 
-执行 signal.addEventListener 在此位置委托的工作。它属于 回调:test@271:94.匿名函数@275.匿名函数@277 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+执行 signal.addEventListener 在此位置委托的工作。它属于 回调:test@273:94.匿名函数@277.匿名函数@279 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:signal.addEventListener@279:44()
+回调:signal.addEventListener@281:44()
 ```
 
 **输入**
@@ -1223,15 +1226,15 @@ async 匿名函数@275(_id, { signal })
 
 **直接调用**：`reject`。
 
-<a id="s-294-26-294-67"></a>
-### `回调:test@271:94.回调:results.every@294:26`
+<a id="s-296-26-296-67"></a>
+### `回调:test@273:94.回调:results.every@296:26`
 
-[源码 294–294 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L294) · ArrowFunctionExpression
+[源码 296–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L296) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@271:94 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@273:94 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:results.every@294:26(state)
+回调:results.every@296:26(state)
 ```
 
 **输入**
@@ -1242,15 +1245,15 @@ async 匿名函数@275(_id, { signal })
 
 - `state.error_code === 'CANCELLED'`
 
-<a id="s-298-92-306-1"></a>
-### `回调:test@298:92`
+<a id="s-300-92-308-1"></a>
+### `回调:test@300:92`
 
-[源码 298–306 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L298) · ArrowFunctionExpression
+[源码 300–308 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L300) · ArrowFunctionExpression
 
 验证场景：agent creation observers schedule asynchronously and do not veto the host lifecycle。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@298:92(t)
+async 回调:test@300:92(t)
 ```
 
 **输入**
@@ -1263,15 +1266,15 @@ async 回调:test@298:92(t)
 
 **直接调用**：`fixture`、`f.root.serial`、`assert.notEqual`、`f.bridge.status`、`f.bridge.sync`、`assert.equal`、`assert.doesNotMatch`、`JSON.stringify`。
 
-<a id="s-300-21-300-79"></a>
-### `回调:test@298:92.匿名函数@300`
+<a id="s-302-21-302-79"></a>
+### `回调:test@300:92.匿名函数@302`
 
-[源码 300–300 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L300) · ArrowFunctionExpression
+[源码 302–302 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L302) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@300()
+async 匿名函数@302()
 ```
 
 **输入**
@@ -1288,15 +1291,15 @@ async 匿名函数@300()
 
 **直接调用**：`Error`。
 
-<a id="s-308-96-322-1"></a>
-### `回调:test@308:96`
+<a id="s-310-96-324-1"></a>
+### `回调:test@310:96`
 
-[源码 308–322 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L308) · ArrowFunctionExpression
+[源码 310–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L310) · ArrowFunctionExpression
 
 验证场景：a real SDK tool result replacement is projection evidence rather than another operation。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@308:96(t)
+async 回调:test@310:96(t)
 ```
 
 **输入**
@@ -1309,15 +1312,15 @@ async 回调:test@308:96(t)
 
 **直接调用**：`fixture`、`call`、`result`、`f.session.snapshotEvents(…).at`、`f.session.snapshotEvents`、`structuredClone`、`f.session.append`、`assert.equal`、`f.bridge.sync`、`assert.deepEqual`、`f.rows.get(…).events.at`、`f.rows.get`。
 
-<a id="s-324-104-355-1"></a>
-### `回调:test@324:104`
+<a id="s-326-104-357-1"></a>
+### `回调:test@326:104`
 
-[源码 324–355 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L324) · ArrowFunctionExpression
+[源码 326–357 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L326) · ArrowFunctionExpression
 
 验证场景：real SDK Session metadata travels through the resident Python worker into isolated SQLite state。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@324:104(t)
+async 回调:test@326:104(t)
 ```
 
 **输入**
@@ -1330,15 +1333,15 @@ async 回调:test@324:104(t)
 
 **直接调用**：`fixture`、`f.bridge.dispose`、`call`、`result`、`f.session.snapshotEvents(…).at`、`f.session.snapshotEvents`、`structuredClone`、`f.session.append`、`Service`、`path.join`、`createSessionBridge`、`bridge.sync`、`assert.equal`、`JSON.stringify`、`transport.call`、`Array.isArray`、`assert.doesNotMatch`、`bridge.dispose`、`transport.dispose`。
 
-<a id="s-357-111-427-1"></a>
-### `回调:test@357:111`
+<a id="s-359-111-440-1"></a>
+### `回调:test@359:111`
 
-[源码 357–427 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L357) · ArrowFunctionExpression
+[源码 359–440 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L359) · ArrowFunctionExpression
 
 验证场景：native SDK PTC dispatches become distinct operations with durable status and no program or tool bodies。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@357:111(t)
+async 回调:test@359:111(t)
 ```
 
 **输入**
@@ -1349,12 +1352,12 @@ async 回调:test@357:111(t)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-**直接调用**：`fixture`、`f.bridge.dispose`、`SystemPrompt`、`ToolRuntime`、`f.root.provide`、`f.root.set`、`tools.register`、`defineTool`、`f.session.append`、`call`、`tools.execute`、`AbortController`、`assert.equal`、`JSON.stringify`、`result`、`f.session.snapshotEvents`、`hostEvents.filter`、`Service`、`path.join`、`createSessionBridge`、`bridge.sync`、`transport.call`、`Array.isArray`、`Object.fromEntries`、`operations.map`、`assert.notEqual`、`assert.ok`、`operations.every`、`assert.deepEqual`、`sources.map`、`assert.doesNotMatch`、`bridge.dispose`、`transport.dispose`。
+**直接调用**：`fixture`、`f.bridge.dispose`、`SessionProjectionRegistry`、`f.root.provide`、`f.root.set`、`f.root.plugin`、`tools.register`、`defineTool`、`f.session.append`、`call`、`tools.execute`、`JSON.stringify`、`AbortController`、`assert.equal`、`result`、`f.session.snapshotEvents`、`hostEvents.filter`、`Service`、`path.join`、`createSessionBridge`、`bridge.sync`、`transport.call`、`Array.isArray`、`Object.fromEntries`、`operations.map`、`assert.notEqual`、`assert.ok`、`operations.every`、`assert.deepEqual`、`sources.map`、`assert.doesNotMatch`、`bridge.dispose`、`transport.dispose`。
 
-<a id="s-366-59-366-77"></a>
-### `回调:test@357:111.resolve`
+<a id="s-369-13-369-75"></a>
+### `回调:test@359:111.resolve`
 
-[源码 366–366 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L366) · ArrowFunctionExpression
+[源码 369–369 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L369) · ArrowFunctionExpression
 
 定位当前模块所需的固定来源或合法会话入口。
 
@@ -1368,12 +1371,12 @@ resolve(request)
 
 **返回路径（源码直接表达式）**
 
-- `request`
+- `{ ...request, cwd: f.directory, timeoutMs: null }`
 
-<a id="s-367-13-373-5"></a>
-### `回调:test@357:111.run`
+<a id="s-370-13-376-5"></a>
+### `回调:test@359:111.run`
 
-[源码 367–373 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L367) · FunctionExpression
+[源码 370–376 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L370) · FunctionExpression
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -1387,23 +1390,23 @@ async run(spec)
 
 **返回路径（源码直接表达式）**
 
-- `{ logs: ['SECRET_PROGRAM_LOG'], value: 'PRIVATE_PROGRAM_RESULT' }`
+- `{ output: [{ type: 'text', text: 'SECRET_PROGRAM_LOG' }], value: 'PRIVATE_PROGRAM_RESULT' }`
 
 静态可见返回形状（不含被调方法及展开字段的完整类型）：
 
-- `对象字段：logs、value`
+- `对象字段：output、value`
 
 **直接调用**：`spec.bindings.find`、`assert.equal`、`functions.ptc_read`、`assert.rejects`、`functions.ptc_failure`、`functions.ptc_cancelled`。
 
-<a id="s-368-43-368-80"></a>
-### `回调:test@357:111.run.回调:spec.bindings.find@368:43`
+<a id="s-371-43-371-80"></a>
+### `回调:test@359:111.run.回调:spec.bindings.find@371:43`
 
-[源码 368–368 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L368) · ArrowFunctionExpression
+[源码 371–371 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L371) · ArrowFunctionExpression
 
-找到第一项匹配项。它属于 回调:test@357:111.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到第一项匹配项。它属于 回调:test@359:111.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:spec.bindings.find@368:43(binding)
+回调:spec.bindings.find@371:43(binding)
 ```
 
 **输入**
@@ -1414,10 +1417,29 @@ async run(spec)
 
 - `binding.global === 'tools'`
 
-<a id="s-377-52-377-101"></a>
-### `回调:test@357:111.render`
+<a id="s-380-43-380-66"></a>
+### `回调:test@359:111.ensure`
 
-[源码 377–377 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L377) · ArrowFunctionExpression
+[源码 380–380 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L380) · ArrowFunctionExpression
+
+内部辅助声明 ensure，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
+
+```javascript
+async ensure()
+```
+
+**输入**
+
+无显式参数。
+
+**返回路径（源码直接表达式）**
+
+- `f.directory`
+
+<a id="s-389-52-389-101"></a>
+### `回调:test@359:111.render`
+
+[源码 389–389 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L389) · ArrowFunctionExpression
 
 生成插件注入文本；只有宿主后续请求使用它才影响模型输入。
 
@@ -1434,10 +1456,10 @@ render(_args, value)
 
 - `[{ type: 'text', text: value }]`
 
-<a id="s-378-19-381-7"></a>
-### `回调:test@357:111.execute`
+<a id="s-390-19-393-7"></a>
+### `回调:test@359:111.execute`
 
-[源码 378–381 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L378) · FunctionExpression
+[源码 390–393 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L390) · FunctionExpression
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -1463,15 +1485,15 @@ async execute()
 
 **直接调用**：`HarnessError`。
 
-<a id="s-399-33-399-82"></a>
-### `回调:test@357:111.回调:hostEvents.filter@399:33`
+<a id="s-412-33-412-82"></a>
+### `回调:test@359:111.回调:hostEvents.filter@412:33`
 
-[源码 399–399 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L399) · ArrowFunctionExpression
+[源码 412–412 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L412) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@357:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@359:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:hostEvents.filter@399:33(event)
+回调:hostEvents.filter@412:33(event)
 ```
 
 **输入**
@@ -1482,15 +1504,15 @@ async execute()
 
 - `event.type === 'tool/ptc-dispatch-start'`
 
-<a id="s-400-33-400-76"></a>
-### `回调:test@357:111.回调:hostEvents.filter@400:33`
+<a id="s-413-33-413-76"></a>
+### `回调:test@359:111.回调:hostEvents.filter@413:33`
 
-[源码 400–400 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L400) · ArrowFunctionExpression
+[源码 413–413 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L413) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@357:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@359:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:hostEvents.filter@400:33(event)
+回调:hostEvents.filter@413:33(event)
 ```
 
 **输入**
@@ -1501,15 +1523,15 @@ async execute()
 
 - `event.type === 'tool/ptc-dispatch'`
 
-<a id="s-409-53-409-93"></a>
-### `回调:test@357:111.回调:operations.map@409:53`
+<a id="s-422-53-422-93"></a>
+### `回调:test@359:111.回调:operations.map@422:53`
 
-[源码 409–409 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L409) · ArrowFunctionExpression
+[源码 422–422 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L422) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@357:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@359:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:operations.map@409:53(operation)
+回调:operations.map@422:53(operation)
 ```
 
 **输入**
@@ -1520,15 +1542,15 @@ async execute()
 
 - `[operation.tool, operation]`
 
-<a id="s-418-31-418-83"></a>
-### `回调:test@357:111.回调:operations.every@418:31`
+<a id="s-431-31-431-83"></a>
+### `回调:test@359:111.回调:operations.every@431:31`
 
-[源码 418–418 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L418) · ArrowFunctionExpression
+[源码 431–431 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L431) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@357:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@359:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:operations.every@418:31(operation)
+回调:operations.every@431:31(operation)
 ```
 
 **输入**
@@ -1539,15 +1561,15 @@ async execute()
 
 - `operation.verification === 'not_tested'`
 
-<a id="s-420-33-420-54"></a>
-### `回调:test@357:111.回调:sources.map@420:33`
+<a id="s-433-33-433-54"></a>
+### `回调:test@359:111.回调:sources.map@433:33`
 
-[源码 420–420 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L420) · ArrowFunctionExpression
+[源码 433–433 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L433) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@357:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@359:111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:sources.map@420:33(source)
+回调:sources.map@433:33(source)
 ```
 
 **输入**
@@ -1558,15 +1580,15 @@ async execute()
 
 - `source.type`
 
-<a id="s-429-98-461-1"></a>
-### `回调:test@429:98`
+<a id="s-442-98-474-1"></a>
+### `回调:test@442:98`
 
-[源码 429–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L429) · ArrowFunctionExpression
+[源码 442–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L442) · ArrowFunctionExpression
 
 验证场景：a long accepted prefix is not parsed again: one boundary plus the new suffix is inspected。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@429:98(t)
+async 回调:test@442:98(t)
 ```
 
 **输入**
@@ -1579,15 +1601,15 @@ async 回调:test@429:98(t)
 
 **直接调用**：`fixture`、`assert.equal`、`f.bridge.sync`、`f.bridge.dispose`、`f.session.append`、`f.query.observeSession.bind`、`createSessionBridge`、`bridge.sync`、`assert.deepEqual`、`bridge.dispose`。
 
-<a id="s-436-27-452-3"></a>
-### `回调:test@429:98.匿名函数@436`
+<a id="s-449-27-465-3"></a>
+### `回调:test@442:98.匿名函数@449`
 
-[源码 436–452 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L436) · ArrowFunctionExpression
+[源码 449–465 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L449) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@436(...args)
+async 匿名函数@449(...args)
 ```
 
 **输入**
@@ -1604,10 +1626,10 @@ async 匿名函数@436(...args)
 
 **直接调用**：`observe`、`Proxy`、`Array`。
 
-<a id="s-441-9-450-7"></a>
-### `回调:test@429:98.匿名函数@436.get`
+<a id="s-454-9-463-7"></a>
+### `回调:test@442:98.匿名函数@449.get`
 
-[源码 441–450 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L441) · FunctionExpression
+[源码 454–463 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L454) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1628,10 +1650,10 @@ get(events, key, receiver)
 
 **直接调用**：`/^\d+$/u.test`、`Number`、`visited.push`、`Proxy`、`Reflect.get`。
 
-<a id="s-444-53-447-11"></a>
-### `回调:test@429:98.匿名函数@436.get.get`
+<a id="s-457-53-460-11"></a>
+### `回调:test@442:98.匿名函数@449.get.get`
 
-[源码 444–447 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L444) · FunctionExpression
+[源码 457–460 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L457) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1655,15 +1677,15 @@ get(event, field, target)
 
 **直接调用**：`Error`、`Reflect.get`。
 
-<a id="s-463-95-478-1"></a>
-### `回调:test@463:95`
+<a id="s-476-95-491-1"></a>
+### `回调:test@476:95`
 
-[源码 463–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L463) · ArrowFunctionExpression
+[源码 476–491 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L476) · ArrowFunctionExpression
 
 验证场景：changed metadata at the accepted boundary is rejected before advancing into new events。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@463:95(t)
+async 回调:test@476:95(t)
 ```
 
 **输入**
@@ -1676,15 +1698,15 @@ async 回调:test@463:95(t)
 
 **直接调用**：`fixture`、`f.bridge.sync`、`f.bridge.dispose`、`f.session.append`、`f.query.observeSession.bind`、`createSessionBridge`、`assert.equal`、`bridge.sync`、`f.rows.get`、`bridge.dispose`。
 
-<a id="s-468-27-471-3"></a>
-### `回调:test@463:95.匿名函数@468`
+<a id="s-481-27-484-3"></a>
+### `回调:test@476:95.匿名函数@481`
 
-[源码 468–471 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L468) · ArrowFunctionExpression
+[源码 481–484 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L481) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@468(...args)
+async 匿名函数@481(...args)
 ```
 
 **输入**
@@ -1701,15 +1723,15 @@ async 匿名函数@468(...args)
 
 **直接调用**：`observe`、`lease.events.map`。
 
-<a id="s-470-48-470-113"></a>
-### `回调:test@463:95.匿名函数@468.回调:lease.events.map@470:48`
+<a id="s-483-48-483-113"></a>
+### `回调:test@476:95.匿名函数@481.回调:lease.events.map@483:48`
 
-[源码 470–470 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L470) · ArrowFunctionExpression
+[源码 483–483 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L483) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@463:95.匿名函数@468 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@476:95.匿名函数@481 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:lease.events.map@470:48(event)
+回调:lease.events.map@483:48(event)
 ```
 
 **输入**
@@ -1720,15 +1742,15 @@ async 匿名函数@468(...args)
 
 - `event.seq === 4 ? { ...event, type: 'turn/end' } : event`
 
-<a id="s-480-100-517-1"></a>
-### `回调:test@480:100`
+<a id="s-493-100-530-1"></a>
+### `回调:test@493:100`
 
-[源码 480–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L480) · ArrowFunctionExpression
+[源码 493–530 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L493) · ArrowFunctionExpression
 
 验证场景：SQLite associates a native result with its call across batch boundaries and plugin restarts。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@480:100(t)
+async 回调:test@493:100(t)
 ```
 
 **输入**
@@ -1741,15 +1763,15 @@ async 回调:test@480:100(t)
 
 **直接调用**：`fixture`、`f.bridge.dispose`、`call`、`result`、`Service`、`path.join`、`transport.call.bind`、`createSessionBridge`、`assert.equal`、`bridge.sync`、`assert.deepEqual`、`batches.map`、`batches.computed.events.at`、`bridge.dispose`、`transport.call`、`Array.isArray`、`operations.find`、`assert.ok`、`operations.every`、`batches.flatMap(…).filter(…).every`、`batches.flatMap(…).filter`、`batches.flatMap`、`transport.dispose`。
 
-<a id="s-488-19-491-3"></a>
-### `回调:test@480:100.匿名函数@488`
+<a id="s-501-19-504-3"></a>
+### `回调:test@493:100.匿名函数@501`
 
-[源码 488–491 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L488) · ArrowFunctionExpression
+[源码 501–504 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L501) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@488(id, operation, input, signal)
+匿名函数@501(id, operation, input, signal)
 ```
 
 **输入**
@@ -1765,15 +1787,15 @@ async 回调:test@480:100(t)
 
 **直接调用**：`batches.push`、`structuredClone`、`invoke`。
 
-<a id="s-495-33-495-61"></a>
-### `回调:test@480:100.回调:batches.map@495:33`
+<a id="s-508-33-508-61"></a>
+### `回调:test@493:100.回调:batches.map@508:33`
 
-[源码 495–495 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L495) · ArrowFunctionExpression
+[源码 508–508 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L508) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:batches.map@495:33(batch)
+回调:batches.map@508:33(batch)
 ```
 
 **输入**
@@ -1784,15 +1806,15 @@ async 回调:test@480:100(t)
 
 - `batch.events.length`
 
-<a id="s-511-33-511-81"></a>
-### `回调:test@480:100.回调:operations.find@511:33`
+<a id="s-524-33-524-81"></a>
+### `回调:test@493:100.回调:operations.find@524:33`
 
-[源码 511–511 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L511) · ArrowFunctionExpression
+[源码 524–524 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L524) · ArrowFunctionExpression
 
-找到第一项匹配项。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到第一项匹配项。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:operations.find@511:33(operation)
+回调:operations.find@524:33(operation)
 ```
 
 **输入**
@@ -1803,15 +1825,15 @@ async 回调:test@480:100(t)
 
 - `operation.call_id === 'cross-batch'`
 
-<a id="s-512-33-512-83"></a>
-### `回调:test@480:100.回调:operations.find@512:33`
+<a id="s-525-33-525-83"></a>
+### `回调:test@493:100.回调:operations.find@525:33`
 
-[源码 512–512 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L512) · ArrowFunctionExpression
+[源码 525–525 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L525) · ArrowFunctionExpression
 
-找到第一项匹配项。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到第一项匹配项。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:operations.find@512:33(operation)
+回调:operations.find@525:33(operation)
 ```
 
 **输入**
@@ -1822,15 +1844,15 @@ async 回调:test@480:100(t)
 
 - `operation.call_id === 'cross-restart'`
 
-<a id="s-513-31-513-119"></a>
-### `回调:test@480:100.回调:operations.every@513:31`
+<a id="s-526-31-526-119"></a>
+### `回调:test@493:100.回调:operations.every@526:31`
 
-[源码 513–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L513) · ArrowFunctionExpression
+[源码 526–526 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L526) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:operations.every@513:31(operation)
+回调:operations.every@526:31(operation)
 ```
 
 **输入**
@@ -1841,15 +1863,15 @@ async 回调:test@480:100(t)
 
 - `operation.status === 'succeeded' && operation.verification === 'not_tested'`
 
-<a id="s-514-30-514-51"></a>
-### `回调:test@480:100.回调:batches.flatMap@514:30`
+<a id="s-527-30-527-51"></a>
+### `回调:test@493:100.回调:batches.flatMap@527:30`
 
-[源码 514–514 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L514) · ArrowFunctionExpression
+[源码 527–527 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L527) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:batches.flatMap@514:30(batch)
+回调:batches.flatMap@527:30(batch)
 ```
 
 **输入**
@@ -1860,15 +1882,15 @@ async 回调:test@480:100(t)
 
 - `batch.events`
 
-<a id="s-514-60-514-97"></a>
-### `回调:test@480:100.回调:batches.flatMap(…).filter@514:60`
+<a id="s-527-60-527-97"></a>
+### `回调:test@493:100.回调:batches.flatMap(…).filter@527:60`
 
-[源码 514–514 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L514) · ArrowFunctionExpression
+[源码 527–527 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L527) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:batches.flatMap(…).filter@514:60(event)
+回调:batches.flatMap(…).filter@527:60(event)
 ```
 
 **输入**
@@ -1879,15 +1901,15 @@ async 回调:test@480:100(t)
 
 - `event.type === 'tool/result'`
 
-<a id="s-515-13-515-51"></a>
-### `回调:test@480:100.回调:batches.flatMap(…).filter(…).every@515:13`
+<a id="s-528-13-528-51"></a>
+### `回调:test@493:100.回调:batches.flatMap(…).filter(…).every@528:13`
 
-[源码 515–515 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L515) · ArrowFunctionExpression
+[源码 528–528 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L528) · ArrowFunctionExpression
 
-判断是否全部满足条件。它属于 回调:test@480:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+判断是否全部满足条件。它属于 回调:test@493:100 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:batches.flatMap(…).filter(…).every@515:13(event)
+回调:batches.flatMap(…).filter(…).every@528:13(event)
 ```
 
 **输入**
@@ -1900,15 +1922,15 @@ async 回调:test@480:100(t)
 
 **直接调用**：`Object.hasOwn`。
 
-<a id="s-519-38-529-1"></a>
-### `回调:test@519:38`
+<a id="s-532-38-542-1"></a>
+### `回调:test@532:38`
 
-[源码 519–529 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L519) · ArrowFunctionExpression
+[源码 532–542 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L532) · ArrowFunctionExpression
 
 验证场景：两个使用方共享Access，关闭消费者不关闭注入的公共实例。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@519:38(t)
+async 回调:test@532:38(t)
 ```
 
 **输入**
@@ -1921,15 +1943,15 @@ async 回调:test@519:38(t)
 
 **直接调用**：`fixture`、`createLiveContext`、`live.read`、`live.dispose`、`assert.equal`、`f.access.capabilities`、`f.bridge.sync`、`f.bridge.dispose`、`f.access.withLiveCut`。
 
-<a id="s-528-55-528-79"></a>
-### `回调:test@519:38.回调:f.access.withLiveCut@528:55`
+<a id="s-541-55-541-79"></a>
+### `回调:test@532:38.回调:f.access.withLiveCut@541:55`
 
-[源码 528–528 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L528) · ArrowFunctionExpression
+[源码 541–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L541) · ArrowFunctionExpression
 
-消费固定日志切面。它属于 回调:test@519:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+消费固定日志切面。它属于 回调:test@532:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:f.access.withLiveCut@528:55(cut)
+回调:f.access.withLiveCut@541:55(cut)
 ```
 
 **输入**
@@ -1940,15 +1962,15 @@ async 回调:test@519:38(t)
 
 - `cut.events.length`
 
-<a id="s-531-39-552-1"></a>
-### `回调:test@531:39`
+<a id="s-544-39-565-1"></a>
+### `回调:test@544:39`
 
-[源码 531–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L531) · ArrowFunctionExpression
+[源码 544–565 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L544) · ArrowFunctionExpression
 
 验证场景：同步卸载不等待忽略取消的观察，迟到lease回收且状态不复活。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@531:39(t)
+async 回调:test@544:39(t)
 ```
 
 **输入**
@@ -1961,15 +1983,15 @@ async 回调:test@531:39(t)
 
 **直接调用**：`fixture`、`Promise`、`f.query.observeSession.bind`、`f.bridge.sync`、`f.bridge.dispose`、`assert.equal`、`resolveObservation`、`tick`、`f.bridge.status`。
 
-<a id="s-534-30-534-63"></a>
-### `回调:test@531:39.匿名函数@534`
+<a id="s-547-30-547-63"></a>
+### `回调:test@544:39.匿名函数@547`
 
-[源码 534–534 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L534) · ArrowFunctionExpression
+[源码 547–547 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L547) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@534(resolve)
+匿名函数@547(resolve)
 ```
 
 **输入**
@@ -1980,15 +2002,15 @@ async 回调:test@531:39(t)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-536-27-541-3"></a>
-### `回调:test@531:39.匿名函数@536`
+<a id="s-549-27-554-3"></a>
+### `回调:test@544:39.匿名函数@549`
 
-[源码 536–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L536) · ArrowFunctionExpression
+[源码 549–554 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L549) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@536(...args)
+async 匿名函数@549(...args)
 ```
 
 **输入**
@@ -2001,15 +2023,15 @@ async 匿名函数@536(...args)
 
 **直接调用**：`original`、`entered`、`Promise`。
 
-<a id="s-539-22-539-66"></a>
-### `回调:test@531:39.匿名函数@536.匿名函数@539`
+<a id="s-552-22-552-66"></a>
+### `回调:test@544:39.匿名函数@549.匿名函数@552`
 
-[源码 539–539 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L539) · ArrowFunctionExpression
+[源码 552–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L552) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@539(resolve)
+匿名函数@552(resolve)
 ```
 
 **输入**
@@ -2020,15 +2042,15 @@ async 匿名函数@536(...args)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-554-40-573-1"></a>
-### `回调:test@554:40`
+<a id="s-567-40-586-1"></a>
+### `回调:test@567:40`
 
-[源码 554–573 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L554) · ArrowFunctionExpression
+[源码 567–586 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L567) · ArrowFunctionExpression
 
 验证场景：查询能力消失会取消同步RPC，迟到响应不得推进本地游标或新批次。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@554:40(t)
+async 回调:test@567:40(t)
 ```
 
 **输入**
@@ -2041,15 +2063,15 @@ async 回调:test@554:40(t)
 
 **直接调用**：`fixture`、`Promise`、`f.transport.call.bind`、`f.bridge.sync`、`f.root.set`、`release`、`assert.equal`。
 
-<a id="s-557-30-557-63"></a>
-### `回调:test@554:40.匿名函数@557`
+<a id="s-570-30-570-63"></a>
+### `回调:test@567:40.匿名函数@570`
 
-[源码 557–557 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L557) · ArrowFunctionExpression
+[源码 570–570 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L570) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@557(resolve)
+匿名函数@570(resolve)
 ```
 
 **输入**
@@ -2060,15 +2082,15 @@ async 回调:test@554:40(t)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-559-21-564-3"></a>
-### `回调:test@554:40.匿名函数@559`
+<a id="s-572-21-577-3"></a>
+### `回调:test@567:40.匿名函数@572`
 
-[源码 559–564 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L559) · ArrowFunctionExpression
+[源码 572–577 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L572) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-async 匿名函数@559(...args)
+async 匿名函数@572(...args)
 ```
 
 **输入**
@@ -2086,15 +2108,15 @@ async 匿名函数@559(...args)
 
 **直接调用**：`original`、`entered`、`Promise`。
 
-<a id="s-562-22-562-55"></a>
-### `回调:test@554:40.匿名函数@559.匿名函数@562`
+<a id="s-575-22-575-55"></a>
+### `回调:test@567:40.匿名函数@572.匿名函数@575`
 
-[源码 562–562 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/session-bridge.test.mjs#L562) · ArrowFunctionExpression
+[源码 575–575 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-bridge.test.mjs#L575) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
 ```javascript
-匿名函数@562(resolve)
+匿名函数@575(resolve)
 ```
 
 **输入**

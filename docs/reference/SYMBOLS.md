@@ -19,9 +19,9 @@
 | [第011页](symbols/011.md) | `tests/result-request.test.mjs` | `tests/session-bridge.test.mjs` | 250 |
 | [第012页](symbols/012.md) | `tests/session-bridge.test.mjs` | `tests/task-controller.test.mjs` | 250 |
 | [第013页](symbols/013.md) | `tests/task-controller.test.mjs` | `tests/test_quota.py` | 250 |
-| [第014页](symbols/014.md) | `tests/test_replacement.py` | `vcontext/automation.py` | 250 |
-| [第015页](symbols/015.md) | `vcontext/automation.py` | `vcontext/stages.py` | 250 |
-| [第016页](symbols/016.md) | `vcontext/stages.py` | `vcontext/task_state.py` | 91 |
+| [第014页](symbols/014.md) | `tests/test_quota.py` | `tests/test_task_state.py` | 250 |
+| [第015页](symbols/015.md) | `tests/test_task_state.py` | `vcontext/session_snapshots.py` | 250 |
+| [第016页](symbols/016.md) | `vcontext/session_snapshots.py` | `vcontext/task_state.py` | 125 |
 
 ## 按文件直接找方法
 
@@ -129,7 +129,7 @@
 | [`tests/open-result-planner.test.mjs`](files/tests/open-result-planner.test.mjs.md#声明与方法) | 13 |
 | [`tests/open-result-request.test.mjs`](files/tests/open-result-request.test.mjs.md#声明与方法) | 34 |
 | [`tests/quota-transport.test.mjs`](files/tests/quota-transport.test.mjs.md#声明与方法) | 5 |
-| [`tests/real-sdk.test.mjs`](files/tests/real-sdk.test.mjs.md#声明与方法) | 8 |
+| [`tests/real-sdk.test.mjs`](files/tests/real-sdk.test.mjs.md#声明与方法) | 10 |
 | [`tests/replacement.test.mjs`](files/tests/replacement.test.mjs.md#声明与方法) | 41 |
 | [`tests/request-window.test.mjs`](files/tests/request-window.test.mjs.md#声明与方法) | 5 |
 | [`tests/resource-capture.test.mjs`](files/tests/resource-capture.test.mjs.md#声明与方法) | 21 |
@@ -139,7 +139,8 @@
 | [`tests/routes.test.mjs`](files/tests/routes.test.mjs.md#声明与方法) | 106 |
 | [`tests/service.test.mjs`](files/tests/service.test.mjs.md#声明与方法) | 14 |
 | [`tests/session-access.test.mjs`](files/tests/session-access.test.mjs.md#声明与方法) | 96 |
-| [`tests/session-bridge.test.mjs`](files/tests/session-bridge.test.mjs.md#声明与方法) | 92 |
+| [`tests/session-bridge.test.mjs`](files/tests/session-bridge.test.mjs.md#声明与方法) | 93 |
+| [`tests/session-fixture.mjs`](files/tests/session-fixture.mjs.md#声明与方法) | 12 |
 | [`tests/session-snapshots.test.mjs`](files/tests/session-snapshots.test.mjs.md#声明与方法) | 55 |
 | [`tests/session-write.test.mjs`](files/tests/session-write.test.mjs.md#声明与方法) | 47 |
 | [`tests/snapshot-request.test.mjs`](files/tests/snapshot-request.test.mjs.md#声明与方法) | 25 |
@@ -157,7 +158,7 @@
 | [`tests/test_kernel.py`](files/tests/test_kernel.py.md#声明与方法) | 10 |
 | [`tests/test_migrations.py`](files/tests/test_migrations.py.md#声明与方法) | 5 |
 | [`tests/test_quota.py`](files/tests/test_quota.py.md#声明与方法) | 18 |
-| [`tests/test_replacement.py`](files/tests/test_replacement.py.md#声明与方法) | 12 |
+| [`tests/test_replacement.py`](files/tests/test_replacement.py.md#声明与方法) | 30 |
 | [`tests/test_result_chunks.py`](files/tests/test_result_chunks.py.md#声明与方法) | 12 |
 | [`tests/test_result_store.py`](files/tests/test_result_store.py.md#声明与方法) | 28 |
 | [`tests/test_retrieval.py`](files/tests/test_retrieval.py.md#声明与方法) | 14 |
@@ -171,7 +172,7 @@
 | [`vcontext/cli.py`](files/vcontext/cli.py.md#声明与方法) | 1 |
 | [`vcontext/control_commit.py`](files/vcontext/control_commit.py.md#声明与方法) | 6 |
 | [`vcontext/control_policy.py`](files/vcontext/control_policy.py.md#声明与方法) | 1 |
-| [`vcontext/core.py`](files/vcontext/core.py.md#声明与方法) | 75 |
+| [`vcontext/core.py`](files/vcontext/core.py.md#声明与方法) | 76 |
 | [`vcontext/effects.py`](files/vcontext/effects.py.md#声明与方法) | 11 |
 | [`vcontext/embedding.py`](files/vcontext/embedding.py.md#声明与方法) | 8 |
 | [`vcontext/evidence.py`](files/vcontext/evidence.py.md#声明与方法) | 6 |

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs)
 
 ## 这个文件解决什么问题
 
@@ -87,7 +87,7 @@
 <a id="s-24-13-24-80"></a>
 ### `fail`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L24) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -112,7 +112,7 @@ fail(code)
 <a id="s-25-12-25-77"></a>
 ### `sha`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L25) · ArrowFunctionExpression
 
 计算稳定 SHA 哈希。
 
@@ -133,7 +133,7 @@ sha(value)
 <a id="s-26-17-26-129"></a>
 ### `identity`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L26) · ArrowFunctionExpression
 
 取得当前模块所需的会话、来源或传输身份。
 
@@ -154,7 +154,7 @@ identity(value)
 <a id="s-27-13-27-102"></a>
 ### `same`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L27) · ArrowFunctionExpression
 
 比较两个来源或状态的关键身份是否一致。
 
@@ -176,7 +176,7 @@ same(left, right)
 <a id="s-28-18-28-294"></a>
 ### `reference`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L28) · ArrowFunctionExpression
 
 构造固定工具结果的引用表示。
 
@@ -195,7 +195,7 @@ reference(record)
 <a id="s-29-22-30-59"></a>
 ### `projectedData`
 
-[源码 29–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L29) · ArrowFunctionExpression
+[源码 29–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L29) · ArrowFunctionExpression
 
 生成替代大正文的引用表示。
 
@@ -217,7 +217,7 @@ projectedData(original, record)
 <a id="s-31-0-38-1"></a>
 ### `requireOpenTurn`
 
-[源码 31–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L31) · FunctionDeclaration
+[源码 31–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L31) · FunctionDeclaration
 
 确认候选满足开放回合中的合法操作条件。
 
@@ -238,7 +238,7 @@ requireOpenTurn(cut)
 <a id="s-41-7-544-1"></a>
 ### `createResultProjection`
 
-[源码 41–544 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L41) · FunctionDeclaration
+[源码 41–544 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L41) · FunctionDeclaration
 
 创建工具结果外置、恢复、步骤提交和对账流程。
 
@@ -268,7 +268,7 @@ createResultProjection(ctx, transport, sessionBridge, diagnostics, config = {}, 
 <a id="s-47-14-49-3"></a>
 ### `createResultProjection.log`
 
-[源码 47–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L47) · ArrowFunctionExpression
+[源码 47–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L47) · ArrowFunctionExpression
 
 记录筛选后的状态和错误码，避免泄漏完整正文。
 
@@ -291,7 +291,7 @@ log(name, sessionId, fields = {})
 <a id="s-50-16-50-100"></a>
 ### `createResultProjection.check`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L50) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -312,7 +312,7 @@ check(signal)
 <a id="s-51-28-54-3"></a>
 ### `createResultProjection.rememberAutomatic`
 
-[源码 51–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L51) · ArrowFunctionExpression
+[源码 51–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L51) · ArrowFunctionExpression
 
 记录自动候选的处理状态，避免重复工作。
 
@@ -334,7 +334,7 @@ rememberAutomatic(id, status)
 <a id="s-55-2-65-3"></a>
 ### `createResultProjection.resolve`
 
-[源码 55–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L55) · FunctionDeclaration
+[源码 55–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L55) · FunctionDeclaration
 
 定位当前模块所需的固定来源或合法会话入口。
 
@@ -359,7 +359,7 @@ async resolve(sessionId)
 <a id="s-66-2-102-3"></a>
 ### `createResultProjection.observe`
 
-[源码 66–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L66) · FunctionDeclaration
+[源码 66–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L66) · FunctionDeclaration
 
 通过宿主只读观察接口取得当前切面或记录来源观测。
 
@@ -389,7 +389,7 @@ async observe(agent, signal)
 <a id="s-95-17-95-50"></a>
 ### `createResultProjection.observe.release`
 
-[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L95) · ArrowFunctionExpression
+[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L95) · ArrowFunctionExpression
 
 释放当前模块占用的租约、观察、容量或排队槽位。
 
@@ -410,7 +410,7 @@ release()
 <a id="s-103-2-107-3"></a>
 ### `createResultProjection.toolFor`
 
-[源码 103–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L103) · FunctionDeclaration
+[源码 103–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L103) · FunctionDeclaration
 
 定位结果对应的工具调用元数据。
 
@@ -432,7 +432,7 @@ toolFor(cut, event)
 <a id="s-105-51-105-81"></a>
 ### `createResultProjection.toolFor.回调:cut.calls.get(id) ?? [].filter@105:51`
 
-[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L105) · ArrowFunctionExpression
+[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L105) · ArrowFunctionExpression
 
 筛选保留项。它属于 createResultProjection.toolFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -451,7 +451,7 @@ toolFor(cut, event)
 <a id="s-108-2-119-3"></a>
 ### `createResultProjection.eligible`
 
-[源码 108–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L108) · FunctionDeclaration
+[源码 108–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L108) · FunctionDeclaration
 
 判定候选是否满足当前操作的保护和边界要求。
 
@@ -479,7 +479,7 @@ eligible(agent, cut, event)
 <a id="s-114-24-114-89"></a>
 ### `createResultProjection.eligible.回调:content.every@114:24`
 
-[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L114) · ArrowFunctionExpression
+[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L114) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 createResultProjection.eligible 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -498,7 +498,7 @@ eligible(agent, cut, event)
 <a id="s-120-2-133-3"></a>
 ### `createResultProjection.validateStored`
 
-[源码 120–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L120) · FunctionDeclaration
+[源码 120–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L120) · FunctionDeclaration
 
 核验保存结果与宿主来源身份和哈希一致。
 
@@ -520,7 +520,7 @@ validateStored(record, cut)
 <a id="s-135-2-152-3"></a>
 ### `createResultProjection.current`
 
-[源码 135–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L135) · FunctionDeclaration
+[源码 135–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L135) · FunctionDeclaration
 
 读取与当前操作有关的最新来源或水位。
 
@@ -549,7 +549,7 @@ current(agent, cut, record, original)
 <a id="s-153-2-157-3"></a>
 ### `createResultProjection.call`
 
-[源码 153–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L153) · FunctionDeclaration
+[源码 153–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L153) · FunctionDeclaration
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -573,7 +573,7 @@ async call(id, operation, input, signal)
 <a id="s-158-2-180-3"></a>
 ### `createResultProjection.storeOriginal`
 
-[源码 158–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L158) · FunctionDeclaration
+[源码 158–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L158) · FunctionDeclaration
 
 在替换宿主显示前完整保存并核验工具结果证据。
 
@@ -599,7 +599,7 @@ async storeOriginal(agent, cut, event, signal)
 <a id="s-181-19-181-119"></a>
 ### `createResultProjection.recordAt`
 
-[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L181) · ArrowFunctionExpression
+[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L181) · ArrowFunctionExpression
 
 在指定来源或投影水位记录结果状态。
 
@@ -621,7 +621,7 @@ recordAt(metadata, cut)
 <a id="s-182-2-211-3"></a>
 ### `createResultProjection.automaticCandidates`
 
-[源码 182–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L182) · FunctionDeclaration
+[源码 182–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L182) · FunctionDeclaration
 
 产生当前自动整理可使用的结果候选。
 
@@ -650,7 +650,7 @@ async automaticCandidates(agent, signal, { observeUnits = false, allowSource } =
 <a id="s-191-78-191-105"></a>
 ### `createResultProjection.automaticCandidates.回调:plan.pages.map@191:78`
 
-[源码 191–191 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L191) · ArrowFunctionExpression
+[源码 191–191 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L191) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createResultProjection.automaticCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -669,7 +669,7 @@ async automaticCandidates(agent, signal, { observeUnits = false, allowSource } =
 <a id="s-195-45-195-62"></a>
 ### `createResultProjection.automaticCandidates.回调:listed.results.map@195:45`
 
-[源码 195–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L195) · ArrowFunctionExpression
+[源码 195–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L195) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createResultProjection.automaticCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -688,7 +688,7 @@ async automaticCandidates(agent, signal, { observeUnits = false, allowSource } =
 <a id="s-208-20-208-78"></a>
 ### `createResultProjection.automaticCandidates.回调:candidates.sort@208:20`
 
-[源码 208–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L208) · ArrowFunctionExpression
+[源码 208–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L208) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 createResultProjection.automaticCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -708,7 +708,7 @@ async automaticCandidates(agent, signal, { observeUnits = false, allowSource } =
 <a id="s-212-2-235-3"></a>
 ### `createResultProjection.queueAutomatic`
 
-[源码 212–235 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L212) · FunctionDeclaration
+[源码 212–235 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L212) · FunctionDeclaration
 
 把自动外置意图排入后续合法步骤。
 
@@ -730,7 +730,7 @@ async queueAutomatic(agent, signal)
 <a id="s-236-2-244-3"></a>
 ### `createResultProjection.flush`
 
-[源码 236–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L236) · FunctionDeclaration
+[源码 236–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L236) · FunctionDeclaration
 
 提交当前已准备的批次或缓冲。
 
@@ -752,7 +752,7 @@ async flush(agent, signal)
 <a id="s-245-2-248-3"></a>
 ### `createResultProjection.mark`
 
-[源码 245–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L245) · FunctionDeclaration
+[源码 245–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L245) · FunctionDeclaration
 
 记录宿主已经观察到的工具结果表示状态。
 
@@ -777,7 +777,7 @@ async mark(agent, record, status, surfaceSeq, signal)
 <a id="s-249-2-276-3"></a>
 ### `createResultProjection.mutate`
 
-[源码 249–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L249) · FunctionDeclaration
+[源码 249–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L249) · FunctionDeclaration
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -801,7 +801,7 @@ async mutate(sessionId, work, coordinated = false)
 <a id="s-251-42-251-77"></a>
 ### `createResultProjection.mutate.回调:coordinator.local@251:42`
 
-[源码 251–251 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L251) · ArrowFunctionExpression
+[源码 251–251 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L251) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 createResultProjection.mutate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -822,7 +822,7 @@ async mutate(sessionId, work, coordinated = false)
 <a id="s-255-21-273-5"></a>
 ### `createResultProjection.mutate.回调:IIFE@255:21`
 
-[源码 255–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L255) · ArrowFunctionExpression
+[源码 255–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L255) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createResultProjection.mutate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -847,7 +847,7 @@ async 回调:IIFE@255:21()
 <a id="s-259-42-267-9"></a>
 ### `createResultProjection.mutate.回调:IIFE@255:21.回调:agent.runMaintenance@259:42`
 
-[源码 259–267 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L259) · ArrowFunctionExpression
+[源码 259–267 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L259) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 createResultProjection.mutate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -868,7 +868,7 @@ async 回调:agent.runMaintenance@259:42(hostSignal)
 <a id="s-277-2-342-3"></a>
 ### `createResultProjection.perform`
 
-[源码 277–342 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L277) · FunctionDeclaration
+[源码 277–342 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L277) · FunctionDeclaration
 
 按当前结果计划执行跨域提交与确认。
 
@@ -903,7 +903,7 @@ async perform(agent, record, desired, cut, signal, automaticPlan = false, transa
 <a id="s-287-37-287-76"></a>
 ### `createResultProjection.perform.回调:preview.candidates.some@287:37`
 
-[源码 287–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L287) · ArrowFunctionExpression
+[源码 287–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L287) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createResultProjection.perform 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -922,7 +922,7 @@ async perform(agent, record, desired, cut, signal, automaticPlan = false, transa
 <a id="s-309-26-313-5"></a>
 ### `createResultProjection.perform.assertVisible`
 
-[源码 309–313 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L309) · ArrowFunctionExpression
+[源码 309–313 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L309) · ArrowFunctionExpression
 
 检查预期引用或正文是否出现在宿主当前投影。
 
@@ -943,7 +943,7 @@ assertVisible()
 <a id="s-343-2-404-3"></a>
 ### `createResultProjection.applyPending`
 
-[源码 343–404 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L343) · FunctionDeclaration
+[源码 343–404 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L343) · FunctionDeclaration
 
 在合法边界处理已经排队的替换或恢复计划。
 
@@ -965,7 +965,7 @@ async applyPending(agent, signal = lifetime.signal)
 <a id="s-346-18-401-5"></a>
 ### `createResultProjection.applyPending.回调:IIFE@346:18`
 
-[源码 346–401 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L346) · ArrowFunctionExpression
+[源码 346–401 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L346) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createResultProjection.applyPending 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -986,7 +986,7 @@ async 回调:IIFE@346:18()
 <a id="s-363-24-375-11"></a>
 ### `createResultProjection.applyPending.回调:IIFE@346:18.apply`
 
-[源码 363–375 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L363) · ArrowFunctionExpression
+[源码 363–375 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L363) · ArrowFunctionExpression
 
 将已经验证的候选应用到当前模块拥有的投影。
 
@@ -1007,7 +1007,7 @@ async apply(transaction)
 <a id="s-365-35-365-120"></a>
 ### `createResultProjection.applyPending.回调:IIFE@346:18.apply.回调:queued.plans.some@365:35`
 
-[源码 365–365 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L365) · ArrowFunctionExpression
+[源码 365–365 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L365) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createResultProjection.applyPending 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1026,7 +1026,7 @@ async apply(transaction)
 <a id="s-391-114-391-124"></a>
 ### `createResultProjection.applyPending.回调:IIFE@346:18.回调:transport.call(…).catch@391:114`
 
-[源码 391–391 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L391) · ArrowFunctionExpression
+[源码 391–391 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L391) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 createResultProjection.applyPending 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1045,7 +1045,7 @@ async apply(transaction)
 <a id="s-405-15-409-3"></a>
 ### `createResultProjection.step`
 
-[源码 405–409 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L405) · ArrowFunctionExpression
+[源码 405–409 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L405) · ArrowFunctionExpression
 
 在真实步骤边界协调待执行计划，避免开放步骤中直接改写结果。
 
@@ -1067,7 +1067,7 @@ async step(agent, signal)
 <a id="s-410-93-416-3"></a>
 ### `createResultProjection.回调:ctx.on@410:93`
 
-[源码 410–416 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L410) · ArrowFunctionExpression
+[源码 410–416 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L410) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createResultProjection 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1089,7 +1089,7 @@ async 回调:ctx.on@410:93({ agent, signal }, next)
 <a id="s-417-73-447-3"></a>
 ### `createResultProjection.回调:coordinator.registerRecovery@417:73`
 
-[源码 417–447 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L417) · ArrowFunctionExpression
+[源码 417–447 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L417) · ArrowFunctionExpression
 
 执行 coordinator.registerRecovery 在此位置委托的工作。它属于 createResultProjection 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1118,7 +1118,7 @@ async 回调:coordinator.registerRecovery@417:73(id, row, context)
 <a id="s-420-20-442-5"></a>
 ### `createResultProjection.回调:coordinator.registerRecovery@417:73.recover`
 
-[源码 420–442 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L420) · ArrowFunctionExpression
+[源码 420–442 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L420) · ArrowFunctionExpression
 
 恢复或核对先前未完成操作，具体处理由所属模块决定。
 
@@ -1146,7 +1146,7 @@ async recover(signal)
 <a id="s-432-32-432-99"></a>
 ### `createResultProjection.回调:coordinator.registerRecovery@417:73.recover.回调:listed.plans.some@432:32`
 
-[源码 432–432 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L432) · ArrowFunctionExpression
+[源码 432–432 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L432) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createResultProjection 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1165,7 +1165,7 @@ async recover(signal)
 <a id="s-445-34-445-95"></a>
 ### `createResultProjection.回调:coordinator.registerRecovery@417:73.回调:agent.runMaintenance@445:34`
 
-[源码 445–445 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L445) · ArrowFunctionExpression
+[源码 445–445 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L445) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 createResultProjection 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1186,7 +1186,7 @@ async recover(signal)
 <a id="s-450-19-450-97"></a>
 ### `createResultProjection.automaticStatus`
 
-[源码 450–450 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L450) · FunctionExpression
+[源码 450–450 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L450) · FunctionExpression
 
 返回自动结果整理的最近状态。
 
@@ -1207,7 +1207,7 @@ automaticStatus(id)
 <a id="s-451-17-495-5"></a>
 ### `createResultProjection.inspect`
 
-[源码 451–495 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L451) · FunctionExpression
+[源码 451–495 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L451) · FunctionExpression
 
 返回当前可见结果候选、已有保存记录及外置/恢复计划。
 
@@ -1232,7 +1232,7 @@ async inspect(sessionId)
 <a id="s-461-57-461-84"></a>
 ### `createResultProjection.inspect.回调:listed.results ?? [].map@461:57`
 
-[源码 461–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L461) · ArrowFunctionExpression
+[源码 461–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L461) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createResultProjection.inspect 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1251,7 +1251,7 @@ async inspect(sessionId)
 <a id="s-496-11-516-5"></a>
 ### `createResultProjection.project`
 
-[源码 496–516 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L496) · FunctionExpression
+[源码 496–516 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L496) · FunctionExpression
 
 为指定source_seq申请工具结果外置，保存完整证据后等待合法边界提交引用表示。
 
@@ -1274,7 +1274,7 @@ project(sessionId, sourceSeq)
 <a id="s-498-31-515-7"></a>
 ### `createResultProjection.project.回调:mutate@498:31`
 
-[源码 498–515 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L498) · ArrowFunctionExpression
+[源码 498–515 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L498) · ArrowFunctionExpression
 
 执行 mutate 在此位置委托的工作。它属于 createResultProjection.project 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1300,7 +1300,7 @@ async 回调:mutate@498:31(agent, signal)
 <a id="s-517-11-533-5"></a>
 ### `createResultProjection.restore`
 
-[源码 517–533 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L517) · FunctionExpression
+[源码 517–533 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L517) · FunctionExpression
 
 为固定result引用申请恢复，执行前仍需来源检查和实际请求准入。
 
@@ -1323,7 +1323,7 @@ restore(sessionId, ref)
 <a id="s-519-31-532-7"></a>
 ### `createResultProjection.restore.回调:mutate@519:31`
 
-[源码 519–532 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L519) · ArrowFunctionExpression
+[源码 519–532 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L519) · ArrowFunctionExpression
 
 执行 mutate 在此位置委托的工作。它属于 createResultProjection.restore 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1349,7 +1349,7 @@ async 回调:mutate@519:31(agent, signal)
 <a id="s-534-17-542-5"></a>
 ### `createResultProjection.dispose`
 
-[源码 534–542 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-projection.mjs#L534) · FunctionExpression
+[源码 534–542 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-projection.mjs#L534) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

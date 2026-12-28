@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -25,14 +25,15 @@
 - `import { AgentRegistry } from '@deepseek-ai/dsh-agent';`
 - `import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';`
 - `import { LlmAdapter, LlmRuntime, isAgentLoopRequest } from '@deepseek-ai/dsh-llm';`
-- `import { KNOWN_SESSION_EVENT_TYPES, Session, SessionStore } from '@deepseek-ai/dsh-session';`
+- `import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';`
+- `import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';`
 - `import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';`
 - `import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';`
 - `import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';`
 - `import { ToolRuntime } from '@deepseek-ai/dsh-tools';`
 - `import * as entry from '../index.mjs';`
 
-本仓库依赖：[`index.mjs`](../index.mjs.md)。
+本仓库依赖：[`tests/session-fixture.mjs`](session-fixture.mjs.md)、[`index.mjs`](../index.mjs.md)。
 
 ## 验证场景（原始用例名）
 
@@ -42,51 +43,51 @@
 
 本文件共 35 个声明。签名保留默认值；返回和异常是静态提取的直接路径，不是运行时类型推断。异步函数返回 Promise，生成器的 yield 不等于普通返回；类的继承方法请沿继承关系阅读。
 
-- [`回调:test@20:22`](task-request.test.mjs.md#s-20-22-200-3)（20 行）
-- [`回调:test@20:22.OfflineAdapter`](task-request.test.mjs.md#s-25-4-55-5)（25 行）
-- [`回调:test@20:22.OfflineAdapter.stream`](task-request.test.mjs.md#s-26-19-54-7)（26 行）
-- [`回调:test@20:22.OfflineAdapter.stream.回调:options.messages.findLast@33:60`](task-request.test.mjs.md#s-33-60-33-94)（33 行）
-- [`回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap@34:53`](task-request.test.mjs.md#s-34-53-34-79)（34 行）
-- [`回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter@34:88`](task-request.test.mjs.md#s-34-88-34-118)（34 行）
-- [`回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap@35:21`](task-request.test.mjs.md#s-35-21-35-56)（35 行）
-- [`回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap(…).findLast@35:67`](task-request.test.mjs.md#s-35-67-35-129)（35 行）
-- [`回调:test@20:22.回调:root.on@62:26`](task-request.test.mjs.md#s-62-26-68-5)（62 行）
-- [`回调:test@20:22.回调:root.on@69:27`](task-request.test.mjs.md#s-69-27-69-69)（69 行）
-- [`回调:test@20:22.回调:root.on@70:29`](task-request.test.mjs.md#s-70-29-70-37)（70 行）
-- [`回调:test@20:22.observeSession`](task-request.test.mjs.md#s-72-51-77-5)（72 行）
-- [`回调:test@20:22.observeSession.Symbol.dispose`](task-request.test.mjs.md#s-76-74-76-79)（76 行）
-- [`回调:test@20:22.回调:t.after@80:12`](task-request.test.mjs.md#s-80-12-84-5)（80 行）
-- [`回调:test@20:22.createAgent`](task-request.test.mjs.md#s-86-24-90-5)（86 行）
-- [`回调:test@20:22.rawExecute`](task-request.test.mjs.md#s-94-23-95-71)（94 行）
-- [`回调:test@20:22.execute`](task-request.test.mjs.md#s-96-20-99-5)（96 行）
-- [`回调:test@20:22.mutate`](task-request.test.mjs.md#s-100-19-103-5)（100 行）
-- [`回调:test@20:22.update`](task-request.test.mjs.md#s-104-19-107-5)（104 行）
-- [`回调:test@20:22.回调:[a, b].map@108:34`](task-request.test.mjs.md#s-108-34-108-90)（108 行）
-- [`回调:test@20:22.回调:[a, b].forEach@121:19`](task-request.test.mjs.md#s-121-19-122-80)（121 行）
-- [`回调:test@20:22.回调:inputA.path.map@124:37`](task-request.test.mjs.md#s-124-37-124-53)（124 行）
-- [`回调:test@20:22.send`](task-request.test.mjs.md#s-129-17-132-5)（129 行）
-- [`回调:test@20:22.executionIn`](task-request.test.mjs.md#s-137-24-142-5)（137 行）
-- [`回调:test@20:22.executionIn.回调:messages.flatMap@138:36`](task-request.test.mjs.md#s-138-36-138-62)（138 行）
-- [`回调:test@20:22.executionIn.回调:messages.flatMap(…).filter@138:71`](task-request.test.mjs.md#s-138-71-138-101)（138 行）
-- [`回调:test@20:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap@139:17`](task-request.test.mjs.md#s-139-17-139-52)（139 行）
-- [`回调:test@20:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap(…).findLast@139:63`](task-request.test.mjs.md#s-139-63-139-125)（139 行）
-- [`回调:test@20:22.回调:seen.at(…).findLast@158:49`](task-request.test.mjs.md#s-158-49-158-83)（158 行）
-- [`回调:test@20:22.回调:seen.at(…).flatMap@161:39`](task-request.test.mjs.md#s-161-39-161-65)（161 行）
-- [`回调:test@20:22.回调:seen.at(…).flatMap(…).findLast@161:76`](task-request.test.mjs.md#s-161-76-161-111)（161 行）
-- [`回调:test@20:22.回调:requests.get(…).computed.findLast@164:72`](task-request.test.mjs.md#s-164-72-164-106)（164 行）
-- [`回调:test@20:22.回调:requests.get(…).computed.findLast@165:71`](task-request.test.mjs.md#s-165-71-165-105)（165 行）
-- [`回调:test@20:22.回调:a.session.snapshotEvents(…).find@179:53`](task-request.test.mjs.md#s-179-53-179-125)（179 行）
-- [`回调:test@20:22.回调:recovered.path.map@190:40`](task-request.test.mjs.md#s-190-40-190-56)（190 行）
+- [`回调:test@21:22`](task-request.test.mjs.md#s-21-22-204-3)（21 行）
+- [`回调:test@21:22.OfflineAdapter`](task-request.test.mjs.md#s-26-4-56-5)（26 行）
+- [`回调:test@21:22.OfflineAdapter.stream`](task-request.test.mjs.md#s-27-19-55-7)（27 行）
+- [`回调:test@21:22.OfflineAdapter.stream.回调:options.messages.findLast@34:60`](task-request.test.mjs.md#s-34-60-34-94)（34 行）
+- [`回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap@35:53`](task-request.test.mjs.md#s-35-53-35-79)（35 行）
+- [`回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter@35:88`](task-request.test.mjs.md#s-35-88-35-118)（35 行）
+- [`回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap@36:21`](task-request.test.mjs.md#s-36-21-36-56)（36 行）
+- [`回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap(…).findLast@36:67`](task-request.test.mjs.md#s-36-67-36-129)（36 行）
+- [`回调:test@21:22.回调:root.on@64:26`](task-request.test.mjs.md#s-64-26-70-5)（64 行）
+- [`回调:test@21:22.回调:root.on@71:27`](task-request.test.mjs.md#s-71-27-71-69)（71 行）
+- [`回调:test@21:22.回调:root.on@72:29`](task-request.test.mjs.md#s-72-29-72-37)（72 行）
+- [`回调:test@21:22.observeSession`](task-request.test.mjs.md#s-74-51-79-5)（74 行）
+- [`回调:test@21:22.observeSession.Symbol.dispose`](task-request.test.mjs.md#s-78-74-78-79)（78 行）
+- [`回调:test@21:22.回调:t.after@82:12`](task-request.test.mjs.md#s-82-12-86-5)（82 行）
+- [`回调:test@21:22.createAgent`](task-request.test.mjs.md#s-88-24-92-5)（88 行）
+- [`回调:test@21:22.rawExecute`](task-request.test.mjs.md#s-96-23-99-5)（96 行）
+- [`回调:test@21:22.execute`](task-request.test.mjs.md#s-100-20-103-5)（100 行）
+- [`回调:test@21:22.mutate`](task-request.test.mjs.md#s-104-19-107-5)（104 行）
+- [`回调:test@21:22.update`](task-request.test.mjs.md#s-108-19-111-5)（108 行）
+- [`回调:test@21:22.回调:[a, b].map@112:34`](task-request.test.mjs.md#s-112-34-112-90)（112 行）
+- [`回调:test@21:22.回调:[a, b].forEach@125:19`](task-request.test.mjs.md#s-125-19-126-80)（125 行）
+- [`回调:test@21:22.回调:inputA.path.map@128:37`](task-request.test.mjs.md#s-128-37-128-53)（128 行）
+- [`回调:test@21:22.send`](task-request.test.mjs.md#s-133-17-136-5)（133 行）
+- [`回调:test@21:22.executionIn`](task-request.test.mjs.md#s-141-24-146-5)（141 行）
+- [`回调:test@21:22.executionIn.回调:messages.flatMap@142:36`](task-request.test.mjs.md#s-142-36-142-62)（142 行）
+- [`回调:test@21:22.executionIn.回调:messages.flatMap(…).filter@142:71`](task-request.test.mjs.md#s-142-71-142-101)（142 行）
+- [`回调:test@21:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap@143:17`](task-request.test.mjs.md#s-143-17-143-52)（143 行）
+- [`回调:test@21:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap(…).findLast@143:63`](task-request.test.mjs.md#s-143-63-143-125)（143 行）
+- [`回调:test@21:22.回调:seen.at(…).findLast@162:49`](task-request.test.mjs.md#s-162-49-162-83)（162 行）
+- [`回调:test@21:22.回调:seen.at(…).flatMap@165:39`](task-request.test.mjs.md#s-165-39-165-65)（165 行）
+- [`回调:test@21:22.回调:seen.at(…).flatMap(…).findLast@165:76`](task-request.test.mjs.md#s-165-76-165-111)（165 行）
+- [`回调:test@21:22.回调:requests.get(…).computed.findLast@168:72`](task-request.test.mjs.md#s-168-72-168-106)（168 行）
+- [`回调:test@21:22.回调:requests.get(…).computed.findLast@169:71`](task-request.test.mjs.md#s-169-71-169-105)（169 行）
+- [`回调:test@21:22.回调:a.session.snapshotEvents(…).find@183:53`](task-request.test.mjs.md#s-183-53-183-125)（183 行）
+- [`回调:test@21:22.回调:recovered.path.map@194:40`](task-request.test.mjs.md#s-194-40-194-56)（194 行）
 
-<a id="s-20-22-200-3"></a>
-### `回调:test@20:22`
+<a id="s-21-22-204-3"></a>
+### `回调:test@21:22`
 
-[源码 20–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L20) · ArrowFunctionExpression
+[源码 21–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L21) · ArrowFunctionExpression
 
 验证场景：native requests recover isolated task paths after legal Surface projection without promoting model completion。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
 ```javascript
-async 回调:test@20:22(t)
+async 回调:test@21:22(t)
 ```
 
 **输入**
@@ -97,12 +98,12 @@ async 回调:test@20:22(t)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-**直接调用**：`mkdtemp`、`path.join`、`os.tmpdir`、`Context`、`Map`、`SystemPrompt`、`SessionStore`、`AgentRegistry`、`SessionProjectionRegistry`、`LlmRuntime`、`ToolRuntime`、`AgentLoop`、`createVolatile`、`llm.registerAdapter`、`OfflineAdapter`、`root.on`、`root.provide`、`root.set`、`root.plugin`、`t.after`、`createAgent`、`AbortController`、`[a, b].map`、`execute`、`mutate`、`update`、`[a, b].forEach`、`assert.deepEqual`、`inputA.path.map`、`assert.equal`、`plans.set`、`JSON.stringify`、`Promise.all`、`send`、`assert.ok`、`JSON.stringify(…).includes`、`requests.get`、`assert.doesNotMatch`、`adapterRequests.get`、`executionIn`、`seen.at(…).findLast`、`seen.at`、`seen.at(…).flatMap(…).findLast`、`seen.at(…).flatMap`、`JSON.parse`、`requests.get(…).computed.findLast`、`rawExecute`、`a.session.snapshotEvents(…).find`、`a.session.snapshotEvents`、`structuredClone`、`a.session.append`、`requests.get(…).at`、`recovered.path.map`、`a.session.snapshotEvents(…).slice`、`restoreReleasedV4Artifact`、`agent.session.snapshotEvents`、`Session.create`、`replay.deriveMessages`、`agent.session.deriveMessages`。
+**直接调用**：`mkdtemp`、`path.join`、`os.tmpdir`、`Context`、`Map`、`SessionStore`、`SessionProjectionRegistry`、`root.plugin`、`LlmRuntime`、`ToolRuntime`、`useNativeTools`、`llm.registerAdapter`、`OfflineAdapter`、`root.on`、`root.provide`、`root.set`、`t.after`、`createAgent`、`AbortController`、`[a, b].map`、`execute`、`mutate`、`update`、`[a, b].forEach`、`assert.deepEqual`、`inputA.path.map`、`assert.equal`、`plans.set`、`JSON.stringify`、`Promise.all`、`send`、`assert.ok`、`JSON.stringify(…).includes`、`requests.get`、`assert.doesNotMatch`、`adapterRequests.get`、`executionIn`、`seen.at(…).findLast`、`seen.at`、`seen.at(…).flatMap(…).findLast`、`seen.at(…).flatMap`、`JSON.parse`、`requests.get(…).computed.findLast`、`rawExecute`、`a.session.snapshotEvents(…).find`、`a.session.snapshotEvents`、`structuredClone`、`a.session.append`、`requests.get(…).at`、`recovered.path.map`、`a.session.snapshotEvents(…).slice`、`restoreReleasedV4Artifact`、`agent.session.snapshotEvents`、`replaySession`、`replay.deriveMessages`、`agent.session.deriveMessages`。
 
-<a id="s-25-4-55-5"></a>
-### `回调:test@20:22.OfflineAdapter`
+<a id="s-26-4-56-5"></a>
+### `回调:test@21:22.OfflineAdapter`
 
-[源码 25–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L25) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 26–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L26) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 OfflineAdapter，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -118,10 +119,10 @@ OfflineAdapter()
 
 - 类定义；实例初始化与公开方法分别列在下方。
 
-<a id="s-26-19-54-7"></a>
-### `回调:test@20:22.OfflineAdapter.stream`
+<a id="s-27-19-55-7"></a>
+### `回调:test@21:22.OfflineAdapter.stream`
 
-[源码 26–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L26) · FunctionExpression
+[源码 27–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L27) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -139,15 +140,15 @@ async *stream(options)
 
 **直接调用**：`options.signal.throwIfAborted`、`adapterRequests.get`、`seen.push`、`structuredClone`、`adapterRequests.set`、`plans.get`、`JSON.parse`、`options.messages.findLast`、`options.messages.flatMap(…).filter(…).flatMap(…).findLast`、`options.messages.flatMap(…).filter(…).flatMap`、`options.messages.flatMap(…).filter`、`options.messages.flatMap`、`JSON.stringify`。
 
-<a id="s-33-60-33-94"></a>
-### `回调:test@20:22.OfflineAdapter.stream.回调:options.messages.findLast@33:60`
+<a id="s-34-60-34-94"></a>
+### `回调:test@21:22.OfflineAdapter.stream.回调:options.messages.findLast@34:60`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L33) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L34) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:options.messages.findLast@33:60(message)
+回调:options.messages.findLast@34:60(message)
 ```
 
 **输入**
@@ -158,15 +159,15 @@ async *stream(options)
 
 - `message.role === 'tool'`
 
-<a id="s-34-53-34-79"></a>
-### `回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap@34:53`
+<a id="s-35-53-35-79"></a>
+### `回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap@35:53`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L34) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L35) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@20:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@21:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:options.messages.flatMap@34:53(message)
+回调:options.messages.flatMap@35:53(message)
 ```
 
 **输入**
@@ -177,15 +178,15 @@ async *stream(options)
 
 - `message.content`
 
-<a id="s-34-88-34-118"></a>
-### `回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter@34:88`
+<a id="s-35-88-35-118"></a>
+### `回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter@35:88`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L34) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L35) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@20:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@21:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:options.messages.flatMap(…).filter@34:88(block)
+回调:options.messages.flatMap(…).filter@35:88(block)
 ```
 
 **输入**
@@ -196,15 +197,15 @@ async *stream(options)
 
 - `block.type === 'text'`
 
-<a id="s-35-21-35-56"></a>
-### `回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap@35:21`
+<a id="s-36-21-36-56"></a>
+### `回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap@36:21`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L35) · ArrowFunctionExpression
+[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L36) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@20:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@21:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:options.messages.flatMap(…).filter(…).flatMap@35:21(block)
+回调:options.messages.flatMap(…).filter(…).flatMap@36:21(block)
 ```
 
 **输入**
@@ -217,15 +218,15 @@ async *stream(options)
 
 **直接调用**：`block.text.split`。
 
-<a id="s-35-67-35-129"></a>
-### `回调:test@20:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap(…).findLast@35:67`
+<a id="s-36-67-36-129"></a>
+### `回调:test@21:22.OfflineAdapter.stream.回调:options.messages.flatMap(…).filter(…).flatMap(…).findLast@36:67`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L35) · ArrowFunctionExpression
+[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L36) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22.OfflineAdapter.stream 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:options.messages.flatMap(…).filter(…).flatMap(…).findLast@35:67(text)
+回调:options.messages.flatMap(…).filter(…).flatMap(…).findLast@36:67(text)
 ```
 
 **输入**
@@ -238,15 +239,15 @@ async *stream(options)
 
 **直接调用**：`text.startsWith`。
 
-<a id="s-62-26-68-5"></a>
-### `回调:test@20:22.回调:root.on@62:26`
+<a id="s-64-26-70-5"></a>
+### `回调:test@21:22.回调:root.on@64:26`
 
-[源码 62–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L62) · ArrowFunctionExpression
+[源码 64–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L64) · ArrowFunctionExpression
 
-处理该位置登记的宿主/流事件。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+处理该位置登记的宿主/流事件。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:root.on@62:26(options, next)
+回调:root.on@64:26(options, next)
 ```
 
 **输入**
@@ -260,15 +261,15 @@ async *stream(options)
 
 **直接调用**：`assert.equal`、`isAgentLoopRequest`、`Object.isFrozen`、`requests.get`、`seen.push`、`structuredClone`、`requests.set`、`next`。
 
-<a id="s-69-27-69-69"></a>
-### `回调:test@20:22.回调:root.on@69:27`
+<a id="s-71-27-71-69"></a>
+### `回调:test@21:22.回调:root.on@71:27`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L69) · ArrowFunctionExpression
+[源码 71–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L71) · ArrowFunctionExpression
 
-处理该位置登记的宿主/流事件。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+处理该位置登记的宿主/流事件。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:root.on@69:27(payload)
+回调:root.on@71:27(payload)
 ```
 
 **输入**
@@ -281,15 +282,15 @@ async *stream(options)
 
 **直接调用**：`errors.push`。
 
-<a id="s-70-29-70-37"></a>
-### `回调:test@20:22.回调:root.on@70:29`
+<a id="s-72-29-72-37"></a>
+### `回调:test@21:22.回调:root.on@72:29`
 
-[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L70) · ArrowFunctionExpression
+[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L72) · ArrowFunctionExpression
 
-处理该位置登记的宿主/流事件。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+处理该位置登记的宿主/流事件。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:root.on@70:29()
+回调:root.on@72:29()
 ```
 
 **输入**
@@ -300,10 +301,10 @@ async *stream(options)
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-72-51-77-5"></a>
-### `回调:test@20:22.observeSession`
+<a id="s-74-51-79-5"></a>
+### `回调:test@21:22.observeSession`
 
-[源码 72–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L72) · FunctionExpression
+[源码 74–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L74) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -326,10 +327,10 @@ async observeSession(id, { signal })
 
 **直接调用**：`signal.throwIfAborted`、`sessions.get`、`session.snapshotEvents`。
 
-<a id="s-76-74-76-79"></a>
-### `回调:test@20:22.observeSession.Symbol.dispose`
+<a id="s-78-74-78-79"></a>
+### `回调:test@21:22.observeSession.Symbol.dispose`
 
-[源码 76–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L76) · FunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L78) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -345,15 +346,15 @@ Symbol.dispose()
 
 - 没有显式返回值；Python 通常为 None，JavaScript 通常为 undefined。异常、生成器 yield 和副作用仍需看对应方法。
 
-<a id="s-80-12-84-5"></a>
-### `回调:test@20:22.回调:t.after@80:12`
+<a id="s-82-12-86-5"></a>
+### `回调:test@21:22.回调:t.after@82:12`
 
-[源码 80–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L80) · ArrowFunctionExpression
+[源码 82–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L82) · ArrowFunctionExpression
 
-执行 t.after 在此位置委托的工作。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+执行 t.after 在此位置委托的工作。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-async 回调:t.after@80:12()
+async 回调:t.after@82:12()
 ```
 
 **输入**
@@ -366,10 +367,10 @@ async 回调:t.after@80:12()
 
 **直接调用**：`handle.dispose`、`fiber.dispose`、`root.fiber.dispose`、`rm`。
 
-<a id="s-86-24-90-5"></a>
-### `回调:test@20:22.createAgent`
+<a id="s-88-24-92-5"></a>
+### `回调:test@21:22.createAgent`
 
-[源码 86–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L86) · ArrowFunctionExpression
+[源码 88–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L88) · ArrowFunctionExpression
 
 内部辅助声明 createAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -388,15 +389,15 @@ async createAgent(id, model)
 
 **直接调用**：`agents.create`、`handles.push`。
 
-<a id="s-94-23-95-71"></a>
-### `回调:test@20:22.rawExecute`
+<a id="s-96-23-99-5"></a>
+### `回调:test@21:22.rawExecute`
 
-[源码 94–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L94) · ArrowFunctionExpression
+[源码 96–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L96) · ArrowFunctionExpression
 
 内部辅助声明 rawExecute，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
 ```javascript
-rawExecute(agent, operation, input = {})
+async rawExecute(agent, operation, input = {})
 ```
 
 **输入**
@@ -407,14 +408,14 @@ rawExecute(agent, operation, input = {})
 
 **返回路径（源码直接表达式）**
 
-- `tools.execute({ callId: randomUUID(), name: 'vctx', agent, arguments: { operation, input: JSON.stringify(input) }, signal })`
+- `batch.results[0].result`
 
 **直接调用**：`tools.execute`、`randomUUID`、`JSON.stringify`。
 
-<a id="s-96-20-99-5"></a>
-### `回调:test@20:22.execute`
+<a id="s-100-20-103-5"></a>
+### `回调:test@21:22.execute`
 
-[源码 96–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L96) · ArrowFunctionExpression
+[源码 100–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L100) · ArrowFunctionExpression
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -434,10 +435,10 @@ async execute(agent, operation, input = {})
 
 **直接调用**：`rawExecute`、`assert.equal`、`JSON.stringify`。
 
-<a id="s-100-19-103-5"></a>
-### `回调:test@20:22.mutate`
+<a id="s-104-19-107-5"></a>
+### `回调:test@21:22.mutate`
 
-[源码 100–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L100) · ArrowFunctionExpression
+[源码 104–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L104) · ArrowFunctionExpression
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -457,10 +458,10 @@ async mutate(agent, operation, input)
 
 **直接调用**：`execute`、`randomUUID`。
 
-<a id="s-104-19-107-5"></a>
-### `回调:test@20:22.update`
+<a id="s-108-19-111-5"></a>
+### `回调:test@21:22.update`
 
-[源码 104–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L104) · ArrowFunctionExpression
+[源码 108–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L108) · ArrowFunctionExpression
 
 在所在内核流程中追加一个经过校验的页面链接或版本变化。
 
@@ -480,15 +481,15 @@ async update(agent, ref, input)
 
 **直接调用**：`execute`、`mutate`。
 
-<a id="s-108-34-108-90"></a>
-### `回调:test@20:22.回调:[a, b].map@108:34`
+<a id="s-112-34-112-90"></a>
+### `回调:test@21:22.回调:[a, b].map@112:34`
 
-[源码 108–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L108) · ArrowFunctionExpression
+[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L112) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:[a, b].map@108:34(agent)
+回调:[a, b].map@112:34(agent)
 ```
 
 **输入**
@@ -501,15 +502,15 @@ async update(agent, ref, input)
 
 **直接调用**：`structuredClone`、`agent.session.snapshotEvents`。
 
-<a id="s-121-19-122-80"></a>
-### `回调:test@20:22.回调:[a, b].forEach@121:19`
+<a id="s-125-19-126-80"></a>
+### `回调:test@21:22.回调:[a, b].forEach@125:19`
 
-[源码 121–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L121) · ArrowFunctionExpression
+[源码 125–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L125) · ArrowFunctionExpression
 
-逐项执行当前副作用。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项执行当前副作用。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:[a, b].forEach@121:19(agent, index)
+回调:[a, b].forEach@125:19(agent, index)
 ```
 
 **输入**
@@ -523,15 +524,15 @@ async update(agent, ref, input)
 
 **直接调用**：`assert.deepEqual`、`agent.session.snapshotEvents`。
 
-<a id="s-124-37-124-53"></a>
-### `回调:test@20:22.回调:inputA.path.map@124:37`
+<a id="s-128-37-128-53"></a>
+### `回调:test@21:22.回调:inputA.path.map@128:37`
 
-[源码 124–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L124) · ArrowFunctionExpression
+[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L128) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:inputA.path.map@124:37(item)
+回调:inputA.path.map@128:37(item)
 ```
 
 **输入**
@@ -542,10 +543,10 @@ async update(agent, ref, input)
 
 - `item.ref`
 
-<a id="s-129-17-132-5"></a>
-### `回调:test@20:22.send`
+<a id="s-133-17-136-5"></a>
+### `回调:test@21:22.send`
 
-[源码 129–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L129) · ArrowFunctionExpression
+[源码 133–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L133) · ArrowFunctionExpression
 
 序列化 JSON 并写入状态码、长度和禁止缓存的响应头。
 
@@ -565,10 +566,10 @@ async send(agent, id, text)
 
 **直接调用**：`agent.followup`、`agent.whenIdle`、`assert.deepEqual`。
 
-<a id="s-137-24-142-5"></a>
-### `回调:test@20:22.executionIn`
+<a id="s-141-24-146-5"></a>
+### `回调:test@21:22.executionIn`
 
-[源码 137–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L137) · ArrowFunctionExpression
+[源码 141–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L141) · ArrowFunctionExpression
 
 内部辅助声明 executionIn，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -586,15 +587,15 @@ executionIn(messages)
 
 **直接调用**：`messages.flatMap(…).filter(…).flatMap(…).findLast`、`messages.flatMap(…).filter(…).flatMap`、`messages.flatMap(…).filter`、`messages.flatMap`、`assert.ok`、`Buffer.byteLength`、`JSON.parse`。
 
-<a id="s-138-36-138-62"></a>
-### `回调:test@20:22.executionIn.回调:messages.flatMap@138:36`
+<a id="s-142-36-142-62"></a>
+### `回调:test@21:22.executionIn.回调:messages.flatMap@142:36`
 
-[源码 138–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L138) · ArrowFunctionExpression
+[源码 142–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L142) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@20:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@21:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:messages.flatMap@138:36(message)
+回调:messages.flatMap@142:36(message)
 ```
 
 **输入**
@@ -605,15 +606,15 @@ executionIn(messages)
 
 - `message.content`
 
-<a id="s-138-71-138-101"></a>
-### `回调:test@20:22.executionIn.回调:messages.flatMap(…).filter@138:71`
+<a id="s-142-71-142-101"></a>
+### `回调:test@21:22.executionIn.回调:messages.flatMap(…).filter@142:71`
 
-[源码 138–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L138) · ArrowFunctionExpression
+[源码 142–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L142) · ArrowFunctionExpression
 
-筛选保留项。它属于 回调:test@20:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+筛选保留项。它属于 回调:test@21:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:messages.flatMap(…).filter@138:71(block)
+回调:messages.flatMap(…).filter@142:71(block)
 ```
 
 **输入**
@@ -624,15 +625,15 @@ executionIn(messages)
 
 - `block.type === 'text'`
 
-<a id="s-139-17-139-52"></a>
-### `回调:test@20:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap@139:17`
+<a id="s-143-17-143-52"></a>
+### `回调:test@21:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap@143:17`
 
-[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L139) · ArrowFunctionExpression
+[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L143) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@20:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@21:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:messages.flatMap(…).filter(…).flatMap@139:17(block)
+回调:messages.flatMap(…).filter(…).flatMap@143:17(block)
 ```
 
 **输入**
@@ -645,15 +646,15 @@ executionIn(messages)
 
 **直接调用**：`block.text.split`。
 
-<a id="s-139-63-139-125"></a>
-### `回调:test@20:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap(…).findLast@139:63`
+<a id="s-143-63-143-125"></a>
+### `回调:test@21:22.executionIn.回调:messages.flatMap(…).filter(…).flatMap(…).findLast@143:63`
 
-[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L139) · ArrowFunctionExpression
+[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L143) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22.executionIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:messages.flatMap(…).filter(…).flatMap(…).findLast@139:63(text)
+回调:messages.flatMap(…).filter(…).flatMap(…).findLast@143:63(text)
 ```
 
 **输入**
@@ -666,15 +667,15 @@ executionIn(messages)
 
 **直接调用**：`text.startsWith`。
 
-<a id="s-158-49-158-83"></a>
-### `回调:test@20:22.回调:seen.at(…).findLast@158:49`
+<a id="s-162-49-162-83"></a>
+### `回调:test@21:22.回调:seen.at(…).findLast@162:49`
 
-[源码 158–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L158) · ArrowFunctionExpression
+[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L162) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:seen.at(…).findLast@158:49(message)
+回调:seen.at(…).findLast@162:49(message)
 ```
 
 **输入**
@@ -685,15 +686,15 @@ executionIn(messages)
 
 - `message.role === 'tool'`
 
-<a id="s-161-39-161-65"></a>
-### `回调:test@20:22.回调:seen.at(…).flatMap@161:39`
+<a id="s-165-39-165-65"></a>
+### `回调:test@21:22.回调:seen.at(…).flatMap@165:39`
 
-[源码 161–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L161) · ArrowFunctionExpression
+[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L165) · ArrowFunctionExpression
 
-逐项转换并展开结果。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项转换并展开结果。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:seen.at(…).flatMap@161:39(message)
+回调:seen.at(…).flatMap@165:39(message)
 ```
 
 **输入**
@@ -704,15 +705,15 @@ executionIn(messages)
 
 - `message.content`
 
-<a id="s-161-76-161-111"></a>
-### `回调:test@20:22.回调:seen.at(…).flatMap(…).findLast@161:76`
+<a id="s-165-76-165-111"></a>
+### `回调:test@21:22.回调:seen.at(…).flatMap(…).findLast@165:76`
 
-[源码 161–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L161) · ArrowFunctionExpression
+[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L165) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:seen.at(…).flatMap(…).findLast@161:76(block)
+回调:seen.at(…).flatMap(…).findLast@165:76(block)
 ```
 
 **输入**
@@ -723,15 +724,15 @@ executionIn(messages)
 
 - `block.type === 'tool-call'`
 
-<a id="s-164-72-164-106"></a>
-### `回调:test@20:22.回调:requests.get(…).computed.findLast@164:72`
+<a id="s-168-72-168-106"></a>
+### `回调:test@21:22.回调:requests.get(…).computed.findLast@168:72`
 
-[源码 164–164 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L164) · ArrowFunctionExpression
+[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L168) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:requests.get(…).computed.findLast@164:72(message)
+回调:requests.get(…).computed.findLast@168:72(message)
 ```
 
 **输入**
@@ -742,15 +743,15 @@ executionIn(messages)
 
 - `message.role === 'tool'`
 
-<a id="s-165-71-165-105"></a>
-### `回调:test@20:22.回调:requests.get(…).computed.findLast@165:71`
+<a id="s-169-71-169-105"></a>
+### `回调:test@21:22.回调:requests.get(…).computed.findLast@169:71`
 
-[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L165) · ArrowFunctionExpression
+[源码 169–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L169) · ArrowFunctionExpression
 
-找到最后一项匹配项。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到最后一项匹配项。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:requests.get(…).computed.findLast@165:71(message)
+回调:requests.get(…).computed.findLast@169:71(message)
 ```
 
 **输入**
@@ -761,15 +762,15 @@ executionIn(messages)
 
 - `message.role === 'tool'`
 
-<a id="s-179-53-179-125"></a>
-### `回调:test@20:22.回调:a.session.snapshotEvents(…).find@179:53`
+<a id="s-183-53-183-125"></a>
+### `回调:test@21:22.回调:a.session.snapshotEvents(…).find@183:53`
 
-[源码 179–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L179) · ArrowFunctionExpression
+[源码 183–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L183) · ArrowFunctionExpression
 
-找到第一项匹配项。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+找到第一项匹配项。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:a.session.snapshotEvents(…).find@179:53(event)
+回调:a.session.snapshotEvents(…).find@183:53(event)
 ```
 
 **输入**
@@ -780,15 +781,15 @@ executionIn(messages)
 
 - `event.type === 'user/message' && event.data.id === 'old-user-a'`
 
-<a id="s-190-40-190-56"></a>
-### `回调:test@20:22.回调:recovered.path.map@190:40`
+<a id="s-194-40-194-56"></a>
+### `回调:test@21:22.回调:recovered.path.map@194:40`
 
-[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/task-request.test.mjs#L190) · ArrowFunctionExpression
+[源码 194–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/task-request.test.mjs#L194) · ArrowFunctionExpression
 
-逐项生成新表示。它属于 回调:test@20:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
+逐项生成新表示。它属于 回调:test@21:22 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
 ```javascript
-回调:recovered.path.map@190:40(item)
+回调:recovered.path.map@194:40(item)
 ```
 
 **输入**

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_control_tuning.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_control_tuning.py)
 
 ## 这个文件解决什么问题
 
@@ -31,7 +31,7 @@
 <a id="s-10-0-50-109"></a>
 ### `ResidencyTests`
 
-[源码 10–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_control_tuning.py#L10) · ClassDef · 继承 `unittest.TestCase`
+[源码 10–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_control_tuning.py#L10) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 ResidencyTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -50,7 +50,7 @@ ResidencyTests()
 <a id="s-11-4-14-81"></a>
 ### `ResidencyTests.setUp`
 
-[源码 11–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_control_tuning.py#L11) · FunctionDef
+[源码 11–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_control_tuning.py#L11) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -71,7 +71,7 @@ setUp(self)
 <a id="s-16-4-18-26"></a>
 ### `ResidencyTests.tearDown`
 
-[源码 16–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_control_tuning.py#L16) · FunctionDef
+[源码 16–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_control_tuning.py#L16) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -92,7 +92,7 @@ tearDown(self)
 <a id="s-20-4-39-101"></a>
 ### `ResidencyTests.test_slow_repeated_cold_reads_extend_but_expire_and_can_be_disabled`
 
-[源码 20–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_control_tuning.py#L20) · FunctionDef
+[源码 20–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_control_tuning.py#L20) · FunctionDef
 
 验证 slow repeated cold reads extend but expire and can be disabled 场景；输入与期望由该测试方法内的断言定义。
 
@@ -113,7 +113,7 @@ test_slow_repeated_cold_reads_extend_but_expire_and_can_be_disabled(self)
 <a id="s-41-4-50-109"></a>
 ### `ResidencyTests.test_normalized_fixed_page_read_records_real_cold_access`
 
-[源码 41–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_control_tuning.py#L41) · FunctionDef
+[源码 41–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_control_tuning.py#L41) · FunctionDef
 
 验证 normalized fixed page read records real cold access 场景；输入与期望由该测试方法内的断言定义。
 

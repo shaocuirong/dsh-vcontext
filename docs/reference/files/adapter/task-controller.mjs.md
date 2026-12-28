@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs)
 
 ## 这个文件解决什么问题
 
@@ -68,7 +68,7 @@
 <a id="s-20-13-20-80"></a>
 ### `fail`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L20) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -93,7 +93,7 @@ fail(code)
 <a id="s-21-16-21-66"></a>
 ### `integer`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L21) · ArrowFunctionExpression
 
 验证输入为指定范围内的安全整数。
 
@@ -114,7 +114,7 @@ integer(value)
 <a id="s-22-13-24-96"></a>
 ### `text`
 
-[源码 22–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L22) · ArrowFunctionExpression
+[源码 22–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L22) · ArrowFunctionExpression
 
 规范化或读取文本值；所处模块决定是校验、展示还是 AST 源码切片。
 
@@ -138,7 +138,7 @@ text(value, maximum, empty = false, multiline = false)
 <a id="s-25-16-25-98"></a>
 ### `taskRef`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L25) · ArrowFunctionExpression
 
 校验任务引用。
 
@@ -159,7 +159,7 @@ taskRef(value)
 <a id="s-26-20-26-106"></a>
 ### `resourceRef`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L26) · ArrowFunctionExpression
 
 校验固定资源引用。
 
@@ -180,7 +180,7 @@ resourceRef(value)
 <a id="s-27-20-27-87"></a>
 ### `operationId`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L27) · ArrowFunctionExpression
 
 校验持久工具操作身份。
 
@@ -201,7 +201,7 @@ operationId(value)
 <a id="s-28-15-28-89"></a>
 ### `digest`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L28) · ArrowFunctionExpression
 
 为规范化内容计算稳定哈希，供身份比较或完整性验证。
 
@@ -222,7 +222,7 @@ digest(value)
 <a id="s-29-20-29-61"></a>
 ### `nullableRef`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L29) · ArrowFunctionExpression
 
 校验可以为空的任务引用。
 
@@ -243,7 +243,7 @@ nullableRef(value)
 <a id="s-30-12-30-53"></a>
 ### `has`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L30) · ArrowFunctionExpression
 
 检查对象自身是否包含指定字段。
 
@@ -265,7 +265,7 @@ has(value, key)
 <a id="s-32-0-72-1"></a>
 ### `inputFor`
 
-[源码 32–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L32) · FunctionDeclaration
+[源码 32–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L32) · FunctionDeclaration
 
 按具体动作的白名单规范化输入，拒绝未知或无效字段。
 
@@ -287,7 +287,7 @@ inputFor(action, input)
 <a id="s-41-30-41-98"></a>
 ### `inputFor.回调:Object.keys(…).some@41:30`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L41) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 inputFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -308,7 +308,7 @@ inputFor(action, input)
 <a id="s-52-50-52-72"></a>
 ### `inputFor.回调:['status', 'summary', 'next_action'].some@52:50`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L52) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 inputFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -329,7 +329,7 @@ inputFor(action, input)
 <a id="s-58-27-58-49"></a>
 ### `inputFor.回调:input.computed.some@58:27`
 
-[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L58) · ArrowFunctionExpression
+[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L58) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 inputFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -350,7 +350,7 @@ inputFor(action, input)
 <a id="s-63-29-63-51"></a>
 ### `inputFor.回调:input.computed.some@63:29`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L63) · ArrowFunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L63) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 inputFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -371,7 +371,7 @@ inputFor(action, input)
 <a id="s-74-0-82-1"></a>
 ### `status`
 
-[源码 74–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L74) · FunctionDeclaration
+[源码 74–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L74) · FunctionDeclaration
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -396,7 +396,7 @@ status(value)
 <a id="s-80-14-80-44"></a>
 ### `status.回调:['namespace', 'session_id', 'project_id', 'root_path', 'target_commit', 'process.filter@80:14`
 
-[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L80) · ArrowFunctionExpression
+[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L80) · ArrowFunctionExpression
 
 筛选保留项。它属于 status 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -417,7 +417,7 @@ status(value)
 <a id="s-80-50-80-82"></a>
 ### `status.回调:['namespace', 'session_id', 'project_id', 'root_path', 'target_commit', 'process.filter(…).map@80:50`
 
-[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L80) · ArrowFunctionExpression
+[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L80) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 status 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -436,7 +436,7 @@ status(value)
 <a id="s-83-0-91-1"></a>
 ### `metadata`
 
-[源码 83–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L83) · FunctionDeclaration
+[源码 83–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L83) · FunctionDeclaration
 
 提取不包含完整正文的结构化元数据。
 
@@ -457,7 +457,7 @@ metadata(value)
 <a id="s-90-69-90-91"></a>
 ### `metadata.回调:['ref', 'title', 'goal', 'status', 'summary', 'next_action', 'version', 'parent_.filter@90:69`
 
-[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L90) · ArrowFunctionExpression
+[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L90) · ArrowFunctionExpression
 
 筛选保留项。它属于 metadata 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -478,7 +478,7 @@ metadata(value)
 <a id="s-90-97-90-121"></a>
 ### `metadata.回调:['ref', 'title', 'goal', 'status', 'summary', 'next_action', 'version', 'parent_.filter(…).map@90:97`
 
-[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L90) · ArrowFunctionExpression
+[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L90) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 metadata 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -497,7 +497,7 @@ metadata(value)
 <a id="s-92-0-112-1"></a>
 ### `context`
 
-[源码 92–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L92) · FunctionDeclaration
+[源码 92–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L92) · FunctionDeclaration
 
 生成当前模块的有界上下文投影。
 
@@ -518,7 +518,7 @@ context(value)
 <a id="s-104-14-104-42"></a>
 ### `context.回调:['ref', 'title', 'goal', 'status', 'summary', 'next_action', 'verification', 've.filter@104:14`
 
-[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L104) · ArrowFunctionExpression
+[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L104) · ArrowFunctionExpression
 
 筛选保留项。它属于 context 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -539,7 +539,7 @@ context(value)
 <a id="s-104-48-104-78"></a>
 ### `context.回调:['ref', 'title', 'goal', 'status', 'summary', 'next_action', 'verification', 've.filter(…).map@104:48`
 
-[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L104) · ArrowFunctionExpression
+[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L104) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 context 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -558,7 +558,7 @@ context(value)
 <a id="s-104-103-107-5"></a>
 ### `context.回调:value.path.map@104:103`
 
-[源码 104–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L104) · ArrowFunctionExpression
+[源码 104–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L104) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 context 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -583,7 +583,7 @@ context(value)
 <a id="s-113-0-121-1"></a>
 ### `storageCode`
 
-[源码 113–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L113) · FunctionDeclaration
+[源码 113–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L113) · FunctionDeclaration
 
 将内核错误转换为稳定的存储错误码。
 
@@ -612,7 +612,7 @@ storageCode(error)
 <a id="s-122-0-129-1"></a>
 ### `abortable`
 
-[源码 122–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L122) · FunctionDeclaration
+[源码 122–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L122) · FunctionDeclaration
 
 使异步操作能够响应取消。
 
@@ -634,7 +634,7 @@ abortable(task, signal)
 <a id="s-123-21-128-3"></a>
 ### `abortable.匿名函数@123`
 
-[源码 123–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L123) · ArrowFunctionExpression
+[源码 123–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L123) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -656,7 +656,7 @@ abortable(task, signal)
 <a id="s-124-20-124-99"></a>
 ### `abortable.匿名函数@123.aborted`
 
-[源码 124–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L124) · ArrowFunctionExpression
+[源码 124–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L124) · ArrowFunctionExpression
 
 生成统一取消异常或拒绝结果。
 
@@ -677,7 +677,7 @@ aborted()
 <a id="s-127-56-127-106"></a>
 ### `abortable.匿名函数@123.回调:Promise.resolve(…).then(…).finally@127:56`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L127) · ArrowFunctionExpression
 
 在异步操作结束时清理。它属于 abortable.匿名函数@123 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -698,7 +698,7 @@ aborted()
 <a id="s-132-7-234-1"></a>
 ### `createTaskController`
 
-[源码 132–234 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L132) · FunctionDeclaration
+[源码 132–234 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L132) · FunctionDeclaration
 
 创建任务操作的宿主校验与提交服务。
 
@@ -726,7 +726,7 @@ createTaskController(ctx, transport, sessionBridge, diagnostics)
 <a id="s-135-16-135-100"></a>
 ### `createTaskController.check`
 
-[源码 135–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L135) · ArrowFunctionExpression
+[源码 135–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L135) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -747,7 +747,7 @@ check(signal)
 <a id="s-136-14-140-3"></a>
 ### `createTaskController.log`
 
-[源码 136–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L136) · ArrowFunctionExpression
+[源码 136–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L136) · ArrowFunctionExpression
 
 记录筛选后的状态和错误码，避免泄漏完整正文。
 
@@ -771,7 +771,7 @@ log(event, id, operation, fields = {})
 <a id="s-141-2-150-3"></a>
 ### `createTaskController.resolve`
 
-[源码 141–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L141) · FunctionDeclaration
+[源码 141–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L141) · FunctionDeclaration
 
 定位当前模块所需的固定来源或合法会话入口。
 
@@ -797,7 +797,7 @@ async resolve(id, signal)
 <a id="s-151-2-162-3"></a>
 ### `createTaskController.sync`
 
-[源码 151–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L151) · FunctionDeclaration
+[源码 151–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L151) · FunctionDeclaration
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -819,7 +819,7 @@ async sync(agent, signal)
 <a id="s-163-2-167-3"></a>
 ### `createTaskController.call`
 
-[源码 163–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L163) · FunctionDeclaration
+[源码 163–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L163) · FunctionDeclaration
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -847,7 +847,7 @@ async call(id, operation, input, signal)
 <a id="s-168-2-195-3"></a>
 ### `createTaskController.track`
 
-[源码 168–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L168) · FunctionDeclaration
+[源码 168–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L168) · FunctionDeclaration
 
 包裹异步操作并记录其执行状态或诊断。
 
@@ -870,7 +870,7 @@ async track(id, action, work)
 <a id="s-176-50-186-5"></a>
 ### `createTaskController.track.回调:Promise.resolve(…).then@176:50`
 
-[源码 176–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L176) · ArrowFunctionExpression
+[源码 176–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L176) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createTaskController.track 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -896,7 +896,7 @@ async 回调:Promise.resolve(…).then@176:50()
 <a id="s-181-42-184-9"></a>
 ### `createTaskController.track.回调:Promise.resolve(…).then@176:50.回调:agent.runMaintenance@181:42`
 
-[源码 181–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L181) · ArrowFunctionExpression
+[源码 181–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L181) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 createTaskController.track 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -917,7 +917,7 @@ async 回调:agent.runMaintenance@181:42(hostSignal)
 <a id="s-197-11-214-5"></a>
 ### `createTaskController.inspect`
 
-[源码 197–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L197) · FunctionExpression
+[源码 197–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L197) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -938,7 +938,7 @@ inspect(id)
 <a id="s-198-34-213-7"></a>
 ### `createTaskController.inspect.回调:track@198:34`
 
-[源码 198–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L198) · ArrowFunctionExpression
+[源码 198–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L198) · ArrowFunctionExpression
 
 执行 track 在此位置委托的工作。它属于 createTaskController.inspect 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -964,7 +964,7 @@ async 回调:track@198:34(agent, signal)
 <a id="s-215-10-226-5"></a>
 ### `createTaskController.mutate`
 
-[源码 215–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L215) · FunctionExpression
+[源码 215–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L215) · FunctionExpression
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -988,7 +988,7 @@ mutate(id, action, input)
 <a id="s-218-31-225-7"></a>
 ### `createTaskController.mutate.回调:track@218:31`
 
-[源码 218–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L218) · ArrowFunctionExpression
+[源码 218–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L218) · ArrowFunctionExpression
 
 执行 track 在此位置委托的工作。它属于 createTaskController.mutate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1010,7 +1010,7 @@ async 回调:track@218:31(agent, signal)
 <a id="s-227-11-232-5"></a>
 ### `createTaskController.dispose`
 
-[源码 227–232 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L227) · FunctionExpression
+[源码 227–232 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L227) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -1031,7 +1031,7 @@ dispose()
 <a id="s-230-55-230-100"></a>
 ### `createTaskController.dispose.回调:Promise.allSettled(…).then@230:55`
 
-[源码 230–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/task-controller.mjs#L230) · ArrowFunctionExpression
+[源码 230–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/task-controller.mjs#L230) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createTaskController.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/scripts/check-release.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/check-release.mjs)
 
 ## 这个文件解决什么问题
 
@@ -28,7 +28,7 @@
 <a id="s-8-13-8-58"></a>
 ### `read`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/scripts/check-release.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/check-release.mjs#L8) · ArrowFunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -49,7 +49,7 @@ read(name)
 <a id="s-20-0-28-1"></a>
 ### `markdown`
 
-[源码 20–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/scripts/check-release.mjs#L20) · FunctionDeclaration
+[源码 20–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/check-release.mjs#L20) · FunctionDeclaration
 
 递归列出文档文件以检查发布链接。
 
@@ -70,7 +70,7 @@ async markdown(directory)
 <a id="s-29-67-29-88"></a>
 ### `回调:['README.md', 'CHANGELOG.md', 'CONTRIBUTING.md'].map@29:67`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/scripts/check-release.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/check-release.mjs#L29) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:['README.md', 'CHANGELOG.md', 'CONTRIBUTING.md'].map@29:67 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

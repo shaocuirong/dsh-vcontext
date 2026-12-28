@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -50,7 +50,7 @@
 <a id="s-10-44-26-1"></a>
 ### `回调:test@10:44`
 
-[源码 10–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L10) · ArrowFunctionExpression
+[源码 10–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L10) · ArrowFunctionExpression
 
 验证场景：文档清点识别私有方法、访问器、对象方法和嵌套箭头，不把内层返回归给外层。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -71,7 +71,7 @@
 <a id="s-17-32-17-56"></a>
 ### `回调:test@10:44.回调:parsed.symbols.some@17:32`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L17) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@10:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -90,7 +90,7 @@
 <a id="s-18-32-18-57"></a>
 ### `回调:test@10:44.回调:parsed.symbols.some@18:32`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L18) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@10:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -109,7 +109,7 @@
 <a id="s-19-35-19-59"></a>
 ### `回调:test@10:44.回调:parsed.symbols.find@19:35`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L19) · ArrowFunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L19) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@10:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -128,7 +128,7 @@
 <a id="s-22-35-22-59"></a>
 ### `回调:test@10:44.回调:parsed.symbols.find@22:35`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L22) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@10:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -147,7 +147,7 @@
 <a id="s-23-35-23-58"></a>
 ### `回调:test@10:44.回调:parsed.symbols.find@23:35`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L23) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@10:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -166,7 +166,7 @@
 <a id="s-28-40-34-1"></a>
 ### `回调:test@28:40`
 
-[源码 28–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L28) · ArrowFunctionExpression
 
 验证场景：同一行嵌套回调有唯一行列定位，立即调用函数的名称不包含函数正文。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -187,7 +187,7 @@
 <a id="s-30-37-30-90"></a>
 ### `回调:test@28:40.回调:parsed.symbols.map@30:37`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L30) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@28:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -208,7 +208,7 @@
 <a id="s-32-32-32-66"></a>
 ### `回调:test@28:40.回调:parsed.symbols.some@32:32`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L32) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@28:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -229,7 +229,7 @@
 <a id="s-33-33-33-60"></a>
 ### `回调:test@28:40.回调:parsed.symbols.every@33:33`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L33) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 回调:test@28:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -250,7 +250,7 @@
 <a id="s-36-46-58-1"></a>
 ### `回调:test@36:46`
 
-[源码 36–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L36) · ArrowFunctionExpression
+[源码 36–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L36) · ArrowFunctionExpression
 
 验证场景：Python文档清点不导入业务文件，保留异步方法、lambda和签名默认值。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -271,7 +271,7 @@ async 回调:test@36:46()
 <a id="s-49-37-49-60"></a>
 ### `回调:test@36:46.回调:result.symbols.find@49:37`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L49) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@36:46 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -290,7 +290,7 @@ async 回调:test@36:46()
 <a id="s-52-34-52-68"></a>
 ### `回调:test@36:46.回调:result.symbols.some@52:34`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/documentation.test.mjs#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/documentation.test.mjs#L52) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@36:46 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

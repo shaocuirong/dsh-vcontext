@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/write-gate.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/write-gate.mjs)
 
 ## 这个文件解决什么问题
 
@@ -29,7 +29,7 @@
 <a id="s-5-7-9-1"></a>
 ### `validGrant`
 
-[源码 5–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/write-gate.mjs#L5) · FunctionDeclaration
+[源码 5–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/write-gate.mjs#L5) · FunctionDeclaration
 
 检查调用方携带的写授权形状和有效条件。
 
@@ -48,7 +48,7 @@ validGrant(grant)
 <a id="s-13-7-24-1"></a>
 ### `createWriteGate`
 
-[源码 13–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/write-gate.mjs#L13) · FunctionDeclaration
+[源码 13–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/write-gate.mjs#L13) · FunctionDeclaration
 
 创建会话写租约门，阻止冲突写入。
 
@@ -73,7 +73,7 @@ createWriteGate(maxSessions = 64)
 <a id="s-16-9-20-5"></a>
 ### `createWriteGate.admit`
 
-[源码 16–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/write-gate.mjs#L16) · FunctionExpression
+[源码 16–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/write-gate.mjs#L16) · FunctionExpression
 
 在容量允许时登记在线成员；超限拒绝。
 
@@ -99,7 +99,7 @@ admit(id)
 <a id="s-21-11-21-40"></a>
 ### `createWriteGate.release`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/write-gate.mjs#L21) · FunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/write-gate.mjs#L21) · FunctionExpression
 
 释放当前模块占用的租约、观察、容量或排队槽位。
 
@@ -120,7 +120,7 @@ release(id)
 <a id="s-22-12-22-40"></a>
 ### `createWriteGate.size`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/write-gate.mjs#L22) · FunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/write-gate.mjs#L22) · FunctionExpression
 
 将字节数格式化为 B、KB、MB；缺少有效值时显示未知，门对象同名 getter 则返回占用数。
 

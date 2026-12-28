@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs)
 
 ## 这个文件解决什么问题
 
@@ -87,7 +87,7 @@
 <a id="s-147-7-464-1"></a>
 ### `mount`
 
-[源码 147–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L147) · FunctionDeclaration
+[源码 147–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L147) · FunctionDeclaration
 
 把上下文工具、提示词与宿主生命周期挂接起来。
 
@@ -114,7 +114,7 @@ mount(ctx, config, defineTool)
 <a id="s-154-4-154-61"></a>
 ### `mount.回调:createHistoryArchive@154:4`
 
-[源码 154–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L154) · ArrowFunctionExpression
+[源码 154–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L154) · ArrowFunctionExpression
 
 执行 createHistoryArchive 在此位置委托的工作。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -136,7 +136,7 @@ mount(ctx, config, defineTool)
 <a id="s-157-46-157-61"></a>
 ### `mount.回调:createContextResolver@157:46`
 
-[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L157) · ArrowFunctionExpression
+[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L157) · ArrowFunctionExpression
 
 执行 createContextResolver 在此位置委托的工作。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -155,7 +155,7 @@ mount(ctx, config, defineTool)
 <a id="s-164-14-164-75"></a>
 ### `mount.getAgent`
 
-[源码 164–164 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L164) · ArrowFunctionExpression
+[源码 164–164 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L164) · ArrowFunctionExpression
 
 从已附着的 Agent 中找到当前会话实例。
 
@@ -176,7 +176,7 @@ getAgent(id)
 <a id="s-164-50-164-74"></a>
 ### `mount.getAgent.回调:[...attached.keys()].findLast@164:50`
 
-[源码 164–164 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L164) · ArrowFunctionExpression
+[源码 164–164 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L164) · ArrowFunctionExpression
 
 找到最后一项匹配项。它属于 mount.getAgent 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -195,7 +195,7 @@ getAgent(id)
 <a id="s-168-2-193-3"></a>
 ### `mount.attach`
 
-[源码 168–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L168) · FunctionDeclaration
+[源码 168–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L168) · FunctionDeclaration
 
 为 Agent 注册上下文变量与观察监听。
 
@@ -220,7 +220,7 @@ attach(agent)
 <a id="s-181-73-181-89"></a>
 ### `mount.attach.回调:agent.ctx.systemPrompt.variable@181:73`
 
-[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L181) · ArrowFunctionExpression
+[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L181) · ArrowFunctionExpression
 
 执行 agent.ctx.systemPrompt.variable 在此位置委托的工作。它属于 mount.attach 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -239,7 +239,7 @@ attach(agent)
 <a id="s-182-80-182-102"></a>
 ### `mount.attach.回调:agent.ctx.systemPrompt.variable@182:80`
 
-[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L182) · ArrowFunctionExpression
+[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L182) · ArrowFunctionExpression
 
 执行 agent.ctx.systemPrompt.variable 在此位置委托的工作。它属于 mount.attach 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -258,7 +258,7 @@ attach(agent)
 <a id="s-183-75-183-95"></a>
 ### `mount.attach.回调:agent.ctx.systemPrompt.variable@183:75`
 
-[源码 183–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L183) · ArrowFunctionExpression
+[源码 183–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L183) · ArrowFunctionExpression
 
 执行 agent.ctx.systemPrompt.variable 在此位置委托的工作。它属于 mount.attach 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -277,7 +277,7 @@ attach(agent)
 <a id="s-184-74-184-97"></a>
 ### `mount.attach.回调:agent.ctx.systemPrompt.variable@184:74`
 
-[源码 184–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L184) · ArrowFunctionExpression
+[源码 184–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L184) · ArrowFunctionExpression
 
 执行 agent.ctx.systemPrompt.variable 在此位置委托的工作。它属于 mount.attach 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -296,7 +296,7 @@ attach(agent)
 <a id="s-185-76-185-100"></a>
 ### `mount.attach.回调:agent.ctx.systemPrompt.variable@185:76`
 
-[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L185) · ArrowFunctionExpression
+[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L185) · ArrowFunctionExpression
 
 执行 agent.ctx.systemPrompt.variable 在此位置委托的工作。它属于 mount.attach 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -315,7 +315,7 @@ attach(agent)
 <a id="s-188-12-188-117"></a>
 ### `mount.attach.text`
 
-[源码 188–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L188) · ArrowFunctionExpression
+[源码 188–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L188) · ArrowFunctionExpression
 
 规范化或读取文本值；所处模块决定是校验、展示还是 AST 源码切片。
 
@@ -334,7 +334,7 @@ text()
 <a id="s-194-2-217-3"></a>
 ### `mount.attachUsage`
 
-[源码 194–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L194) · FunctionDeclaration
+[源码 194–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L194) · FunctionDeclaration
 
 订阅该 Agent 的公开用量事件并记入内核。
 
@@ -360,7 +360,7 @@ attachUsage(agent)
 <a id="s-199-61-199-69"></a>
 ### `mount.attachUsage.匿名函数@199`
 
-[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L199) · ArrowFunctionExpression
+[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L199) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -379,7 +379,7 @@ attachUsage(agent)
 <a id="s-200-39-216-5"></a>
 ### `mount.attachUsage.回调:context.on@200:39`
 
-[源码 200–216 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L200) · ArrowFunctionExpression
+[源码 200–216 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L200) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 mount.attachUsage 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -401,7 +401,7 @@ attachUsage(agent)
 <a id="s-204-17-204-25"></a>
 ### `mount.attachUsage.回调:context.on@200:39.回调:Promise.resolve(…).catch@204:17`
 
-[源码 204–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L204) · ArrowFunctionExpression
+[源码 204–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L204) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 mount.attachUsage 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -420,7 +420,7 @@ attachUsage(agent)
 <a id="s-215-16-215-24"></a>
 ### `mount.attachUsage.回调:context.on@200:39.回调:Promise.resolve(…).catch@215:16`
 
-[源码 215–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L215) · ArrowFunctionExpression
+[源码 215–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L215) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 mount.attachUsage 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -439,7 +439,7 @@ attachUsage(agent)
 <a id="s-218-2-277-3"></a>
 ### `mount.refresh`
 
-[源码 218–277 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L218) · FunctionDeclaration
+[源码 218–277 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L218) · FunctionDeclaration
 
 重读当前投影或查询，核对是否仍属于原会话。
 
@@ -469,7 +469,7 @@ async refresh(agent, signal, options = {})
 <a id="s-275-14-275-68"></a>
 ### `mount.refresh.回调:[state.text, state.targetText, state.taskText, state.historyText, state.evidence.reduce@275:14`
 
-[源码 275–275 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L275) · ArrowFunctionExpression
+[源码 275–275 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L275) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 mount.refresh 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -491,7 +491,7 @@ async refresh(agent, signal, options = {})
 <a id="s-281-23-304-3"></a>
 ### `mount.回调:ctx.on@281:23`
 
-[源码 281–304 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L281) · ArrowFunctionExpression
+[源码 281–304 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L281) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -514,7 +514,7 @@ async refresh(agent, signal, options = {})
 <a id="s-282-37-282-80"></a>
 ### `mount.回调:ctx.on@281:23.回调:[...attached].find@282:37`
 
-[源码 282–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L282) · ArrowFunctionExpression
+[源码 282–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L282) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -533,7 +533,7 @@ async refresh(agent, signal, options = {})
 <a id="s-285-44-285-84"></a>
 ### `mount.回调:ctx.on@281:23.回调:options.messages.filter@285:44`
 
-[源码 285–285 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L285) · ArrowFunctionExpression
+[源码 285–285 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L285) · ArrowFunctionExpression
 
 筛选保留项。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -554,7 +554,7 @@ async refresh(agent, signal, options = {})
 <a id="s-285-90-287-85"></a>
 ### `mount.回调:ctx.on@281:23.回调:options.messages.filter(…).map@285:90`
 
-[源码 285–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L285) · ArrowFunctionExpression
+[源码 285–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L285) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -575,7 +575,7 @@ async refresh(agent, signal, options = {})
 <a id="s-287-34-287-56"></a>
 ### `mount.回调:ctx.on@281:23.回调:options.messages.filter(…).map@285:90.回调:message.content.filter@287:34`
 
-[源码 287–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L287) · ArrowFunctionExpression
+[源码 287–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L287) · ArrowFunctionExpression
 
 筛选保留项。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -594,7 +594,7 @@ async refresh(agent, signal, options = {})
 <a id="s-287-62-287-73"></a>
 ### `mount.回调:ctx.on@281:23.回调:options.messages.filter(…).map@285:90.回调:message.content.filter(…).map@287:62`
 
-[源码 287–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L287) · ArrowFunctionExpression
+[源码 287–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L287) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -613,7 +613,7 @@ async refresh(agent, signal, options = {})
 <a id="s-288-16-288-78"></a>
 ### `mount.回调:ctx.on@281:23.回调:options.messages.filter(…).map(…).findLast@288:16`
 
-[源码 288–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L288) · ArrowFunctionExpression
+[源码 288–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L288) · ArrowFunctionExpression
 
 找到最后一项匹配项。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -634,7 +634,7 @@ async refresh(agent, signal, options = {})
 <a id="s-292-12-303-5"></a>
 ### `mount.回调:ctx.on@281:23.回调:IIFE@292:12`
 
-[源码 292–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L292) · FunctionExpression
+[源码 292–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L292) · FunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -655,7 +655,7 @@ async *回调:IIFE@292:12()
 <a id="s-312-48-312-113"></a>
 ### `mount.render`
 
-[源码 312–312 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L312) · ArrowFunctionExpression
+[源码 312–312 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L312) · ArrowFunctionExpression
 
 生成插件注入文本；只有宿主后续请求使用它才影响模型输入。
 
@@ -677,7 +677,7 @@ render(_args, value)
 <a id="s-314-17-401-5"></a>
 ### `mount.execute`
 
-[源码 314–401 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L314) · FunctionExpression
+[源码 314–401 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L314) · FunctionExpression
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -737,7 +737,7 @@ async execute(args, exec)
 <a id="s-331-36-331-52"></a>
 ### `mount.execute.回调:Object.keys(…).some@331:36`
 
-[源码 331–331 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L331) · ArrowFunctionExpression
+[源码 331–331 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L331) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -756,7 +756,7 @@ async execute(args, exec)
 <a id="s-336-36-336-52"></a>
 ### `mount.execute.回调:Object.keys(…).some@336:36`
 
-[源码 336–336 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L336) · ArrowFunctionExpression
+[源码 336–336 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L336) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -775,7 +775,7 @@ async execute(args, exec)
 <a id="s-337-58-338-86"></a>
 ### `mount.execute.回调:resolver.legacy@337:58`
 
-[源码 337–338 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L337) · ArrowFunctionExpression
+[源码 337–338 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L337) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -796,7 +796,7 @@ async execute(args, exec)
 <a id="s-347-81-348-108"></a>
 ### `mount.execute.回调:resolver.legacy@347:81`
 
-[源码 347–348 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L347) · ArrowFunctionExpression
+[源码 347–348 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L347) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -818,7 +818,7 @@ async execute(args, exec)
 <a id="s-349-97-353-7"></a>
 ### `mount.execute.回调:resolver.legacy@349:97`
 
-[源码 349–353 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L349) · ArrowFunctionExpression
+[源码 349–353 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L349) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -840,7 +840,7 @@ async execute(args, exec)
 <a id="s-355-61-356-114"></a>
 ### `mount.execute.回调:resolver.legacy@355:61`
 
-[源码 355–356 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L355) · ArrowFunctionExpression
+[源码 355–356 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L355) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -862,7 +862,7 @@ async execute(args, exec)
 <a id="s-357-95-358-71"></a>
 ### `mount.execute.回调:resolver.legacy@357:95`
 
-[源码 357–358 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L357) · ArrowFunctionExpression
+[源码 357–358 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L357) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -883,7 +883,7 @@ async execute(args, exec)
 <a id="s-361-99-362-116"></a>
 ### `mount.execute.回调:resolver.legacy@361:99`
 
-[源码 361–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L361) · ArrowFunctionExpression
+[源码 361–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L361) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -904,7 +904,7 @@ async execute(args, exec)
 <a id="s-368-97-369-115"></a>
 ### `mount.execute.回调:resolver.legacy@368:97`
 
-[源码 368–369 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L368) · ArrowFunctionExpression
+[源码 368–369 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L368) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -925,7 +925,7 @@ async execute(args, exec)
 <a id="s-382-75-383-122"></a>
 ### `mount.execute.回调:resolver.legacy@382:75`
 
-[源码 382–383 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L382) · ArrowFunctionExpression
+[源码 382–383 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L382) · ArrowFunctionExpression
 
 执行 resolver.legacy 在此位置委托的工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -946,7 +946,7 @@ async execute(args, exec)
 <a id="s-396-49-396-120"></a>
 ### `mount.execute.回调:coordinator.local@396:49`
 
-[源码 396–396 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L396) · ArrowFunctionExpression
+[源码 396–396 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L396) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 mount.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -967,7 +967,7 @@ async execute(args, exec)
 <a id="s-403-26-409-3"></a>
 ### `mount.回调:ctx.on@403:26`
 
-[源码 403–409 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L403) · ArrowFunctionExpression
+[源码 403–409 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L403) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -992,7 +992,7 @@ async 回调:ctx.on@403:26({ agent, signal })
 <a id="s-410-27-426-3"></a>
 ### `mount.回调:ctx.on@410:27`
 
-[源码 410–426 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L410) · ArrowFunctionExpression
+[源码 410–426 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L410) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1018,7 +1018,7 @@ async 回调:ctx.on@410:27({ agent, signal }, next)
 <a id="s-427-27-439-3"></a>
 ### `mount.回调:ctx.on@427:27`
 
-[源码 427–439 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L427) · ArrowFunctionExpression
+[源码 427–439 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L427) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1039,7 +1039,7 @@ async 回调:ctx.on@410:27({ agent, signal }, next)
 <a id="s-440-13-461-3"></a>
 ### `mount.回调:ctx.effect@440:13`
 
-[源码 440–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L440) · ArrowFunctionExpression
+[源码 440–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L440) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 mount 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1060,7 +1060,7 @@ async 回调:ctx.on@410:27({ agent, signal }, next)
 <a id="s-440-19-461-3"></a>
 ### `mount.回调:ctx.effect@440:13.匿名函数@440`
 
-[源码 440–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/plugin.mjs#L440) · ArrowFunctionExpression
+[源码 440–461 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/plugin.mjs#L440) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

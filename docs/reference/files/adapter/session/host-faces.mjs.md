@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/host-faces.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs)
 
 ## 这个文件解决什么问题
 
@@ -19,14 +19,14 @@
 本文件共 4 个声明。签名保留默认值；返回和异常是静态提取的直接路径，不是运行时类型推断。异步函数返回 Promise，生成器的 yield 不等于普通返回；类的继承方法请沿继承关系阅读。
 
 - [`serviceIdentity`](host-faces.mjs.md#s-4-31-4-71)（4 行）
-- [`hostFaces`](host-faces.mjs.md#s-7-7-25-1)（7 行）
-- [`accessError`](host-faces.mjs.md#s-27-27-27-75)（27 行）
-- [`validId`](host-faces.mjs.md#s-28-7-30-1)（28 行）
+- [`hostFaces`](host-faces.mjs.md#s-7-7-26-1)（7 行）
+- [`accessError`](host-faces.mjs.md#s-28-27-28-75)（28 行）
+- [`validId`](host-faces.mjs.md#s-29-7-31-1)（29 行）
 
 <a id="s-4-31-4-71"></a>
 ### `serviceIdentity`
 
-[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/host-faces.mjs#L4) · ArrowFunctionExpression
+[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L4) · ArrowFunctionExpression
 
 取得宿主服务身份，用于检测异步期间服务是否替换。
 
@@ -42,10 +42,10 @@ serviceIdentity(face)
 
 - `face?.[symbols.original] ?? face`
 
-<a id="s-7-7-25-1"></a>
+<a id="s-7-7-26-1"></a>
 ### `hostFaces`
 
-[源码 7–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/host-faces.mjs#L7) · FunctionDeclaration
+[源码 7–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L7) · FunctionDeclaration
 
 发现宿主可用的公开服务和方法。
 
@@ -65,12 +65,12 @@ hostFaces(ctx)
 
 - `对象字段：sessions、query、projections、controller、presets、compaction、get、prepare、observe、snapshot、resolveAgent、agent、serviceFor`
 
-**直接调用**：`ctx.get`、`sessions.get.bind`、`sessions.prepare.bind`、`query.observeSession.bind`、`projections.snapshot.bind`、`controller.resolveAgent.bind`、`agents.get.bind`、`presets.serviceFor.bind`。
+**直接调用**：`ctx.get`、`sessions.get.bind`、`sessions.prepare.bind`、`query.observeSession.bind`、`projections.getProjections.bind`、`projections.snapshot.bind`、`controller.resolveAgent.bind`、`agents.get.bind`、`presets.serviceFor.bind`。
 
-<a id="s-27-27-27-75"></a>
+<a id="s-28-27-28-75"></a>
 ### `accessError`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/host-faces.mjs#L27) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L28) · ArrowFunctionExpression
 
 创建只有稳定错误码的访问异常。
 
@@ -88,10 +88,10 @@ accessError(code)
 
 **直接调用**：`Object.assign`、`Error`。
 
-<a id="s-28-7-30-1"></a>
+<a id="s-29-7-31-1"></a>
 ### `validId`
 
-[源码 28–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/host-faces.mjs#L28) · FunctionDeclaration
+[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L29) · FunctionDeclaration
 
 校验非空、有界且不含禁止字符的身份字符串。
 

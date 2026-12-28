@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs)
 
 ## 这个文件解决什么问题
 
@@ -35,7 +35,7 @@
 <a id="s-4-7-11-1"></a>
 ### `pageStructureReasons`
 
-[源码 4–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L4) · FunctionDeclaration
+[源码 4–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L4) · FunctionDeclaration
 
 找出历史页因未封口、工具组或结构问题而受保护的原因。
 
@@ -57,7 +57,7 @@ pageStructureReasons(page, { bodyOnly = false, stepEnded = false } = {})
 <a id="s-13-7-23-1"></a>
 ### `recentPageIds`
 
-[源码 13–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L13) · FunctionDeclaration
+[源码 13–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L13) · FunctionDeclaration
 
 根据近期页数和内容规模选出需要保护的页。
 
@@ -78,7 +78,7 @@ recentPageIds(plan)
 <a id="s-26-7-53-1"></a>
 ### `projectHistoryCandidates`
 
-[源码 26–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L26) · FunctionDeclaration
+[源码 26–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L26) · FunctionDeclaration
 
 将分段页与保护条件合成为统一候选。
 
@@ -102,7 +102,7 @@ projectHistoryCandidates(plan, units, guards, { bodyOnly = false, endedSteps = n
 <a id="s-27-34-27-58"></a>
 ### `projectHistoryCandidates.回调:units.map@27:34`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L27) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectHistoryCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -121,7 +121,7 @@ projectHistoryCandidates(plan, units, guards, { bodyOnly = false, endedSteps = n
 <a id="s-31-24-52-3"></a>
 ### `projectHistoryCandidates.回调:plan.pages.map@31:24`
 
-[源码 31–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L31) · ArrowFunctionExpression
+[源码 31–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L31) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectHistoryCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -147,7 +147,7 @@ projectHistoryCandidates(plan, units, guards, { bodyOnly = false, endedSteps = n
 <a id="s-34-30-34-50"></a>
 ### `projectHistoryCandidates.回调:plan.pages.map@31:24.回调:page.source_seqs.some@34:30`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L34) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 projectHistoryCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -168,7 +168,7 @@ projectHistoryCandidates(plan, units, guards, { bodyOnly = false, endedSteps = n
 <a id="s-49-36-49-78"></a>
 ### `projectHistoryCandidates.回调:plan.pages.map@31:24.回调:reasons.map@49:36`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L49) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectHistoryCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -189,7 +189,7 @@ projectHistoryCandidates(plan, units, guards, { bodyOnly = false, endedSteps = n
 <a id="s-50-39-50-64"></a>
 ### `projectHistoryCandidates.回调:plan.pages.map@31:24.回调:page.source_seqs.some@50:39`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L50) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 projectHistoryCandidates 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -210,7 +210,7 @@ projectHistoryCandidates(plan, units, guards, { bodyOnly = false, endedSteps = n
 <a id="s-55-7-60-1"></a>
 ### `selectHistoryCandidate`
 
-[源码 55–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L55) · FunctionDeclaration
+[源码 55–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L55) · FunctionDeclaration
 
 在当前预算与保护限制内选择历史整理候选。
 
@@ -232,7 +232,7 @@ selectHistoryCandidate(pages, consumedBytes = 0)
 <a id="s-57-22-57-110"></a>
 ### `selectHistoryCandidate.回调:pages.filter@57:22`
 
-[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L57) · ArrowFunctionExpression
+[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L57) · ArrowFunctionExpression
 
 筛选保留项。它属于 selectHistoryCandidate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -251,7 +251,7 @@ selectHistoryCandidate(pages, consumedBytes = 0)
 <a id="s-58-10-59-64"></a>
 ### `selectHistoryCandidate.回调:pages.filter(…).sort@58:10`
 
-[源码 58–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/planner.mjs#L58) · ArrowFunctionExpression
+[源码 58–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/planner.mjs#L58) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 selectHistoryCandidate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

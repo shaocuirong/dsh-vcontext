@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -16,11 +16,11 @@
 
 - `import test from 'node:test';`
 - `import assert from 'node:assert/strict';`
-- `import { Session } from '@deepseek-ai/dsh-session';`
+- `import { createStandaloneSession } from './session-fixture.mjs';`
 - `import { segmentHistoryPages } from '../adapter/history-segmenter.mjs';`
 - `import { planOpenResults } from '../adapter/open-result-planner.mjs';`
 
-本仓库依赖：[`adapter/history-segmenter.mjs`](../adapter/history-segmenter.mjs.md)、[`adapter/open-result-planner.mjs`](../adapter/open-result-planner.mjs.md)。
+本仓库依赖：[`tests/session-fixture.mjs`](session-fixture.mjs.md)、[`adapter/history-segmenter.mjs`](../adapter/history-segmenter.mjs.md)、[`adapter/open-result-planner.mjs`](../adapter/open-result-planner.mjs.md)。
 
 ## 验证场景（原始用例名）
 
@@ -48,7 +48,7 @@
 <a id="s-7-0-26-1"></a>
 ### `fixture`
 
-[源码 7–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L7) · FunctionDeclaration
+[源码 7–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L7) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -68,12 +68,12 @@ fixture()
 
 - `对象字段：session、context、read、plan、units`
 
-**直接调用**：`Session.create`、`session.append`、`calls.push`、`'evidence '.repeat`、`read`、`plan.pages.map`。
+**直接调用**：`createStandaloneSession`、`session.append`、`calls.push`、`'evidence '.repeat`、`read`、`plan.pages.map`。
 
 <a id="s-22-15-22-96"></a>
 ### `fixture.read`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L22) · ArrowFunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -94,7 +94,7 @@ read()
 <a id="s-24-31-24-107"></a>
 ### `fixture.回调:plan.pages.map@24:31`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L24) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -113,7 +113,7 @@ read()
 <a id="s-28-125-40-1"></a>
 ### `回调:test@28:125`
 
-[源码 28–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L28) · ArrowFunctionExpression
 
 验证场景：known context neighbors stay intact while old completed groups qualify and recent/incomplete groups remain protected。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -134,7 +134,7 @@ read()
 <a id="s-31-30-31-47"></a>
 ### `回调:test@28:125.回调:pages.find@31:30`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L31) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -153,7 +153,7 @@ read()
 <a id="s-32-23-32-40"></a>
 ### `回调:test@28:125.回调:pages.find@32:23`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L32) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -172,7 +172,7 @@ read()
 <a id="s-33-23-33-41"></a>
 ### `回调:test@28:125.回调:pages.find@33:23`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L33) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -191,7 +191,7 @@ read()
 <a id="s-34-23-34-41"></a>
 ### `回调:test@28:125.回调:pages.find@34:23`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L34) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -210,7 +210,7 @@ read()
 <a id="s-35-27-35-44"></a>
 ### `回调:test@28:125.回调:pages.find@35:27`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L35) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L35) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -229,7 +229,7 @@ read()
 <a id="s-37-10-37-27"></a>
 ### `回调:test@28:125.回调:planOpenResults(…).find@37:10`
 
-[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L37) · ArrowFunctionExpression
+[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L37) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -248,7 +248,7 @@ read()
 <a id="s-38-63-38-80"></a>
 ### `回调:test@28:125.回调:planOpenResults(…).find@38:63`
 
-[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L38) · ArrowFunctionExpression
+[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L38) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@28:125 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -267,7 +267,7 @@ read()
 <a id="s-42-91-48-1"></a>
 ### `回调:test@42:91`
 
-[源码 42–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L42) · ArrowFunctionExpression
+[源码 42–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L42) · ArrowFunctionExpression
 
 验证场景：unknown replacement structures remain opaque even in body-only projection planning。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -288,7 +288,7 @@ read()
 <a id="s-47-90-47-107"></a>
 ### `回调:test@42:91.回调:planOpenResults(…).find@47:90`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/open-result-planner.test.mjs#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/open-result-planner.test.mjs#L47) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@42:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

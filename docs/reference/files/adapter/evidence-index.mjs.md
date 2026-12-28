@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/evidence-index.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/evidence-index.mjs)
 
 ## 这个文件解决什么问题
 
@@ -29,7 +29,7 @@
 <a id="s-3-14-3-119"></a>
 ### `short`
 
-[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/evidence-index.mjs#L3) · ArrowFunctionExpression
+[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/evidence-index.mjs#L3) · ArrowFunctionExpression
 
 生成有界的短文本表示。
 
@@ -51,7 +51,7 @@ short(text, maximum)
 <a id="s-7-7-37-1"></a>
 ### `describeArchive`
 
-[源码 7–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/evidence-index.mjs#L7) · FunctionDeclaration
+[源码 7–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/evidence-index.mjs#L7) · FunctionDeclaration
 
 生成带来源定位的归档导航条目。
 
@@ -78,7 +78,7 @@ describeArchive(events, marker, tools)
 <a id="s-23-41-23-93"></a>
 ### `describeArchive.回调:message.content.find@23:41`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/evidence-index.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/evidence-index.mjs#L23) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 describeArchive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -97,7 +97,7 @@ describeArchive(events, marker, tools)
 <a id="s-30-20-30-42"></a>
 ### `describeArchive.回调:extracts.find@30:20`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/evidence-index.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/evidence-index.mjs#L30) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 describeArchive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -116,7 +116,7 @@ describeArchive(events, marker, tools)
 <a id="s-32-74-32-85"></a>
 ### `describeArchive.回调:extracts.map@32:74`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/evidence-index.mjs#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/evidence-index.mjs#L32) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 describeArchive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

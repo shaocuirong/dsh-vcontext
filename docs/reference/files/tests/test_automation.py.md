@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py)
 
 ## 这个文件解决什么问题
 
@@ -52,7 +52,7 @@
 <a id="s-12-0-211-67"></a>
 ### `AutomationTests`
 
-[源码 12–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L12) · ClassDef · 继承 `unittest.TestCase`
+[源码 12–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L12) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 AutomationTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -71,7 +71,7 @@ AutomationTests()
 <a id="s-13-4-17-72"></a>
 ### `AutomationTests.setUp`
 
-[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L13) · FunctionDef
+[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L13) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -92,7 +92,7 @@ setUp(self)
 <a id="s-19-4-21-26"></a>
 ### `AutomationTests.tearDown`
 
-[源码 19–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L19) · FunctionDef
+[源码 19–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L19) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -113,7 +113,7 @@ tearDown(self)
 <a id="s-23-4-24-106"></a>
 ### `AutomationTests.pages`
 
-[源码 23–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L23) · FunctionDef
+[源码 23–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L23) · FunctionDef
 
 只读预览历史分页计划及保护原因。
 
@@ -139,7 +139,7 @@ pages(self, count=16)
 <a id="s-26-4-28-53"></a>
 ### `AutomationTests.age`
 
-[源码 26–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L26) · FunctionDef
+[源码 26–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L26) · FunctionDef
 
 内部辅助声明 age，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -160,7 +160,7 @@ age(self)
 <a id="s-30-4-36-85"></a>
 ### `AutomationTests.test_default_flags_and_disabled_settings_survive_reopen`
 
-[源码 30–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L30) · FunctionDef
+[源码 30–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L30) · FunctionDef
 
 验证 default flags and disabled settings survive reopen 场景；输入与期望由该测试方法内的断言定义。
 
@@ -181,7 +181,7 @@ test_default_flags_and_disabled_settings_survive_reopen(self)
 <a id="s-38-4-53-82"></a>
 ### `AutomationTests.test_input_budget_migrates_missing_setting_preserves_off_and_reopens`
 
-[源码 38–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L38) · FunctionDef
+[源码 38–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L38) · FunctionDef
 
 验证 input budget migrates missing setting preserves off and reopens 场景；输入与期望由该测试方法内的断言定义。
 
@@ -202,7 +202,7 @@ test_input_budget_migrates_missing_setting_preserves_off_and_reopens(self)
 <a id="s-55-4-63-77"></a>
 ### `AutomationTests.test_high_watermark_reaches_low_and_recent_pages_survive`
 
-[源码 55–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L55) · FunctionDef
+[源码 55–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L55) · FunctionDef
 
 验证 high watermark reaches low and recent pages survive 场景；输入与期望由该测试方法内的断言定义。
 
@@ -223,7 +223,7 @@ test_high_watermark_reaches_low_and_recent_pages_survive(self)
 <a id="s-65-4-74-68"></a>
 ### `AutomationTests.test_duplicate_steps_do_not_age_and_new_pages_block`
 
-[源码 65–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L65) · FunctionDef
+[源码 65–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L65) · FunctionDef
 
 验证 duplicate steps do not age and new pages block 场景；输入与期望由该测试方法内的断言定义。
 
@@ -244,7 +244,7 @@ test_duplicate_steps_do_not_age_and_new_pages_block(self)
 <a id="s-76-4-83-81"></a>
 ### `AutomationTests.test_access_statistics_separate_summary_and_original_cold_read`
 
-[源码 76–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L76) · FunctionDef
+[源码 76–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L76) · FunctionDef
 
 验证 access statistics separate summary and original cold read 场景；输入与期望由该测试方法内的断言定义。
 
@@ -265,7 +265,7 @@ test_access_statistics_separate_summary_and_original_cold_read(self)
 <a id="s-85-4-96-82"></a>
 ### `AutomationTests.test_admission_organizes_before_enforcing_and_rollback_is_atomic`
 
-[源码 85–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L85) · FunctionDef
+[源码 85–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L85) · FunctionDef
 
 验证 admission organizes before enforcing and rollback is atomic 场景；输入与期望由该测试方法内的断言定义。
 
@@ -286,7 +286,7 @@ test_admission_organizes_before_enforcing_and_rollback_is_atomic(self)
 <a id="s-98-4-112-84"></a>
 ### `AutomationTests.test_failure_after_first_eviction_rolls_back_entire_batch`
 
-[源码 98–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L98) · FunctionDef
+[源码 98–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L98) · FunctionDef
 
 验证 failure after first eviction rolls back entire batch 场景；输入与期望由该测试方法内的断言定义。
 
@@ -307,7 +307,7 @@ test_failure_after_first_eviction_rolls_back_entire_batch(self)
 <a id="s-104-8-108-36"></a>
 ### `AutomationTests.test_failure_after_first_eviction_rolls_back_entire_batch.broken`
 
-[源码 104–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L104) · FunctionDef
+[源码 104–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L104) · FunctionDef
 
 内部辅助声明 broken，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -332,7 +332,7 @@ broken(page_id)
 <a id="s-114-4-134-131"></a>
 ### `AutomationTests.test_task_page_and_history_dependencies_are_scoped_and_persistent`
 
-[源码 114–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L114) · FunctionDef
+[源码 114–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L114) · FunctionDef
 
 验证 task page and history dependencies are scoped and persistent 场景；输入与期望由该测试方法内的断言定义。
 
@@ -353,7 +353,7 @@ test_task_page_and_history_dependencies_are_scoped_and_persistent(self)
 <a id="s-136-4-147-59"></a>
 ### `AutomationTests.test_shared_project_reference_is_not_falsely_reported_as_released`
 
-[源码 136–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L136) · FunctionDef
+[源码 136–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L136) · FunctionDef
 
 验证 shared project reference is not falsely reported as released 场景；输入与期望由该测试方法内的断言定义。
 
@@ -374,7 +374,7 @@ test_shared_project_reference_is_not_falsely_reported_as_released(self)
 <a id="s-149-4-158-59"></a>
 ### `AutomationTests.test_cold_restore_and_migration_backoff`
 
-[源码 149–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L149) · FunctionDef
+[源码 149–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L149) · FunctionDef
 
 验证 cold restore and migration backoff 场景；输入与期望由该测试方法内的断言定义。
 
@@ -395,7 +395,7 @@ test_cold_restore_and_migration_backoff(self)
 <a id="s-160-4-169-120"></a>
 ### `AutomationTests.test_receipt_conflicts_and_unresolved_receipts_survive_history_cap`
 
-[源码 160–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L160) · FunctionDef
+[源码 160–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L160) · FunctionDef
 
 验证 receipt conflicts and unresolved receipts survive history cap 场景；输入与期望由该测试方法内的断言定义。
 
@@ -416,7 +416,7 @@ test_receipt_conflicts_and_unresolved_receipts_survive_history_cap(self)
 <a id="s-171-4-178-61"></a>
 ### `AutomationTests.test_invalid_settings_and_nonmutating_history_preview`
 
-[源码 171–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L171) · FunctionDef
+[源码 171–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L171) · FunctionDef
 
 验证 invalid settings and nonmutating history preview 场景；输入与期望由该测试方法内的断言定义。
 
@@ -437,7 +437,7 @@ test_invalid_settings_and_nonmutating_history_preview(self)
 <a id="s-180-4-188-126"></a>
 ### `AutomationTests.test_page_preview_does_not_register_unobserved_residency`
 
-[源码 180–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L180) · FunctionDef
+[源码 180–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L180) · FunctionDef
 
 验证 page preview does not register unobserved residency 场景；输入与期望由该测试方法内的断言定义。
 
@@ -458,7 +458,7 @@ test_page_preview_does_not_register_unobserved_residency(self)
 <a id="s-190-4-203-77"></a>
 ### `AutomationTests.test_hysteresis_survives_restart_between_high_and_low`
 
-[源码 190–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L190) · FunctionDef
+[源码 190–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L190) · FunctionDef
 
 验证 hysteresis survives restart between high and low 场景；输入与期望由该测试方法内的断言定义。
 
@@ -479,7 +479,7 @@ test_hysteresis_survives_restart_between_high_and_low(self)
 <a id="s-205-4-211-67"></a>
 ### `AutomationTests.test_explicit_core_pin_survives_automatic_pressure`
 
-[源码 205–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_automation.py#L205) · FunctionDef
+[源码 205–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_automation.py#L205) · FunctionDef
 
 验证 explicit core pin survives automatic pressure 场景；输入与期望由该测试方法内的断言定义。
 

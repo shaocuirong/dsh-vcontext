@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -64,7 +64,7 @@
 <a id="s-13-0-25-1"></a>
 ### `setup`
 
-[源码 13–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L13) · FunctionDeclaration
+[源码 13–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L13) · FunctionDeclaration
 
 内部辅助声明 setup，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -89,7 +89,7 @@ async setup(t)
 <a id="s-21-10-21-129"></a>
 ### `setup.回调:t.after@21:10`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L21) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 setup 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -110,7 +110,7 @@ async 回调:t.after@21:10()
 <a id="s-22-25-22-58"></a>
 ### `setup.sync`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L22) · ArrowFunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -129,7 +129,7 @@ async sync()
 <a id="s-27-90-47-1"></a>
 ### `回调:test@27:90`
 
-[源码 27–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L27) · ArrowFunctionExpression
+[源码 27–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L27) · ArrowFunctionExpression
 
 验证场景：explicit capture preserves exact UTF-8, returns a ref, and retains prior versions。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -150,7 +150,7 @@ async 回调:test@27:90(t)
 <a id="s-31-18-31-106"></a>
 ### `回调:test@27:90.capture`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L31) · ArrowFunctionExpression
 
 冻结任务完成边界或显式准备时的阶段依据。
 
@@ -171,7 +171,7 @@ capture(input)
 <a id="s-49-82-60-1"></a>
 ### `回调:test@49:82`
 
-[源码 49–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L49) · ArrowFunctionExpression
+[源码 49–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L49) · ArrowFunctionExpression
 
 验证场景：capture rejects traversal, oversized/binary data and model-supplied roots。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -192,7 +192,7 @@ async 回调:test@49:82(t)
 <a id="s-51-18-51-106"></a>
 ### `回调:test@49:82.capture`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L51) · ArrowFunctionExpression
 
 冻结任务完成边界或显式准备时的阶段依据。
 
@@ -213,7 +213,7 @@ capture(input)
 <a id="s-62-57-70-1"></a>
 ### `回调:test@62:57`
 
-[源码 62–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L62) · ArrowFunctionExpression
+[源码 62–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L62) · ArrowFunctionExpression
 
 验证场景：capture refuses links escaping the bound project。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -234,7 +234,7 @@ async 回调:test@62:57(t)
 <a id="s-65-10-65-61"></a>
 ### `回调:test@62:57.回调:t.after@65:10`
 
-[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L65) · ArrowFunctionExpression
+[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L65) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@62:57 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -255,7 +255,7 @@ async 回调:test@62:57(t)
 <a id="s-72-91-92-1"></a>
 ### `回调:test@72:91`
 
-[源码 72–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L72) · ArrowFunctionExpression
+[源码 72–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L72) · ArrowFunctionExpression
 
 验证场景：capture is opt-in and respects denied filesystem providers without a Node fallback。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -276,7 +276,7 @@ async 回调:test@72:91(t)
 <a id="s-78-38-81-3"></a>
 ### `回调:test@72:91.get`
 
-[源码 78–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L78) · FunctionExpression
+[源码 78–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L78) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -303,7 +303,7 @@ get(target, key)
 <a id="s-79-36-79-100"></a>
 ### `回调:test@72:91.get.匿名函数@79`
 
-[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L79) · ArrowFunctionExpression
+[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L79) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -328,7 +328,7 @@ async 匿名函数@79()
 <a id="s-82-21-82-61"></a>
 ### `回调:test@72:91.get`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L82) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -347,7 +347,7 @@ get(key)
 <a id="s-86-42-88-3"></a>
 ### `回调:test@72:91.get`
 
-[源码 86–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L86) · FunctionExpression
+[源码 86–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L86) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -367,7 +367,7 @@ get(target, key)
 <a id="s-87-47-87-62"></a>
 ### `回调:test@72:91.get.匿名函数@87`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L87) · ArrowFunctionExpression
+[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L87) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -386,7 +386,7 @@ get(target, key)
 <a id="s-89-46-89-88"></a>
 ### `回调:test@72:91.get`
 
-[源码 89–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L89) · ArrowFunctionExpression
+[源码 89–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L89) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -405,7 +405,7 @@ get(key)
 <a id="s-94-95-107-1"></a>
 ### `回调:test@94:95`
 
-[源码 94–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L94) · ArrowFunctionExpression
+[源码 94–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L94) · ArrowFunctionExpression
 
 验证场景：pinned capture rejects before resolving a project or accessing the filesystem provider。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -426,7 +426,7 @@ async 回调:test@94:95(t)
 <a id="s-101-19-101-88"></a>
 ### `回调:test@94:95.get`
 
-[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L101) · FunctionExpression
+[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L101) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -451,7 +451,7 @@ get()
 <a id="s-102-23-102-107"></a>
 ### `回调:test@94:95.sync`
 
-[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L102) · FunctionExpression
+[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L102) · FunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -476,7 +476,7 @@ sync()
 <a id="s-109-94-134-1"></a>
 ### `回调:test@109:94`
 
-[源码 109–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L109) · ArrowFunctionExpression
+[源码 109–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L109) · ArrowFunctionExpression
 
 验证场景：a concurrent pin after the early check is rejected by the atomic resource-store guard。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -497,7 +497,7 @@ async 回调:test@109:94(t)
 <a id="s-120-32-128-3"></a>
 ### `回调:test@109:94.call`
 
-[源码 120–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/resource-capture.test.mjs#L120) · FunctionExpression
+[源码 120–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/resource-capture.test.mjs#L120) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 

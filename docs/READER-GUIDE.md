@@ -23,7 +23,7 @@
 
 **写本文前抽样核对过的事实**（可作为阅读前提）：
 
-- 版本号：`package.json`、`pyproject.toml`、`README.md`、`CHANGELOG.md` 均为 `0.18.2`。
+- 版本号：`package.json`、`pyproject.toml`、`README.md`、`CHANGELOG.md` 均为 `0.19.0`。
 - 默认值：数据库 `DSH_HOME/dsh-vcontext/context.db`、namespace `dsh-vcontext`、页预算 8192 字节、传输方式 `service`、会话/项目在线上限 100 万 / 400 万估算 tokens、水位 0.70 / 0.85，与[配置定义](interfaces/CONFIGURATION.md)一致。
 - 入口：`index.mjs` 的 `apply`、`adapter/plugin.mjs` 的 `mount / attach / refresh / execute`、5 个提示词变量、`/vctx/` 路由前缀，与[架构](ARCHITECTURE.md)一致。
 - 没有发现必须“两种说法都保留”的实质冲突；凡本文无法从代码或现有文档确认的内容，都写“未知”或标 `(待补充：…)`，不替代码下结论。

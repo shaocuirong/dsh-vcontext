@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js)
 
 ## 这个文件解决什么问题
 
@@ -28,7 +28,7 @@
 <a id="s-2-7-24-1"></a>
 ### `layoutTiles`
 
-[源码 2–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js#L2) · FunctionDeclaration
+[源码 2–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js#L2) · FunctionDeclaration
 
 根据可用矩形和有效权重递归分配页块。
 
@@ -50,7 +50,7 @@ layoutTiles(items, aspect = 1)
 <a id="s-4-28-4-81"></a>
 ### `layoutTiles.回调:items.filter@4:28`
 
-[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js#L4) · ArrowFunctionExpression
+[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js#L4) · ArrowFunctionExpression
 
 筛选保留项。它属于 layoutTiles 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -71,7 +71,7 @@ layoutTiles(items, aspect = 1)
 <a id="s-5-9-5-43"></a>
 ### `layoutTiles.回调:items.filter(…).map@5:9`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js#L5) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 layoutTiles 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -91,7 +91,7 @@ layoutTiles(items, aspect = 1)
 <a id="s-5-50-5-108"></a>
 ### `layoutTiles.回调:items.filter(…).map(…).sort@5:50`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js#L5) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 layoutTiles 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -111,7 +111,7 @@ layoutTiles(items, aspect = 1)
 <a id="s-7-2-21-3"></a>
 ### `layoutTiles.split`
 
-[源码 7–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js#L7) · FunctionDeclaration
+[源码 7–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js#L7) · FunctionDeclaration
 
 选择分割方向并递归分配子矩形。
 
@@ -136,7 +136,7 @@ split(group, x, y, width, height)
 <a id="s-10-31-10-65"></a>
 ### `layoutTiles.split.回调:group.reduce@10:31`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/client/tiles.js#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/tiles.js#L10) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 layoutTiles.split 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

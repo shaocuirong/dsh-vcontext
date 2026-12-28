@@ -14,27 +14,27 @@ read、resource_read、summary_read、result_read、evidence_read、history_read
 | `context_find` | 按查询在有界来源目录中寻找候选。 | `async find(agent, input, signal)` | [`createContextResolver.find`](files/adapter/control/resolver.mjs.md#s-185-14-188-5) |
 | `context_status` | 报告解析器额度、最近准入观察和控制信号。 | `async execute(args, exec)` | [`mount.execute`](files/adapter/plugin.mjs.md#s-314-17-401-5) |
 | `context_list` | 分页浏览已登记page/resource来源，返回覆盖与继续信息。 | `async list(id, input = {}, signal)` | [`createContextCatalog.list`](files/adapter/control/catalog.mjs.md#s-171-14-193-5) |
-| `write` | 校验正文和预期版本，追加不可变页修订，更新页头，并在同一事务内处理驻留预算与配额。 | `write(self, content, title='', tags=None, summary='', importance=0.5, tier=None, page_id=None, expected_version=None, links=None, source='', outline=None)` | [`ContextStore.write`](files/vcontext/core.py.md#s-471-4-559-73) |
-| `ingest` | 将较大文本按页预算分块保存。 | `ingest(self, content, title='', tags=None, page_bytes=2048, source='')` | [`ContextStore.ingest`](files/vcontext/core.py.md#s-562-4-584-95) |
-| `read` | 在当前作用域读取指定页修订，并记录页访问；version省略时读取当前头。模型入口会额外经过有界恢复。 | `read(self, page_id, version=None)` | [`ContextStore.read`](files/vcontext/core.py.md#s-587-4-596-70) |
-| `history` | 返回指定对象已保存的历史修订。 | `history(self, page_id, limit=None)` | [`ContextStore.history`](files/vcontext/core.py.md#s-599-4-607-93) |
+| `write` | 校验正文和预期版本，追加不可变页修订，更新页头，并在同一事务内处理驻留预算与配额。 | `write(self, content, title='', tags=None, summary='', importance=0.5, tier=None, page_id=None, expected_version=None, links=None, source='', outline=None)` | [`ContextStore.write`](files/vcontext/core.py.md#s-473-4-561-73) |
+| `ingest` | 将较大文本按页预算分块保存。 | `ingest(self, content, title='', tags=None, page_bytes=2048, source='')` | [`ContextStore.ingest`](files/vcontext/core.py.md#s-564-4-586-95) |
+| `read` | 在当前作用域读取指定页修订，并记录页访问；version省略时读取当前头。模型入口会额外经过有界恢复。 | `read(self, page_id, version=None)` | [`ContextStore.read`](files/vcontext/core.py.md#s-589-4-598-70) |
+| `history` | 返回指定对象已保存的历史修订。 | `history(self, page_id, limit=None)` | [`ContextStore.history`](files/vcontext/core.py.md#s-601-4-609-93) |
 | `history_read` | 按归档固定引用分页恢复宿主原始JSON文本。 | `async read(id, ref, offset = 0, limit = MAX_READ, seq = null, expectedContentHash = null, display = false)` | [`createHistoryArchive.read`](files/adapter/history-archive.mjs.md#s-598-14-659-5) |
 | `history_list` | 列出当前会话归档元数据，不读取全部正文。 | `async list(id, limit = 20)` | [`createHistoryArchive.list`](files/adapter/history-archive.mjs.md#s-660-14-665-5) |
 | `history_search` | 在有界历史标记与事件中搜索来源候选。 | `async search(id, query, limit = SEARCH_LIMIT_DEFAULT)` | [`createHistoryArchive.search`](files/adapter/history-archive.mjs.md#s-666-16-698-5) |
 | `history_pages` | 只读预览宿主Surface的分页和保护条件。 | `async pages(id, options = {})` | [`createHistoryArchive.pages`](files/adapter/history-archive.mjs.md#s-308-15-312-5) |
 | `history_page_list` | 按合法归档标记列出历史页注册表。 | `async pageList(id, limit = 20)` | [`createHistoryArchive.pageList`](files/adapter/history-archive.mjs.md#s-437-18-460-5) |
-| `search` | 按词法或可选语义向量查找相关页，按需要扩展关联并记录访问；返回引用和分数。 | `search(self, query, limit=5, expand_links=True)` | [`ContextStore.search`](files/vcontext/core.py.md#s-610-4-645-23) |
-| `page_in` | 显式把归档页放入常驻层，并接受保护与配额校验。 | `page_in(self, page_id, tier='working')` | [`ContextStore.page_in`](files/vcontext/core.py.md#s-648-4-661-73) |
-| `page_out` | 将页面移出插件常驻集合，历史正文仍可读取。 | `page_out(self, page_id)` | [`ContextStore.page_out`](files/vcontext/core.py.md#s-664-4-675-45) |
-| `unpin` | 显式解除页的核心固定保护。 | `unpin(self, page_id)` | [`ContextStore.unpin`](files/vcontext/core.py.md#s-678-4-685-45) |
-| `recall` | 检索相关页并尝试放入工作集合。 | `recall(self, query, limit=5)` | [`ContextStore.recall`](files/vcontext/core.py.md#s-688-4-718-78) |
-| `render` | 生成插件注入文本；只有宿主后续请求使用它才影响模型输入。 | `render(self)` | [`ContextStore.render`](files/vcontext/core.py.md#s-721-4-728-98) |
-| `snapshot` | 返回当前插件页渲染文本与代次；since匹配且内容没变时可省略重复正文。 | `snapshot(self, since=None)` | [`ContextStore.snapshot`](files/vcontext/core.py.md#s-793-4-810-21) |
-| `prefix` | 返回稳定核心前缀及其身份信息。 | `prefix(self)` | [`ContextStore.prefix`](files/vcontext/core.py.md#s-813-4-819-103) |
-| `metrics` | 返回最近渲染事件、稳定前缀及改写成本的本地统计，不代表供应商缓存命中。 | `metrics(self, limit=50)` | [`ContextStore.metrics`](files/vcontext/core.py.md#s-822-4-835-76) |
-| `dashboard` | 组合页面、渲染、驻留、用量和策略数据供工作台查看。 | `dashboard(self, events=200)` | [`ContextStore.dashboard`](files/vcontext/core.py.md#s-985-4-1055-84) |
-| `usage` | 返回有界的用量历史与汇总。 | `usage(self, limit=200)` | [`ContextStore.usage`](files/vcontext/core.py.md#s-786-4-790-21) |
-| `record_usage` | 记录宿主返回的供应商用量字段，不凭本地估算编造。 | `record_usage(self, input_tokens=0, cache_read_tokens=0, cache_write_tokens=0, output_tokens=0, turn=None, step=None, source='provider')` | [`ContextStore.record_usage`](files/vcontext/core.py.md#s-731-4-753-36) |
+| `search` | 按词法或可选语义向量查找相关页，按需要扩展关联并记录访问；返回引用和分数。 | `search(self, query, limit=5, expand_links=True)` | [`ContextStore.search`](files/vcontext/core.py.md#s-612-4-647-23) |
+| `page_in` | 显式把归档页放入常驻层，并接受保护与配额校验。 | `page_in(self, page_id, tier='working')` | [`ContextStore.page_in`](files/vcontext/core.py.md#s-650-4-663-73) |
+| `page_out` | 将页面移出插件常驻集合，历史正文仍可读取。 | `page_out(self, page_id)` | [`ContextStore.page_out`](files/vcontext/core.py.md#s-666-4-677-45) |
+| `unpin` | 显式解除页的核心固定保护。 | `unpin(self, page_id)` | [`ContextStore.unpin`](files/vcontext/core.py.md#s-680-4-687-45) |
+| `recall` | 检索相关页并尝试放入工作集合。 | `recall(self, query, limit=5)` | [`ContextStore.recall`](files/vcontext/core.py.md#s-690-4-720-78) |
+| `render` | 生成插件注入文本；只有宿主后续请求使用它才影响模型输入。 | `render(self)` | [`ContextStore.render`](files/vcontext/core.py.md#s-723-4-730-98) |
+| `snapshot` | 返回当前插件页渲染文本与代次；since匹配且内容没变时可省略重复正文。 | `snapshot(self, since=None)` | [`ContextStore.snapshot`](files/vcontext/core.py.md#s-795-4-812-21) |
+| `prefix` | 返回稳定核心前缀及其身份信息。 | `prefix(self)` | [`ContextStore.prefix`](files/vcontext/core.py.md#s-815-4-821-103) |
+| `metrics` | 返回最近渲染事件、稳定前缀及改写成本的本地统计，不代表供应商缓存命中。 | `metrics(self, limit=50)` | [`ContextStore.metrics`](files/vcontext/core.py.md#s-824-4-837-76) |
+| `dashboard` | 组合页面、渲染、驻留、用量和策略数据供工作台查看。 | `dashboard(self, events=200)` | [`ContextStore.dashboard`](files/vcontext/core.py.md#s-1049-4-1119-84) |
+| `usage` | 返回有界的用量历史与汇总。 | `usage(self, limit=200)` | [`ContextStore.usage`](files/vcontext/core.py.md#s-788-4-792-21) |
+| `record_usage` | 记录宿主返回的供应商用量字段，不凭本地估算编造。 | `record_usage(self, input_tokens=0, cache_read_tokens=0, cache_write_tokens=0, output_tokens=0, turn=None, step=None, source='provider')` | [`ContextStore.record_usage`](files/vcontext/core.py.md#s-733-4-755-36) |
 | `quota_status` | 返回当前会话和项目在线容量、水位与预留。 | `status(self)` | [`QuotaLedger.status`](files/vcontext/quota.py.md#s-286-4-287-29) |
 | `quota_configure` | 修改L2在线容量与水位并驱动对应内核调整。 | `configure(self, session_max_tokens=None, project_max_tokens=None, high_watermark=None, low_watermark=None)` | [`QuotaLedger.configure`](files/vcontext/quota.py.md#s-290-4-309-29) |
 | `quota_admit` | 申请把逻辑单元加入在线集合，超限拒绝。 | `admit(self, units, operation='admit', enforce=True, exclude_reservation=None)` | [`QuotaLedger.admit`](files/vcontext/quota.py.md#s-327-4-373-77) |
@@ -42,15 +42,15 @@ read、resource_read、summary_read、result_read、evidence_read、history_read
 | `quota_reserve` | 为跨域操作预留有时限的在线容量。 | `reserve(self, tokens, operation='reserve', ttl_seconds=300)` | [`QuotaLedger.reserve`](files/vcontext/quota.py.md#s-414-4-432-92) |
 | `quota_commit` | 核对预留并将其结算成在线成员。 | `commit(self, reservation_id, units)` | [`QuotaLedger.commit`](files/vcontext/quota.py.md#s-435-4-452-66) |
 | `quota_release_reservation` | 释放未使用的预留容量。 | `release_reservation(self, reservation_id)` | [`QuotaLedger.release_reservation`](files/vcontext/quota.py.md#s-455-4-464-83) |
-| `status` | 返回当前模块可确认的状态和覆盖范围。 | `status(self)`；`status(self)` | [`ContextStore.status`](files/vcontext/core.py.md#s-1058-4-1061-46)；[`QuotaLedger.status`](files/vcontext/quota.py.md#s-286-4-287-29) |
-| `compact` | 执行所在模块的摘要替换入口；页摘要与宿主模型摘要的边界不同。 | `compact(self, page_id, summary, expected_version)` | [`ContextStore.compact`](files/vcontext/core.py.md#s-1141-4-1147-100) |
-| `fold` | 把旧目录条目折成里程碑，保留被折叠页原文。 | `fold(self, keep=12)` | [`ContextStore.fold`](files/vcontext/core.py.md#s-1104-4-1138-112) |
-| `organize` | 按相似度阈值为页面追加候选双向链接。 | `organize(self, page_id, threshold=0.55, limit=3)` | [`ContextStore.organize`](files/vcontext/core.py.md#s-1150-4-1170-101) |
-| `checkpoint` | 冻结当前页版本与驻留状态为一个检查点。 | `checkpoint(self, label='')` | [`ContextStore.checkpoint`](files/vcontext/core.py.md#s-1064-4-1072-60) |
-| `checkpoints` | 列出当前作用域的页检查点。 | `checkpoints(self)` | [`ContextStore.checkpoints`](files/vcontext/core.py.md#s-1075-4-1076-140) |
-| `restore` | 发起所在模块的恢复动作；页恢复、结果恢复和快照目标的语义不同。 | `restore(self, checkpoint_id)` | [`ContextStore.restore`](files/vcontext/core.py.md#s-1079-4-1101-28) |
+| `status` | 返回当前模块可确认的状态和覆盖范围。 | `status(self)`；`status(self)` | [`ContextStore.status`](files/vcontext/core.py.md#s-1122-4-1125-46)；[`QuotaLedger.status`](files/vcontext/quota.py.md#s-286-4-287-29) |
+| `compact` | 执行所在模块的摘要替换入口；页摘要与宿主模型摘要的边界不同。 | `compact(self, page_id, summary, expected_version)` | [`ContextStore.compact`](files/vcontext/core.py.md#s-1205-4-1211-100) |
+| `fold` | 把旧目录条目折成里程碑，保留被折叠页原文。 | `fold(self, keep=12)` | [`ContextStore.fold`](files/vcontext/core.py.md#s-1168-4-1202-112) |
+| `organize` | 按相似度阈值为页面追加候选双向链接。 | `organize(self, page_id, threshold=0.55, limit=3)` | [`ContextStore.organize`](files/vcontext/core.py.md#s-1214-4-1234-101) |
+| `checkpoint` | 冻结当前页版本与驻留状态为一个检查点。 | `checkpoint(self, label='')` | [`ContextStore.checkpoint`](files/vcontext/core.py.md#s-1128-4-1136-60) |
+| `checkpoints` | 列出当前作用域的页检查点。 | `checkpoints(self)` | [`ContextStore.checkpoints`](files/vcontext/core.py.md#s-1139-4-1140-140) |
+| `restore` | 发起所在模块的恢复动作；页恢复、结果恢复和快照目标的语义不同。 | `restore(self, checkpoint_id)` | [`ContextStore.restore`](files/vcontext/core.py.md#s-1143-4-1165-28) |
 | `schedule` | 安排后续合法时机的工作，不直接证明提交成功。 | `choose_executor(holder, executors, page_bytes, congestion=0.0, pages=None)` | [`choose_executor`](files/vcontext/scheduler.py.md#s-5-0-45-98) |
-| `prepare_task` | 先召回相关页，再根据缓存与传输代价建议执行器。 | `prepare_task(self, query, holder, executors, congestion=0.0, limit=5)` | [`ContextStore.prepare_task`](files/vcontext/core.py.md#s-1173-4-1180-89) |
+| `prepare_task` | 先召回相关页，再根据缓存与传输代价建议执行器。 | `prepare_task(self, query, holder, executors, congestion=0.0, limit=5)` | [`ContextStore.prepare_task`](files/vcontext/core.py.md#s-1237-4-1244-89) |
 | `state_status` | 返回会话绑定、同步游标和结构化状态摘要。 | `state_status(self)` | [`SnapshotState.state_status`](files/vcontext/session_snapshots.py.md#s-229-4-233-65) |
 | `operation_list` | 有界列出已同步的工具操作元数据。 | `operation_list(self, limit=20)` | [`StructuredState.operation_list`](files/vcontext/state.py.md#s-386-4-390-85) |
 | `operation_read` | 按操作身份读取一个持久工具操作。 | `operation_read(self, operation_id)` | [`StructuredState.operation_read`](files/vcontext/state.py.md#s-392-4-393-59) |

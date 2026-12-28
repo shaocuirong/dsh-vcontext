@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py)
 
 ## 这个文件解决什么问题
 
@@ -70,7 +70,7 @@
 <a id="s-14-0-388-22"></a>
 ### `StageTests`
 
-[源码 14–388 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L14) · ClassDef · 继承 `unittest.TestCase`
+[源码 14–388 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L14) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 StageTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -89,7 +89,7 @@ StageTests()
 <a id="s-15-4-31-137"></a>
 ### `StageTests.setUp`
 
-[源码 15–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L15) · FunctionDef
+[源码 15–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L15) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -110,7 +110,7 @@ setUp(self)
 <a id="s-33-4-35-26"></a>
 ### `StageTests.tearDown`
 
-[源码 33–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L33) · FunctionDef
+[源码 33–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L33) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -131,7 +131,7 @@ tearDown(self)
 <a id="s-37-4-38-51"></a>
 ### `StageTests.call`
 
-[源码 37–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L37) · FunctionDef
+[源码 37–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L37) · FunctionDef
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -154,7 +154,7 @@ call(self, operation, **args)
 <a id="s-40-4-42-124"></a>
 ### `StageTests.task_mutate`
 
-[源码 40–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L40) · FunctionDef
+[源码 40–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L40) · FunctionDef
 
 内部辅助声明 task_mutate，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -177,7 +177,7 @@ task_mutate(self, operation, **args)
 <a id="s-44-4-45-122"></a>
 ### `StageTests.task`
 
-[源码 44–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L44) · FunctionDef
+[源码 44–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L44) · FunctionDef
 
 在控制基准中构造任务数据并执行对应操作。
 
@@ -200,7 +200,7 @@ task(self, title, parent_ref=None)
 <a id="s-47-4-48-139"></a>
 ### `StageTests.propose`
 
-[源码 47–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L47) · FunctionDef
+[源码 47–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L47) · FunctionDef
 
 基于固定依据保存候选，不自动激活。
 
@@ -223,7 +223,7 @@ propose(self, request_id='proposal', capsule=None)
 <a id="s-50-4-52-123"></a>
 ### `StageTests.review`
 
-[源码 50–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L50) · FunctionDef
+[源码 50–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L50) · FunctionDef
 
 记录人工对未知提交的复核结果，不重放原宿主动作。
 
@@ -247,7 +247,7 @@ review(self, candidate, outcome='pass', request_id='review')
 <a id="s-54-4-55-115"></a>
 ### `StageTests.activate`
 
-[源码 54–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L54) · FunctionDef
+[源码 54–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L54) · FunctionDef
 
 核对预期修订与依据后切换生效指针。
 
@@ -271,7 +271,7 @@ activate(self, candidate, request_id='activate', revision=0)
 <a id="s-57-4-77-119"></a>
 ### `StageTests.test_explicit_closed_loop_and_exact_recovery`
 
-[源码 57–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L57) · FunctionDef
+[源码 57–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L57) · FunctionDef
 
 验证 explicit closed loop and exact recovery 场景；输入与期望由该测试方法内的断言定义。
 
@@ -292,7 +292,7 @@ test_explicit_closed_loop_and_exact_recovery(self)
 <a id="s-79-4-89-59"></a>
 ### `StageTests.test_idempotency_and_conflicting_replay`
 
-[源码 79–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L79) · FunctionDef
+[源码 79–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L79) · FunctionDef
 
 验证 idempotency and conflicting replay 场景；输入与期望由该测试方法内的断言定义。
 
@@ -313,7 +313,7 @@ test_idempotency_and_conflicting_replay(self)
 <a id="s-91-4-96-62"></a>
 ### `StageTests.test_literal_anchor_cannot_be_invented_and_conflicts_need_distinct_sources`
 
-[源码 91–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L91) · FunctionDef
+[源码 91–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L91) · FunctionDef
 
 验证 literal anchor cannot be invented and conflicts need distinct sources 场景；输入与期望由该测试方法内的断言定义。
 
@@ -334,7 +334,7 @@ test_literal_anchor_cannot_be_invented_and_conflicts_need_distinct_sources(self)
 <a id="s-98-4-107-94"></a>
 ### `StageTests.test_task_switch_and_revisit_recheck_scope`
 
-[源码 98–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L98) · FunctionDef
+[源码 98–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L98) · FunctionDef
 
 验证 task switch and revisit recheck scope 场景；输入与期望由该测试方法内的断言定义。
 
@@ -355,7 +355,7 @@ test_task_switch_and_revisit_recheck_scope(self)
 <a id="s-109-4-116-95"></a>
 ### `StageTests.test_late_candidate_saved_but_not_activated_after_source_change`
 
-[源码 109–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L109) · FunctionDef
+[源码 109–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L109) · FunctionDef
 
 验证 late candidate saved but not activated after source change 场景；输入与期望由该测试方法内的断言定义。
 
@@ -376,7 +376,7 @@ test_late_candidate_saved_but_not_activated_after_source_change(self)
 <a id="s-118-4-126-117"></a>
 ### `StageTests.test_unknown_write_invalidates_and_plain_sequence_does_not`
 
-[源码 118–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L118) · FunctionDef
+[源码 118–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L118) · FunctionDef
 
 验证 unknown write invalidates and plain sequence does not 场景；输入与期望由该测试方法内的断言定义。
 
@@ -397,7 +397,7 @@ test_unknown_write_invalidates_and_plain_sequence_does_not(self)
 <a id="s-128-4-136-115"></a>
 ### `StageTests.test_unrelated_path_write_preserves_stage_and_relevant_write_revokes`
 
-[源码 128–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L128) · FunctionDef
+[源码 128–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L128) · FunctionDef
 
 验证 unrelated path write preserves stage and relevant write revokes 场景；输入与期望由该测试方法内的断言定义。
 
@@ -418,7 +418,7 @@ test_unrelated_path_write_preserves_stage_and_relevant_write_revokes(self)
 <a id="s-138-4-149-73"></a>
 ### `StageTests.test_pinned_resource_stage_ignores_current_worktree_writes`
 
-[源码 138–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L138) · FunctionDef
+[源码 138–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L138) · FunctionDef
 
 验证 pinned resource stage ignores current worktree writes 场景；输入与期望由该测试方法内的断言定义。
 
@@ -439,7 +439,7 @@ test_pinned_resource_stage_ignores_current_worktree_writes(self)
 <a id="s-151-4-159-81"></a>
 ### `StageTests.test_new_task_basis_cannot_launder_stale_live_resource_observation`
 
-[源码 151–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L151) · FunctionDef
+[源码 151–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L151) · FunctionDef
 
 验证 new task basis cannot launder stale live resource observation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -460,7 +460,7 @@ test_new_task_basis_cannot_launder_stale_live_resource_observation(self)
 <a id="s-161-4-173-94"></a>
 ### `StageTests.test_same_hash_live_recheck_covers_write_without_rewriting_summary`
 
-[源码 161–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L161) · FunctionDef
+[源码 161–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L161) · FunctionDef
 
 验证 same hash live recheck covers write without rewriting summary 场景；输入与期望由该测试方法内的断言定义。
 
@@ -481,7 +481,7 @@ test_same_hash_live_recheck_covers_write_without_rewriting_summary(self)
 <a id="s-175-4-186-109"></a>
 ### `StageTests.test_semantic_review_is_not_host_review_and_new_review_requires_activation`
 
-[源码 175–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L175) · FunctionDef
+[源码 175–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L175) · FunctionDef
 
 验证 semantic review is not host review and new review requires activation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -502,7 +502,7 @@ test_semantic_review_is_not_host_review_and_new_review_requires_activation(self)
 <a id="s-188-4-194-100"></a>
 ### `StageTests.test_projection_budget_refuses_activation_without_losing_candidate`
 
-[源码 188–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L188) · FunctionDef
+[源码 188–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L188) · FunctionDef
 
 验证 projection budget refuses activation without losing candidate 场景；输入与期望由该测试方法内的断言定义。
 
@@ -523,7 +523,7 @@ test_projection_budget_refuses_activation_without_losing_candidate(self)
 <a id="s-196-4-205-110"></a>
 ### `StageTests.test_namespace_isolation_and_immutable_ledger`
 
-[源码 196–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L196) · FunctionDef
+[源码 196–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L196) · FunctionDef
 
 验证 namespace isolation and immutable ledger 场景；输入与期望由该测试方法内的断言定义。
 
@@ -544,7 +544,7 @@ test_namespace_isolation_and_immutable_ledger(self)
 <a id="s-207-4-214-63"></a>
 ### `StageTests.test_native_history_gap_is_explicit_and_cannot_activate`
 
-[源码 207–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L207) · FunctionDef
+[源码 207–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L207) · FunctionDef
 
 验证 native history gap is explicit and cannot activate 场景；输入与期望由该测试方法内的断言定义。
 
@@ -565,7 +565,7 @@ test_native_history_gap_is_explicit_and_cannot_activate(self)
 <a id="s-216-4-225-119"></a>
 ### `StageTests.test_page_revision_is_captured_at_completion_not_first_summary_read`
 
-[源码 216–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L216) · FunctionDef
+[源码 216–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L216) · FunctionDef
 
 验证 page revision is captured at completion not first summary read 场景；输入与期望由该测试方法内的断言定义。
 
@@ -586,7 +586,7 @@ test_page_revision_is_captured_at_completion_not_first_summary_read(self)
 <a id="s-227-4-238-140"></a>
 ### `StageTests.test_contradictions_remain_distinct_and_task_update_invalidates`
 
-[源码 227–238 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L227) · FunctionDef
+[源码 227–238 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L227) · FunctionDef
 
 验证 contradictions remain distinct and task update invalidates 场景；输入与期望由该测试方法内的断言定义。
 
@@ -607,7 +607,7 @@ test_contradictions_remain_distinct_and_task_update_invalidates(self)
 <a id="s-240-4-250-79"></a>
 ### `StageTests.test_pinned_target_rejects_sources_outside_selected_manifest`
 
-[源码 240–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L240) · FunctionDef
+[源码 240–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L240) · FunctionDef
 
 验证 pinned target rejects sources outside selected manifest 场景；输入与期望由该测试方法内的断言定义。
 
@@ -628,7 +628,7 @@ test_pinned_target_rejects_sources_outside_selected_manifest(self)
 <a id="s-252-4-263-75"></a>
 ### `StageTests.native_basis`
 
-[源码 252–263 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L252) · FunctionDef
+[源码 252–263 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L252) · FunctionDef
 
 内部辅助声明 native_basis，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -650,7 +650,7 @@ native_basis(self, pending=False)
 <a id="s-265-4-271-34"></a>
 ### `StageTests.native_proofs`
 
-[源码 265–271 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L265) · FunctionDef
+[源码 265–271 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L265) · FunctionDef
 
 内部辅助声明 native_proofs，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -676,7 +676,7 @@ native_proofs(self, required)
 <a id="s-273-4-296-79"></a>
 ### `StageTests.test_native_proof_seals_new_candidates_without_rebinding_old_drafts`
 
-[源码 273–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L273) · FunctionDef
+[源码 273–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L273) · FunctionDef
 
 验证 native proof seals new candidates without rebinding old drafts 场景；输入与期望由该测试方法内的断言定义。
 
@@ -697,7 +697,7 @@ test_native_proof_seals_new_candidates_without_rebinding_old_drafts(self)
 <a id="s-298-4-311-77"></a>
 ### `StageTests.test_native_proofs_require_full_exact_identity_and_immutable_versions`
 
-[源码 298–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L298) · FunctionDef
+[源码 298–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L298) · FunctionDef
 
 验证 native proofs require full exact identity and immutable versions 场景；输入与期望由该测试方法内的断言定义。
 
@@ -718,7 +718,7 @@ test_native_proofs_require_full_exact_identity_and_immutable_versions(self)
 <a id="s-313-4-323-67"></a>
 ### `StageTests.test_native_anchor_needs_host_verified_exact_fragment`
 
-[源码 313–323 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L313) · FunctionDef
+[源码 313–323 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L313) · FunctionDef
 
 验证 native anchor needs host verified exact fragment 场景；输入与期望由该测试方法内的断言定义。
 
@@ -739,7 +739,7 @@ test_native_anchor_needs_host_verified_exact_fragment(self)
 <a id="s-325-4-330-60"></a>
 ### `StageTests.test_pending_operation_remains_incomplete_even_with_valid_call_proof`
 
-[源码 325–330 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L325) · FunctionDef
+[源码 325–330 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L325) · FunctionDef
 
 验证 pending operation remains incomplete even with valid call proof 场景；输入与期望由该测试方法内的断言定义。
 
@@ -760,7 +760,7 @@ test_pending_operation_remains_incomplete_even_with_valid_call_proof(self)
 <a id="s-332-4-336-126"></a>
 ### `StageTests.test_late_native_attestation_rejects_changed_task`
 
-[源码 332–336 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L332) · FunctionDef
+[源码 332–336 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L332) · FunctionDef
 
 验证 late native attestation rejects changed task 场景；输入与期望由该测试方法内的断言定义。
 
@@ -781,7 +781,7 @@ test_late_native_attestation_rejects_changed_task(self)
 <a id="s-338-4-355-40"></a>
 ### `StageTests.test_native_aggregate_scan_budget_and_schema_upgrade`
 
-[源码 338–355 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L338) · FunctionDef
+[源码 338–355 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L338) · FunctionDef
 
 验证 native aggregate scan budget and schema upgrade 场景；输入与期望由该测试方法内的断言定义。
 
@@ -802,7 +802,7 @@ test_native_aggregate_scan_budget_and_schema_upgrade(self)
 <a id="s-357-4-368-74"></a>
 ### `StageTests.test_legacy_native_basis_does_not_invent_completion_time_metadata`
 
-[源码 357–368 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L357) · FunctionDef
+[源码 357–368 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L357) · FunctionDef
 
 验证 legacy native basis does not invent completion time metadata 场景；输入与期望由该测试方法内的断言定义。
 
@@ -823,7 +823,7 @@ test_legacy_native_basis_does_not_invent_completion_time_metadata(self)
 <a id="s-370-4-388-22"></a>
 ### `StageTests.test_upgrade_backup_and_future_schema_rejected`
 
-[源码 370–388 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_stages.py#L370) · FunctionDef
+[源码 370–388 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_stages.py#L370) · FunctionDef
 
 验证 upgrade backup and future schema rejected 场景；输入与期望由该测试方法内的断言定义。
 

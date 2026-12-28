@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/operations.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/operations.mjs)
 
 ## 这个文件解决什么问题
 
@@ -23,7 +23,7 @@
 <a id="s-36-7-39-1"></a>
 ### `isMutating`
 
-[源码 36–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/operations.mjs#L36) · FunctionDeclaration
+[源码 36–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/operations.mjs#L36) · FunctionDeclaration
 
 判断操作是否应按可能写入处理，未知操作返回保守结果。
 

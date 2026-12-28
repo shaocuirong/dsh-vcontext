@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs)
 
 ## 这个文件解决什么问题
 
@@ -43,7 +43,7 @@
 <a id="s-4-7-19-1"></a>
 ### `waitFor`
 
-[源码 4–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L4) · FunctionDeclaration
+[源码 4–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L4) · FunctionDeclaration
 
 等待异步值或取消信号，先发生者决定调用结果。
 
@@ -66,7 +66,7 @@ waitFor(task, signal, onLate = () => {})
 <a id="s-4-47-4-55"></a>
 ### `waitFor.匿名函数@4`
 
-[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L4) · ArrowFunctionExpression
+[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L4) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -85,7 +85,7 @@ waitFor(task, signal, onLate = () => {})
 <a id="s-5-21-18-3"></a>
 ### `waitFor.匿名函数@5`
 
-[源码 5–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L5) · ArrowFunctionExpression
+[源码 5–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L5) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -107,7 +107,7 @@ waitFor(task, signal, onLate = () => {})
 <a id="s-7-18-7-96"></a>
 ### `waitFor.匿名函数@5.abort`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L7) · ArrowFunctionExpression
 
 处理取消，释放允许释放的资源并拒绝未完成等待。
 
@@ -128,7 +128,7 @@ abort()
 <a id="s-10-31-14-5"></a>
 ### `waitFor.匿名函数@5.回调:Promise.resolve(…).then@10:31`
 
-[源码 10–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L10) · ArrowFunctionExpression
+[源码 10–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L10) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 waitFor.匿名函数@5 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -149,7 +149,7 @@ abort()
 <a id="s-14-7-17-5"></a>
 ### `waitFor.匿名函数@5.回调:Promise.resolve(…).then@14:7`
 
-[源码 14–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L14) · ArrowFunctionExpression
+[源码 14–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L14) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 waitFor.匿名函数@5 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -170,7 +170,7 @@ abort()
 <a id="s-21-7-75-1"></a>
 ### `createLifetime`
 
-[源码 21–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L21) · FunctionDeclaration
+[源码 21–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L21) · FunctionDeclaration
 
 创建受取消和卸载约束的异步访问生命周期。
 
@@ -195,7 +195,7 @@ createLifetime(ctx)
 <a id="s-24-16-24-98"></a>
 ### `createLifetime.check`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L24) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -220,7 +220,7 @@ check(signal)
 <a id="s-27-37-33-5"></a>
 ### `createLifetime.回调:ctx.inject@27:37`
 
-[源码 27–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L27) · ArrowFunctionExpression
+[源码 27–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L27) · ArrowFunctionExpression
 
 在宿主依赖就绪时登记服务。它属于 createLifetime 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -245,7 +245,7 @@ check(signal)
 <a id="s-29-13-32-7"></a>
 ### `createLifetime.回调:ctx.inject@27:37.匿名函数@29`
 
-[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L29) · ArrowFunctionExpression
+[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L29) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -266,7 +266,7 @@ check(signal)
 <a id="s-36-16-36-39"></a>
 ### `createLifetime.disposed`
 
-[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L36) · FunctionExpression
+[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L36) · FunctionExpression
 
 报告当前生命周期是否已经卸载。
 
@@ -285,7 +285,7 @@ disposed()
 <a id="s-37-7-63-5"></a>
 ### `createLifetime.run`
 
-[源码 37–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L37) · FunctionExpression
+[源码 37–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L37) · FunctionExpression
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -308,7 +308,7 @@ run(signal, work)
 <a id="s-44-13-49-9"></a>
 ### `createLifetime.run.check`
 
-[源码 44–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L44) · FunctionExpression
+[源码 44–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L44) · FunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -334,7 +334,7 @@ check()
 <a id="s-50-12-50-78"></a>
 ### `createLifetime.run.bind`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L50) · FunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L50) · FunctionExpression
 
 绑定当前操作所依赖的宿主服务身份，供后续检查是否被替换。
 
@@ -356,7 +356,7 @@ bind(name, face)
 <a id="s-53-50-58-7"></a>
 ### `createLifetime.run.回调:Promise.resolve(…).then@53:50`
 
-[源码 53–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L53) · ArrowFunctionExpression
+[源码 53–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L53) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createLifetime.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -377,7 +377,7 @@ async 回调:Promise.resolve(…).then@53:50()
 <a id="s-60-21-60-101"></a>
 ### `createLifetime.run.remove`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L60) · ArrowFunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L60) · ArrowFunctionExpression
 
 从缓存或生命周期登记中移除已失效对象。
 
@@ -398,7 +398,7 @@ remove()
 <a id="s-64-11-73-5"></a>
 ### `createLifetime.dispose`
 
-[源码 64–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L64) · FunctionExpression
+[源码 64–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L64) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -419,7 +419,7 @@ dispose()
 <a id="s-68-18-71-7"></a>
 ### `createLifetime.dispose.回调:IIFE@68:18`
 
-[源码 68–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L68) · ArrowFunctionExpression
+[源码 68–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L68) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createLifetime.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -440,7 +440,7 @@ async 回调:IIFE@68:18()
 <a id="s-69-46-69-70"></a>
 ### `createLifetime.dispose.回调:IIFE@68:18.回调:watchers.map@69:46`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/lifecycle.mjs#L69) · ArrowFunctionExpression
+[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/lifecycle.mjs#L69) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createLifetime.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

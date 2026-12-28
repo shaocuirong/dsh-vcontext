@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/catalog.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/catalog.py)
 
 ## 这个文件解决什么问题
 
@@ -34,7 +34,7 @@
 <a id="s-12-0-21-55"></a>
 ### `install_catalog_schema`
 
-[源码 12–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/catalog.py#L12) · FunctionDef
+[源码 12–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/catalog.py#L12) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -59,7 +59,7 @@ install_catalog_schema(db)
 <a id="s-24-0-134-71"></a>
 ### `CatalogState`
 
-[源码 24–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/catalog.py#L24) · ClassDef · 继承 `SnapshotState`
+[源码 24–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/catalog.py#L24) · ClassDef · 继承 `SnapshotState`
 
 提供资源目录和交付基线的持久状态类。
 
@@ -78,7 +78,7 @@ CatalogState()
 <a id="s-26-4-91-21"></a>
 ### `CatalogState.catalog_resources`
 
-[源码 26–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/catalog.py#L26) · FunctionDef
+[源码 26–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/catalog.py#L26) · FunctionDef
 
 分页列出已登记资源及有界派生表示。
 
@@ -108,7 +108,7 @@ catalog_resources(self, offset=0, limit=128)
 <a id="s-94-4-103-82"></a>
 ### `CatalogState.catalog_baseline`
 
-[源码 94–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/catalog.py#L94) · FunctionDef
+[源码 94–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/catalog.py#L94) · FunctionDef
 
 读取消费者已成功交付的目录基线。
 
@@ -140,7 +140,7 @@ catalog_baseline(self, consumer='main')
 <a id="s-106-4-134-71"></a>
 ### `CatalogState.catalog_delivered`
 
-[源码 106–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/catalog.py#L106) · FunctionDef
+[源码 106–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/catalog.py#L106) · FunctionDef
 
 核对预期代次后保存成功交付基线。
 

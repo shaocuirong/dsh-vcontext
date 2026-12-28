@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/scheduler.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/scheduler.py)
 
 ## 这个文件解决什么问题
 
@@ -26,7 +26,7 @@
 <a id="s-5-0-45-98"></a>
 ### `choose_executor`
 
-[源码 5–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/scheduler.py#L5) · FunctionDef
+[源码 5–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/scheduler.py#L5) · FunctionDef
 
 按页持有、缓存、带宽和拥塞代价选择执行器建议。
 
@@ -67,7 +67,7 @@ choose_executor(holder, executors, page_bytes, congestion=0.0, pages=None)
 <a id="s-43-20-43-54"></a>
 ### `choose_executor.lambda@43`
 
-[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/scheduler.py#L43) · Lambda
+[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/scheduler.py#L43) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

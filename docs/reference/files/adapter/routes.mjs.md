@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs)
 
 ## 这个文件解决什么问题
 
@@ -67,7 +67,7 @@
 <a id="s-21-0-29-1"></a>
 ### `send`
 
-[源码 21–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L21) · FunctionDeclaration
+[源码 21–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L21) · FunctionDeclaration
 
 序列化 JSON 并写入状态码、长度和禁止缓存的响应头。
 
@@ -90,7 +90,7 @@ send(response, status, payload)
 <a id="s-31-0-47-1"></a>
 ### `readBody`
 
-[源码 31–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L31) · FunctionDeclaration
+[源码 31–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L31) · FunctionDeclaration
 
 有界读取 HTTP 正文，超过字节上限立即拒绝。
 
@@ -112,7 +112,7 @@ readBody(request, maximum = MAX_BODY_BYTES)
 <a id="s-32-21-46-3"></a>
 ### `readBody.匿名函数@32`
 
-[源码 32–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L32) · ArrowFunctionExpression
+[源码 32–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L32) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -134,7 +134,7 @@ readBody(request, maximum = MAX_BODY_BYTES)
 <a id="s-35-23-43-5"></a>
 ### `readBody.匿名函数@32.回调:request.on@35:23`
 
-[源码 35–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L35) · ArrowFunctionExpression
+[源码 35–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L35) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 readBody.匿名函数@32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -155,7 +155,7 @@ readBody(request, maximum = MAX_BODY_BYTES)
 <a id="s-44-22-44-76"></a>
 ### `readBody.匿名函数@32.回调:request.on@44:22`
 
-[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L44) · ArrowFunctionExpression
+[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L44) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 readBody.匿名函数@32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -176,7 +176,7 @@ readBody(request, maximum = MAX_BODY_BYTES)
 <a id="s-49-0-52-1"></a>
 ### `sessionOf`
 
-[源码 49–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L49) · FunctionDeclaration
+[源码 49–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L49) · FunctionDeclaration
 
 从 URL 读取并验证会话选择器。
 
@@ -197,7 +197,7 @@ sessionOf(url)
 <a id="s-54-0-61-1"></a>
 ### `localCarrier`
 
-[源码 54–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L54) · FunctionDeclaration
+[源码 54–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L54) · FunctionDeclaration
 
 检查本机主机名、连接地址与 POST 来源头。
 
@@ -218,7 +218,7 @@ localCarrier(request)
 <a id="s-63-7-577-1"></a>
 ### `createHandler`
 
-[源码 63–577 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L63) · FunctionDeclaration
+[源码 63–577 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L63) · FunctionDeclaration
 
 创建处理 /vctx/ 请求的异步 HTTP 函数。
 
@@ -257,7 +257,7 @@ createHandler(config, transport, liveContext, diagnostics, replacement, sessionB
 <a id="s-65-22-66-96"></a>
 ### `createHandler.kernelWrite`
 
-[源码 65–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L65) · ArrowFunctionExpression
+[源码 65–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L65) · ArrowFunctionExpression
 
 经协调器串行调用内核写操作。
 
@@ -280,7 +280,7 @@ kernelWrite(id, op, input)
 <a id="s-66-28-66-63"></a>
 ### `createHandler.kernelWrite.回调:coordinator.local@66:28`
 
-[源码 66–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L66) · ArrowFunctionExpression
+[源码 66–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L66) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 createHandler.kernelWrite 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -301,7 +301,7 @@ kernelWrite(id, op, input)
 <a id="s-67-9-576-3"></a>
 ### `createHandler.handle`
 
-[源码 67–576 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L67) · FunctionExpression
+[源码 67–576 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L67) · FunctionExpression
 
 校验并分发一个外部请求；HTTP 与进程入口的包格式不同。
 
@@ -411,7 +411,7 @@ async handle(request, response)
 <a id="s-89-58-89-106"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@89:58`
 
-[源码 89–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L89) · ArrowFunctionExpression
+[源码 89–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L89) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -432,7 +432,7 @@ async handle(request, response)
 <a id="s-94-48-94-130"></a>
 ### `createHandler.handle.回调:rows.slice(…).reverse(…).map@94:48`
 
-[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L94) · ArrowFunctionExpression
+[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L94) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -451,7 +451,7 @@ async handle(request, response)
 <a id="s-98-27-98-80"></a>
 ### `createHandler.handle.回调:rows.map@98:27`
 
-[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L98) · ArrowFunctionExpression
+[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L98) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -470,7 +470,7 @@ async handle(request, response)
 <a id="s-112-49-112-95"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@112:49`
 
-[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L112) · ArrowFunctionExpression
+[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L112) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -491,7 +491,7 @@ async handle(request, response)
 <a id="s-130-58-130-119"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@130:58`
 
-[源码 130–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L130) · ArrowFunctionExpression
+[源码 130–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L130) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -512,7 +512,7 @@ async handle(request, response)
 <a id="s-145-55-145-79"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@145:55`
 
-[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L145) · ArrowFunctionExpression
+[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L145) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -531,7 +531,7 @@ async handle(request, response)
 <a id="s-150-46-150-106"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@150:46`
 
-[源码 150–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L150) · ArrowFunctionExpression
+[源码 150–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L150) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -552,7 +552,7 @@ async handle(request, response)
 <a id="s-165-46-165-71"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@165:46`
 
-[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L165) · ArrowFunctionExpression
+[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L165) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -573,7 +573,7 @@ async handle(request, response)
 <a id="s-166-70-166-94"></a>
 ### `createHandler.handle.回调:[...url.searchParams].filter@166:70`
 
-[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L166) · ArrowFunctionExpression
+[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L166) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -592,7 +592,7 @@ async handle(request, response)
 <a id="s-193-60-193-84"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@193:60`
 
-[源码 193–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L193) · ArrowFunctionExpression
+[源码 193–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L193) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -611,7 +611,7 @@ async handle(request, response)
 <a id="s-199-38-199-202"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@199:38`
 
-[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L199) · ArrowFunctionExpression
+[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L199) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -632,7 +632,7 @@ async handle(request, response)
 <a id="s-200-153-200-184"></a>
 ### `createHandler.handle.回调:['l1_enabled', 'l2_enabled', 'l1_input_budget', 'l1_open_results_enabled', 'evid.some@200:153`
 
-[源码 200–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L200) · ArrowFunctionExpression
+[源码 200–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L200) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -653,7 +653,7 @@ async handle(request, response)
 <a id="s-201-133-201-198"></a>
 ### `createHandler.handle.回调:['l1_enabled', 'l2_enabled', 'l1_open_results_enabled', 'evidence_directory_enab.some@201:133`
 
-[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L201) · ArrowFunctionExpression
+[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L201) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -674,7 +674,7 @@ async handle(request, response)
 <a id="s-226-36-226-65"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@226:36`
 
-[源码 226–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L226) · ArrowFunctionExpression
+[源码 226–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L226) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -695,7 +695,7 @@ async handle(request, response)
 <a id="s-246-46-246-93"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@246:46`
 
-[源码 246–246 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L246) · ArrowFunctionExpression
+[源码 246–246 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L246) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -716,7 +716,7 @@ async handle(request, response)
 <a id="s-279-52-279-79"></a>
 ### `createHandler.handle.回调:list.archives.map@279:52`
 
-[源码 279–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L279) · ArrowFunctionExpression
+[源码 279–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L279) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -735,7 +735,7 @@ async handle(request, response)
 <a id="s-280-44-283-13"></a>
 ### `createHandler.handle.回调:outline.archives.flatMap@280:44`
 
-[源码 280–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L280) · ArrowFunctionExpression
+[源码 280–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L280) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -756,7 +756,7 @@ async handle(request, response)
 <a id="s-290-36-290-121"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@290:36`
 
-[源码 290–290 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L290) · ArrowFunctionExpression
+[源码 290–290 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L290) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -777,7 +777,7 @@ async handle(request, response)
 <a id="s-318-48-318-93"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@318:48`
 
-[源码 318–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L318) · ArrowFunctionExpression
+[源码 318–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L318) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -798,7 +798,7 @@ async handle(request, response)
 <a id="s-363-48-363-109"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@363:48`
 
-[源码 363–363 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L363) · ArrowFunctionExpression
+[源码 363–363 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L363) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -819,7 +819,7 @@ async handle(request, response)
 <a id="s-414-36-414-76"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@414:36`
 
-[源码 414–414 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L414) · ArrowFunctionExpression
+[源码 414–414 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L414) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -840,7 +840,7 @@ async handle(request, response)
 <a id="s-436-118-436-142"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@436:118`
 
-[源码 436–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L436) · ArrowFunctionExpression
+[源码 436–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L436) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -859,7 +859,7 @@ async handle(request, response)
 <a id="s-464-118-464-142"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@464:118`
 
-[源码 464–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L464) · ArrowFunctionExpression
+[源码 464–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L464) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -878,7 +878,7 @@ async handle(request, response)
 <a id="s-513-48-513-72"></a>
 ### `createHandler.handle.回调:[...url.searchParams.keys()].some@513:48`
 
-[源码 513–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L513) · ArrowFunctionExpression
+[源码 513–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L513) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -897,7 +897,7 @@ async handle(request, response)
 <a id="s-521-36-521-65"></a>
 ### `createHandler.handle.回调:Object.keys(…).some@521:36`
 
-[源码 521–521 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L521) · ArrowFunctionExpression
+[源码 521–521 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L521) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -918,7 +918,7 @@ async handle(request, response)
 <a id="s-522-77-522-105"></a>
 ### `createHandler.handle.回调:Object.entries(…).filter@522:77`
 
-[源码 522–522 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L522) · ArrowFunctionExpression
+[源码 522–522 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L522) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -937,7 +937,7 @@ async handle(request, response)
 <a id="s-541-15-541-50"></a>
 ### `createHandler.handle.回调:['contextIntegration', 'requestAdmission', 'nativeEvidence', 'stageSummaries'].map@541:15`
 
-[源码 541–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L541) · ArrowFunctionExpression
+[源码 541–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L541) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -956,7 +956,7 @@ async handle(request, response)
 <a id="s-565-60-565-141"></a>
 ### `createHandler.handle.回调:supplement.flatMap@565:60`
 
-[源码 565–565 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L565) · ArrowFunctionExpression
+[源码 565–565 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L565) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 createHandler.handle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -976,7 +976,7 @@ async handle(request, response)
 <a id="s-579-7-588-1"></a>
 ### `mountRoutes`
 
-[源码 579–588 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L579) · FunctionDeclaration
+[源码 579–588 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L579) · FunctionDeclaration
 
 在宿主 webServer 上登记前缀路由，返回卸载函数。
 
@@ -1017,7 +1017,7 @@ mountRoutes(ctx, config, transport, liveContext, diagnostics, replacement, sessi
 <a id="s-586-69-586-77"></a>
 ### `mountRoutes.匿名函数@586`
 
-[源码 586–586 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/routes.mjs#L586) · ArrowFunctionExpression
+[源码 586–586 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/routes.mjs#L586) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

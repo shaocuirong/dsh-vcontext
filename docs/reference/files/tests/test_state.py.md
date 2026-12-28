@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py)
 
 ## 这个文件解决什么问题
 
@@ -71,7 +71,7 @@
 <a id="s-11-0-522-25"></a>
 ### `StateTests`
 
-[源码 11–522 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L11) · ClassDef · 继承 `unittest.TestCase`
+[源码 11–522 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L11) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 StateTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -90,7 +90,7 @@ StateTests()
 <a id="s-12-4-20-64"></a>
 ### `StateTests.setUp`
 
-[源码 12–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L12) · FunctionDef
+[源码 12–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L12) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -111,7 +111,7 @@ setUp(self)
 <a id="s-22-4-25-17"></a>
 ### `StateTests.connect`
 
-[源码 22–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L22) · FunctionDef
+[源码 22–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L22) · FunctionDef
 
 内部辅助声明 connect，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -132,7 +132,7 @@ connect(self)
 <a id="s-27-4-28-79"></a>
 ### `StateTests.session`
 
-[源码 27–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L27) · FunctionDef
+[源码 27–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L27) · FunctionDef
 
 内部辅助声明 session，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -156,7 +156,7 @@ session(self, session, namespace='test', db=None)
 <a id="s-30-4-32-26"></a>
 ### `StateTests.tearDown`
 
-[源码 30–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L30) · FunctionDef
+[源码 30–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L30) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -177,7 +177,7 @@ tearDown(self)
 <a id="s-34-4-35-89"></a>
 ### `StateTests.store`
 
-[源码 34–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L34) · FunctionDef
+[源码 34–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L34) · FunctionDef
 
 取得指定作用域的 ContextStore，必要时回收最久未使用的连接。
 
@@ -202,7 +202,7 @@ store(self, content='original', path='src/core.py', request_id='one', **kwargs)
 <a id="s-37-4-55-25"></a>
 ### `StateTests.test_install_participates_in_outer_transaction_preserves_old_schema`
 
-[源码 37–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L37) · FunctionDef
+[源码 37–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L37) · FunctionDef
 
 验证 install participates in outer transaction preserves old schema 场景；输入与期望由该测试方法内的断言定义。
 
@@ -223,7 +223,7 @@ test_install_participates_in_outer_transaction_preserves_old_schema(self)
 <a id="s-57-4-67-22"></a>
 ### `StateTests.test_requires_foreign_keys_before_outer_transaction`
 
-[源码 57–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L57) · FunctionDef
+[源码 57–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L57) · FunctionDef
 
 验证 requires foreign keys before outer transaction 场景；输入与期望由该测试方法内的断言定义。
 
@@ -244,7 +244,7 @@ test_requires_foreign_keys_before_outer_transaction(self)
 <a id="s-69-4-86-85"></a>
 ### `StateTests.test_binding_is_idempotent_without_mutating_snapshot`
 
-[源码 69–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L69) · FunctionDef
+[源码 69–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L69) · FunctionDef
 
 验证 binding is idempotent without mutating snapshot 场景；输入与期望由该测试方法内的断言定义。
 
@@ -265,7 +265,7 @@ test_binding_is_idempotent_without_mutating_snapshot(self)
 <a id="s-88-4-98-86"></a>
 ### `StateTests.test_namespace_scope_and_dispatch_validation`
 
-[源码 88–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L88) · FunctionDef
+[源码 88–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L88) · FunctionDef
 
 验证 namespace scope and dispatch validation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -286,7 +286,7 @@ test_namespace_scope_and_dispatch_validation(self)
 <a id="s-100-4-116-78"></a>
 ### `StateTests.test_sync_aggregates_call_and_result_with_evidence_and_not_tested`
 
-[源码 100–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L100) · FunctionDef
+[源码 100–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L100) · FunctionDef
 
 验证 sync aggregates call and result with evidence and not tested 场景；输入与期望由该测试方法内的断言定义。
 
@@ -307,7 +307,7 @@ test_sync_aggregates_call_and_result_with_evidence_and_not_tested(self)
 <a id="s-118-4-129-83"></a>
 ### `StateTests.test_unknown_result_is_pending_failure_and_cancellation_not_verified`
 
-[源码 118–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L118) · FunctionDef
+[源码 118–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L118) · FunctionDef
 
 验证 unknown result is pending failure and cancellation not verified 场景；输入与期望由该测试方法内的断言定义。
 
@@ -328,7 +328,7 @@ test_unknown_result_is_pending_failure_and_cancellation_not_verified(self)
 <a id="s-131-4-152-80"></a>
 ### `StateTests.test_ptc_subcalls_are_operations_with_original_event_sources`
 
-[源码 131–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L131) · FunctionDef
+[源码 131–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L131) · FunctionDef
 
 验证 ptc subcalls are operations with original event sources 场景；输入与期望由该测试方法内的断言定义。
 
@@ -349,7 +349,7 @@ test_ptc_subcalls_are_operations_with_original_event_sources(self)
 <a id="s-154-4-159-71"></a>
 ### `StateTests.test_ptc_prefix_without_details_is_inherited_not_child_execution`
 
-[源码 154–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L154) · FunctionDef
+[源码 154–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L154) · FunctionDef
 
 验证 ptc prefix without details is inherited not child execution 场景；输入与期望由该测试方法内的断言定义。
 
@@ -370,7 +370,7 @@ test_ptc_prefix_without_details_is_inherited_not_child_execution(self)
 <a id="s-161-4-169-74"></a>
 ### `StateTests.test_ptc_metadata_rejects_raw_arguments_and_missing_identity`
 
-[源码 161–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L161) · FunctionDef
+[源码 161–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L161) · FunctionDef
 
 验证 ptc metadata rejects raw arguments and missing identity 场景；输入与期望由该测试方法内的断言定义。
 
@@ -391,7 +391,7 @@ test_ptc_metadata_rejects_raw_arguments_and_missing_identity(self)
 <a id="s-171-4-187-88"></a>
 ### `StateTests.test_native_and_ptc_same_raw_call_id_are_isolated_execution_domains`
 
-[源码 171–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L171) · FunctionDef
+[源码 171–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L171) · FunctionDef
 
 验证 native and ptc same raw call id are isolated execution domains 场景；输入与期望由该测试方法内的断言定义。
 
@@ -412,7 +412,7 @@ test_native_and_ptc_same_raw_call_id_are_isolated_execution_domains(self)
 <a id="s-189-4-201-71"></a>
 ### `StateTests.test_inherited_stitched_sources_never_claim_child_owned_execution`
 
-[源码 189–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L189) · FunctionDef
+[源码 189–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L189) · FunctionDef
 
 验证 inherited stitched sources never claim child owned execution 场景；输入与期望由该测试方法内的断言定义。
 
@@ -433,7 +433,7 @@ test_inherited_stitched_sources_never_claim_child_owned_execution(self)
 <a id="s-203-4-213-48"></a>
 ### `StateTests.test_inherited_prefix_requires_no_raw_call_data_and_creates_no_owned_operation`
 
-[源码 203–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L203) · FunctionDef
+[源码 203–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L203) · FunctionDef
 
 验证 inherited prefix requires no raw call data and creates no owned operation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -454,7 +454,7 @@ test_inherited_prefix_requires_no_raw_call_data_and_creates_no_owned_operation(s
 <a id="s-215-4-230-47"></a>
 ### `StateTests.test_surface_replacement_is_not_a_new_execution_or_result`
 
-[源码 215–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L215) · FunctionDef
+[源码 215–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L215) · FunctionDef
 
 验证 surface replacement is not a new execution or result 场景；输入与期望由该测试方法内的断言定义。
 
@@ -475,7 +475,7 @@ test_surface_replacement_is_not_a_new_execution_or_result(self)
 <a id="s-232-4-245-82"></a>
 ### `StateTests.test_sync_rejects_conflicts_gaps_reordering_and_log_truncation`
 
-[源码 232–245 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L232) · FunctionDef
+[源码 232–245 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L232) · FunctionDef
 
 验证 sync rejects conflicts gaps reordering and log truncation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -496,7 +496,7 @@ test_sync_rejects_conflicts_gaps_reordering_and_log_truncation(self)
 <a id="s-247-4-257-73"></a>
 ### `StateTests.test_sync_allowlist_rejects_body_and_unverified_claims_atomically`
 
-[源码 247–257 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L247) · FunctionDef
+[源码 247–257 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L247) · FunctionDef
 
 验证 sync allowlist rejects body and unverified claims atomically 场景；输入与期望由该测试方法内的断言定义。
 
@@ -517,7 +517,7 @@ test_sync_allowlist_rejects_body_and_unverified_claims_atomically(self)
 <a id="s-259-4-265-72"></a>
 ### `StateTests.test_duplicate_tool_identity_rolls_back_whole_batch`
 
-[源码 259–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L259) · FunctionDef
+[源码 259–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L259) · FunctionDef
 
 验证 duplicate tool identity rolls back whole batch 场景；输入与期望由该测试方法内的断言定义。
 
@@ -538,7 +538,7 @@ test_duplicate_tool_identity_rolls_back_whole_batch(self)
 <a id="s-267-4-276-78"></a>
 ### `StateTests.test_sync_crash_replay_is_durable_and_idempotent_after_restart`
 
-[源码 267–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L267) · FunctionDef
+[源码 267–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L267) · FunctionDef
 
 验证 sync crash replay is durable and idempotent after restart 场景；输入与期望由该测试方法内的断言定义。
 
@@ -559,7 +559,7 @@ test_sync_crash_replay_is_durable_and_idempotent_after_restart(self)
 <a id="s-278-4-287-94"></a>
 ### `StateTests.test_outer_transaction_commit_and_rollback_are_owned_by_caller`
 
-[源码 278–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L278) · FunctionDef
+[源码 278–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L278) · FunctionDef
 
 验证 outer transaction commit and rollback are owned by caller 场景；输入与期望由该测试方法内的断言定义。
 
@@ -580,7 +580,7 @@ test_outer_transaction_commit_and_rollback_are_owned_by_caller(self)
 <a id="s-289-4-298-74"></a>
 ### `StateTests.test_failed_call_inside_outer_transaction_rolls_back_only_its_savepoint`
 
-[源码 289–298 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L289) · FunctionDef
+[源码 289–298 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L289) · FunctionDef
 
 验证 failed call inside outer transaction rolls back only its savepoint 场景；输入与期望由该测试方法内的断言定义。
 
@@ -601,7 +601,7 @@ test_failed_call_inside_outer_transaction_rolls_back_only_its_savepoint(self)
 <a id="s-300-4-315-78"></a>
 ### `StateTests.test_cas_versions_history_and_explicit_old_ref`
 
-[源码 300–315 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L300) · FunctionDef
+[源码 300–315 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L300) · FunctionDef
 
 验证 cas versions history and explicit old ref 场景；输入与期望由该测试方法内的断言定义。
 
@@ -622,7 +622,7 @@ test_cas_versions_history_and_explicit_old_ref(self)
 <a id="s-317-4-327-89"></a>
 ### `StateTests.test_resource_request_retry_returns_original_version_without_repointing`
 
-[源码 317–327 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L317) · FunctionDef
+[源码 317–327 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L317) · FunctionDef
 
 验证 resource request retry returns original version without repointing 场景；输入与期望由该测试方法内的断言定义。
 
@@ -643,7 +643,7 @@ test_resource_request_retry_returns_original_version_without_repointing(self)
 <a id="s-329-4-346-79"></a>
 ### `StateTests.test_multisession_snapshots_and_project_namespace_access_boundaries`
 
-[源码 329–346 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L329) · FunctionDef
+[源码 329–346 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L329) · FunctionDef
 
 验证 multisession snapshots and project namespace access boundaries 场景；输入与期望由该测试方法内的断言定义。
 
@@ -664,7 +664,7 @@ test_multisession_snapshots_and_project_namespace_access_boundaries(self)
 <a id="s-348-4-355-57"></a>
 ### `StateTests.test_path_validation_includes_windows_escapes_and_normalization`
 
-[源码 348–355 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L348) · FunctionDef
+[源码 348–355 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L348) · FunctionDef
 
 验证 path validation includes windows escapes and normalization 场景；输入与期望由该测试方法内的断言定义。
 
@@ -685,7 +685,7 @@ test_path_validation_includes_windows_escapes_and_normalization(self)
 <a id="s-357-4-376-48"></a>
 ### `StateTests.test_read_bounds_use_characters_and_only_explicit_read_returns_full_text`
 
-[源码 357–376 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L357) · FunctionDef
+[源码 357–376 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L357) · FunctionDef
 
 验证 read bounds use characters and only explicit read returns full text 场景；输入与期望由该测试方法内的断言定义。
 
@@ -706,7 +706,7 @@ test_read_bounds_use_characters_and_only_explicit_read_returns_full_text(self)
 <a id="s-378-4-387-53"></a>
 ### `StateTests.test_content_objects_deduplicate_across_versions_and_are_immutable`
 
-[源码 378–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L378) · FunctionDef
+[源码 378–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L378) · FunctionDef
 
 验证 content objects deduplicate across versions and are immutable 场景；输入与期望由该测试方法内的断言定义。
 
@@ -727,7 +727,7 @@ test_content_objects_deduplicate_across_versions_and_are_immutable(self)
 <a id="s-389-4-402-58"></a>
 ### `StateTests.test_corrupted_content_and_summary_fail_integrity_check_without_leaking_text`
 
-[源码 389–402 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L389) · FunctionDef
+[源码 389–402 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L389) · FunctionDef
 
 验证 corrupted content and summary fail integrity check without leaking text 场景；输入与期望由该测试方法内的断言定义。
 
@@ -748,7 +748,7 @@ test_corrupted_content_and_summary_fail_integrity_check_without_leaking_text(sel
 <a id="s-404-4-414-90"></a>
 ### `StateTests.test_operation_association_requires_same_scope_and_does_not_infer_file_write`
 
-[源码 404–414 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L404) · FunctionDef
+[源码 404–414 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L404) · FunctionDef
 
 验证 operation association requires same scope and does not infer file write 场景；输入与期望由该测试方法内的断言定义。
 
@@ -769,7 +769,7 @@ test_operation_association_requires_same_scope_and_does_not_infer_file_write(sel
 <a id="s-416-4-440-77"></a>
 ### `StateTests.test_summary_sources_are_immutable_version_refs_and_verification_unproven`
 
-[源码 416–440 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L416) · FunctionDef
+[源码 416–440 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L416) · FunctionDef
 
 验证 summary sources are immutable version refs and verification unproven 场景；输入与期望由该测试方法内的断言定义。
 
@@ -790,7 +790,7 @@ test_summary_sources_are_immutable_version_refs_and_verification_unproven(self)
 <a id="s-442-4-446-85"></a>
 ### `StateTests.test_parameterized_values_do_not_execute_sql`
 
-[源码 442–446 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L442) · FunctionDef
+[源码 442–446 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L442) · FunctionDef
 
 验证 parameterized values do not execute sql 场景；输入与期望由该测试方法内的断言定义。
 
@@ -811,7 +811,7 @@ test_parameterized_values_do_not_execute_sql(self)
 <a id="s-448-4-451-84"></a>
 ### `StateTests.test_foreign_keys_remain_valid`
 
-[源码 448–451 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L448) · FunctionDef
+[源码 448–451 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L448) · FunctionDef
 
 验证 foreign keys remain valid 场景；输入与期望由该测试方法内的断言定义。
 
@@ -832,7 +832,7 @@ test_foreign_keys_remain_valid(self)
 <a id="s-453-4-463-29"></a>
 ### `StateTests.test_two_connections_cas_rejects_stale_snapshot`
 
-[源码 453–463 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L453) · FunctionDef
+[源码 453–463 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L453) · FunctionDef
 
 验证 two connections cas rejects stale snapshot 场景；输入与期望由该测试方法内的断言定义。
 
@@ -853,7 +853,7 @@ test_two_connections_cas_rejects_stale_snapshot(self)
 <a id="s-465-4-473-78"></a>
 ### `StateTests.test_connection_close_discards_uncommitted_events_then_replay_recovers`
 
-[源码 465–473 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L465) · FunctionDef
+[源码 465–473 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L465) · FunctionDef
 
 验证 connection close discards uncommitted events then replay recovers 场景；输入与期望由该测试方法内的断言定义。
 
@@ -874,7 +874,7 @@ test_connection_close_discards_uncommitted_events_then_replay_recovers(self)
 <a id="s-475-4-487-52"></a>
 ### `StateTests.test_mid_store_failure_rolls_back_object_version_pointer_and_request`
 
-[源码 475–487 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L475) · FunctionDef
+[源码 475–487 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L475) · FunctionDef
 
 验证 mid store failure rolls back object version pointer and request 场景；输入与期望由该测试方法内的断言定义。
 
@@ -895,7 +895,7 @@ test_mid_store_failure_rolls_back_object_version_pointer_and_request(self)
 <a id="s-477-8-478-82"></a>
 ### `StateTests.test_mid_store_failure_rolls_back_object_version_pointer_and_request.fail`
 
-[源码 477–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L477) · FunctionDef
+[源码 477–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L477) · FunctionDef
 
 立即抛出当前模块定义的受控异常。
 
@@ -920,7 +920,7 @@ fail(*args)
 <a id="s-489-4-502-25"></a>
 ### `StateTests.test_unknown_future_schema_is_not_silently_downgraded`
 
-[源码 489–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L489) · FunctionDef
+[源码 489–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L489) · FunctionDef
 
 验证 unknown future schema is not silently downgraded 场景；输入与期望由该测试方法内的断言定义。
 
@@ -941,7 +941,7 @@ test_unknown_future_schema_is_not_silently_downgraded(self)
 <a id="s-504-4-522-25"></a>
 ### `StateTests.test_unreleased_draft_schema_is_rejected_without_rebuilding_or_altering_data`
 
-[源码 504–522 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_state.py#L504) · FunctionDef
+[源码 504–522 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_state.py#L504) · FunctionDef
 
 验证 unreleased draft schema is rejected without rebuilding or altering data 场景；输入与期望由该测试方法内的断言定义。
 

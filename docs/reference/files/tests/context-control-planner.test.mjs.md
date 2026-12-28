@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -49,7 +49,7 @@
 <a id="s-6-0-13-1"></a>
 ### `fixture`
 
-[源码 6–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L6) · FunctionDeclaration
+[源码 6–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L6) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -74,7 +74,7 @@ fixture()
 <a id="s-7-43-9-55"></a>
 ### `fixture.回调:Array.from@7:43`
 
-[源码 7–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L7) · ArrowFunctionExpression
+[源码 7–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L7) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -94,7 +94,7 @@ fixture()
 <a id="s-10-26-10-108"></a>
 ### `fixture.回调:pages.map@10:26`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L10) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -113,7 +113,7 @@ fixture()
 <a id="s-14-0-17-1"></a>
 ### `freeze`
 
-[源码 14–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L14) · FunctionDeclaration
+[源码 14–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L14) · FunctionDeclaration
 
 递归冻结对象，阻止执行计划被后续代码原地修改。
 
@@ -134,7 +134,7 @@ freeze(value)
 <a id="s-19-37-27-1"></a>
 ### `回调:test@19:37`
 
-[源码 19–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L19) · ArrowFunctionExpression
+[源码 19–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L19) · ArrowFunctionExpression
 
 验证场景：冻结快照可直接预览；推荐的完整页通过实际换页所用结构检查。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -155,7 +155,7 @@ freeze(value)
 <a id="s-22-28-22-56"></a>
 ### `回调:test@19:37.回调:candidates.some@22:28`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L22) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@19:37 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -174,7 +174,7 @@ freeze(value)
 <a id="s-23-39-23-67"></a>
 ### `回调:test@19:37.回调:candidates.filter@23:39`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L23) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@19:37 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -193,7 +193,7 @@ freeze(value)
 <a id="s-29-33-39-1"></a>
 ### `回调:test@29:33`
 
-[源码 29–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L29) · ArrowFunctionExpression
+[源码 29–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L29) · ArrowFunctionExpression
 
 验证场景：保护由新任务依赖重新计算，旧版本保护不会单调残留。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -214,7 +214,7 @@ freeze(value)
 <a id="s-33-45-33-80"></a>
 ### `回调:test@29:33.回调:blocked.protection_basis.find@33:45`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L33) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@29:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -233,7 +233,7 @@ freeze(value)
 <a id="s-41-34-58-1"></a>
 ### `回调:test@41:34`
 
-[源码 41–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L41) · ArrowFunctionExpression
+[源码 41–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L41) · ArrowFunctionExpression
 
 验证场景：整页与正文只共享保护，开放步骤不能通过正文投影绕过。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -254,7 +254,7 @@ freeze(value)
 <a id="s-60-32-68-1"></a>
 ### `回调:test@60:32`
 
-[源码 60–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L60) · ArrowFunctionExpression
+[源码 60–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L60) · ArrowFunctionExpression
 
 验证场景：截断目录使用全历史位置，缺观察和冷恢复仍受保护。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -275,7 +275,7 @@ freeze(value)
 <a id="s-70-35-77-1"></a>
 ### `回调:test@70:35`
 
-[源码 70–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L70) · ArrowFunctionExpression
+[源码 70–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L70) · ArrowFunctionExpression
 
 验证场景：候选只选能放进当前批次的页，排序稳定且不修改候选数组。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -296,7 +296,7 @@ freeze(value)
 <a id="s-73-26-73-46"></a>
 ### `回调:test@70:35.回调:pages.map@73:26`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L73) · ArrowFunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L73) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@70:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -315,7 +315,7 @@ freeze(value)
 <a id="s-76-29-76-49"></a>
 ### `回调:test@70:35.回调:pages.map@76:29`
 
-[源码 76–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/context-control-planner.test.mjs#L76) · ArrowFunctionExpression
+[源码 76–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-control-planner.test.mjs#L76) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@70:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

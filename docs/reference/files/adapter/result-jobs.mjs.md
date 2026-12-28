@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs)
 
 ## 这个文件解决什么问题
 
@@ -39,7 +39,7 @@
 <a id="s-18-13-18-82"></a>
 ### `fail`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L18) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -64,7 +64,7 @@ fail(code)
 <a id="s-19-21-20-36"></a>
 ### `validSession`
 
-[源码 19–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L19) · ArrowFunctionExpression
+[源码 19–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L19) · ArrowFunctionExpression
 
 校验当前操作会话身份。
 
@@ -85,7 +85,7 @@ validSession(value)
 <a id="s-21-17-21-101"></a>
 ### `validRef`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L21) · ArrowFunctionExpression
 
 校验固定来源引用的形状。
 
@@ -106,7 +106,7 @@ validRef(value)
 <a id="s-24-7-96-1"></a>
 ### `createResultJobs`
 
-[源码 24–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L24) · FunctionDeclaration
+[源码 24–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L24) · FunctionDeclaration
 
 创建界面工具结果后台作业管理器。
 
@@ -131,7 +131,7 @@ createResultJobs(projection)
 <a id="s-28-15-28-61"></a>
 ### `createResultJobs.view`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L28) · ArrowFunctionExpression
 
 把内部状态转换成对外只读视图。
 
@@ -152,7 +152,7 @@ view(job)
 <a id="s-30-2-53-3"></a>
 ### `createResultJobs.execute`
 
-[源码 30–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L30) · FunctionDeclaration
+[源码 30–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L30) · FunctionDeclaration
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -174,7 +174,7 @@ async execute(session, job)
 <a id="s-39-16-39-49"></a>
 ### `createResultJobs.execute.回调:['ref', 'source_seq', 'surface_seq', 'status', 'bytes', 'noop', 'queued_action',.filter@39:16`
 
-[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L39) · ArrowFunctionExpression
+[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L39) · ArrowFunctionExpression
 
 筛选保留项。它属于 createResultJobs.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -195,7 +195,7 @@ async execute(session, job)
 <a id="s-39-55-39-97"></a>
 ### `createResultJobs.execute.回调:['ref', 'source_seq', 'surface_seq', 'status', 'bytes', 'noop', 'queued_action',.filter(…).map@39:55`
 
-[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L39) · ArrowFunctionExpression
+[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L39) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createResultJobs.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -216,7 +216,7 @@ async execute(session, job)
 <a id="s-56-8-56-53"></a>
 ### `createResultJobs.read`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L56) · FunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L56) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -237,7 +237,7 @@ read(session)
 <a id="s-57-9-80-5"></a>
 ### `createResultJobs.start`
 
-[源码 57–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L57) · FunctionExpression
+[源码 57–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L57) · FunctionExpression
 
 冻结当前显式意图并启动后台作业，返回作业状态。
 
@@ -261,7 +261,7 @@ start(session, action, value)
 <a id="s-68-41-68-84"></a>
 ### `createResultJobs.start.回调:[...jobs].find@68:41`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L68) · ArrowFunctionExpression
+[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L68) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createResultJobs.start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -280,7 +280,7 @@ start(session, action, value)
 <a id="s-78-43-78-70"></a>
 ### `createResultJobs.start.回调:Promise.resolve(…).then@78:43`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L78) · ArrowFunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L78) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createResultJobs.start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -301,7 +301,7 @@ start(session, action, value)
 <a id="s-81-11-94-5"></a>
 ### `createResultJobs.dispose`
 
-[源码 81–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L81) · FunctionExpression
+[源码 81–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L81) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -322,7 +322,7 @@ dispose()
 <a id="s-84-19-92-7"></a>
 ### `createResultJobs.dispose.回调:IIFE@84:19`
 
-[源码 84–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L84) · ArrowFunctionExpression
+[源码 84–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L84) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createResultJobs.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -343,7 +343,7 @@ async 回调:IIFE@84:19()
 <a id="s-89-58-89-76"></a>
 ### `createResultJobs.dispose.回调:IIFE@84:19.回调:[...jobs.values()].map@89:58`
 
-[源码 89–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/result-jobs.mjs#L89) · ArrowFunctionExpression
+[源码 89–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/result-jobs.mjs#L89) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createResultJobs.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs)
 
 ## 这个文件解决什么问题
 
@@ -90,7 +90,7 @@
 <a id="s-5-13-5-72"></a>
 ### `fail`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L5) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -115,7 +115,7 @@ fail(code)
 <a id="s-6-14-6-126"></a>
 ### `valid`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L6) · ArrowFunctionExpression
 
 校验当前模块身份或输入的基本形状。
 
@@ -136,7 +136,7 @@ valid(value)
 <a id="s-10-7-238-1"></a>
 ### `createControlCoordinator`
 
-[源码 10–238 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L10) · FunctionDeclaration
+[源码 10–238 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L10) · FunctionDeclaration
 
 创建按会话串行的控制协调器，管理动作、账本和恢复。
 
@@ -163,7 +163,7 @@ createControlCoordinator(ctx, transport, { access, signals } = {})
 <a id="s-14-15-14-84"></a>
 ### `createControlCoordinator.call`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L14) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -187,7 +187,7 @@ call(id, op, input = {}, signal)
 <a id="s-15-16-15-101"></a>
 ### `createControlCoordinator.check`
 
-[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L15) · ArrowFunctionExpression
+[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L15) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -208,7 +208,7 @@ check(signal)
 <a id="s-16-2-27-3"></a>
 ### `createControlCoordinator.exclusive`
 
-[源码 16–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L16) · FunctionDeclaration
+[源码 16–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L16) · FunctionDeclaration
 
 给同会话动作排队，持有执行权期间运行回调。
 
@@ -233,7 +233,7 @@ exclusive(id, work, kind = 'host')
 <a id="s-23-20-23-103"></a>
 ### `createControlCoordinator.exclusive.release`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L23) · ArrowFunctionExpression
 
 释放当前模块占用的租约、观察、容量或排队槽位。
 
@@ -254,7 +254,7 @@ release()
 <a id="s-24-14-24-115"></a>
 ### `createControlCoordinator.exclusive.回调:task.then@24:14`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L24) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.exclusive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -275,7 +275,7 @@ release()
 <a id="s-25-6-25-114"></a>
 ### `createControlCoordinator.exclusive.回调:task.then@25:6`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L25) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.exclusive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -296,7 +296,7 @@ release()
 <a id="s-28-2-32-3"></a>
 ### `createControlCoordinator.record`
 
-[源码 28–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L28) · FunctionDeclaration
+[源码 28–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L28) · FunctionDeclaration
 
 记录当前模块的已观察事件或回执。
 
@@ -321,7 +321,7 @@ async record(id, row, state, detail = row.detail ?? {}, result = null)
 <a id="s-33-2-46-3"></a>
 ### `createControlCoordinator.reconcile`
 
-[源码 33–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L33) · FunctionDeclaration
+[源码 33–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L33) · FunctionDeclaration
 
 依据持久账本和宿主观察核对未知提交结果。
 
@@ -343,7 +343,7 @@ async reconcile(id, context)
 <a id="s-47-2-106-3"></a>
 ### `createControlCoordinator.execute`
 
-[源码 47–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L47) · FunctionDeclaration
+[源码 47–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L47) · FunctionDeclaration
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -366,7 +366,7 @@ async execute(id, options, use)
 <a id="s-54-99-54-107"></a>
 ### `createControlCoordinator.execute.回调:writes.get(…).catch@54:99`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L54) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 createControlCoordinator.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -385,7 +385,7 @@ async execute(id, options, use)
 <a id="s-55-25-105-5"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25`
 
-[源码 55–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L55) · ArrowFunctionExpression
+[源码 55–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L55) · ArrowFunctionExpression
 
 在同会话执行权内提交工作。它属于 createControlCoordinator.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -412,7 +412,7 @@ async 回调:exclusive@55:25()
 <a id="s-68-30-68-70"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.signal`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L68) · FunctionExpression
+[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L68) · FunctionExpression
 
 提供或派生当前操作的取消信号。
 
@@ -431,7 +431,7 @@ signal()
 <a id="s-69-14-69-61"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.retain`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L69) · FunctionExpression
+[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L69) · FunctionExpression
 
 保留尚不能安全释放的资源占用。
 
@@ -452,7 +452,7 @@ retain(task)
 <a id="s-70-13-70-52"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.check`
 
-[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L70) · FunctionExpression
+[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L70) · FunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -473,7 +473,7 @@ check()
 <a id="s-71-22-73-9"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.prepared`
 
-[源码 71–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L71) · FunctionExpression
+[源码 71–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L71) · FunctionExpression
 
 记录计划已具备执行条件或输入已准备的状态。
 
@@ -494,7 +494,7 @@ async prepared(detail = {})
 <a id="s-74-20-78-9"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.intent`
 
-[源码 74–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L74) · FunctionExpression
+[源码 74–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L74) · FunctionExpression
 
 在执行跨域动作前记录明确提交意图。
 
@@ -515,7 +515,7 @@ async intent(detail = row.detail)
 <a id="s-80-19-88-7"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.work`
 
-[源码 80–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L80) · ArrowFunctionExpression
+[源码 80–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L80) · ArrowFunctionExpression
 
 执行冻结计划中已经批准的具体工作。
 
@@ -536,7 +536,7 @@ async work(supplied)
 <a id="s-92-114-94-11"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.回调:access.withWrite@92:114`
 
-[源码 92–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L92) · ArrowFunctionExpression
+[源码 92–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L92) · ArrowFunctionExpression
 
 在受控写租约内执行本次操作。它属于 createControlCoordinator.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -557,7 +557,7 @@ async work(supplied)
 <a id="s-99-41-99-49"></a>
 ### `createControlCoordinator.execute.回调:exclusive@55:25.回调:settled.catch@99:41`
 
-[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L99) · ArrowFunctionExpression
+[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L99) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 createControlCoordinator.execute 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -576,7 +576,7 @@ async work(supplied)
 <a id="s-107-19-119-3"></a>
 ### `createControlCoordinator.stateFor`
 
-[源码 107–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L107) · ArrowFunctionExpression
+[源码 107–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L107) · ArrowFunctionExpression
 
 取得或创建指定会话的协调器状态。
 
@@ -597,7 +597,7 @@ stateFor(agent)
 <a id="s-111-41-111-74"></a>
 ### `createControlCoordinator.stateFor.回调:[...entries].find@111:41`
 
-[源码 111–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L111) · ArrowFunctionExpression
+[源码 111–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L111) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createControlCoordinator.stateFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -616,7 +616,7 @@ stateFor(agent)
 <a id="s-120-2-125-3"></a>
 ### `createControlCoordinator.retry`
 
-[源码 120–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L120) · FunctionDeclaration
+[源码 120–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L120) · FunctionDeclaration
 
 按原请求身份处理重试或恢复，仍需核对原始依据。
 
@@ -638,7 +638,7 @@ retry(state, delay)
 <a id="s-123-29-123-81"></a>
 ### `createControlCoordinator.retry.回调:setTimeout@123:29`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L123) · ArrowFunctionExpression
 
 在计时结束时处理当前等待。它属于 createControlCoordinator.retry 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -659,7 +659,7 @@ retry(state, delay)
 <a id="s-126-2-156-3"></a>
 ### `createControlCoordinator.pump`
 
-[源码 126–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L126) · FunctionDeclaration
+[源码 126–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L126) · FunctionDeclaration
 
 从队列选择下一项合法工作并启动。
 
@@ -680,7 +680,7 @@ pump()
 <a id="s-133-27-137-5"></a>
 ### `createControlCoordinator.pump.回调:Promise.resolve(…).then@133:27`
 
-[源码 133–137 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L133) · ArrowFunctionExpression
+[源码 133–137 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L133) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -706,7 +706,7 @@ async 回调:Promise.resolve(…).then@133:27()
 <a id="s-137-12-143-5"></a>
 ### `createControlCoordinator.pump.回调:Promise.resolve(…).then(…).then@137:12`
 
-[源码 137–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L137) · ArrowFunctionExpression
+[源码 137–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L137) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -727,7 +727,7 @@ async 回调:Promise.resolve(…).then@133:27()
 <a id="s-143-7-149-5"></a>
 ### `createControlCoordinator.pump.回调:Promise.resolve(…).then(…).then@143:7`
 
-[源码 143–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L143) · ArrowFunctionExpression
+[源码 143–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L143) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -748,7 +748,7 @@ async 回调:Promise.resolve(…).then@133:27()
 <a id="s-149-12-155-5"></a>
 ### `createControlCoordinator.pump.回调:Promise.resolve(…).then(…).then(…).then@149:12`
 
-[源码 149–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L149) · ArrowFunctionExpression
+[源码 149–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L149) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -769,7 +769,7 @@ async 回调:Promise.resolve(…).then@133:27()
 <a id="s-152-23-152-50"></a>
 ### `createControlCoordinator.pump.回调:Promise.resolve(…).then(…).then(…).then@149:12.回调:queueMicrotask@152:23`
 
-[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L152) · ArrowFunctionExpression
+[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L152) · ArrowFunctionExpression
 
 执行 queueMicrotask 在此位置委托的工作。它属于 createControlCoordinator.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -790,7 +790,7 @@ async 回调:Promise.resolve(…).then@133:27()
 <a id="s-157-2-173-3"></a>
 ### `createControlCoordinator.schedule`
 
-[源码 157–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L157) · FunctionDeclaration
+[源码 157–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L157) · FunctionDeclaration
 
 安排后续合法时机的工作，不直接证明提交成功。
 
@@ -814,7 +814,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-162-57-162-95"></a>
 ### `createControlCoordinator.schedule.回调:state.promise.then@162:57`
 
-[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L162) · ArrowFunctionExpression
+[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L162) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator.schedule 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -835,7 +835,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-170-32-170-73"></a>
 ### `createControlCoordinator.schedule.匿名函数@170`
 
-[源码 170–170 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L170) · ArrowFunctionExpression
+[源码 170–170 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L170) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -856,7 +856,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-175-28-175-119"></a>
 ### `createControlCoordinator.回调:ctx.on@175:28`
 
-[源码 175–175 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L175) · ArrowFunctionExpression
+[源码 175–175 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L175) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -877,7 +877,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-175-76-175-115"></a>
 ### `createControlCoordinator.回调:ctx.on@175:28.回调:queueMicrotask@175:76`
 
-[源码 175–175 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L175) · ArrowFunctionExpression
+[源码 175–175 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L175) · ArrowFunctionExpression
 
 执行 queueMicrotask 在此位置委托的工作。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -898,7 +898,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-176-27-176-125"></a>
 ### `createControlCoordinator.回调:ctx.on@176:27`
 
-[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L176) · ArrowFunctionExpression
+[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L176) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -919,7 +919,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-177-28-182-5"></a>
 ### `createControlCoordinator.回调:ctx.on@177:28`
 
-[源码 177–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L177) · ArrowFunctionExpression
+[源码 177–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L177) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -941,7 +941,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-179-78-181-7"></a>
 ### `createControlCoordinator.回调:ctx.on@177:28.回调:call(…).then@179:78`
 
-[源码 179–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L179) · ArrowFunctionExpression
+[源码 179–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L179) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -962,7 +962,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-181-15-181-23"></a>
 ### `createControlCoordinator.回调:ctx.on@177:28.回调:call(…).then(…).catch@181:15`
 
-[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L181) · ArrowFunctionExpression
+[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L181) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -981,7 +981,7 @@ schedule(agent, { reset = false, demand = false } = {})
 <a id="s-183-29-189-5"></a>
 ### `createControlCoordinator.回调:ctx.on@183:29`
 
-[源码 183–189 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L183) · ArrowFunctionExpression
+[源码 183–189 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L183) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1003,7 +1003,7 @@ async 回调:ctx.on@183:29({ agent, signal }, next)
 <a id="s-190-29-194-5"></a>
 ### `createControlCoordinator.回调:ctx.on@190:29`
 
-[源码 190–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L190) · ArrowFunctionExpression
+[源码 190–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L190) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createControlCoordinator 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1024,7 +1024,7 @@ async 回调:ctx.on@183:29({ agent, signal }, next)
 <a id="s-198-20-198-114"></a>
 ### `createControlCoordinator.registerRecovery`
 
-[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L198) · FunctionExpression
+[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L198) · FunctionExpression
 
 为动作登记恢复对账处理器。
 
@@ -1050,7 +1050,7 @@ registerRecovery(action, recover)
 <a id="s-198-80-198-111"></a>
 ### `createControlCoordinator.registerRecovery.匿名函数@198`
 
-[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L198) · ArrowFunctionExpression
+[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L198) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1071,7 +1071,7 @@ registerRecovery(action, recover)
 <a id="s-199-16-199-76"></a>
 ### `createControlCoordinator.registerStep`
 
-[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L199) · FunctionExpression
+[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L199) · FunctionExpression
 
 登记真实模型步骤边界的处理器。
 
@@ -1096,7 +1096,7 @@ registerStep(step)
 <a id="s-199-49-199-73"></a>
 ### `createControlCoordinator.registerStep.匿名函数@199`
 
-[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L199) · ArrowFunctionExpression
+[源码 199–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L199) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1117,7 +1117,7 @@ registerStep(step)
 <a id="s-200-16-205-5"></a>
 ### `createControlCoordinator.registerIdle`
 
-[源码 200–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L200) · FunctionExpression
+[源码 200–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L200) · FunctionExpression
 
 登记宿主空闲维护边界的处理器。
 
@@ -1142,7 +1142,7 @@ registerIdle(worker)
 <a id="s-203-76-203-97"></a>
 ### `createControlCoordinator.registerIdle.回调:queueMicrotask@203:76`
 
-[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L203) · ArrowFunctionExpression
+[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L203) · ArrowFunctionExpression
 
 执行 queueMicrotask 在此位置委托的工作。它属于 createControlCoordinator.registerIdle 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1163,7 +1163,7 @@ registerIdle(worker)
 <a id="s-204-13-204-41"></a>
 ### `createControlCoordinator.registerIdle.匿名函数@204`
 
-[源码 204–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L204) · ArrowFunctionExpression
+[源码 204–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L204) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1182,7 +1182,7 @@ registerIdle(worker)
 <a id="s-206-11-206-57"></a>
 ### `createControlCoordinator.runtime`
 
-[源码 206–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L206) · FunctionExpression
+[源码 206–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L206) · FunctionExpression
 
 返回协调器的运行边界和在途状态。
 
@@ -1203,7 +1203,7 @@ runtime(id)
 <a id="s-207-10-207-53"></a>
 ### `createControlCoordinator.status`
 
-[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L207) · FunctionExpression
+[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L207) · FunctionExpression
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -1224,7 +1224,7 @@ status(id)
 <a id="s-208-10-217-5"></a>
 ### `createControlCoordinator.review`
 
-[源码 208–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L208) · FunctionExpression
+[源码 208–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L208) · FunctionExpression
 
 记录人工对未知提交的复核结果，不重放原宿主动作。
 
@@ -1247,7 +1247,7 @@ review(id, request_id, { state, note } = {})
 <a id="s-209-27-216-7"></a>
 ### `createControlCoordinator.review.回调:exclusive@209:27`
 
-[源码 209–216 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L209) · ArrowFunctionExpression
+[源码 209–216 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L209) · ArrowFunctionExpression
 
 在同会话执行权内提交工作。它属于 createControlCoordinator.review 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1268,7 +1268,7 @@ async 回调:exclusive@209:27()
 <a id="s-218-11-218-85"></a>
 ### `createControlCoordinator.recover`
 
-[源码 218–218 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L218) · FunctionExpression
+[源码 218–218 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L218) · FunctionExpression
 
 恢复或核对先前未完成操作，具体处理由所属模块决定。
 
@@ -1290,7 +1290,7 @@ recover(id, context = {})
 <a id="s-218-53-218-81"></a>
 ### `createControlCoordinator.recover.回调:exclusive@218:53`
 
-[源码 218–218 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L218) · ArrowFunctionExpression
+[源码 218–218 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L218) · ArrowFunctionExpression
 
 在同会话执行权内提交工作。它属于 createControlCoordinator.recover 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1311,7 +1311,7 @@ recover(id, context = {})
 <a id="s-219-15-228-5"></a>
 ### `createControlCoordinator.local`
 
-[源码 219–228 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L219) · FunctionExpression
+[源码 219–228 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L219) · FunctionExpression
 
 通过协调器执行只需本地事务的动作。
 
@@ -1335,7 +1335,7 @@ async local(id, work, signal, { background: isBackground = false } = {})
 <a id="s-223-93-223-101"></a>
 ### `createControlCoordinator.local.回调:writes.get(…).catch@223:93`
 
-[源码 223–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L223) · ArrowFunctionExpression
+[源码 223–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L223) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 createControlCoordinator.local 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1354,7 +1354,7 @@ async local(id, work, signal, { background: isBackground = false } = {})
 <a id="s-224-43-225-89"></a>
 ### `createControlCoordinator.local.回调:exclusive@224:43`
 
-[源码 224–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L224) · ArrowFunctionExpression
+[源码 224–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L224) · ArrowFunctionExpression
 
 在同会话执行权内提交工作。它属于 createControlCoordinator.local 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1375,7 +1375,7 @@ async 回调:exclusive@224:43()
 <a id="s-229-8-229-147"></a>
 ### `createControlCoordinator.tick`
 
-[源码 229–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L229) · FunctionExpression
+[源码 229–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L229) · FunctionExpression
 
 在当前合法边界驱动一次调度处理。
 
@@ -1397,7 +1397,7 @@ tick(id, signal)
 <a id="s-229-45-229-113"></a>
 ### `createControlCoordinator.tick.回调:this.local@229:45`
 
-[源码 229–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L229) · ArrowFunctionExpression
+[源码 229–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L229) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 createControlCoordinator.tick 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1418,7 +1418,7 @@ tick(id, signal)
 <a id="s-230-17-236-5"></a>
 ### `createControlCoordinator.dispose`
 
-[源码 230–236 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L230) · FunctionExpression
+[源码 230–236 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L230) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -1439,7 +1439,7 @@ async dispose()
 <a id="s-231-54-231-102"></a>
 ### `createControlCoordinator.dispose.回调:offs.forEach@231:54`
 
-[源码 231–231 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L231) · ArrowFunctionExpression
+[源码 231–231 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L231) · ArrowFunctionExpression
 
 逐项执行当前副作用。它属于 createControlCoordinator.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1460,7 +1460,7 @@ async dispose()
 <a id="s-234-81-234-95"></a>
 ### `createControlCoordinator.dispose.回调:[...entries.values()].map@234:81`
 
-[源码 234–234 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/control/coordinator.mjs#L234) · ArrowFunctionExpression
+[源码 234–234 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/coordinator.mjs#L234) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createControlCoordinator.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

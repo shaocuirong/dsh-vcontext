@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -45,7 +45,7 @@
 <a id="s-8-26-14-1"></a>
 ### `回调:test@8:26`
 
-[源码 8–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L8) · ArrowFunctionExpression
+[源码 8–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L8) · ArrowFunctionExpression
 
 验证场景：宿主窗口仅用同口径投影绘制剩余空间。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -66,7 +66,7 @@
 <a id="s-11-33-11-58"></a>
 ### `回调:test@8:26.回调:view.items.reduce@11:33`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L11) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 回调:test@8:26 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -86,7 +86,7 @@
 <a id="s-16-31-26-1"></a>
 ### `回调:test@16:31`
 
-[源码 16–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L16) · ArrowFunctionExpression
+[源码 16–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L16) · ArrowFunctionExpression
 
 验证场景：统一展示保留来源边界，交付目录引用不冒充正文。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -107,7 +107,7 @@ async 回调:test@16:31()
 <a id="s-18-30-19-137"></a>
 ### `回调:test@16:31.read`
 
-[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L18) · FunctionExpression
+[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L18) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -132,7 +132,7 @@ async read()
 <a id="s-20-12-20-85"></a>
 ### `回调:test@16:31.delivery`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L20) · FunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L20) · FunctionExpression
 
 取得或创建本次目录交付跟踪状态。
 
@@ -155,7 +155,7 @@ delivery()
 <a id="s-28-26-39-1"></a>
 ### `回调:test@28:26`
 
-[源码 28–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L28) · ArrowFunctionExpression
 
 验证场景：矩形切块面积与权重一致且坐标不越界。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -176,7 +176,7 @@ delivery()
 <a id="s-29-43-29-86"></a>
 ### `回调:test@28:26.回调:Array.from@29:43`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L29) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@28:26 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -198,7 +198,7 @@ delivery()
 <a id="s-30-29-30-54"></a>
 ### `回调:test@28:26.回调:pages.reduce@30:29`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L30) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 回调:test@28:26 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -218,7 +218,7 @@ delivery()
 <a id="s-41-41-50-1"></a>
 ### `回调:test@41:41`
 
-[源码 41–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/workbench.test.mjs#L41) · ArrowFunctionExpression
+[源码 41–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/workbench.test.mjs#L41) · ArrowFunctionExpression
 
 验证场景：历史阅读投影保留重复事件、思考和未知内容块，文本不当作 HTML。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 

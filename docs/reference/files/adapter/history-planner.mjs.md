@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-planner.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-planner.mjs)
 
 ## 这个文件解决什么问题
 
@@ -31,7 +31,7 @@
 <a id="s-6-0-8-1"></a>
 ### `fail`
 
-[源码 6–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-planner.mjs#L6) · FunctionDeclaration
+[源码 6–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-planner.mjs#L6) · FunctionDeclaration
 
 立即抛出当前模块定义的受控异常。
 
@@ -57,7 +57,7 @@ fail(code, message)
 <a id="s-14-7-45-1"></a>
 ### `quotaTrial`
 
-[源码 14–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-planner.mjs#L14) · FunctionDeclaration
+[源码 14–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-planner.mjs#L14) · FunctionDeclaration
 
 按候选历史页预估容量准入结果。
 
@@ -83,7 +83,7 @@ quotaTrial(plan, options = {})
 <a id="s-24-21-36-3"></a>
 ### `quotaTrial.回调:plan.pages.forEach@24:21`
 
-[源码 24–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-planner.mjs#L24) · ArrowFunctionExpression
+[源码 24–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-planner.mjs#L24) · ArrowFunctionExpression
 
 逐项执行当前副作用。它属于 quotaTrial 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -105,7 +105,7 @@ quotaTrial(plan, options = {})
 <a id="s-52-7-80-1"></a>
 ### `planHistoryPageOut`
 
-[源码 52–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-planner.mjs#L52) · FunctionDeclaration
+[源码 52–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-planner.mjs#L52) · FunctionDeclaration
 
 试算历史页换出与容量限制，形成待执行计划。
 
@@ -131,7 +131,7 @@ planHistoryPageOut(plan, options = {})
 <a id="s-65-37-65-68"></a>
 ### `planHistoryPageOut.回调:plan.pages.findIndex@65:37`
 
-[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/history-planner.mjs#L65) · ArrowFunctionExpression
+[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-planner.mjs#L65) · ArrowFunctionExpression
 
 执行 plan.pages.findIndex 在此位置委托的工作。它属于 planHistoryPageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

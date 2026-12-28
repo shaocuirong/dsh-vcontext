@@ -1,4 +1,36 @@
-# v0.18.2 验证记录
+# v0.19.0 验证记录
+
+验证日期：2026-12-28。本版修复 DSH 0.3 兼容并新增两阶段自动换页。验证在隔离工作树与临时会话/数据库中进行，未修改正式数据库、主目录或本机 profile。
+
+| 范围 | 本版结果 |
+|---|---|
+| 运行版本 | DSH CLI/SDK 0.3.0-rc.3，Cordis 4.2.1，宿主内嵌 Node 24.22.3；隔离工作树的锁文件与依赖树一致 |
+| 模块加载与预览探针 | 宿主内嵌 Node 24 加载 `index.mjs`、`adapter/**/*.mjs` 通过；真实 Session + 投影 + `dsh-context@0.100.0` 探针：大恢复返回 `request_capacity`、小恢复 `within_capacity`、投影不等价返回 `preview_projection_unavailable`，真实会话与 Store 未改变 |
+| Node / SDK 回归 | **354 通过，0 失败，0 取消，0 跳过**；23 个测试迁移到 `dsh-session-store`/`dsh-session-data`，PTC 测试使用真实 `tool-registry-ptc` 0.3.0-rc.3 |
+| Python 回归 | **291 通过，0 失败，0 跳过**；新增 `threshold_then_turns` 默认值、阈值只武装、真实用户轮次触发、重复轮次去重、重启持久化、受保护页/目标不可达重试、手动归档与旧库增量迁移用例 |
+| 新策略行为 | 尚无保存策略的命名空间默认 63% 武装、每 1 个新用户轮次按 value 归档到 ≤50%、保留最近 3 页、core/受保护页与原文；达到目标解除 armed，未达目标保持并下轮重试；旧 manual/turns/threshold/either 保持原语义，已有保存策略不改写 |
+| 客户端产物 | `npm run build:client` 重建 `lib/client.js`，`npm run check:client` 通过；设置面板提供“阈值后按轮次”选项与说明 |
+| 版本与本地链接 | `package.json`、`package-lock.json` 根与 `packages[""]`、`pyproject.toml`、README、CHANGELOG、安装文档同步 `0.19.0`；`npm run check:release` 通过 |
+| 文档生成与覆盖 | `npm run docs:build` 重建源码、测试与版本引用；`npm run docs:check` 通过（覆盖数量见生成索引与 coverage.json） |
+| 环境检查 | `npm run doctor` 通过；未修改正式数据库与配置 |
+| 真实供应商质量、费用与缓存收益 | 本版未执行 |
+| 正式宿主重启及正式 profile 部署 | 本版未执行；分支提交/发布不等同于已部署到本机正式插件目录 |
+| 远端 CI / GitHub Release | 以推送与发布后的实际结果为准，不用本地结果冒充远端结果 |
+
+主要复验命令（Node 测试通过宿主内嵌 Node，即 `ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" --test tests/*.test.mjs`）：
+
+```sh
+npm run docs:build
+npm run docs:check
+npm run check:release
+npm run check:client
+npm run doctor
+ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" --test tests/*.test.mjs
+python -m unittest discover -s tests -v
+```
+
+
+## 历史发布验证记录（v0.18.2）
 
 验证日期：2026-11-02。本版重写文档并增加文档维护工具，没有修改插件运行时业务行为。验证使用临时会话/数据库，不覆盖正式数据。
 

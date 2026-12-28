@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -80,7 +80,7 @@
 <a id="s-6-13-6-64"></a>
 ### `tick`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L6) · ArrowFunctionExpression
 
 在当前合法边界驱动一次调度处理。
 
@@ -101,7 +101,7 @@ tick()
 <a id="s-6-31-6-63"></a>
 ### `tick.匿名函数@6`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L6) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -122,7 +122,7 @@ tick()
 <a id="s-7-17-11-1"></a>
 ### `deferred`
 
-[源码 7–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L7) · ArrowFunctionExpression
+[源码 7–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L7) · ArrowFunctionExpression
 
 内部辅助声明 deferred，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -147,7 +147,7 @@ deferred()
 <a id="s-9-30-9-74"></a>
 ### `deferred.匿名函数@9`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L9) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -167,7 +167,7 @@ deferred()
 <a id="s-13-84-44-1"></a>
 ### `回调:test@13:84`
 
-[源码 13–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L13) · ArrowFunctionExpression
+[源码 13–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L13) · ArrowFunctionExpression
 
 验证场景：accepted requests coalesce only the identical running action in one session。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -188,7 +188,7 @@ async 回调:test@13:84(t)
 <a id="s-16-41-16-93"></a>
 ### `回调:test@13:84.project`
 
-[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L16) · FunctionExpression
+[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L16) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -209,7 +209,7 @@ project(...args)
 <a id="s-16-108-16-113"></a>
 ### `回调:test@13:84.dispose`
 
-[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L16) · FunctionExpression
+[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L16) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -228,7 +228,7 @@ async dispose()
 <a id="s-17-10-17-30"></a>
 ### `回调:test@13:84.回调:t.after@17:10`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L17) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@13:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -249,7 +249,7 @@ async dispose()
 <a id="s-22-16-22-65"></a>
 ### `回调:test@13:84.回调:assert.throws@22:16`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L22) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@13:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -270,7 +270,7 @@ async dispose()
 <a id="s-23-16-23-67"></a>
 ### `回调:test@13:84.回调:assert.throws@23:16`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L23) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@13:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -291,7 +291,7 @@ async dispose()
 <a id="s-46-91-66-1"></a>
 ### `回调:test@46:91`
 
-[源码 46–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L46) · ArrowFunctionExpression
+[源码 46–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L46) · ArrowFunctionExpression
 
 验证场景：completed jobs can be followed by a distinct restore and read stays session-scoped。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -312,7 +312,7 @@ async 回调:test@46:91(t)
 <a id="s-49-17-49-129"></a>
 ### `回调:test@46:91.project`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L49) · FunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L49) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -338,7 +338,7 @@ async project(session, value)
 <a id="s-50-17-50-147"></a>
 ### `回调:test@46:91.restore`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L50) · FunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L50) · FunctionExpression
 
 发起所在模块的恢复动作；页恢复、结果恢复和快照目标的语义不同。
 
@@ -364,7 +364,7 @@ async restore(session, value)
 <a id="s-51-17-51-22"></a>
 ### `回调:test@46:91.dispose`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L51) · FunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L51) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -383,7 +383,7 @@ async dispose()
 <a id="s-53-10-53-30"></a>
 ### `回调:test@46:91.回调:t.after@53:10`
 
-[源码 53–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L53) · ArrowFunctionExpression
+[源码 53–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L53) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@46:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -404,7 +404,7 @@ async dispose()
 <a id="s-69-81-86-3"></a>
 ### `回调:test@69:81`
 
-[源码 69–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L69) · ArrowFunctionExpression
+[源码 69–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L69) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@69:81 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -425,7 +425,7 @@ async 回调:test@69:81(t)
 <a id="s-71-43-74-5"></a>
 ### `回调:test@69:81.project`
 
-[源码 71–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L71) · FunctionExpression
+[源码 71–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L71) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -450,7 +450,7 @@ project()
 <a id="s-74-20-74-25"></a>
 ### `回调:test@69:81.dispose`
 
-[源码 74–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L74) · FunctionExpression
+[源码 74–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L74) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -469,7 +469,7 @@ async dispose()
 <a id="s-75-12-75-32"></a>
 ### `回调:test@69:81.回调:t.after@75:12`
 
-[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L75) · ArrowFunctionExpression
+[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L75) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@69:81 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -490,7 +490,7 @@ async dispose()
 <a id="s-89-74-98-1"></a>
 ### `回调:test@89:74`
 
-[源码 89–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L89) · ArrowFunctionExpression
+[源码 89–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L89) · ArrowFunctionExpression
 
 验证场景：invalid requests are rejected before controller work is scheduled。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -511,7 +511,7 @@ async 回调:test@89:74(t)
 <a id="s-91-41-91-56"></a>
 ### `回调:test@89:74.project`
 
-[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L91) · FunctionExpression
+[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L91) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -530,7 +530,7 @@ project()
 <a id="s-91-71-91-76"></a>
 ### `回调:test@89:74.dispose`
 
-[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L91) · FunctionExpression
+[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L91) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -549,7 +549,7 @@ async dispose()
 <a id="s-92-10-92-30"></a>
 ### `回调:test@89:74.回调:t.after@92:10`
 
-[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L92) · ArrowFunctionExpression
+[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L92) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@89:74 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -570,7 +570,7 @@ async dispose()
 <a id="s-95-18-95-43"></a>
 ### `回调:test@89:74.回调:assert.throws@95:18`
 
-[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L95) · ArrowFunctionExpression
+[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L95) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@89:74 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -591,7 +591,7 @@ async dispose()
 <a id="s-100-86-111-1"></a>
 ### `回调:test@100:86`
 
-[源码 100–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L100) · ArrowFunctionExpression
+[源码 100–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L100) · ArrowFunctionExpression
 
 验证场景：capacity refuses new work when every slot is running without evicting any job。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -612,7 +612,7 @@ async 回调:test@100:86()
 <a id="s-102-41-102-68"></a>
 ### `回调:test@100:86.project`
 
-[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L102) · FunctionExpression
+[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L102) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -631,7 +631,7 @@ project()
 <a id="s-102-83-104-3"></a>
 ### `回调:test@100:86.dispose`
 
-[源码 102–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L102) · FunctionExpression
+[源码 102–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L102) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -652,7 +652,7 @@ async dispose()
 <a id="s-106-16-106-58"></a>
 ### `回调:test@100:86.回调:assert.throws@106:16`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L106) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@100:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -673,7 +673,7 @@ async dispose()
 <a id="s-113-78-127-1"></a>
 ### `回调:test@113:78`
 
-[源码 113–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L113) · ArrowFunctionExpression
+[源码 113–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L113) · ArrowFunctionExpression
 
 验证场景：capacity reclaims a completed slot while preserving all running slots。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -694,7 +694,7 @@ async 回调:test@113:78()
 <a id="s-115-41-117-3"></a>
 ### `回调:test@113:78.project`
 
-[源码 115–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L115) · FunctionExpression
+[源码 115–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L115) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -713,7 +713,7 @@ project(session)
 <a id="s-117-18-117-93"></a>
 ### `回调:test@113:78.dispose`
 
-[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L117) · FunctionExpression
+[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L117) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -734,7 +734,7 @@ async dispose()
 <a id="s-129-87-142-1"></a>
 ### `回调:test@129:87`
 
-[源码 129–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L129) · ArrowFunctionExpression
+[源码 129–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L129) · ArrowFunctionExpression
 
 验证场景：dispose cancels the controller before draining accepted work and is idempotent。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -755,7 +755,7 @@ async 回调:test@129:87()
 <a id="s-132-41-132-92"></a>
 ### `回调:test@129:87.project`
 
-[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L132) · FunctionExpression
+[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L132) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -776,7 +776,7 @@ project()
 <a id="s-133-17-133-88"></a>
 ### `回调:test@129:87.dispose`
 
-[源码 133–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L133) · FunctionExpression
+[源码 133–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L133) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -797,7 +797,7 @@ async dispose()
 <a id="s-141-16-141-51"></a>
 ### `回调:test@129:87.回调:assert.throws@141:16`
 
-[源码 141–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L141) · ArrowFunctionExpression
+[源码 141–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L141) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@129:87 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -818,7 +818,7 @@ async dispose()
 <a id="s-144-97-151-1"></a>
 ### `回调:test@144:97`
 
-[源码 144–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L144) · ArrowFunctionExpression
+[源码 144–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L144) · ArrowFunctionExpression
 
 验证场景：dispose immediately after acceptance never starts work on an already disposed controller。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -839,7 +839,7 @@ async 回调:test@144:97()
 <a id="s-146-41-146-56"></a>
 ### `回调:test@144:97.project`
 
-[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L146) · FunctionExpression
+[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L146) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -858,7 +858,7 @@ project()
 <a id="s-146-71-146-89"></a>
 ### `回调:test@144:97.dispose`
 
-[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L146) · FunctionExpression
+[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L146) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -877,7 +877,7 @@ async dispose()
 <a id="s-155-97-162-3"></a>
 ### `回调:test@155:97`
 
-[源码 155–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L155) · ArrowFunctionExpression
+[源码 155–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L155) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@155:97 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -898,7 +898,7 @@ async 回调:test@155:97(t)
 <a id="s-156-49-156-70"></a>
 ### `回调:test@155:97.project`
 
-[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L156) · FunctionExpression
+[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L156) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -917,7 +917,7 @@ async project()
 <a id="s-156-85-156-90"></a>
 ### `回调:test@155:97.dispose`
 
-[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L156) · FunctionExpression
+[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L156) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -936,7 +936,7 @@ async dispose()
 <a id="s-157-12-157-32"></a>
 ### `回调:test@155:97.回调:t.after@157:12`
 
-[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/result-jobs.test.mjs#L157) · ArrowFunctionExpression
+[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/result-jobs.test.mjs#L157) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@155:97 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

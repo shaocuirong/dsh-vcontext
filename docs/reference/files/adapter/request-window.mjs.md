@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/request-window.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/request-window.mjs)
 
 ## 这个文件解决什么问题
 
@@ -27,7 +27,7 @@
 <a id="s-4-7-33-1"></a>
 ### `describeRequestWindow`
 
-[源码 4–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/request-window.mjs#L4) · FunctionDeclaration
+[源码 4–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/request-window.mjs#L4) · FunctionDeclaration
 
 合并模型窗口、输入和输出预留，计算可解释的窗口状态。
 
@@ -52,7 +52,7 @@ describeRequestWindow(serialized)
 <a id="s-16-41-26-3"></a>
 ### `describeRequestWindow.回调:groups.slice(…).map@16:41`
 
-[源码 16–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/request-window.mjs#L16) · ArrowFunctionExpression
+[源码 16–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/request-window.mjs#L16) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 describeRequestWindow 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -78,7 +78,7 @@ describeRequestWindow(serialized)
 <a id="s-29-35-29-66"></a>
 ### `describeRequestWindow.回调:pages.reduce@29:35`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/request-window.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/request-window.mjs#L29) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 describeRequestWindow 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

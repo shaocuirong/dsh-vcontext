@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py)
 
 ## 这个文件解决什么问题
 
@@ -69,7 +69,7 @@
 <a id="s-14-0-387-44"></a>
 ### `SessionSnapshotTests`
 
-[源码 14–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L14) · ClassDef · 继承 `unittest.TestCase`
+[源码 14–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L14) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 SessionSnapshotTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -88,7 +88,7 @@ SessionSnapshotTests()
 <a id="s-15-4-25-55"></a>
 ### `SessionSnapshotTests.setUp`
 
-[源码 15–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L15) · FunctionDef
+[源码 15–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L15) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -109,7 +109,7 @@ setUp(self)
 <a id="s-27-4-31-17"></a>
 ### `SessionSnapshotTests.connect`
 
-[源码 27–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L27) · FunctionDef
+[源码 27–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L27) · FunctionDef
 
 内部辅助声明 connect，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -130,7 +130,7 @@ connect(self)
 <a id="s-33-4-37-20"></a>
 ### `SessionSnapshotTests.session`
 
-[源码 33–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L33) · FunctionDef
+[源码 33–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L33) · FunctionDef
 
 内部辅助声明 session，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -155,7 +155,7 @@ session(self, name, namespace='test', db=None, project='project')
 <a id="s-39-4-42-27"></a>
 ### `SessionSnapshotTests.tearDown`
 
-[源码 39–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L39) · FunctionDef
+[源码 39–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L39) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -176,7 +176,7 @@ tearDown(self)
 <a id="s-44-4-45-72"></a>
 ### `SessionSnapshotTests.revision`
 
-[源码 44–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L44) · FunctionDef
+[源码 44–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L44) · FunctionDef
 
 内部辅助声明 revision，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -198,7 +198,7 @@ revision(self, state=None)
 <a id="s-47-4-48-89"></a>
 ### `SessionSnapshotTests.save`
 
-[源码 47–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L47) · FunctionDef
+[源码 47–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L47) · FunctionDef
 
 保存当前面板或偏好中的显式修改。
 
@@ -224,7 +224,7 @@ save(self, state=None, path='core.py', content='v1', request='store', **kw)
 <a id="s-50-4-52-85"></a>
 ### `SessionSnapshotTests.freeze`
 
-[源码 50–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L50) · FunctionDef
+[源码 50–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L50) · FunctionDef
 
 递归冻结对象，阻止执行计划被后续代码原地修改。
 
@@ -248,7 +248,7 @@ freeze(self, state=None, request='freeze', **kw)
 <a id="s-54-4-60-41"></a>
 ### `SessionSnapshotTests.test_unbound_status_is_explicit_and_does_not_create_target`
 
-[源码 54–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L54) · FunctionDef
+[源码 54–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L54) · FunctionDef
 
 验证 unbound status is explicit and does not create target 场景；输入与期望由该测试方法内的断言定义。
 
@@ -269,7 +269,7 @@ test_unbound_status_is_explicit_and_does_not_create_target(self)
 <a id="s-62-4-80-73"></a>
 ### `SessionSnapshotTests.test_complete_manifest_pagination_and_exact_lazy_body`
 
-[源码 62–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L62) · FunctionDef
+[源码 62–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L62) · FunctionDef
 
 验证 complete manifest pagination and exact lazy body 场景；输入与期望由该测试方法内的断言定义。
 
@@ -290,7 +290,7 @@ test_complete_manifest_pagination_and_exact_lazy_body(self)
 <a id="s-82-4-105-74"></a>
 ### `SessionSnapshotTests.test_three_sessions_pin_independent_versions_and_detach_old_working`
 
-[源码 82–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L82) · FunctionDef
+[源码 82–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L82) · FunctionDef
 
 验证 three sessions pin independent versions and detach old working 场景；输入与期望由该测试方法内的断言定义。
 
@@ -311,7 +311,7 @@ test_three_sessions_pin_independent_versions_and_detach_old_working(self)
 <a id="s-107-4-132-47"></a>
 ### `SessionSnapshotTests.test_branch_is_complete_copy_with_safety_and_local_immutable_history`
 
-[源码 107–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L107) · FunctionDef
+[源码 107–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L107) · FunctionDef
 
 验证 branch is complete copy with safety and local immutable history 场景；输入与期望由该测试方法内的断言定义。
 
@@ -332,7 +332,7 @@ test_branch_is_complete_copy_with_safety_and_local_immutable_history(self)
 <a id="s-134-4-149-80"></a>
 ### `SessionSnapshotTests.test_create_while_pinned_freezes_effective_set_not_hidden_working`
 
-[源码 134–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L134) · FunctionDef
+[源码 134–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L134) · FunctionDef
 
 验证 create while pinned freezes effective set not hidden working 场景；输入与期望由该测试方法内的断言定义。
 
@@ -353,7 +353,7 @@ test_create_while_pinned_freezes_effective_set_not_hidden_working(self)
 <a id="s-151-4-169-91"></a>
 ### `SessionSnapshotTests.test_diff_distinguishes_content_from_branch_identity_and_pages`
 
-[源码 151–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L151) · FunctionDef
+[源码 151–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L151) · FunctionDef
 
 验证 diff distinguishes content from branch identity and pages 场景；输入与期望由该测试方法内的断言定义。
 
@@ -374,7 +374,7 @@ test_diff_distinguishes_content_from_branch_identity_and_pages(self)
 <a id="s-171-4-179-44"></a>
 ### `SessionSnapshotTests.test_resource_write_revision_and_replay_do_not_double_count`
 
-[源码 171–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L171) · FunctionDef
+[源码 171–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L171) · FunctionDef
 
 验证 resource write revision and replay do not double count 场景；输入与期望由该测试方法内的断言定义。
 
@@ -395,7 +395,7 @@ test_resource_write_revision_and_replay_do_not_double_count(self)
 <a id="s-181-4-196-82"></a>
 ### `SessionSnapshotTests.test_pinned_history_validates_manifest_once_for_all_100_rows`
 
-[源码 181–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L181) · FunctionDef
+[源码 181–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L181) · FunctionDef
 
 验证 pinned history validates manifest once for all 100 rows 场景；输入与期望由该测试方法内的断言定义。
 
@@ -416,7 +416,7 @@ test_pinned_history_validates_manifest_once_for_all_100_rows(self)
 <a id="s-198-4-208-74"></a>
 ### `SessionSnapshotTests.test_new_paths_at_capacity_are_rejected_but_update_and_retry_still_work`
 
-[源码 198–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L198) · FunctionDef
+[源码 198–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L198) · FunctionDef
 
 验证 new paths at capacity are rejected but update and retry still work 场景；输入与期望由该测试方法内的断言定义。
 
@@ -437,7 +437,7 @@ test_new_paths_at_capacity_are_rejected_but_update_and_retry_still_work(self)
 <a id="s-210-4-235-80"></a>
 ### `SessionSnapshotTests.test_old_oversized_working_set_is_observable_and_can_be_read_updated_or_pinned`
 
-[源码 210–235 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L210) · FunctionDef
+[源码 210–235 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L210) · FunctionDef
 
 验证 old oversized working set is observable and can be read updated or pinned 场景；输入与期望由该测试方法内的断言定义。
 
@@ -458,7 +458,7 @@ test_old_oversized_working_set_is_observable_and_can_be_read_updated_or_pinned(s
 <a id="s-237-4-249-66"></a>
 ### `SessionSnapshotTests.test_create_retry_preserves_later_target_and_rejects_reused_arguments`
 
-[源码 237–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L237) · FunctionDef
+[源码 237–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L237) · FunctionDef
 
 验证 create retry preserves later target and rejects reused arguments 场景；输入与期望由该测试方法内的断言定义。
 
@@ -479,7 +479,7 @@ test_create_retry_preserves_later_target_and_rejects_reused_arguments(self)
 <a id="s-251-4-265-84"></a>
 ### `SessionSnapshotTests.test_checkout_detach_and_branch_retries_do_not_revert_later_selection`
 
-[源码 251–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L251) · FunctionDef
+[源码 251–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L251) · FunctionDef
 
 验证 checkout detach and branch retries do not revert later selection 场景；输入与期望由该测试方法内的断言定义。
 
@@ -500,7 +500,7 @@ test_checkout_detach_and_branch_retries_do_not_revert_later_selection(self)
 <a id="s-267-4-279-81"></a>
 ### `SessionSnapshotTests.test_two_connections_enforce_cas_and_restart_persistence`
 
-[源码 267–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L267) · FunctionDef
+[源码 267–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L267) · FunctionDef
 
 验证 two connections enforce cas and restart persistence 场景；输入与期望由该测试方法内的断言定义。
 
@@ -521,7 +521,7 @@ test_two_connections_enforce_cas_and_restart_persistence(self)
 <a id="s-281-4-292-53"></a>
 ### `SessionSnapshotTests.test_reference_access_is_scoped_to_namespace_project_and_lists_owner`
 
-[源码 281–292 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L281) · FunctionDef
+[源码 281–292 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L281) · FunctionDef
 
 验证 reference access is scoped to namespace project and lists owner 场景；输入与期望由该测试方法内的断言定义。
 
@@ -542,7 +542,7 @@ test_reference_access_is_scoped_to_namespace_project_and_lists_owner(self)
 <a id="s-294-4-303-44"></a>
 ### `SessionSnapshotTests.test_read_and_selection_reject_corrupt_manifest`
 
-[源码 294–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L294) · FunctionDef
+[源码 294–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L294) · FunctionDef
 
 验证 read and selection reject corrupt manifest 场景；输入与期望由该测试方法内的断言定义。
 
@@ -563,7 +563,7 @@ test_read_and_selection_reject_corrupt_manifest(self)
 <a id="s-305-4-313-89"></a>
 ### `SessionSnapshotTests.test_resource_and_manifest_history_are_immutable_at_sql_boundary`
 
-[源码 305–313 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L305) · FunctionDef
+[源码 305–313 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L305) · FunctionDef
 
 验证 resource and manifest history are immutable at sql boundary 场景；输入与期望由该测试方法内的断言定义。
 
@@ -584,7 +584,7 @@ test_resource_and_manifest_history_are_immutable_at_sql_boundary(self)
 <a id="s-315-4-321-45"></a>
 ### `SessionSnapshotTests.test_tampered_manifest_entry_is_rejected_even_with_old_hash`
 
-[源码 315–321 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L315) · FunctionDef
+[源码 315–321 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L315) · FunctionDef
 
 验证 tampered manifest entry is rejected even with old hash 场景；输入与期望由该测试方法内的断言定义。
 
@@ -605,7 +605,7 @@ test_tampered_manifest_entry_is_rejected_even_with_old_hash(self)
 <a id="s-323-4-333-48"></a>
 ### `SessionSnapshotTests.test_manifest_checks_metadata_without_body_load_and_body_checks_hash_on_demand`
 
-[源码 323–333 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L323) · FunctionDef
+[源码 323–333 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L323) · FunctionDef
 
 验证 manifest checks metadata without body load and body checks hash on demand 场景；输入与期望由该测试方法内的断言定义。
 
@@ -626,7 +626,7 @@ test_manifest_checks_metadata_without_body_load_and_body_checks_hash_on_demand(s
 <a id="s-335-4-347-62"></a>
 ### `SessionSnapshotTests.test_foreign_snapshot_entry_and_donor_provenance_cannot_cross_ownership`
 
-[源码 335–347 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L335) · FunctionDef
+[源码 335–347 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L335) · FunctionDef
 
 验证 foreign snapshot entry and donor provenance cannot cross ownership 场景；输入与期望由该测试方法内的断言定义。
 
@@ -647,7 +647,7 @@ test_foreign_snapshot_entry_and_donor_provenance_cannot_cross_ownership(self)
 <a id="s-349-4-367-81"></a>
 ### `SessionSnapshotTests.test_failed_branch_and_outer_rollback_preserve_complete_old_set_and_receipts`
 
-[源码 349–367 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L349) · FunctionDef
+[源码 349–367 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L349) · FunctionDef
 
 验证 failed branch and outer rollback preserve complete old set and receipts 场景；输入与期望由该测试方法内的断言定义。
 
@@ -668,7 +668,7 @@ test_failed_branch_and_outer_rollback_preserve_complete_old_set_and_receipts(sel
 <a id="s-369-4-387-44"></a>
 ### `SessionSnapshotTests.test_empty_snapshots_bounds_and_dispatch_validation`
 
-[源码 369–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L369) · FunctionDef
+[源码 369–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L369) · FunctionDef
 
 验证 empty snapshots bounds and dispatch validation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -689,7 +689,7 @@ test_empty_snapshots_bounds_and_dispatch_validation(self)
 <a id="s-390-0-479-18"></a>
 ### `SnapshotMigrationTests`
 
-[源码 390–479 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L390) · ClassDef · 继承 `unittest.TestCase`
+[源码 390–479 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L390) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 SnapshotMigrationTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -708,7 +708,7 @@ SnapshotMigrationTests()
 <a id="s-391-4-404-18"></a>
 ### `SnapshotMigrationTests.setUp`
 
-[源码 391–404 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L391) · FunctionDef
+[源码 391–404 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L391) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -729,7 +729,7 @@ setUp(self)
 <a id="s-406-4-407-27"></a>
 ### `SnapshotMigrationTests.tearDown`
 
-[源码 406–407 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L406) · FunctionDef
+[源码 406–407 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L406) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -750,7 +750,7 @@ tearDown(self)
 <a id="s-409-4-426-70"></a>
 ### `SnapshotMigrationTests.test_published_main7_vc2_vcr1_backup_upgrade_and_old_state_are_preserved`
 
-[源码 409–426 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L409) · FunctionDef
+[源码 409–426 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L409) · FunctionDef
 
 验证 published main7 vc2 vcr1 backup upgrade and old state are preserved 场景；输入与期望由该测试方法内的断言定义。
 
@@ -771,7 +771,7 @@ test_published_main7_vc2_vcr1_backup_upgrade_and_old_state_are_preserved(self)
 <a id="s-428-4-441-78"></a>
 ### `SnapshotMigrationTests.test_migration_failure_rolls_back_schema_and_new_tables`
 
-[源码 428–441 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L428) · FunctionDef
+[源码 428–441 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L428) · FunctionDef
 
 验证 migration failure rolls back schema and new tables 场景；输入与期望由该测试方法内的断言定义。
 
@@ -792,7 +792,7 @@ test_migration_failure_rolls_back_schema_and_new_tables(self)
 <a id="s-429-8-431-69"></a>
 ### `SnapshotMigrationTests.test_migration_failure_rolls_back_schema_and_new_tables.broken`
 
-[源码 429–431 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L429) · FunctionDef
+[源码 429–431 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L429) · FunctionDef
 
 内部辅助声明 broken，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -817,7 +817,7 @@ broken(db)
 <a id="s-443-4-458-71"></a>
 ### `SnapshotMigrationTests.test_oversized_published_working_set_migrates_without_truncation_or_failure`
 
-[源码 443–458 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L443) · FunctionDef
+[源码 443–458 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L443) · FunctionDef
 
 验证 oversized published working set migrates without truncation or failure 场景；输入与期望由该测试方法内的断言定义。
 
@@ -838,7 +838,7 @@ test_oversized_published_working_set_migrates_without_truncation_or_failure(self
 <a id="s-460-4-479-18"></a>
 ### `SnapshotMigrationTests.test_unknown_main10_and_snapshot2_refused_without_overwriting_database`
 
-[源码 460–479 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/tests/test_session_snapshots.py#L460) · FunctionDef
+[源码 460–479 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_session_snapshots.py#L460) · FunctionDef
 
 验证 unknown main10 and snapshot2 refused without overwriting database 场景；输入与期望由该测试方法内的断言定义。
 

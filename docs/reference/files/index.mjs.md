@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../README.md) · [方法总索引](../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs)
+[全部目录](../README.md) · [方法总索引](../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs)
 
 ## 这个文件解决什么问题
 
@@ -52,7 +52,7 @@
 <a id="s-16-7-39-1"></a>
 ### `apply`
 
-[源码 16–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L16) · FunctionDeclaration
+[源码 16–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L16) · FunctionDeclaration
 
 将已经验证的候选应用到当前模块拥有的投影。
 
@@ -74,7 +74,7 @@ apply(ctx, config = {})
 <a id="s-26-13-26-49"></a>
 ### `apply.回调:ctx.effect@26:13`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L26) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -95,7 +95,7 @@ apply(ctx, config = {})
 <a id="s-26-19-26-49"></a>
 ### `apply.回调:ctx.effect@26:13.匿名函数@26`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L26) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -116,7 +116,7 @@ apply(ctx, config = {})
 <a id="s-27-13-27-51"></a>
 ### `apply.回调:ctx.effect@27:13`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L27) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -137,7 +137,7 @@ apply(ctx, config = {})
 <a id="s-27-19-27-51"></a>
 ### `apply.回调:ctx.effect@27:13.匿名函数@27`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L27) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -158,7 +158,7 @@ apply(ctx, config = {})
 <a id="s-28-13-28-45"></a>
 ### `apply.回调:ctx.effect@28:13`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L28) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -179,7 +179,7 @@ apply(ctx, config = {})
 <a id="s-28-19-28-45"></a>
 ### `apply.回调:ctx.effect@28:13.匿名函数@28`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L28) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -200,7 +200,7 @@ apply(ctx, config = {})
 <a id="s-29-13-29-46"></a>
 ### `apply.回调:ctx.effect@29:13`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L29) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -221,7 +221,7 @@ apply(ctx, config = {})
 <a id="s-29-19-29-46"></a>
 ### `apply.回调:ctx.effect@29:13.匿名函数@29`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L29) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -242,7 +242,7 @@ apply(ctx, config = {})
 <a id="s-30-13-30-46"></a>
 ### `apply.回调:ctx.effect@30:13`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L30) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -263,7 +263,7 @@ apply(ctx, config = {})
 <a id="s-30-19-30-46"></a>
 ### `apply.回调:ctx.effect@30:13.匿名函数@30`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L30) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -284,7 +284,7 @@ apply(ctx, config = {})
 <a id="s-31-13-31-45"></a>
 ### `apply.回调:ctx.effect@31:13`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L31) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -305,7 +305,7 @@ apply(ctx, config = {})
 <a id="s-31-19-31-45"></a>
 ### `apply.回调:ctx.effect@31:13.匿名函数@31`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L31) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -326,7 +326,7 @@ apply(ctx, config = {})
 <a id="s-33-28-35-3"></a>
 ### `apply.回调:ctx.inject@33:28`
 
-[源码 33–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L33) · ArrowFunctionExpression
+[源码 33–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L33) · ArrowFunctionExpression
 
 在宿主依赖就绪时登记服务。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -347,7 +347,7 @@ apply(ctx, config = {})
 <a id="s-34-19-34-260"></a>
 ### `apply.回调:ctx.inject@33:28.回调:carrier.effect@34:19`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L34) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -368,7 +368,7 @@ apply(ctx, config = {})
 <a id="s-36-27-38-3"></a>
 ### `apply.回调:ctx.inject@36:27`
 
-[源码 36–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L36) · ArrowFunctionExpression
+[源码 36–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L36) · ArrowFunctionExpression
 
 在宿主依赖就绪时登记服务。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -389,7 +389,7 @@ apply(ctx, config = {})
 <a id="s-37-19-37-67"></a>
 ### `apply.回调:ctx.inject@36:27.回调:carrier.effect@37:19`
 
-[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/index.mjs#L37) · ArrowFunctionExpression
+[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/index.mjs#L37) · ArrowFunctionExpression
 
 登记并返回清理动作。它属于 apply 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

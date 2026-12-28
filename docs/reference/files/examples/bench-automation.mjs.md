@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/examples/bench-automation.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/examples/bench-automation.mjs)
 
 ## 这个文件解决什么问题
 
@@ -33,7 +33,7 @@
 <a id="s-11-13-11-67"></a>
 ### `call`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/examples/bench-automation.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/examples/bench-automation.mjs#L11) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -55,7 +55,7 @@ call(op, args = {})
 <a id="s-26-43-26-66"></a>
 ### `回调:status.operations.filter@26:43`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/examples/bench-automation.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/examples/bench-automation.mjs#L26) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:status.operations.filter@26:43 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -74,7 +74,7 @@ call(op, args = {})
 <a id="s-26-76-26-99"></a>
 ### `回调:status.operations.filter(…).flatMap@26:76`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/examples/bench-automation.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/examples/bench-automation.mjs#L26) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 回调:status.operations.filter(…).flatMap@26:76 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

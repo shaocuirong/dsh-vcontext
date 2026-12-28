@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/project-root.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/project-root.mjs)
 
 ## 这个文件解决什么问题
 
@@ -25,7 +25,7 @@
 <a id="s-6-7-15-1"></a>
 ### `resolveProjectRoot`
 
-[源码 6–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/session/project-root.mjs#L6) · FunctionDeclaration
+[源码 6–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/project-root.mjs#L6) · FunctionDeclaration
 
 按宿主配置解析并规范化绑定项目根目录。
 

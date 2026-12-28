@@ -2,7 +2,7 @@
 
 先读 [从零理解设计](../DESIGN.md)，再按下方目录查文件。接口调用从 [API](../guides/API.md) 开始，论文见 [研究参考](../REFERENCES.md)。
 
-本次清点 216 个文件、3841 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
+本次清点 217 个文件、3875 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
 
 每页提供：文件中文职责、依赖、完整声明目录、签名与默认值、参数解释、直接返回路径、直接异常和调用对象。没有方法的文件明确写出用途。
 
@@ -144,7 +144,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 | [`READER-GUIDE.md`](files/docs/READER-GUIDE.md.md) | 说明文档：不写代码也能读懂：关键角色、主流程与设计取舍。没有运行方法；章节结构见下方。 | 0 |
 | [`README.md`](files/docs/README.md.md) | 说明文档：文档阅读入口。没有运行方法；章节结构见下方。 | 0 |
 | [`REFERENCES.md`](files/docs/REFERENCES.md.md) | 说明文档：论文参考与实现对应。没有运行方法；章节结构见下方。 | 0 |
-| [`VALIDATION.md`](files/docs/VALIDATION.md.md) | 说明文档：v0.18.2 验证记录。没有运行方法；章节结构见下方。 | 0 |
+| [`VALIDATION.md`](files/docs/VALIDATION.md.md) | 说明文档：v0.19.0 验证记录。没有运行方法；章节结构见下方。 | 0 |
 
 ## `docs/guides/`
 
@@ -325,7 +325,7 @@ Node/真实 SDK 和 Python 回归。测试名称说明约束场景，辅助函�
 | [`open-result-planner.test.mjs`](files/tests/open-result-planner.test.mjs.md) | 回归测试：open-result-planner。对应模块的职责是：选择开放回合内已经合法完成的工具结果候选，限制数量、大小与保护条件。开放回合并不意味着开放步骤中的任意消息都能替换。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 13 |
 | [`open-result-request.test.mjs`](files/tests/open-result-request.test.mjs.md) | 回归测试：open-result-request。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 34 |
 | [`quota-transport.test.mjs`](files/tests/quota-transport.test.mjs.md) | 回归测试：quota-transport。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 5 |
-| [`real-sdk.test.mjs`](files/tests/real-sdk.test.mjs.md) | 回归测试：real-sdk。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 8 |
+| [`real-sdk.test.mjs`](files/tests/real-sdk.test.mjs.md) | 回归测试：real-sdk。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 10 |
 | [`replacement.test.mjs`](files/tests/replacement.test.mjs.md) | 回归测试：replacement。对应模块的职责是：管理宿主压缩作业及其回执。用户发起后先拿合法维护入口，再调用宿主摘要引擎；摘要可能使用宿主配置的模型，因此与离线换出页不同。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 41 |
 | [`request-window.test.mjs`](files/tests/request-window.test.mjs.md) | 回归测试：request-window。对应模块的职责是：把模型窗口、输入估算和输出预留整理成一个可解释的窗口视图。展示哪些量已知、剩余空间如何算，避免把来源大小当成请求大小。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 5 |
 | [`resource-capture.test.mjs`](files/tests/resource-capture.test.mjs.md) | 回归测试：resource-capture。对应模块的职责是：显式采集绑定项目内一个 UTF-8 文件。检查开关、路径和宿主 fs 能力后存成不可变资源；不会自动遍历整个磁盘，也不允许模型冒充宿主版本证明。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 21 |
@@ -335,7 +335,8 @@ Node/真实 SDK 和 Python 回归。测试名称说明约束场景，辅助函�
 | [`routes.test.mjs`](files/tests/routes.test.mjs.md) | 回归测试：routes。对应模块的职责是：本机工作台的 HTTP 入口。浏览器不能直接访问 Python stdin，因此本文件验证请求来源、会话、字段、正文大小和方法后，再转给对应服务。HTTP 成功状态仍须检查 JSON 中的 ok。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 106 |
 | [`service.test.mjs`](files/tests/service.test.mjs.md) | 回归测试：service。对应模块的职责是：常驻进程通道。复用 Python 服务、按请求编号匹配响应、维护服务代次并处理超时和取消。读操作取消可以丢弃响应；写操作取消后不能证明未写入，因此需要停止进程并把结果视为未确认。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 14 |
 | [`session-access.test.mjs`](files/tests/session-access.test.mjs.md) | 回归测试：session-access。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 96 |
-| [`session-bridge.test.mjs`](files/tests/session-bridge.test.mjs.md) | 回归测试：session-bridge。对应模块的职责是：把宿主日志的只读切面同步到 SQLite。同步游标只在确认写入后推进；重复事件按原有身份核对，工具调用和结果合成结构化操作记录。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 92 |
+| [`session-bridge.test.mjs`](files/tests/session-bridge.test.mjs.md) | 回归测试：session-bridge。对应模块的职责是：把宿主日志的只读切面同步到 SQLite。同步游标只在确认写入后推进；重复事件按原有身份核对，工具调用和结果合成结构化操作记录。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 93 |
+| [`session-fixture.mjs`](files/tests/session-fixture.mjs.md) | 回归测试：session-fixture。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 12 |
 | [`session-snapshots.test.mjs`](files/tests/session-snapshots.test.mjs.md) | 回归测试：session-snapshots。对应模块的职责是：资源快照的宿主控制器。冻结请求身份和载荷、验证修订、同步会话，再调用内核；切换的是已登记资源清单，不会切换磁盘文件或清空聊天。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 55 |
 | [`session-write.test.mjs`](files/tests/session-write.test.mjs.md) | 回归测试：session-write。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 47 |
 | [`snapshot-request.test.mjs`](files/tests/snapshot-request.test.mjs.md) | 回归测试：snapshot-request。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 25 |
@@ -353,7 +354,7 @@ Node/真实 SDK 和 Python 回归。测试名称说明约束场景，辅助函�
 | [`test_kernel.py`](files/tests/test_kernel.py.md) | 回归测试：kernel。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 10 |
 | [`test_migrations.py`](files/tests/test_migrations.py.md) | 回归测试：migrations。对应模块的职责是：旧库增量升级前的一致性备份。通过 SQLite backup API 复制到带唯一后缀的新文件，不覆盖已有备份或用户配置。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 5 |
 | [`test_quota.py`](files/tests/test_quota.py.md) | 回归测试：quota。对应模块的职责是：L2 在线集合的配额账本。区分已用容量与预留容量，在短事务中准入、释放或提交。utf8-bytes-div3-v1 是本地估算器，不是供应商 tokenizer。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 18 |
-| [`test_replacement.py`](files/tests/test_replacement.py.md) | 回归测试：replacement。对应模块的职责是：管理宿主压缩作业及其回执。用户发起后先拿合法维护入口，再调用宿主摘要引擎；摘要可能使用宿主配置的模型，因此与离线换出页不同。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 12 |
+| [`test_replacement.py`](files/tests/test_replacement.py.md) | 回归测试：replacement。对应模块的职责是：管理宿主压缩作业及其回执。用户发起后先拿合法维护入口，再调用宿主摘要引擎；摘要可能使用宿主配置的模型，因此与离线换出页不同。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 30 |
 | [`test_result_chunks.py`](files/tests/test_result_chunks.py.md) | 回归测试：result-chunks。对应模块的职责是：大工具结果的分块上传和完整性验证。begin/chunk/finish 分开处理，只有来源与哈希都匹配才完成；abort 放弃尚未完成的上传。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 12 |
 | [`test_result_store.py`](files/tests/test_result_store.py.md) | 回归测试：result-store。对应模块的职责是：外置工具结果的元数据、标记和恢复计划。正文按内容哈希关联，宿主原始事件保持权威；projected/restored 标记用于对账。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 28 |
 | [`test_retrieval.py`](files/tests/test_retrieval.py.md) | 回归测试：retrieval。对应模块的职责是：内核固定来源解析和有界文本响应。统一 page/resource/summary/stage/evidence 的身份与来源边，并同时限制 Unicode 码点和完整 JSON 响应字节。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 14 |
@@ -377,7 +378,7 @@ Python 数据内核：负责 SQLite、一致性、版本、配额及持久状态
 | [`control-policy.json`](files/vcontext/control-policy.json.md) | 两种语言共享的策略数据。limits 规定批量/恢复额度，reasons 规定保护依据与解除条件，actions 规定动作权限和边界，stop_states 规定停止状态。修改它会影响实际调度。 | 0 |
 | [`control_commit.py`](files/vcontext/control_commit.py.md) | 插件侧提交账本。记录请求身份、动作、计划状态和结果，阻止冲突重放并列出需要对账的提交。不能单独证明宿主日志已经写入。 | 6 |
 | [`control_policy.py`](files/vcontext/control_policy.py.md) | Python 侧读取共享保护策略，生成带版本依据和解除条件的保护原因，与 Node 使用同一份 JSON 语义。 | 1 |
-| [`core.py`](files/vcontext/core.py.md) | 页存储内核与总分发器。管理不可变修订、core/working/archive 驻留、稳定提示词前缀、容量适配和事务，并将任务、资源、配额等操作转给专门的状态类。 | 75 |
+| [`core.py`](files/vcontext/core.py.md) | 页存储内核与总分发器。管理不可变修订、core/working/archive 驻留、稳定提示词前缀、容量适配和事务，并将任务、资源、配额等操作转给专门的状态类。 | 76 |
 | [`effects.py`](files/vcontext/effects.py.md) | 持久工具影响、文件版本观察与派生依赖。读取 freshness 时追踪来源是否变化，过期只影响当前适用性，不销毁历史原文。 | 11 |
 | [`embedding.py`](files/vcontext/embedding.py.md) | 检索用文本向量。默认词法实现可离线运行；SentenceEmbedder 按需加载可选本地模型，基础安装不需要下载语义模型。 | 8 |
 | [`evidence.py`](files/vcontext/evidence.py.md) | 带来源的导航笔记。校验来源身份、版本和嵌套层数后保存不可变内容；笔记属于未验证的派生表示，读原文仍是独立动作。 | 6 |

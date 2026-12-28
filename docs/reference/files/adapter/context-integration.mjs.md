@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/context-integration.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/context-integration.mjs)
 
 ## 这个文件解决什么问题
 
@@ -21,12 +21,12 @@
 - [`number`](context-integration.mjs.md#s-3-15-3-109)（3 行）
 - [`selectNumbers`](context-integration.mjs.md#s-4-0-6-1)（4 行）
 - [`selectNumbers.回调:keys.flatMap@5:41`](context-integration.mjs.md#s-5-41-5-109)（5 行）
-- [`readContextIntegration`](context-integration.mjs.md#s-8-7-41-1)（8 行）
+- [`readContextIntegration`](context-integration.mjs.md#s-8-7-44-1)（8 行）
 
 <a id="s-3-15-3-109"></a>
 ### `number`
 
-[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/context-integration.mjs#L3) · ArrowFunctionExpression
+[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/context-integration.mjs#L3) · ArrowFunctionExpression
 
 选取有限、可用的数字观测。
 
@@ -47,7 +47,7 @@ number(value)
 <a id="s-4-0-6-1"></a>
 ### `selectNumbers`
 
-[源码 4–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/context-integration.mjs#L4) · FunctionDeclaration
+[源码 4–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/context-integration.mjs#L4) · FunctionDeclaration
 
 从宿主观测中选出支持的有效数值。
 
@@ -69,7 +69,7 @@ selectNumbers(value, keys)
 <a id="s-5-41-5-109"></a>
 ### `selectNumbers.回调:keys.flatMap@5:41`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/context-integration.mjs#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/context-integration.mjs#L5) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 selectNumbers 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -87,10 +87,10 @@ selectNumbers(value, keys)
 
 **直接调用**：`number`。
 
-<a id="s-8-7-41-1"></a>
+<a id="s-8-7-44-1"></a>
 ### `readContextIntegration`
 
-[源码 8–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/adapter/context-integration.mjs#L8) · FunctionDeclaration
+[源码 8–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/context-integration.mjs#L8) · FunctionDeclaration
 
 读取宿主公开上下文计量，缺失时保留不可用状态。
 
@@ -119,4 +119,4 @@ readContextIntegration(ctx, session, { enabled = true, diagnostics } = {})
 - `对象字段：status、minimum`
 - `对象字段：status、as_of_seq、model、composition、counts、pressure、usage`
 
-**直接调用**：`ctx.get`、`session.snapshotProjections`、`registry.snapshot`、`String(…).slice`、`String`、`number`、`timeline.model.slice`、`selectNumbers`、`diagnostics.record`。
+**直接调用**：`ctx.get`、`registry.getProjections.bind`、`registry.snapshot.bind`、`session.snapshotProjections`、`read`、`String(…).slice`、`String`、`number`、`timeline.model.slice`、`selectNumbers`、`diagnostics.record`。

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py)
 
 ## 这个文件解决什么问题
 
@@ -58,7 +58,7 @@ L2 在线集合的配额账本。区分已用容量与预留容量，在短事�
 <a id="s-33-0-34-46"></a>
 ### `QuotaError`
 
-[源码 33–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L33) · ClassDef · 继承 `ValueError`
+[源码 33–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L33) · ClassDef · 继承 `ValueError`
 
 配额输入或账本状态不合法的异常类型。
 
@@ -77,7 +77,7 @@ QuotaError()
 <a id="s-37-0-46-26"></a>
 ### `QuotaExceeded`
 
-[源码 37–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L37) · ClassDef · 继承 `QuotaError`
+[源码 37–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L37) · ClassDef · 继承 `QuotaError`
 
 准入容量超限的异常，携带已用、预留、请求和上限数据。
 
@@ -96,7 +96,7 @@ QuotaExceeded()
 <a id="s-40-4-46-26"></a>
 ### `QuotaExceeded.__init__`
 
-[源码 40–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L40) · FunctionDef
+[源码 40–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L40) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -123,7 +123,7 @@ __init__(self, message, kind=None, used=0, reserved=0, requested=0, limit=0)
 <a id="s-49-0-59-59"></a>
 ### `estimate_tokens`
 
-[源码 49–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L49) · FunctionDef
+[源码 49–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L49) · FunctionDef
 
 以 UTF-8 字节数除以 3 向上取整作本地估算，并标注估算器。
 
@@ -149,7 +149,7 @@ estimate_tokens(text)
 <a id="s-62-0-63-82"></a>
 ### `_unit_id`
 
-[源码 62–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L62) · FunctionDef
+[源码 62–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L62) · FunctionDef
 
 按项目身份和逻辑键计算配额单元身份。
 
@@ -171,7 +171,7 @@ _unit_id(project, unit_key)
 <a id="s-66-0-69-16"></a>
 ### `_text`
 
-[源码 66–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L66) · FunctionDef
+[源码 66–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L66) · FunctionDef
 
 验证字符串类型、长度和允许内容。
 
@@ -198,7 +198,7 @@ _text(value, label, maximum=512)
 <a id="s-72-0-75-16"></a>
 ### `_integer`
 
-[源码 72–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L72) · FunctionDef
+[源码 72–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L72) · FunctionDef
 
 验证整数范围，并排除布尔值冒充整数。
 
@@ -226,7 +226,7 @@ _integer(value, label, minimum=0, maximum=MAX_TOKENS)
 <a id="s-78-0-84-16"></a>
 ### `_ratio`
 
-[源码 78–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L78) · FunctionDef
+[源码 78–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L78) · FunctionDef
 
 验证有限且位于 0 到 1 之间的比例。
 
@@ -253,7 +253,7 @@ _ratio(value, label)
 <a id="s-87-0-109-14"></a>
 ### `_atomic`
 
-[源码 87–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L87) · FunctionDef
+[源码 87–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L87) · FunctionDef
 
 给状态或配额方法添加事务/保存点及失败回滚。
 
@@ -272,7 +272,7 @@ _atomic(method)
 <a id="s-89-4-108-17"></a>
 ### `_atomic.run`
 
-[源码 89–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L89) · FunctionDef
+[源码 89–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L89) · FunctionDef
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -297,7 +297,7 @@ run(self, *args, **kwargs)
 <a id="s-112-0-167-100"></a>
 ### `install_quota_schema`
 
-[源码 112–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L112) · FunctionDef
+[源码 112–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L112) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -323,7 +323,7 @@ install_quota_schema(db)
 <a id="s-170-0-517-51"></a>
 ### `QuotaLedger`
 
-[源码 170–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L170) · ClassDef
+[源码 170–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L170) · ClassDef
 
 管理在线逻辑单元、会话/项目容量和预留的账本。
 
@@ -342,7 +342,7 @@ QuotaLedger()
 <a id="s-173-4-184-28"></a>
 ### `QuotaLedger.__init__`
 
-[源码 173–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L173) · FunctionDef
+[源码 173–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L173) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -372,7 +372,7 @@ __init__(self, db, scope, project='default', defaults=None)
 <a id="s-186-4-190-89"></a>
 ### `QuotaLedger.page_unit`
 
-[源码 186–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L186) · FunctionDef
+[源码 186–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L186) · FunctionDef
 
 将页面版本转成在线配额单元。
 
@@ -404,7 +404,7 @@ page_unit(self, page_id, version, text)
 <a id="s-192-4-193-36"></a>
 ### `QuotaLedger.ensure_config`
 
-[源码 192–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L192) · FunctionDef
+[源码 192–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L192) · FunctionDef
 
 确保配额默认配置存在，并保留已持久化设置。
 
@@ -425,7 +425,7 @@ ensure_config(self)
 <a id="s-196-4-214-29"></a>
 ### `QuotaLedger._ensure_config`
 
-[源码 196–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L196) · FunctionDef
+[源码 196–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L196) · FunctionDef
 
 在当前事务内初始化缺失的配额配置。
 
@@ -452,7 +452,7 @@ _ensure_config(self)
 <a id="s-216-4-223-21"></a>
 ### `QuotaLedger._config`
 
-[源码 216–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L216) · FunctionDef
+[源码 216–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L216) · FunctionDef
 
 读取作用域实际使用的配额配置。
 
@@ -474,7 +474,7 @@ _config(self)
 <a id="s-225-4-249-9"></a>
 ### `QuotaLedger._usage`
 
-[源码 225–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L225) · FunctionDef
+[源码 225–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L225) · FunctionDef
 
 计算会话或项目已用与预留容量。
 
@@ -500,7 +500,7 @@ _usage(self, exclude_reservation=None)
 <a id="s-251-4-283-9"></a>
 ### `QuotaLedger._status`
 
-[源码 251–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L251) · FunctionDef
+[源码 251–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L251) · FunctionDef
 
 合并容量、上限和水位状态。
 
@@ -526,7 +526,7 @@ _status(self, usage=None)
 <a id="s-286-4-287-29"></a>
 ### `QuotaLedger.status`
 
-[源码 286–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L286) · FunctionDef
+[源码 286–287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L286) · FunctionDef
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -549,7 +549,7 @@ status(self)
 <a id="s-290-4-309-29"></a>
 ### `QuotaLedger.configure`
 
-[源码 290–309 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L290) · FunctionDef
+[源码 290–309 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L290) · FunctionDef
 
 校验并更新当前模块支持的策略参数。
 
@@ -580,7 +580,7 @@ configure(self, session_max_tokens=None, project_max_tokens=None, high_watermark
 <a id="s-311-4-324-21"></a>
 ### `QuotaLedger._normalize_units`
 
-[源码 311–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L311) · FunctionDef
+[源码 311–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L311) · FunctionDef
 
 验证批量在线单元并合并重复身份。
 
@@ -607,7 +607,7 @@ _normalize_units(self, units)
 <a id="s-327-4-373-77"></a>
 ### `QuotaLedger.admit`
 
-[源码 327–373 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L327) · FunctionDef
+[源码 327–373 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L327) · FunctionDef
 
 在容量允许时登记在线成员；超限拒绝。
 
@@ -645,7 +645,7 @@ admit(self, units, operation='admit', enforce=True, exclude_reservation=None)
 <a id="s-375-4-384-21"></a>
 ### `QuotaLedger._normalize_keys`
 
-[源码 375–384 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L375) · FunctionDef
+[源码 375–384 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L375) · FunctionDef
 
 校验待释放单元的键列表。
 
@@ -671,7 +671,7 @@ _normalize_keys(self, unit_keys)
 <a id="s-387-4-408-56"></a>
 ### `QuotaLedger.release`
 
-[源码 387–408 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L387) · FunctionDef
+[源码 387–408 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L387) · FunctionDef
 
 释放当前模块占用的租约、观察、容量或排队槽位。
 
@@ -706,7 +706,7 @@ release(self, unit_keys, operation='release', strict=False)
 <a id="s-410-4-411-99"></a>
 ### `QuotaLedger.release_page`
 
-[源码 410–411 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L410) · FunctionDef
+[源码 410–411 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L410) · FunctionDef
 
 从配额账本释放指定页面版本。
 
@@ -730,7 +730,7 @@ release_page(self, page_id, version, strict=False)
 <a id="s-414-4-432-92"></a>
 ### `QuotaLedger.reserve`
 
-[源码 414–432 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L414) · FunctionDef
+[源码 414–432 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L414) · FunctionDef
 
 在慢速跨域操作前预留容量。
 
@@ -766,7 +766,7 @@ reserve(self, tokens, operation='reserve', ttl_seconds=300)
 <a id="s-435-4-452-66"></a>
 ### `QuotaLedger.commit`
 
-[源码 435–452 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L435) · FunctionDef
+[源码 435–452 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L435) · FunctionDef
 
 核对预留并提交真实在线成员。
 
@@ -801,7 +801,7 @@ commit(self, reservation_id, units)
 <a id="s-455-4-464-83"></a>
 ### `QuotaLedger.release_reservation`
 
-[源码 455–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L455) · FunctionDef
+[源码 455–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L455) · FunctionDef
 
 释放未使用的预留容量。
 
@@ -834,7 +834,7 @@ release_reservation(self, reservation_id)
 <a id="s-467-4-489-29"></a>
 ### `QuotaLedger.sync`
 
-[源码 467–489 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L467) · FunctionDef
+[源码 467–489 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L467) · FunctionDef
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -866,7 +866,7 @@ sync(self, units, enforce=False, operation='sync', managed_prefix=None)
 <a id="s-491-4-517-51"></a>
 ### `QuotaLedger.dispatch`
 
-[源码 491–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.18.2/vcontext/quota.py#L491) · FunctionDef
+[源码 491–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/quota.py#L491) · FunctionDef
 
 将操作名映射到允许的方法，拒绝未知操作和无效参数。
 
