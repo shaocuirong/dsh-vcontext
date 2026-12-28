@@ -7,7 +7,8 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime } from '@deepseek-ai/dsh-llm';
-import { KNOWN_SESSION_EVENT_TYPES, Session, SessionStore } from '@deepseek-ai/dsh-session';
+import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';
 import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
@@ -96,19 +97,19 @@ test('native Surface archive removes old chat and tool content while V4 replay k
   const artifact = restoreReleasedV4Artifact({ header: structuredClone(session.header),
     events: structuredClone(session.snapshotEvents()), inheritedEventCount: session.inheritedEventCount },
   KNOWN_SESSION_EVENT_TYPES);
-  const replay = Session.create(session.id, artifact.events, artifact.header, artifact.inheritedEventCount);
+  const replay = replaySession(session.id, artifact.events, artifact.header, artifact.inheritedEventCount);
   assert.deepEqual(replay.deriveMessages(), session.deriveMessages());
 });
 
 test('next real AgentLoop request uses archived Surface rather than the old chat', async t => {
   const root = new Context();
-  new SystemPrompt(root, {});
   new SessionStore(root);
-  const agents = new AgentRegistry(root);
   new SessionProjectionRegistry(root);
+  await root.plugin(SystemPrompt, {});
+  await root.plugin(AgentRegistry); const agents = root.agents;
   const llm = new LlmRuntime(root);
-  new ToolRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  useNativeTools(new ToolRuntime(root));
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   const requests = [];
   class OfflineAdapter extends LlmAdapter {
     async *stream() {
@@ -282,7 +283,7 @@ for (const [position, sourceIndex, expectedCount] of [
     const artifact = restoreReleasedV4Artifact({ header: structuredClone(session.header),
       events: structuredClone(session.snapshotEvents()), inheritedEventCount: session.inheritedEventCount },
     KNOWN_SESSION_EVENT_TYPES);
-    const replay = Session.create(session.id, artifact.events, artifact.header, artifact.inheritedEventCount);
+    const replay = replaySession(session.id, artifact.events, artifact.header, artifact.inheritedEventCount);
     assert.deepEqual(replay.deriveMessages(), session.deriveMessages());
   });
 }

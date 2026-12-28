@@ -8,7 +8,8 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime } from '@deepseek-ai/dsh-llm';
-import { KNOWN_SESSION_EVENT_TYPES, Session, SessionStore } from '@deepseek-ai/dsh-session';
+import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';
 import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
@@ -36,11 +37,12 @@ async function fixture(t, loop = false, nativePressure = false) {
       const fiber = root.plugin(dshContext, {});
       if (fiber.inertia) await fiber.inertia;
     }
-    new SystemPrompt(root, {});
-    const agents = new AgentRegistry(root);
+    await root.plugin(SystemPrompt, {});
+    await root.plugin(AgentRegistry);
+    const agents = root.agents;
     const llm = new LlmRuntime(root);
-    new ToolRuntime(root);
-    new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+    useNativeTools(new ToolRuntime(root));
+    await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
     class Offline extends LlmAdapter {
       async resolveModel(provider, model) { return { provider, id: model, name: model, context: { contextWindow: 1048576 } }; }
       async *stream() {
@@ -113,7 +115,7 @@ test('default L1 organizer changes native Surface, preserves original log and re
   assert.ok((await f.transport.call(f.agent.id, 'auto_status')).accesses.some(r => r.source === 'cold'));
   const artifact = restoreReleasedV4Artifact({ header: structuredClone(f.agent.session.header),
     events: structuredClone(f.agent.session.snapshotEvents()), inheritedEventCount: 0 }, KNOWN_SESSION_EVENT_TYPES);
-  const replay = Session.create(f.agent.id, artifact.events, artifact.header, artifact.inheritedEventCount);
+  const replay = replaySession(f.agent.id, artifact.events, artifact.header, artifact.inheritedEventCount);
   assert.deepEqual(replay.deriveMessages(), f.agent.session.deriveMessages());
 });
 
@@ -154,7 +156,7 @@ test('native dsh-context on a million-token model organizes at the independent w
     provider_calls: 0, targets_absent: true, reference_readable: true }));
   const restored = restoreReleasedV4Artifact({ header: structuredClone(f.agent.session.header),
     events: structuredClone(f.agent.session.snapshotEvents()), inheritedEventCount: 0 }, KNOWN_SESSION_EVENT_TYPES);
-  assert.deepEqual(Session.create(f.agent.id, restored.events, restored.header, 0).deriveMessages(), f.agent.session.deriveMessages());
+  assert.deepEqual(replaySession(f.agent.id, restored.events, restored.header, 0).deriveMessages(), f.agent.session.deriveMessages());
 });
 
 test('input work budget is bounded by model capacity and zero opts into the entire model window', async t => {

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore } from './session-fixture.mjs';
 import { markAgentLoopRequest } from '@deepseek-ai/dsh-llm';
 import { createLiveContext, describeContext } from '../adapter/live-context.mjs';
 

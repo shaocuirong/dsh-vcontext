@@ -1,3 +1,5 @@
+import { checkSessionLog } from '@deepseek-ai/dsh-session';
+import { ArraySessionData } from '@deepseek-ai/dsh-session-data';
 import { hostFaces, accessError, validId } from './host-faces.mjs';
 import { resolveProjectRoot } from './project-root.mjs';
 import { createLifetime, waitFor } from './lifecycle.mjs';
@@ -86,9 +88,13 @@ export function createSessionAccess(ctx, { diagnostics } = {}) {
               const attached = getLive(current, id);
               if (attached) return consumeLive(scope, attached, id, consume);
               validateObservation(observation, id);
-              const session = current.prepare(id, { seed: observation.events,
-                meta: structuredClone(observation.header), inheritedEventCount: observation.inheritedEventCount ?? 0,
-                eventState: 'shared-frozen' });
+              // DSH 0.3：冷观察事件先经宿主校验为独立 ArraySessionData，再由 SessionStore.prepare(data,{mode}) 恢复 detached Session。
+              const sessionData = ctx.get('sessionData');
+              if (typeof sessionData?.getState !== 'function') throw accessError('HISTORY_UNAVAILABLE');
+              const log = checkSessionLog(id, structuredClone(observation.header), observation.events,
+                observation.inheritedEventCount ?? 0, 'shared-frozen');
+              const candidateData = new ArraySessionData(log, sessionData);
+              const session = current.prepare(candidateData, { mode: 'restore' });
               return consume(readView(ctx, session, id, 'sessionQuery.observeSession', scope, observation));
             }, retain);
           } catch (error) {

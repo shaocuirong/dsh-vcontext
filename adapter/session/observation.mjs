@@ -65,7 +65,9 @@ export function readView(ctx, session, id, source, scope, observation) {
     snapshotProjections(keys) {
       scope.check();
       const registry = ctx.get('sessionProjections');
-      return typeof registry?.snapshot === 'function' ? registry.snapshot(session, keys) : undefined;
+      const read = typeof registry?.getProjections === 'function' ? registry.getProjections.bind(registry)
+        : typeof registry?.snapshot === 'function' ? registry.snapshot.bind(registry) : null;
+      return read ? read(session, keys) : undefined;
     },
   };
   for (const name of ['deriveMessages', 'requestHeader'])

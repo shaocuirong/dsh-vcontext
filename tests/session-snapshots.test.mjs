@@ -8,7 +8,7 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime } from '@deepseek-ai/dsh-llm';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore, useNativeTools } from './session-fixture.mjs';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
 import { ToolRuntime } from '@deepseek-ai/dsh-tools';
@@ -185,14 +185,16 @@ test('pending work is bounded and unload does not wait for an uncooperative host
 test('snapshot operations use the real SDK maintenance lock and SQLite while preserving host history', async t => {
   const directory = await mkdtemp(path.join(os.tmpdir(), 'vctx-snapshot-host-'));
   const root = new Context();
-  new SystemPrompt(root, {});
-  const sessions = new SessionStore(root), agents = new AgentRegistry(root);
-  new SessionProjectionRegistry(root); new ToolRuntime(root);
+  const sessions = new SessionStore(root);
+  new SessionProjectionRegistry(root);
+  await root.plugin(SystemPrompt, {});
+  useNativeTools(new ToolRuntime(root));
+  await root.plugin(AgentRegistry); const agents = root.agents;
   const llm = new LlmRuntime(root);
   let modelCalls = 0;
   class NoRequestAdapter extends LlmAdapter { async *stream() { modelCalls++; throw new Error('snapshot must not call LLM'); } }
   llm.registerAdapter(['snapshot-offline'], new NoRequestAdapter());
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   root.provide('sessionQuery'); root.set('sessionQuery', { async observeSession(id, { signal }) {
     signal.throwIfAborted(); const session = sessions.get(id), events = session.snapshotEvents();
     return { source: 'live', header: session.header, events, cursor: events.length - 1,

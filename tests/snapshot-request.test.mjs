@@ -9,7 +9,8 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime, isAgentLoopRequest } from '@deepseek-ai/dsh-llm';
-import { KNOWN_SESSION_EVENT_TYPES, Session, SessionStore } from '@deepseek-ai/dsh-session';
+import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';
 import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
@@ -48,13 +49,13 @@ test('native plugin and AgentLoop keep pinned V3 and working V4 requests isolate
       }
     }
   }
-  new SystemPrompt(root, {});
   const sessions = new SessionStore(root);
-  const agents = new AgentRegistry(root);
   new SessionProjectionRegistry(root);
+  await root.plugin(SystemPrompt, {});
+  await root.plugin(AgentRegistry); const agents = root.agents;
   const llm = new LlmRuntime(root);
-  const tools = new ToolRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  const tools = new ToolRuntime(root); useNativeTools(tools);
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   llm.registerAdapter(['offline-snapshot-request'], new OfflineAdapter());
   root.on('llm/stream', (options, next) => {
     assert.equal(isAgentLoopRequest(options), true, 'requests must come from the native AgentLoop');
@@ -92,8 +93,8 @@ test('native plugin and AgentLoop keep pinned V3 and working V4 requests isolate
   const b = await create('snapshot-request-b', 'fixture-b');
   const signal = new AbortController().signal;
   const execute = async (agent, operation, input = {}) => {
-    const result = await tools.execute({ callId: randomUUID(), name: 'vctx', agent,
-      arguments: { operation, input: JSON.stringify(input) }, signal });
+    const batch = await tools.execute({ calls: [{ type: 'tool-call', id: randomUUID(), name: 'vctx', arguments: JSON.stringify({ operation, input: JSON.stringify(input) }) }], agent, signal });
+    const result = batch.results[0].result;
     assert.equal(result.isError, false, JSON.stringify(result));
     return result.value;
   };
@@ -164,7 +165,7 @@ test('native plugin and AgentLoop keep pinned V3 and working V4 requests isolate
     const artifact = restoreReleasedV4Artifact({ header: structuredClone(agent.session.header),
       events: structuredClone(agent.session.snapshotEvents()), inheritedEventCount: agent.session.inheritedEventCount },
     KNOWN_SESSION_EVENT_TYPES);
-    const replay = Session.create(agent.id, artifact.events, artifact.header, artifact.inheritedEventCount);
+    const replay = replaySession(agent.id, artifact.events, artifact.header, artifact.inheritedEventCount);
     assert.deepEqual(replay.deriveMessages(), agent.session.deriveMessages(), 'released V4 persistence accepts the host event log');
   }
 });

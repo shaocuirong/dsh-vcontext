@@ -8,7 +8,8 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime, isAgentLoopRequest, markAgentLoopRequest } from '@deepseek-ai/dsh-llm';
-import { SessionStore, Session, KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';
 import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
@@ -19,9 +20,9 @@ import { createEvidenceDirectory } from '../adapter/evidence-directory.mjs';
 async function fixture(t) {
   const directory = await mkdtemp(join(tmpdir(), 'vctx-evidence-'));
   const root = new Context();
-  new SystemPrompt(root, {}); new SessionStore(root); new SessionProjectionRegistry(root);
-  const agents = new AgentRegistry(root), llm = new LlmRuntime(root), tools = new ToolRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  new SessionStore(root); new SessionProjectionRegistry(root); await root.plugin(SystemPrompt, {});
+  await root.plugin(AgentRegistry); const agents = root.agents, llm = new LlmRuntime(root), tools = new ToolRuntime(root); useNativeTools(tools);
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   const seen = [], errors = []; let noteInput = null;
   class Offline extends LlmAdapter {
     async *stream() {
@@ -84,7 +85,7 @@ test('a real admitted AgentLoop tool saves a source-bound note and the next requ
   assert.ok(original.content.includes('OLD_RAW_BODY_'));
   assert.equal(JSON.stringify(f.agent.session.snapshotEvents().slice(0, prefixCount)), prefix);
   const artifact = restoreReleasedV4Artifact({ header: structuredClone(f.agent.session.header), events: structuredClone(f.agent.session.snapshotEvents()), inheritedEventCount: 0 }, KNOWN_SESSION_EVENT_TYPES);
-  assert.deepEqual(Session.create(f.agent.id, artifact.events, artifact.header, 0).deriveMessages(), f.agent.session.deriveMessages());
+  assert.deepEqual(replaySession(f.agent.id, artifact.events, artifact.header, 0).deriveMessages(), f.agent.session.deriveMessages());
   const outline = await f.control.evidenceDirectory.outline(f.agent.id);
   assert.ok(Buffer.byteLength(JSON.stringify(outline)) <= 4096);
   assert.equal(JSON.stringify(outline), JSON.stringify(await f.control.evidenceDirectory.outline(f.agent.id)));

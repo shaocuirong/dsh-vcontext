@@ -1,11 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { Session } from '@deepseek-ai/dsh-session';
+import { createStandaloneSession } from './session-fixture.mjs';
 import { segmentHistoryPages } from '../adapter/history-segmenter.mjs';
 import { planOpenResults } from '../adapter/open-result-planner.mjs';
 
 function fixture() {
-  const session = Session.create('open-planner');
+  const session = createStandaloneSession('open-planner');
   session.append('turn/start', { turn: 1 });
   let context;
   for (let step = 1; step <= 11; step++) {

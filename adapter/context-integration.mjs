@@ -10,10 +10,13 @@ export function readContextIntegration(ctx, session, { enabled = true, diagnosti
   if (!session) return { status: 'session-unavailable' };
   try {
     const registry = ctx.get('sessionProjections');
-    if (typeof registry?.snapshot !== 'function') return { status: 'registry-unavailable' };
+    // DSH 0.3 以 getProjections 为主读入口；保留 snapshot 仅用于旧宿主回退。
+    const read = typeof registry?.getProjections === 'function' ? registry.getProjections.bind(registry)
+      : typeof registry?.snapshot === 'function' ? registry.snapshot.bind(registry) : null;
+    if (!read) return { status: 'registry-unavailable' };
     // 只读门面通过绑定方法访问真实Session，复用宿主投影的实例缓存。
     const snapshot = typeof session.snapshotProjections === 'function'
-      ? session.snapshotProjections(KEYS) : registry.snapshot(session, KEYS);
+      ? session.snapshotProjections(KEYS) : read(session, KEYS);
     const values = snapshot?.values ?? {};
     const timeline = values.contextTimeline;
     if (timeline?.unsupported) return { status: 'unsupported', minimum: String(timeline.unsupported.minimum).slice(0, 80) };

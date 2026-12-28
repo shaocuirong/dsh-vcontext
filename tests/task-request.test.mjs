@@ -9,7 +9,8 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime, isAgentLoopRequest } from '@deepseek-ai/dsh-llm';
-import { KNOWN_SESSION_EVENT_TYPES, Session, SessionStore } from '@deepseek-ai/dsh-session';
+import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';
 import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
@@ -53,11 +54,12 @@ test('native requests recover isolated task paths after legal Surface projection
         }
       }
     }
-    new SystemPrompt(root, {});
-    const sessions = new SessionStore(root), agents = new AgentRegistry(root);
+    const sessions = new SessionStore(root);
     new SessionProjectionRegistry(root);
-    const llm = new LlmRuntime(root), tools = new ToolRuntime(root);
-    new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+    await root.plugin(SystemPrompt, {});
+    await root.plugin(AgentRegistry); const agents = root.agents;
+    const llm = new LlmRuntime(root), tools = new ToolRuntime(root); useNativeTools(tools);
+    await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
     llm.registerAdapter(['offline-task-request'], new OfflineAdapter());
     root.on('llm/stream', (options, next) => {
       assert.equal(isAgentLoopRequest(options), true, 'only the actual AgentLoop constructs these requests');
@@ -91,8 +93,10 @@ test('native requests recover isolated task paths after legal Surface projection
     const a = await createAgent('tasks-request-a', 'fixture-a');
     const b = await createAgent('tasks-request-b', 'fixture-b');
     const signal = new AbortController().signal;
-    const rawExecute = (agent, operation, input = {}) => tools.execute({ callId: randomUUID(), name: 'vctx', agent,
-      arguments: { operation, input: JSON.stringify(input) }, signal });
+    const rawExecute = async (agent, operation, input = {}) => {
+      const batch = await tools.execute({ calls: [{ type: 'tool-call', id: randomUUID(), name: 'vctx', arguments: JSON.stringify({ operation, input: JSON.stringify(input) }) }], agent, signal });
+      return batch.results[0].result;
+    };
     const execute = async (agent, operation, input = {}) => {
       const result = await rawExecute(agent, operation, input);
       assert.equal(result.isError, false, JSON.stringify(result)); return result.value;
@@ -194,7 +198,7 @@ test('native requests recover isolated task paths after legal Surface projection
       const artifact = restoreReleasedV4Artifact({ header: structuredClone(agent.session.header),
         events: structuredClone(agent.session.snapshotEvents()), inheritedEventCount: agent.session.inheritedEventCount },
       KNOWN_SESSION_EVENT_TYPES);
-      const replay = Session.create(agent.id, artifact.events, artifact.header, artifact.inheritedEventCount);
+      const replay = replaySession(agent.id, artifact.events, artifact.header, artifact.inheritedEventCount);
       assert.deepEqual(replay.deriveMessages(), agent.session.deriveMessages(), 'released V4 validator accepts the entire host log');
     }
   });

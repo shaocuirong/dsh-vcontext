@@ -8,7 +8,7 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime } from '@deepseek-ai/dsh-llm';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore, useNativeTools } from './session-fixture.mjs';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
 import { ToolRuntime, defineTool } from '@deepseek-ai/dsh-tools';
@@ -18,11 +18,11 @@ import { measureAdmission, createRequestAdmission } from '../adapter/control/adm
 
 async function fixture(t, { integration = true, protectedText = '', window = 8192 } = {}) {
   const directory = await mkdtemp(join(tmpdir(), 'vctx-admission-')), root = new Context();
-  const sessions = new SessionStore(root); new SessionProjectionRegistry(root); const prompt = new SystemPrompt(root, {});
+  const sessions = new SessionStore(root); new SessionProjectionRegistry(root); await root.plugin(SystemPrompt, {}); const prompt = root.systemPrompt;
   if (protectedText) prompt.section({ name: 'fixture-contract', order: 1000, text: protectedText });
   if (integration) { const fiber = root.plugin(dshContext, {}); if (fiber.inertia) await fiber.inertia; }
-  const agents = new AgentRegistry(root), llm = new LlmRuntime(root); new ToolRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  await root.plugin(AgentRegistry); const agents = root.agents, llm = new LlmRuntime(root); useNativeTools(new ToolRuntime(root));
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   let calls = 0; const errors = [];
   class Offline extends LlmAdapter {
     async resolveModel(provider, model) { return { provider, id: model, name: model, context: { contextWindow: window } }; }

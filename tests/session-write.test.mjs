@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore } from './session-fixture.mjs';
 import { createSessionAccess } from '../adapter/session/access.mjs';
 import { createWriteGate, validGrant } from '../adapter/session/write-gate.mjs';
 

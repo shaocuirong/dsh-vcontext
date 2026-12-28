@@ -5,7 +5,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore } from './session-fixture.mjs';
 import { createResultProjection } from '../adapter/result-projection.mjs';
 import { createSessionBridge } from '../adapter/session-bridge.mjs';
 import { Service } from '../adapter/service.mjs';

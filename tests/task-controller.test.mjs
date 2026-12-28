@@ -8,7 +8,7 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime } from '@deepseek-ai/dsh-llm';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore, useNativeTools } from './session-fixture.mjs';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
 import { ToolRuntime, defineTool } from '@deepseek-ai/dsh-tools';
@@ -185,13 +185,16 @@ test('unload cancels awaited worker reads and observes their eventual rejection'
 
 test('task controller uses real SDK maintenance and SQLite without altering history or requesting a model', async t => {
   const directory = await mkdtemp(path.join(os.tmpdir(), 'vctx-task-host-'));
-  const root = new Context(); new SystemPrompt(root, {});
-  const sessions = new SessionStore(root), agents = new AgentRegistry(root);
-  new SessionProjectionRegistry(root); const tools = new ToolRuntime(root);
+  const root = new Context();
+  const sessions = new SessionStore(root);
+  new SessionProjectionRegistry(root);
+  await root.plugin(SystemPrompt, {});
+  const tools = new ToolRuntime(root); useNativeTools(tools);
+  await root.plugin(AgentRegistry); const agents = root.agents;
   const llm = new LlmRuntime(root); let modelCalls = 0;
   class Offline extends LlmAdapter { async *stream() { modelCalls++; throw new Error('task must not call LLM'); } }
   llm.registerAdapter(['task-offline'], new Offline());
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   root.provide('sessionQuery'); root.set('sessionQuery', { async observeSession(id, { signal }) {
     signal.throwIfAborted(); const session = sessions.get(id), events = session.snapshotEvents();
     return { source: 'live', header: session.header, events, cursor: events.length - 1,
@@ -221,7 +224,8 @@ test('task controller uses real SDK maintenance and SQLite without altering hist
   agent.session.append('turn/start', { turn: 1 }); agent.session.append('step/start', { turn: 1, step: 1 });
   for (const name of ['check_pass', 'check_fail']) {
     agent.session.append('tool/call', { turn: 1, step: 1, callId: name, name, arguments: '{}' });
-    const execution = await tools.execute({ callId: name, name, agent, arguments: {}, signal: new AbortController().signal });
+    const batch = await tools.execute({ calls: [{ type: 'tool-call', id: name, name, arguments: '{}' }], agent, signal: new AbortController().signal });
+    const execution = batch.results[0].result;
     agent.session.append('tool/result', { turn: 1, step: 1, message: {
       id: `result-${name}`, role: 'tool', toolCallId: name, source: { kind: 'tool', callId: name },
       content: execution.content, ...(execution.isError ? { isError: true } : {}),

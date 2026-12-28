@@ -4,7 +4,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore } from './session-fixture.mjs';
 import { Service } from '../adapter/service.mjs';
 import { createSessionBridge } from '../adapter/session-bridge.mjs';
 import { extractEffect, normalizeEffectPath, createEffectsObserver } from '../adapter/control/effects.mjs';

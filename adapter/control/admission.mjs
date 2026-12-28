@@ -1,6 +1,8 @@
 import { isAgentLoopRequest } from '@deepseek-ai/dsh-llm';
+import { checkSessionLog } from '@deepseek-ai/dsh-session';
+import { ArraySessionData } from '@deepseek-ai/dsh-session-data';
+import { Session } from '@deepseek-ai/dsh-session-store';
 import { readContextIntegration } from '../context-integration.mjs';
-import { Session } from '@deepseek-ai/dsh-session';
 
 const unavailable = reason => ({ available: false, enforced: false, blocked: false, reason });
 
@@ -69,9 +71,16 @@ export function createRequestAdmission(ctx, { enabled = true, integration = true
     previewReplacement(agent, cut, surfaceSeq, data, signal) {
       signal?.throwIfAborted();
       try {
-        if (disposed || typeof Session.fromRestore !== 'function') return unavailable('preview_capability_unavailable');
-        // 原 ID 的 detached Session 不进入 Store；先证明其可见前缀与真实投影等价。
-        const candidate = Session.fromRestore(agent.id, cut.events, structuredClone(agent.session.header), cut.inherited, 'shared-frozen');
+        // DSH 0.3：Session 值导出迁到 dsh-session-store，detached 构造改为从可写 SessionData 进行。
+        const sessionData = ctx.get('sessionData');
+        if (disposed || typeof Session.fromData !== 'function' || typeof ArraySessionData !== 'function'
+          || typeof checkSessionLog !== 'function' || typeof sessionData?.getState !== 'function')
+          return unavailable('preview_capability_unavailable');
+        // 同 ID 的候选只存在于独立内存数据 ArraySessionData 中：不进入 Store、不写持久化、不触碰真实日志。
+        const log = checkSessionLog(agent.id, structuredClone(agent.session.header), cut.events, cut.inherited, 'shared-frozen');
+        const candidateData = new ArraySessionData(log, sessionData);
+        const candidate = Session.fromData(candidateData, { mode: 'restore' });
+        // 先证明候选的可见前缀与真实投影逐条等价；不等价就不给容量预览。
         if (JSON.stringify(candidate.deriveMessages()) !== JSON.stringify(agent.session.deriveMessages()))
           return unavailable('preview_projection_unavailable');
         candidate.append('tool/result', data, { surfaceOp: { op: 'replace', startSeq: surfaceSeq, endSeq: surfaceSeq },

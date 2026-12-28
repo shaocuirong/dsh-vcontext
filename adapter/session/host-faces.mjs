@@ -17,7 +17,8 @@ export function hostFaces(ctx) {
     get: typeof sessions?.get === 'function' ? sessions.get.bind(sessions) : null,
     prepare: typeof sessions?.prepare === 'function' ? sessions.prepare.bind(sessions) : null,
     observe: typeof query?.observeSession === 'function' ? query.observeSession.bind(query) : null,
-    snapshot: typeof projections?.snapshot === 'function' ? projections.snapshot.bind(projections) : null,
+    snapshot: typeof projections?.getProjections === 'function' ? projections.getProjections.bind(projections)
+      : typeof projections?.snapshot === 'function' ? projections.snapshot.bind(projections) : null,
     resolveAgent: typeof controller?.resolveAgent === 'function' ? controller.resolveAgent.bind(controller) : null,
     agent: typeof agents?.get === 'function' ? agents.get.bind(agents) : null,
     serviceFor: typeof presets?.serviceFor === 'function' ? presets.serviceFor.bind(presets) : null,

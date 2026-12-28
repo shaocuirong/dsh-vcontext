@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { tmpdir } from 'node:os';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore, useNativeTools } from './session-fixture.mjs';
 import { createHistoryArchive } from '../adapter/history-archive.mjs';
 import { segmentHistoryPages } from '../adapter/history-segmenter.mjs';
 import { createHandler } from '../adapter/routes.mjs';
@@ -110,13 +110,13 @@ test('page-out retains custom preview boundaries through both execution scans', 
 
 test('idle host route pages out real AgentLoop history and rejects an active agent', async t => {
   const root = new Context();
-  new SystemPrompt(root, {});
   new SessionStore(root);
-  const agents = new AgentRegistry(root);
   new SessionProjectionRegistry(root);
+  await root.plugin(SystemPrompt, {});
+  await root.plugin(AgentRegistry); const agents = root.agents;
   const llm = new LlmRuntime(root);
-  new ToolRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  useNativeTools(new ToolRuntime(root));
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   const requests = [];
   let pause = null, started = null;
   class OfflineAdapter extends LlmAdapter {

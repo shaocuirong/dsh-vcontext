@@ -8,7 +8,8 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime, isAgentLoopRequest } from '@deepseek-ai/dsh-llm';
-import { Session, SessionStore, KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { KNOWN_SESSION_EVENT_TYPES } from '@deepseek-ai/dsh-session';
+import { SessionStore, replaySession, useNativeTools } from './session-fixture.mjs';
 import { restoreReleasedV4Artifact } from '@deepseek-ai/dsh-session-format-v3-to-v4';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
@@ -20,10 +21,11 @@ import { createLiveContext } from '../adapter/live-context.mjs';
 
 async function fixture(t, { enabled = true } = {}) {
   const directory = await mkdtemp(join(tmpdir(), 'vctx-open-result-'));
-  const root = new Context(), sessions = new SessionStore(root), agents = new AgentRegistry(root);
-  new SessionProjectionRegistry(root); new SystemPrompt(root, {});
-  const tools = new ToolRuntime(root), llm = new LlmRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  const root = new Context(), sessions = new SessionStore(root);
+  new SessionProjectionRegistry(root); await root.plugin(SystemPrompt, {});
+  await root.plugin(AgentRegistry); const agents = root.agents;
+  const tools = new ToolRuntime(root), llm = new LlmRuntime(root); useNativeTools(tools);
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   const contextFiber = root.plugin(dshContext, {});
   if (contextFiber.inertia) await contextFiber.inertia;
   const body = 'LARGE_EVIDENCE 中文🙂 {{literal}}\r\n'.repeat(85000);
@@ -121,7 +123,7 @@ test('a 3 MiB result leaves the next request inside the same real turn and resto
   }));
   const artifact = restoreReleasedV4Artifact({ header: structuredClone(f.agent.session.header),
     events: structuredClone(f.agent.session.snapshotEvents()), inheritedEventCount: 0 }, KNOWN_SESSION_EVENT_TYPES);
-  assert.deepEqual(Session.create(f.agent.id, artifact.events, artifact.header, 0).deriveMessages(), f.agent.session.deriveMessages());
+  assert.deepEqual(replaySession(f.agent.id, artifact.events, artifact.header, 0).deriveMessages(), f.agent.session.deriveMessages());
   t.diagnostic(JSON.stringify({ original_result_bytes: large.bytes, first_request_with_body: f.seen.find(r => r.has_body).bytes,
     request_after_page_out: f.seen.find(r => !r.has_body && r.has_ref).bytes, max_rpc_argument_bytes: Math.max(...f.frames.map(f => f.bytes)),
     storage_ms: +f.frames.filter(f => f.operation.startsWith('result_upload_')).reduce((sum, f) => sum + f.ms, 0).toFixed(2),

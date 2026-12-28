@@ -4,9 +4,11 @@ import { mkdtemp, realpath, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore } from './session-fixture.mjs';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
 import { ToolRuntime, defineTool } from '@deepseek-ai/dsh-tools';
+import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
+import * as PtcRegistry from '@deepseek-ai/dsh-tool-registry-ptc';
 import { HarnessError } from '@deepseek-ai/dsh-llm';
 import { createSessionBridge } from '../adapter/session-bridge.mjs';
 import { createSessionAccess } from '../adapter/session/access.mjs';
@@ -357,21 +359,31 @@ test('real SDK Session metadata travels through the resident Python worker into 
 test('native SDK PTC dispatches become distinct operations with durable status and no program or tool bodies', async t => {
   const f = await fixture(t);
   await f.bridge.dispose();
-  new SystemPrompt(f.root, {});
-  const tools = new ToolRuntime(f.root, { mode: 'both' });
+  new SessionProjectionRegistry(f.root);
   // This offline execution backend drives the real SDK's run_code scheduler,
   // native tool pipeline and append logic without evaluating model programs.
   f.root.provide('ptcRuntime');
   f.root.set('ptcRuntime', {
-    language: 'typescript', isolation: 'fixture', resolve: request => request,
+    // 0.3 PtcRuntime.resolve must produce a complete PtcRunSpec and run returns PtcRunResult.output blocks.
+    language: 'typescript', isolation: 'fixture',
+    resolve: request => ({ ...request, cwd: f.directory, timeoutMs: null }),
     async run(spec) {
       const functions = spec.bindings.find(binding => binding.global === 'tools').functions;
       assert.equal(await functions.ptc_read({ secret: 'SECRET_ARGUMENT' }), 'PRIVATE_PTC_BODY');
       await assert.rejects(functions.ptc_failure({}), /PRIVATE_FAILURE/);
       await assert.rejects(functions.ptc_cancelled({}), /PRIVATE_CANCELLED/);
-      return { logs: ['SECRET_PROGRAM_LOG'], value: 'PRIVATE_PROGRAM_RESULT' };
+      return { output: [{ type: 'text', text: 'SECRET_PROGRAM_LOG' }], value: 'PRIVATE_PROGRAM_RESULT' };
     },
   });
+  // A PTC program owned by an Agent resolves its working directory through this service.
+  f.root.provide('workingDirectory');
+  f.root.set('workingDirectory', { ensure: async () => f.directory });
+  // 0.3 services initialize asynchronously and dispatch needs an explicit root registry:
+  // the native SystemPrompt/Tools plugins plus the PTC root registry replaced ToolRuntime({mode:'both'}).
+  await f.root.plugin(SystemPrompt, {});
+  await f.root.plugin(ToolRuntime, {});
+  await f.root.plugin(PtcRegistry, {});
+  const tools = f.root.tools;
   for (const [name, code] of [['ptc_read', null], ['ptc_failure', 'FAILED'], ['ptc_cancelled', 'ABORTED']]) {
     tools.register(defineTool({ name, description: `fixture ${name}`, parameters: {},
       output: { schema: { type: 'string' }, render: (_args, value) => [{ type: 'text', text: value }] },
@@ -384,9 +396,10 @@ test('native SDK PTC dispatches become distinct operations with durable status a
   f.session.append('turn/start', { turn: 1 });
   f.session.append('step/start', { turn: 1, step: 1 });
   call(f.session, 'program-root', 'run_code');
-  const execution = await tools.execute({ callId: 'program-root', name: 'run_code', agent: f.agent,
-    arguments: { code: 'SECRET_PROGRAM', description: 'offline SDK PTC replay' },
-    signal: new AbortController().signal });
+  const batch = await tools.execute({ calls: [{ type: 'tool-call', id: 'program-root', name: 'run_code',
+    arguments: JSON.stringify({ code: 'SECRET_PROGRAM', description: 'offline SDK PTC replay' }) }],
+    agent: f.agent, signal: new AbortController().signal });
+  const execution = batch.results[0].result;
   assert.equal(execution.isError, false, JSON.stringify(execution));
   result(f.session, 'program-root');
   // Provider call ids are opaque: a native call may legitimately equal one

@@ -9,7 +9,7 @@ import { createVolatile } from '@deepseek-ai/cosmokit';
 import { AgentRegistry } from '@deepseek-ai/dsh-agent';
 import { AgentLoop } from '@deepseek-ai/dsh-agent-loop';
 import { LlmAdapter, LlmRuntime, isAgentLoopRequest } from '@deepseek-ai/dsh-llm';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionStore, useNativeTools } from './session-fixture.mjs';
 import { SessionProjectionRegistry } from '@deepseek-ai/dsh-session-projection';
 import { SystemPrompt } from '@deepseek-ai/dsh-system-prompt';
 import { ToolRuntime } from '@deepseek-ai/dsh-tools';
@@ -45,11 +45,12 @@ test('真实工具与 AgentLoop 请求：候选评审激活、跨会话隔离、
       yield { type: 'finish', reason: { kind: 'stop' } };
     }
   }
-  new SystemPrompt(root, {});
-  const sessions = new SessionStore(root), agents = new AgentRegistry(root);
+  const sessions = new SessionStore(root);
   new SessionProjectionRegistry(root);
-  const llm = new LlmRuntime(root), tools = new ToolRuntime(root);
-  new AgentLoop(root, { agents: [], maxParallelToolCalls: createVolatile(10) });
+  await root.plugin(SystemPrompt, {});
+  await root.plugin(AgentRegistry); const agents = root.agents;
+  const llm = new LlmRuntime(root), tools = new ToolRuntime(root); useNativeTools(tools);
+  await root.plugin(AgentLoop, { maxParallelToolCalls: 10 });
   llm.registerAdapter(['offline-stages'], new OfflineAdapter());
   root.on('llm/stream', (options, next) => { assert.equal(isAgentLoopRequest(options), true); return next(); });
   root.on('agent/error', payload => errors.push(payload.error));
@@ -76,8 +77,10 @@ test('真实工具与 AgentLoop 请求：候选评审激活、跨会话隔离、
   };
   const agent = await makeAgent('stages-a'), other = await makeAgent('stages-b');
   const signal = new AbortController().signal;
-  const raw = (agent, operation, input = {}) => tools.execute({ callId: randomUUID(), name: 'vctx', agent,
-    arguments: { operation, input: JSON.stringify(input) }, signal });
+  const raw = async (agent, operation, input = {}) => {
+    const batch = await tools.execute({ calls: [{ type: 'tool-call', id: randomUUID(), name: 'vctx', arguments: JSON.stringify({ operation, input: JSON.stringify(input) }) }], agent, signal });
+    return batch.results[0].result;
+  };
   const execute = async (operation, input = {}) => {
     const result = await raw(agent, operation, input);
     assert.equal(result.isError, false, JSON.stringify(result)); return result.value;
