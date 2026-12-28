@@ -108,7 +108,7 @@ class CoreQuotaIntegrationTests(unittest.TestCase):
             with ContextStore(self.path, 'peer') as peer:
                 unit = store.quota.page_unit(page['id'], page['version'], store._row_text(store._head(page['id'])))
                 peer.quota.admit([unit])
-                store.set_policy(target_pct=5, keep_recent=0)
+                store.set_policy(mode='manual', target_pct=5, keep_recent=0)
                 result = store.policy_tick(force=True)
                 self.assertEqual(len(result['evicted']), 2)
                 status = store.quota.status()

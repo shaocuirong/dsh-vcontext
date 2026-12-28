@@ -48,7 +48,7 @@ HTTP 路由由宿主注册，服务于同源本机客户端。需要会话的查
 | `/vctx/page-versions` | GET | `session` 加 `page_id` 或资源 `path`；最多32个版本入口 |
 | `/vctx/automation` | GET / POST | 两层开关、聊天预算、工具结果外置、目录注入、自适应策略 |
 | `/vctx/quota` | GET / POST | 会话/项目容量与高低水位 |
-| `/vctx/policy` | GET / POST | 命名空间工作页策略 |
+| `/vctx/policy` | GET / POST | 命名空间工作页策略；字段、默认值与 `threshold_then_turns` 语义见[配置](../interfaces/CONFIGURATION.md#工作页策略) |
 | `/vctx/history` | GET / POST | 归档预览与执行；提交使用 `request_id` 和预览水位 |
 | `/vctx/history/pages`、`/vctx/history/page-out` | POST | 宿主历史分页预览、合法封口页的手动换出 |
 | `/vctx/evidence`、`/vctx/evidence/read`、`/vctx/evidence/note` | GET / GET / POST | 来源检索、分页读取和人工来源笔记 |
@@ -65,6 +65,8 @@ HTTP 路由由宿主注册，服务于同源本机客户端。需要会话的查
 ## 预算和配置
 
 `budget` 是插件页面序列化字节预算，默认8192。聊天输入工作预算 `l1_input_budget` 默认131072估算 tokens，0表示跟随模型窗口；有效值不超过可用输入容量。在线配额独立于请求预算，水位要求 `0 < low_watermark < high_watermark < 1`，默认70% / 85%。
+
+命名空间工作页替换策略的默认模式为 `threshold_then_turns`（`threshold_pct=63`、`target_pct=50`、`every_n=1`、`keep_recent=3`、`strategy=value`），仅对尚无 `replacement_policies` 保存行的命名空间生效，已有保存策略不变。该模式达到阈值时只武装待替换（`armed`）并清零轮次，不立即驱逐；armed 后每 `every_n` 个新的真实用户轮次触发一次 working→archive 归档，直到 `after <= target` 或受保护/无可驱逐页。达到目标解除 armed，否则保持 armed 并在下个 N 轮重试；非新轮次的 pre-step 只负责发现阈值并武装。`policy_tick` 结果与 `replacement_state` 暴露 `armed`/`armed_before` 与 `reason`（自动归档 `threshold_then_turns`、仅武装 `threshold`、强制 `manual`）。`/vctx/replace` 手动强制调用仍立即执行并按目标维护 armed；旧模式语义保持不变。完整说明见[配置](../interfaces/CONFIGURATION.md#工作页策略)。
 
 `l1_enabled`、`l2_enabled`、`l1_open_results_enabled`、`evidence_directory_enabled`、`adaptive_policy_enabled` 分别控制历史、在线页、开放轮次结果、目录和有限调优。缺少有效压力或保护未解除时不会强制整理。
 

@@ -68,12 +68,14 @@ resolveConfig 对 virtualContext、historyRead、storage 分层合并。线上�
 
 | 字段 | 默认值 | 允许值 |
 |---|---|---|
-| mode | manual | manual / turns / threshold / either |
-| every_n | 5 | 1–100整数，按回合触发间隔 |
-| threshold_pct | 80 | 10–100整数，触发占用百分比 |
+| mode | threshold_then_turns | threshold_then_turns / manual / turns / threshold / either |
+| every_n | 1 | 1–100整数，armed 后的新用户轮次触发间隔 |
+| threshold_pct | 63 | 10–100整数，触发占用百分比 |
 | target_pct | 50 | 5–95整数，且低于threshold_pct |
 | strategy | value | value / lru |
-| keep_recent | 1 | 0–20整数，保留近期工作页 |
+| keep_recent | 3 | 0–20整数，保留近期工作页 |
+
+以上默认值只用于**尚无 `replacement_policies` 保存行**的命名空间；已有保存策略保持原配置生效，不会因升级被改写。`threshold_then_turns` 分两阶段执行：渲染占用满足 `before*100 >= budget*threshold_pct` 且尚未 armed 时，只进入待替换（armed）并把本轮轮次计数清零，不立即归档；armed 后每个新的真实用户轮次累计计数，达到 `every_n` 时按现有 `strategy` 归档可替换的 `working` 页（仍保留 core、受保护页、`keep_recent` 与原文），直到 `after <= int(budget*target_pct/100)` 或没有可驱逐页。达到目标即解除 armed；否则保持 armed、轮次清零并在下个 N 轮重试。非新轮次的 pre-step 可以发现阈值并武装，但不会单独触发归档。`manual`/`/vctx/replace` 的强制调用仍立即执行，并在达到目标时解除 armed、未达目标时保持或按阈值进入 armed。`policy_tick` 结果与 `replacement_state` 会暴露 `armed`（及结果中的 `armed_before`）与 `reason`；`threshold_then_turns` 自动归档的 `reason` 为 `threshold_then_turns`，仅武装为 `threshold`，强制调用为 `manual`。旧模式 `manual`/`turns`/`threshold`/`either` 保持原有语义（不维护 armed）。轮次状态按会话持久化，重复的 `turn_id` 不重复计数。
 
 ## 控制层共享策略
 

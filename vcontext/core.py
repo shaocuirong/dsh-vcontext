@@ -236,7 +236,9 @@ class ContextStore:
             namespace TEXT PRIMARY KEY, config TEXT NOT NULL)''')
         self.db.execute('''CREATE TABLE IF NOT EXISTS replacement_state(
             scope TEXT PRIMARY KEY, last_turn TEXT, turns INTEGER NOT NULL DEFAULT 0,
-            runs INTEGER NOT NULL DEFAULT 0, last_result TEXT NOT NULL DEFAULT '{}')''')
+            runs INTEGER NOT NULL DEFAULT 0, last_result TEXT NOT NULL DEFAULT '{}',
+            armed INTEGER NOT NULL DEFAULT 0)''')
+        self._ensure_column('replacement_state', 'armed', 'armed INTEGER NOT NULL DEFAULT 0')
         # Additive migration: preserve legacy pages, revisions, snapshots and
         # usage. State metadata and immutable objects never alter residency.
         install_schema(self.db)
@@ -845,8 +847,9 @@ class ContextStore:
 
     @atomic
     def replacement_policy(self):
-        defaults = dict(mode='manual', every_n=5, threshold_pct=80, target_pct=50,
-                        strategy='value', keep_recent=1)
+        # Only namespaces without a saved row see these defaults; saved policies win below.
+        defaults = dict(mode='threshold_then_turns', every_n=1, threshold_pct=63, target_pct=50,
+                        strategy='value', keep_recent=3)
         row = self.db.execute('SELECT config FROM replacement_policies WHERE namespace=?',
                               (self._policy_namespace(),)).fetchone()
         if row:
@@ -859,7 +862,7 @@ class ContextStore:
         if set(config) - set(current):
             raise ContextError('unknown replacement policy field')
         current.update(config)
-        if current['mode'] not in ('manual', 'turns', 'threshold', 'either'):
+        if current['mode'] not in ('manual', 'turns', 'threshold', 'either', 'threshold_then_turns'):
             raise ContextError('invalid replacement mode')
         if current['strategy'] not in ('value', 'lru'):
             raise ContextError('invalid replacement strategy')
@@ -876,7 +879,13 @@ class ContextStore:
     @atomic
     def replacement_state(self):
         row = self.db.execute('SELECT * FROM replacement_state WHERE scope=?', (self.scope,)).fetchone()
-        return dict(turns=row['turns'], runs=row['runs'], last=json.loads(row['last_result'])) if row else dict(turns=0, runs=0, last={})
+        return dict(turns=row['turns'], runs=row['runs'], armed=bool(row['armed']),
+                    last=json.loads(row['last_result'])) if row else dict(turns=0, runs=0, armed=False, last={})
+
+    def _store_replacement_state(self, last_turn, turns, runs, armed, stored_result):
+        self.db.execute('''INSERT OR REPLACE INTO replacement_state
+            (scope,last_turn,turns,runs,last_result,armed) VALUES(?,?,?,?,?,?)''',
+                        (self.scope, last_turn, turns, runs, stored_result, int(bool(armed))))
 
     @atomic
     def policy_tick(self, turn_id=None, force=False):
@@ -888,62 +897,117 @@ class ContextStore:
         row = self.db.execute('SELECT * FROM replacement_state WHERE scope=?', (self.scope,)).fetchone()
         last_turn = row['last_turn'] if row else None
         turns, runs = (row['turns'], row['runs']) if row else (0, 0)
+        armed = bool(row['armed']) if row else False
+        armed_before = armed
+        staged = policy['mode'] == 'threshold_then_turns'
         new_turn = turn_id is not None and turn_id != last_turn
-        if new_turn and policy['mode'] != 'manual':
-            turns += 1
-        if new_turn:
-            last_turn = turn_id
+        if staged:
+            # threshold_then_turns only counts new real user turns while armed;
+            # crossing the threshold below arms and resets the count instead.
+            if new_turn:
+                last_turn = turn_id
+                if armed:
+                    turns += 1
+        else:
+            # Legacy modes keep their original counting and never use armed state.
+            if new_turn and policy['mode'] != 'manual':
+                turns += 1
+            if new_turn:
+                last_turn = turn_id
+            armed = False
         rows = self._all(resident=True)
         before = self.count(self._text(rows))
-        interval = turns >= policy['every_n']
         threshold = before * 100 >= self.budget * policy['threshold_pct']
-        triggered = force or (policy['mode'] == 'turns' and interval) or (
-            policy['mode'] == 'threshold' and threshold) or (
-            policy['mode'] == 'either' and (interval or threshold))
+        target = int(self.budget * policy['target_pct'] / 100)
         previous = json.loads(row['last_result']) if row else {}
-        if not force and not new_turn and previous.get('epoch') == self._epoch_now() and previous.get('policy') == policy:
-            triggered = False
-        result = dict(triggered=bool(triggered), evicted=[], before=before, after=before,
-                      target=int(self.budget * policy['target_pct'] / 100), turns=turns, runs=runs,
-                      outcome='unchanged', noop_reason='not_triggered')
-        if triggered:
+        stored_result = row['last_result'] if row else '{}'
+
+        if staged:
+            if not force and not armed:
+                result = dict(triggered=False, evicted=[], before=before, after=before, target=target,
+                              turns=0, runs=runs, outcome='unchanged', noop_reason='not_triggered',
+                              armed=False, armed_before=False)
+                if threshold:
+                    # Threshold only arms the next phase: never evict on this tick.
+                    armed = True
+                    result.update(armed=True, reason='threshold', noop_reason='armed')
+                    stored_result = pack(result)
+                else:
+                    turns = 0
+                self._store_replacement_state(last_turn, turns, runs, armed, stored_result)
+                return result
+            # Replacement runs only on a new real user turn reaching the interval;
+            # a non-new pre-step may arm but never replaces by itself.
+            interval = new_turn and turns >= policy['every_n']
+            if not force and not (armed and interval):
+                result = dict(triggered=False, evicted=[], before=before, after=before, target=target,
+                              turns=turns, runs=runs, outcome='unchanged', noop_reason='awaiting_turns',
+                              armed=armed, armed_before=armed_before)
+                self._store_replacement_state(last_turn, turns, runs, armed, stored_result)
+                return result
+            triggered = True
+            reason = 'manual' if force else 'threshold_then_turns'
+        else:
+            interval = turns >= policy['every_n']
+            triggered = force or (policy['mode'] == 'turns' and interval) or (
+                policy['mode'] == 'threshold' and threshold) or (
+                policy['mode'] == 'either' and (interval or threshold))
+            if not force and not new_turn and previous.get('epoch') == self._epoch_now() and previous.get('policy') == policy:
+                triggered = False
+            if not triggered:
+                result = dict(triggered=False, evicted=[], before=before, after=before, target=target,
+                              turns=turns, runs=runs, outcome='unchanged', noop_reason='not_triggered',
+                              armed=False, armed_before=False)
+                self._store_replacement_state(last_turn, turns, runs, False, stored_result)
+                return result
             reason = 'manual' if force else 'threshold' if threshold and policy['mode'] != 'turns' else 'turns'
-            protections = ({p['page_id'] for p in self.automation.page_reasons(rows) if p['reasons']}
-                           if self.automation.state()['config']['l2_enabled'] else set(self.automation.dependencies()['pages']))
-            candidates = [r for r in rows if r['tier'] == 'working']
-            recent = {r['id'] for r in sorted(candidates, key=lambda r: (-r['touched'], -r['seq']))[:policy['keep_recent']]}
-            working_count = len(candidates)
-            candidates = [r for r in candidates if r['id'] not in recent and r['id'] not in protections]
-            result.update(working_pages=working_count, protected_pages=len(recent), eligible_pages=len(candidates))
-            if policy['strategy'] == 'lru':
-                candidates.sort(key=lambda r: (r['touched'], r['seq']))
-            else:
-                candidates.sort(key=lambda r: ((json.loads(r['data'])['importance'] +
-                    0.1 * math.log1p(r['hits'])) / max(1, self.count(self._row_text(r))), r['touched'], r['seq']))
-            for victim in candidates:
-                if result['after'] <= result['target']:
-                    break
-                if not result['evicted']:
-                    self._bump_epoch()
-                self.db.execute("UPDATE pages SET tier='archive' WHERE id=? AND scope=?", (victim['id'], self.scope))
-                self._record_residency(victim['id'], 'working', 'archive', 'policy_replace', reason, victim)
-                self.quota.release_page(victim['id'], victim['version'], strict=False)
-                result['evicted'].append(victim['id'])
-                result['after'] = self.count(self._text(self._all(resident=True)))
-            if result['evicted']:
-                runs += 1
-            result.update(outcome='replaced' if result['evicted'] else 'unchanged',
-                          noop_reason=None if result['evicted'] else 'no_working_pages' if not working_count
-                          else 'protected_pages' if not candidates else 'below_target')
-            turns = 0
+
+        result = dict(triggered=True, evicted=[], before=before, after=before, target=target,
+                      turns=turns, runs=runs, outcome='unchanged', noop_reason='not_triggered',
+                      armed=armed_before, armed_before=armed_before)
+        protections = ({p['page_id'] for p in self.automation.page_reasons(rows) if p['reasons']}
+                       if self.automation.state()['config']['l2_enabled'] else set(self.automation.dependencies()['pages']))
+        candidates = [r for r in rows if r['tier'] == 'working']
+        recent = {r['id'] for r in sorted(candidates, key=lambda r: (-r['touched'], -r['seq']))[:policy['keep_recent']]}
+        working_count = len(candidates)
+        candidates = [r for r in candidates if r['id'] not in recent and r['id'] not in protections]
+        result.update(working_pages=working_count, protected_pages=len(recent), eligible_pages=len(candidates))
+        if policy['strategy'] == 'lru':
+            candidates.sort(key=lambda r: (r['touched'], r['seq']))
+        else:
+            candidates.sort(key=lambda r: ((json.loads(r['data'])['importance'] +
+                0.1 * math.log1p(r['hits'])) / max(1, self.count(self._row_text(r))), r['touched'], r['seq']))
+        for victim in candidates:
+            if result['after'] <= result['target']:
+                break
+            if not result['evicted']:
+                self._bump_epoch()
+            self.db.execute("UPDATE pages SET tier='archive' WHERE id=? AND scope=?", (victim['id'], self.scope))
+            self._record_residency(victim['id'], 'working', 'archive', 'policy_replace', reason, victim)
+            self.quota.release_page(victim['id'], victim['version'], strict=False)
+            result['evicted'].append(victim['id'])
+            result['after'] = self.count(self._text(self._all(resident=True)))
+        if result['evicted']:
+            runs += 1
+        result.update(outcome='replaced' if result['evicted'] else 'unchanged',
+                      noop_reason=None if result['evicted'] else 'no_working_pages' if not working_count
+                      else 'protected_pages' if not candidates else 'below_target')
+        turns = 0
+        if staged:
+            # A manual force preserves an existing pending state; if it crossed the
+            # threshold while unarmed it becomes pending. Reaching target disarms.
+            armed = False if result['after'] <= result['target'] else (armed_before or threshold)
+            result.update(reason=reason, runs=runs, turns=turns, armed=armed, armed_before=armed_before,
+                          target_reached=result['after'] <= result['target'], updated=time.time(), policy=policy,
+                          epoch=self._epoch_now())
+        else:
             result.update(reason=reason, runs=runs, turns=turns,
                           target_reached=result['after'] <= result['target'], updated=time.time(), policy=policy,
                           epoch=self._epoch_now())
-            if result['evicted']:
-                self._current_render()
-        stored_result = pack(result) if triggered else (row['last_result'] if row else '{}')
-        self.db.execute('INSERT OR REPLACE INTO replacement_state VALUES(?,?,?,?,?)',
-                        (self.scope, last_turn, turns, runs, stored_result))
+        if result['evicted']:
+            self._current_render()
+        stored_result = pack(result)
+        self._store_replacement_state(last_turn, turns, runs, armed, stored_result)
         return result
 
     @atomic
