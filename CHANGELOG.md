@@ -13,6 +13,7 @@
 - 修复 DSH 0.3.0-rc.3 加载失败：`Session` 值导出迁移至 `@deepseek-ai/dsh-session-store`，detached 预览改用 `checkSessionLog` + `ArraySessionData` + `Session.fromData(..., { mode: 'restore' })`，仍先验证候选投影与真实会话等价；不等价返回 `preview_projection_unavailable`，缺能力返回 `preview_capability_unavailable`。
 - 冷会话读取从已删除的 `sessions.prepare(id, {...})` 迁移到 `SessionStore.prepare(data, { mode: 'restore' })`；投影读取优先 `getProjections` 并保留旧回退；测试夹具全部改用真实 DSH 0.3 生命周期与数据类型。
 - `package.json` 增加 `engines.dsh: ^0.3.0-rc.3`、对齐 `engines.node >=24.22.3` 与运行时实际 peer；隔离开发依赖升级到 DSH `0.3.0-rc.3`、Cordis `4.2.1`、`dsh-context 0.100.0`，新增 `dsh-session-store`、`dsh-session-data` 与测试用 `dsh-tool-registry-ptc`。
+- CI（`.github/workflows/test.yml`）与 `scripts/doctor.mjs` 对齐 Node 24.22.3；`doctor` 报告并校验 DSH 0.3 运行时依赖版本，旧 Node 或错误 DSH 线将失败。
 
 ### 升级与兼容性
 

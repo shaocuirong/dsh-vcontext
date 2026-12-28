@@ -2,7 +2,7 @@
 
 先读 [从零理解设计](../DESIGN.md)，再按下方目录查文件。接口调用从 [API](../guides/API.md) 开始，论文见 [研究参考](../REFERENCES.md)。
 
-本次清点 217 个文件、3875 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
+本次清点 217 个文件、3880 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
 
 每页提供：文件中文职责、依赖、完整声明目录、签名与默认值、参数解释、直接返回路径、直接异常和调用对象。没有方法的文件明确写出用途。
 
@@ -207,7 +207,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 |---|---|---:|
 | [`build-client.mjs`](files/scripts/build-client.mjs.md) | 用 esbuild 合并客户端模块为一个 IIFE 脚本。--check 只比较产物，普通模式写入 lib/client.js；换行归一化保证跨平台检查一致。 | 0 |
 | [`check-release.mjs`](files/scripts/check-release.mjs.md) | 核对多处版本、必要文件以及 Markdown 本地链接。它只验证发布契约，不替代源码方法覆盖检查、测试和真实宿主验收。 | 3 |
-| [`doctor.mjs`](files/scripts/doctor.mjs.md) | 只读检查 Node、Python 和宿主 SDK 是否可用，并报告默认路径。它不打开正式数据库，也不会替用户改机器配置。 | 1 |
+| [`doctor.mjs`](files/scripts/doctor.mjs.md) | 只读检查 Node、Python 和宿主 SDK 是否可用，并报告默认路径。它不打开正式数据库，也不会替用户改机器配置。 | 6 |
 | [`document-notes.mjs`](files/scripts/document-notes.mjs.md) | 文档的人工语义层。按文件说明职责，按方法和参数解释含义；AST 只负责结构事实，不能自动判断业务意图。 | 0 |
 | [`document-python.py`](files/scripts/document-python.py.md) | 用 Python 标准库 AST 读取声明，不导入业务模块、不启动服务、不连接数据库。保留类、普通/异步方法、嵌套函数和 lambda 的位置及调用事实。 | 6 |
 | [`document-render.mjs`](files/scripts/document-render.mjs.md) | 把源码清点结果与人工中文说明组合成逐文件参考、方法索引和覆盖清单。生成结果可重复比较；长表达式提供源码定位，不能把静态事实当成完整运行时类型推断。 | 62 |

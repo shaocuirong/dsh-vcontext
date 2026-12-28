@@ -4,7 +4,7 @@
     {
       "path": ".github/workflows/test.yml",
       "page": "docs/reference/files/.github/workflows/test.yml.md",
-      "sha256": "514ce128735997a9647823ddc314a2250226e328ebd355c14cfdc7fa3f00bd1c",
+      "sha256": "712cf8d0d9473483c14fb73b223d8d38a9419d8869c2df520f110650f8a41d6c",
       "declarations": []
     },
     {
@@ -22,7 +22,7 @@
     {
       "path": "CHANGELOG.md",
       "page": "docs/reference/files/CHANGELOG.md.md",
-      "sha256": "e2f60e1ba1b7fd0f8676c39e3485f2052448dd45ac1be1fbaa3c61124394e801",
+      "sha256": "c3850a66263e1551fce84a30a964591f281e15cc24387c0b9f2bef1ceb002095",
       "declarations": []
     },
     {
@@ -40,7 +40,7 @@
     {
       "path": "README.md",
       "page": "docs/reference/files/README.md.md",
-      "sha256": "12413f6abbf772c373c42f7b23ad0af38993d90a3713e7dc281ca0bb1105d7f3",
+      "sha256": "1378d9c2f35cfe5b2c8abaa8c8884728c13b685fe60891c0c6eb9e1fdfbdce61",
       "declarations": []
     },
     {
@@ -9465,7 +9465,7 @@
     {
       "path": "docs/VALIDATION.md",
       "page": "docs/reference/files/docs/VALIDATION.md.md",
-      "sha256": "a23b022ef748f74e2ebe3a8c2af8addbf1c7fe8398f3d60f0f208f0cc1684e82",
+      "sha256": "afb094a81c5eb29d8d248a25938448d7b4cbf0a55d5bbc8370fa0bfa621d8fda",
       "declarations": []
     },
     {
@@ -11928,22 +11928,62 @@
     {
       "path": "scripts/doctor.mjs",
       "page": "docs/reference/files/scripts/doctor.mjs.md",
-      "sha256": "8acf23ec2fa5c26c4014b11c5bc86e75c5dc0684ff8d589fb06af409baa8560e",
+      "sha256": "116581cc4eab1a84d07298f595bf24546663c8bd2e9cab8b53495f520f3700be",
       "declarations": [
         {
-          "name": "available",
+          "name": "versionOf",
           "kind": "ArrowFunctionExpression",
-          "line": 8,
+          "line": 10,
           "column": 18,
-          "end": 8,
-          "endColumn": 97
+          "end": 10,
+          "endColumn": 150
+        },
+        {
+          "name": "numericVersion",
+          "kind": "ArrowFunctionExpression",
+          "line": 11,
+          "column": 23,
+          "end": 11,
+          "endColumn": 82
+        },
+        {
+          "name": "atLeast",
+          "kind": "ArrowFunctionExpression",
+          "line": 12,
+          "column": 16,
+          "end": 16,
+          "endColumn": 1
+        },
+        {
+          "name": "回调:sdkPackages.map@19:52",
+          "kind": "ArrowFunctionExpression",
+          "line": 19,
+          "column": 52,
+          "end": 19,
+          "endColumn": 83
+        },
+        {
+          "name": "回调:sdkPackages.filter@23:77",
+          "kind": "ArrowFunctionExpression",
+          "line": 23,
+          "column": 77,
+          "end": 23,
+          "endColumn": 115
+        },
+        {
+          "name": "回调:sdkPackages.filter(…).every@23:123",
+          "kind": "ArrowFunctionExpression",
+          "line": 23,
+          "column": 123,
+          "end": 28,
+          "endColumn": 1
         }
       ]
     },
     {
       "path": "scripts/document-notes.mjs",
       "page": "docs/reference/files/scripts/document-notes.mjs.md",
-      "sha256": "9ab6c54373a4b6b2f2e297d839160abdad2ec964a9c5b4297b65735352855882",
+      "sha256": "86982d62e81c0c7bb61fc590789e5301e3c9df5b1d7da6a25b3066276bf88bc4",
       "declarations": []
     },
     {
@@ -32467,7 +32507,7 @@
   ],
   "totals": {
     "files": 217,
-    "declarations": 3875,
+    "declarations": 3880,
     "generated_files": 237
   },
   "outputs": [

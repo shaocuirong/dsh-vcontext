@@ -12,16 +12,16 @@
 | [第004页](symbols/004.md) | `adapter/session-snapshots.mjs` | `client/panels.js` | 250 |
 | [第005页](symbols/005.md) | `client/panels.js` | `lib/client.js` | 250 |
 | [第006页](symbols/006.md) | `lib/client.js` | `scripts/document-source.mjs` | 250 |
-| [第007页](symbols/007.md) | `scripts/document-source.mjs` | `tests/context-control-contract.test.mjs` | 250 |
-| [第008页](symbols/008.md) | `tests/context-control-contract.test.mjs` | `tests/evidence-directory.test.mjs` | 250 |
-| [第009页](symbols/009.md) | `tests/evidence-directory.test.mjs` | `tests/open-result-planner.test.mjs` | 250 |
-| [第010页](symbols/010.md) | `tests/open-result-planner.test.mjs` | `tests/result-request.test.mjs` | 250 |
+| [第007页](symbols/007.md) | `scripts/document-source.mjs` | `tests/context-control-commit.test.mjs` | 250 |
+| [第008页](symbols/008.md) | `tests/context-control-commit.test.mjs` | `tests/evidence-directory.test.mjs` | 250 |
+| [第009页](symbols/009.md) | `tests/evidence-directory.test.mjs` | `tests/live-context.test.mjs` | 250 |
+| [第010页](symbols/010.md) | `tests/live-context.test.mjs` | `tests/result-request.test.mjs` | 250 |
 | [第011页](symbols/011.md) | `tests/result-request.test.mjs` | `tests/session-bridge.test.mjs` | 250 |
 | [第012页](symbols/012.md) | `tests/session-bridge.test.mjs` | `tests/task-controller.test.mjs` | 250 |
-| [第013页](symbols/013.md) | `tests/task-controller.test.mjs` | `tests/test_quota.py` | 250 |
-| [第014页](symbols/014.md) | `tests/test_quota.py` | `tests/test_task_state.py` | 250 |
+| [第013页](symbols/013.md) | `tests/task-controller.test.mjs` | `tests/test_migrations.py` | 250 |
+| [第014页](symbols/014.md) | `tests/test_migrations.py` | `tests/test_task_state.py` | 250 |
 | [第015页](symbols/015.md) | `tests/test_task_state.py` | `vcontext/session_snapshots.py` | 250 |
-| [第016页](symbols/016.md) | `vcontext/session_snapshots.py` | `vcontext/task_state.py` | 125 |
+| [第016页](symbols/016.md) | `vcontext/session_snapshots.py` | `vcontext/task_state.py` | 130 |
 
 ## 按文件直接找方法
 
@@ -95,7 +95,7 @@
 | [`index.mjs`](files/index.mjs.md#声明与方法) | 17 |
 | [`lib/client.js`](files/lib/client.js.md#声明与方法) | 218 |
 | [`scripts/check-release.mjs`](files/scripts/check-release.mjs.md#声明与方法) | 3 |
-| [`scripts/doctor.mjs`](files/scripts/doctor.mjs.md#声明与方法) | 1 |
+| [`scripts/doctor.mjs`](files/scripts/doctor.mjs.md#声明与方法) | 6 |
 | [`scripts/document-python.py`](files/scripts/document-python.py.md#声明与方法) | 6 |
 | [`scripts/document-render.mjs`](files/scripts/document-render.mjs.md#声明与方法) | 62 |
 | [`scripts/document-source.mjs`](files/scripts/document-source.mjs.md#声明与方法) | 35 |

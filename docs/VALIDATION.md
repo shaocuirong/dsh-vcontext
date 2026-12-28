@@ -12,7 +12,7 @@
 | 客户端产物 | `npm run build:client` 重建 `lib/client.js`，`npm run check:client` 通过；设置面板提供“阈值后按轮次”选项与说明 |
 | 版本与本地链接 | `package.json`、`package-lock.json` 根与 `packages[""]`、`pyproject.toml`、README、CHANGELOG、安装文档同步 `0.19.0`；`npm run check:release` 通过 |
 | 文档生成与覆盖 | `npm run docs:build` 重建源码、测试与版本引用；`npm run docs:check` 通过（覆盖数量见生成索引与 coverage.json） |
-| 环境检查 | `npm run doctor` 通过；未修改正式数据库与配置 |
+| 环境检查 | 宿主内嵌 Node 24.22.3 运行 `scripts/doctor.mjs` 通过（node/sdk ok，报告 DSH 依赖 0.3.0-rc.3、Cordis 4.2.1）；系统 Node 22.19.0 被正确判为不满足 `engines.node`；未修改正式数据库与配置 |
 | 真实供应商质量、费用与缓存收益 | 本版未执行 |
 | 正式宿主重启及正式 profile 部署 | 本版未执行；分支提交/发布不等同于已部署到本机正式插件目录 |
 | 远端 CI / GitHub Release | 以推送与发布后的实际结果为准，不用本地结果冒充远端结果 |
