@@ -38,17 +38,42 @@ export function renderCanvas(v) {
     h('div', { className: 'cv-filter' }, button('查看来源', () => changeRef(null)), (p.path || Number.isSafeInteger(p.version)) && button('历史版本', v.loadVersions)),
     v.versions?.id === p.id && (v.versions.error ? h('p', { role: 'alert' }, v.versions.error) : h('div', { className: 'cv-filter' }, ...v.versions.items.map(row => button(row.label, () => changeRef(row.ref), { key: row.ref })))),
     h('div', { className: 'cv-filter' }, ...(p.representations ?? []).map(row => button('摘要 · 未测试', () => changeRef(row.id), { key: row.id })))) : null;
+  const requestOriginal = p?.type === 'request' ? (() => {
+    const fallback = Boolean(v.shown?.fallback);
+    const notice = fallback
+      ? h('p', { className: 'cv-notice cv-original-notice', role: 'status' }, '原文快照超出内存保留/不可用，以下回退为有界节选。', v.shown?.reason && h('small', { className: 'cv-small cv-original-reason' }, v.shown.reason))
+      : v.shown?.loading ? h('p', { className: 'cv-small cv-original-loading', role: 'status' }, '正在读取完整原文，先显示有界预览…') : null;
+    const textBody = v.shown?.error && !fallback ? h('p', { role: 'alert' }, v.shown.error)
+      : h('pre', { className: 'cv-original-text' }, typeof v.content === 'string' && v.content ? v.content : '此页没有可读取的正文。');
+    return h('div', { className: 'cv-original-body' }, notice, textBody);
+  })() : null;
   let body;
   if (p?.type === 'category') body = h('p', null, '该分类没有可映射的请求页。这里只提供分类计量，不推断正文来源。');
-  else if (v.detailTab === 'diff') body = h('div', null, h('p', null, v.change(p)), h('p', { className: 'cv-small' }, '基准只保留版本与哈希，无法还原文本差异时不生成差异正文。'), h('code', null, p?.content_hash ?? '内容哈希未知'));
-  else if (v.detailTab === 'injected') body = h('p', null, p?.type === 'request' ? '这是捕获请求中的原文表示。' : `最近成功请求的目录表示：${p ? form(p) : '未知'}。目录回执不能证明原文注入。`);
-  else body = v.shown?.error ? h('p', { role: 'alert' }, v.shown.error) : h('pre', { style: v.shown?.result?.display_format === 'messages' ? { fontFamily: 'inherit' } : undefined }, v.content ?? (v.shown?.loading ? '正在读取…' : '此页没有可读取的正文。'));
+  else if (v.detailTab === 'diff') {
+    if (p?.type === 'request') {
+      const d = v.requestDiff;
+      if (!d || d.status === 'loading') body = h('p', { className: 'cv-small cv-diff-status', role: 'status' }, '正在读取两侧完整原文并生成对比…');
+      else if (d.status === 'same') body = h('div', { className: 'cv-diff-status' }, h('p', { role: 'status' }, d.message ?? '内容一致。'), d.hash && h('code', null, d.hash));
+      else if (d.status === 'new') body = h('p', { className: 'cv-diff-status', role: 'status' }, d.message ?? '新收入：基准请求窗口中没有此页。');
+      else if (d.status === 'unavailable') body = h('div', { className: 'cv-diff-status' }, h('p', { className: 'cv-notice cv-diff-unavailable', role: 'status' }, d.reason ?? '原文不可用，无法生成差异。'), h('p', { className: 'cv-small' }, '缺少可用的完整原文或基准，因此不推测文本差异。'));
+      else if (d.status === 'changed') body = h('div', { className: 'cv-diff' },
+        h('p', { className: 'cv-small cv-diff-summary' }, d.summary),
+        d.truncated && h('p', { className: 'cv-notice cv-diff-truncated', role: 'status' }, d.originalsTruncated ? '完整原文超过读取上限，对比基于已取到的有界部分并已截断显示。' : '差异片段超过展示上限，已截断显示；可滚动查看保留部分。'),
+        h('pre', { className: 'cv-diff-lines', tabIndex: 0, 'aria-label': '原文差异片段' }, ...(d.lines ?? []).map((line, index) => h('span', { key: index, className: 'cv-diff-line ' + (line.kind === '+' ? 'is-add' : line.kind === '-' ? 'is-del' : 'is-meta'), 'data-diff-kind': line.kind }, line.text + '\n'))));
+      else body = h('p', { className: 'cv-small' }, '此页没有可读取的对比。');
+    } else body = h('div', null, h('p', null, v.change(p)), h('p', { className: 'cv-small' }, '基准只保留版本与哈希，无法还原文本差异时不生成差异正文。'), h('code', null, p?.content_hash ?? '内容哈希未知'));
+  }
+  else if (v.detailTab === 'injected') body = p?.type === 'request'
+    ? h('div', { className: 'cv-injected-body' }, h('p', { className: 'cv-injected-note' }, '这是捕获时发往模型的实际请求载荷；是否成功交付以窗口结束为准，捕获不等于交付成功。'), requestOriginal)
+    : h('p', null, '最近成功请求的目录表示：' + (p ? form(p) : '未知') + '。目录回执不能证明原文注入。');
+  else body = p?.type === 'request' ? requestOriginal
+    : v.shown?.error ? h('p', { role: 'alert' }, v.shown.error) : h('pre', { style: v.shown?.result?.display_format === 'messages' ? { fontFamily: 'inherit' } : undefined }, v.content ?? (v.shown?.loading ? '正在读取…' : '此页没有可读取的正文。'));
   const inspectorBody = p ? h('div', { className: 'cv-inspector-body' }, h('span', { className: 'cv-label' }, v.sourceName(p)), h('h3', { title: p.title }, v.pageTitle(p)),
     h('div', { className: 'cv-filter' }, h('span', { className: 'cv-chip' }, v.tileLabel(p)), v.change(p) && h('span', { className: `cv-chip ${v.change(p) === '内容变更' ? 'changed' : v.change(p) === '新收入' ? 'new' : ''}` }, v.change(p))),
     h('div', { className: 'cv-segmented', role: 'tablist', 'aria-label': '内容形式' }, ...[['body', '原文'], ['injected', '实际注入'], ['diff', '变化对比']].map(([id, title]) => button(title, () => v.setDetailTab(id), { key: id, role: 'tab', 'aria-selected': v.detailTab === id }))),
     h('div', { className: 'cv-inspector-content', role: 'region', 'aria-label': '页面内容' }, body),
-    p.type === 'request' && p.truncated && h('p', { className: 'cv-small' }, '有界节选，完整正文未保存在观察窗口。'),
-    v.shown?.result && h('div', { className: 'cv-filter' }, h('span', { className: 'cv-reader-progress' }, `第 ${v.historyOffsets.length + 1} 段${v.shown.result.has_more ? ' · 后续可读' : ' · 已读至末尾'}`), button('上一段', () => { v.setReadOffset(v.historyOffsets.at(-1)); v.setHistoryOffsets(v.historyOffsets.slice(0, -1)); }, { disabled: !v.historyOffsets.length }),
+    p.type === 'request' && p.truncated && v.shown?.fallback && h('p', { className: 'cv-small' }, '完整正文未随捕获保留，当前仅显示有界节选。'),
+    v.shown?.result && !v.shown?.fallback && h('div', { className: 'cv-filter' }, h('span', { className: 'cv-reader-progress' }, `第 ${v.historyOffsets.length + 1} 段${v.shown.result.has_more ? ' · 后续可读' : ' · 已读至末尾'}`), button('上一段', () => { v.setReadOffset(v.historyOffsets.at(-1)); v.setHistoryOffsets(v.historyOffsets.slice(0, -1)); }, { disabled: !v.historyOffsets.length }),
       button('下一段', () => { v.setHistoryOffsets([...v.historyOffsets, v.readOffset]); v.setReadOffset(v.shown.result.next_offset); }, { disabled: !v.shown.result.has_more })),
     h('div', { className: 'cv-inspector-meta' }, ...[['来源', v.sourceName(p)], ['占用', p.unit === 'tokens' ? `${p.bytes} tokens（估算）` : v.formatSize(p.bytes)],
       ['版本', Number.isSafeInteger(p.version) ? `v${p.version}` : p.content_hash ? p.content_hash.replace(/^sha256:/u, '').slice(0, 12) : '固定来源'], ['权限', p.type === 'category' ? '宿主只读' : '来源只读']].map(([key, value]) => h('div', { key }, h('span', null, key), h('span', null, String(value))))),
