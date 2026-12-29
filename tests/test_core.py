@@ -1,4 +1,5 @@
 import concurrent.futures
+import hashlib
 import json
 import math
 import os
@@ -632,5 +633,324 @@ class SessionSwitchTests(unittest.TestCase):
             with self.assertRaises(ContextError):
                 self.s.set_session_enabled(**arguments)
 
+
+
+class FoldSummaryRegressionTests(unittest.TestCase):
+    """Milestone summaries use a fair 240-byte UTF-8 budget for every folded item."""
+
+    def test_milestone_summary_is_bounded_fair_and_keeps_originals_and_links(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = ContextStore(Path(tmp) / 'fold-summary.db', 'fold', budget=32768)
+            try:
+                ids = []
+                for index in range(1, 9):
+                    ids.append(store.write('第%d步完整原文：' % index + '细' * 80,
+                                           title='步骤%d' % index,
+                                           summary='完成第%d步的关键要点：' % index + '细节说明' * 10,
+                                           outline=True)['page']['id'])
+                before = {page_id: store.read(page_id)['content'] for page_id in ids}
+                result = store.fold(keep=3)
+                milestone = store.read(result['milestone']['id'])
+                summary = milestone['summary']
+                self.assertLessEqual(len(summary.encode('utf-8')), 240)
+                self.assertNotIn('\ufffd', summary)
+                self.assertNotIn('\n', summary)
+                self.assertFalse(summary.endswith(('；', ';', ':', '：', '、', ',', '，', '|', ' ')))
+                self.assertTrue(summary.startswith('步骤1'))
+                for index in range(1, 6):
+                    self.assertIn('步骤%d' % index, summary)
+                    self.assertIn('完成第%d步' % index, summary)
+                self.assertEqual(sorted(milestone['links']), sorted(ids[:5]))
+                self.assertEqual(result['folded'], ids[:5])
+                for page_id in ids[:5]:
+                    self.assertIn(page_id, milestone['content'])
+                    row = store.read(page_id)
+                    self.assertEqual(row['tier'], 'archive')
+                    self.assertEqual(row['content'], before[page_id])
+                for page_id in ids[5:]:
+                    self.assertEqual(store.read(page_id)['tier'], 'core')
+                for index, page_id in enumerate(result['folded']):
+                    self.assertIn('步骤%d' % (index + 1), milestone['content'])
+            finally:
+                store.close()
+
+    def test_fold_summary_keeps_every_title_visible_at_multibyte_boundaries(self):
+        from vcontext.core import _fold_summary
+        details = [{'title': chr(0x4e00 + index) + '很长😀标题' * 18 + f'结尾{index}',
+                    'summary': f'第{index}项要点：' + '中文说明🌏' * 25} for index in range(31)]
+        summary = _fold_summary(details)
+        encoded = summary.encode('utf-8')
+        self.assertLessEqual(len(encoded), 240)
+        self.assertTrue(summary)
+        self.assertNotIn('\ufffd', summary)
+        self.assertNotIn('\n', summary)
+        self.assertFalse(summary.endswith(('；', ';', ':', '：', '、', ',', '，', '|', ' ')))
+        import re
+        segments = [part.strip() for part in re.split(r'[；;|]', summary)]
+        self.assertEqual(len(segments), 31)
+        for index, (detail, segment) in enumerate(zip(details, segments)):
+            self.assertTrue(segment, index)
+            self.assertTrue(segment.startswith(detail['title'][0]), (index, segment))
+            self.assertNotIn('\ufffd', segment)
+        small = [{'title': emoji * 25 + f'标题{index}', 'summary': '要点说明' * 20}
+                 for index, emoji in enumerate(['🌏', '🌕', '🚀'])]
+        compact = _fold_summary(small)
+        self.assertLessEqual(len(compact.encode('utf-8')), 240)
+        self.assertNotIn('\ufffd', compact)
+        for detail in small:
+            self.assertIn(detail['title'][0], compact)
+
+
+class WriteMetadataInheritanceTests(unittest.TestCase):
+    """Omitted optional metadata inherits on update; explicit empty values clear."""
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.path = Path(self.temp.name) / 'metadata.db'
+        self.store = ContextStore(self.path, 'meta', budget=8192)
+
+    def tearDown(self):
+        self.store.close()
+        self.temp.cleanup()
+
+    def test_update_inherits_omitted_metadata_and_explicit_empty_values_clear(self):
+        from vcontext.embedding import normalize
+        store = self.store
+        other = store.write('neighbor page', title='other')['page']['id']
+        created = store.write('original content', title='原标题', summary='原摘要', importance=0.8,
+                              tags=['alpha', 'beta'], links=[other], source='unit-test',
+                              tier='working')['page']
+        page_id = created['id']
+        store.write('updated content', page_id=page_id, expected_version=1)
+        view = store.read(page_id)
+        self.assertEqual(view['version'], 2)
+        self.assertEqual(view['content'], 'updated content')
+        self.assertEqual(view['title'], '原标题')
+        self.assertEqual(view['summary'], '原摘要')
+        self.assertEqual(view['importance'], 0.8)
+        self.assertEqual(view['tags'], ['alpha', 'beta'])
+        self.assertEqual(view['links'], [other])
+        self.assertEqual(view['source'], 'unit-test')
+        self.assertEqual(view['tier'], 'working')
+        revision_data = json.loads(store.db.execute(
+            'SELECT data FROM revisions WHERE id=? AND version=2', (page_id,)).fetchone()[0])
+        self.assertEqual(revision_data['title'], '原标题')
+        self.assertEqual(revision_data['summary'], '原摘要')
+        self.assertEqual(revision_data['importance'], 0.8)
+        self.assertEqual(revision_data['tags'], ['alpha', 'beta'])
+        self.assertEqual(revision_data['links'], [other])
+        self.assertEqual(revision_data['source'], 'unit-test')
+        revision_vector = json.loads(store.db.execute(
+            'SELECT vector FROM revisions WHERE id=? AND version=2', (page_id,)).fetchone()[0])
+        expected = normalize(store.embedder.encode('原标题\nupdated content\nalpha beta'))
+        self.assertEqual(revision_vector, expected)
+        old = store.read(page_id, 1)
+        self.assertEqual(old['content'], 'original content')
+        self.assertEqual(old['title'], '原标题')
+        self.assertEqual(old['tier'], 'working')
+        cleared = store.write('cleared content', page_id=page_id, expected_version=2,
+                              title='', summary='', tags=[], links=[], importance=0, source='')
+        self.assertEqual(cleared['page']['version'], 3)
+        cleared_view = store.read(page_id)
+        self.assertEqual(cleared_view['title'], '')
+        self.assertEqual(cleared_view['summary'], '')
+        self.assertEqual(cleared_view['tags'], [])
+        self.assertEqual(cleared_view['links'], [])
+        self.assertEqual(cleared_view['importance'], 0)
+        self.assertEqual(cleared_view['source'], '')
+        self.assertEqual(cleared_view['tier'], 'working')
+        cleared_vector = json.loads(store.db.execute(
+            'SELECT vector FROM revisions WHERE id=? AND version=3', (page_id,)).fetchone()[0])
+        self.assertEqual(cleared_vector, normalize(store.embedder.encode('\ncleared content\n')))
+        store.write('partial update', page_id=page_id, expected_version=3, title='新标题', tags=['gamma'])
+        partial = store.read(page_id)
+        self.assertEqual(partial['title'], '新标题')
+        self.assertEqual(partial['tags'], ['gamma'])
+        self.assertEqual(partial['summary'], '')
+        self.assertEqual(partial['links'], [])
+        self.assertEqual(partial['importance'], 0)
+        self.assertEqual(partial['source'], '')
+        fresh = store.write('fresh page')['page']['id']
+        fresh_view = store.read(fresh)
+        self.assertEqual((fresh_view['title'], fresh_view['summary'], fresh_view['importance'],
+                          fresh_view['tags'], fresh_view['links'], fresh_view['source'], fresh_view['tier']),
+                         ('', '', 0.5, [], [], '', 'archive'))
+
+    def test_outline_update_inherits_metadata_and_keeps_validation_and_tier_rules(self):
+        store = self.store
+        page = store.write('正文第一步', title='步骤一', summary='要点一', outline=True)['page']
+        page_id = page['id']
+        store.write('正文第一步改', page_id=page_id, expected_version=1, title='步骤一改名')
+        view = store.read(page_id)
+        self.assertEqual(view['title'], '步骤一改名')
+        self.assertEqual(view['summary'], '要点一')
+        self.assertEqual(view['tier'], 'core')
+        self.assertEqual(view['content'], '正文第一步改')
+        with self.assertRaises(ContextError):
+            store.write('正文', page_id=page_id, expected_version=2, title='')
+        with self.assertRaises(ContextError):
+            store.write('正文', page_id=page_id, expected_version=2, summary='')
+        with self.assertRaises(ContextError):
+            store.write('正文', page_id=page_id, expected_version=2, outline=True, tier='working')
+        with self.assertRaises(ContextError):
+            store.write('正文', page_id=page_id, expected_version=2, title=None)
+        self.assertEqual(store.read(page_id)['version'], 2)
+        store.write('正文转工作页', page_id=page_id, expected_version=2, outline=False)
+        converted = store.read(page_id)
+        self.assertEqual(converted['tier'], 'working')
+        self.assertEqual(converted['title'], '步骤一改名')
+        self.assertEqual(converted['summary'], '要点一')
+
+
+class RecallSemanticsTests(unittest.TestCase):
+    """recall keeps the admitted list shape but reports reaffirmed vs newly admitted."""
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.path = Path(self.temp.name) / 'recall.db'
+        self.store = ContextStore(self.path, 'recall', budget=4096)
+
+    def tearDown(self):
+        self.store.close()
+        self.temp.cleanup()
+
+    def test_recall_distinguishes_reaffirmed_residents_from_new_admissions(self):
+        store = self.store
+        archive = store.write('archive mars rover mission', title='archive', tier='archive')['page']['id']
+        working = store.write('working mars rover mission', title='working', tier='working')['page']['id']
+        core = store.write('core mars rover mission', title='core', tier='core')['page']['id']
+        result = store.recall('mars rover mission', limit=3)
+        by_id = {item['id']: item for item in result['admitted']}
+        self.assertEqual(set(by_id), {archive, working, core})
+        self.assertEqual(by_id[archive]['previous_tier'], 'archive')
+        self.assertTrue(by_id[archive]['newly_admitted'])
+        self.assertFalse(by_id[archive]['already_resident'])
+        self.assertEqual(by_id[archive]['tier'], 'working')
+        self.assertEqual(by_id[archive]['status'], 'admitted')
+        self.assertEqual(by_id[working]['previous_tier'], 'working')
+        self.assertTrue(by_id[working]['already_resident'])
+        self.assertFalse(by_id[working]['newly_admitted'])
+        self.assertEqual(by_id[working]['tier'], 'working')
+        self.assertEqual(by_id[working]['status'], 'reaffirmed')
+        self.assertEqual(by_id[core]['previous_tier'], 'core')
+        self.assertTrue(by_id[core]['already_resident'])
+        self.assertFalse(by_id[core]['newly_admitted'])
+        self.assertEqual(by_id[core]['tier'], 'core')
+        self.assertEqual(result['newly_admitted'], [archive])
+        self.assertEqual(sorted(result['reaffirmed']), sorted([working, core]))
+        for page_id in (archive, working, core):
+            self.assertEqual(store._head(page_id)['hits'], 1)
+        again = store.recall('mars rover mission', limit=3)
+        by_id = {item['id']: item for item in again['admitted']}
+        self.assertEqual(by_id[archive]['previous_tier'], 'working')
+        self.assertTrue(by_id[archive]['already_resident'])
+        self.assertFalse(by_id[archive]['newly_admitted'])
+        self.assertEqual(by_id[archive]['status'], 'reaffirmed')
+        self.assertEqual(again['newly_admitted'], [])
+        self.assertEqual(sorted(again['reaffirmed']), sorted([archive, working, core]))
+        self.assertEqual(store._head(working)['hits'], 2)
+
+
+class RevisionAuditAndIngestTests(unittest.TestCase):
+    """History metadata is immutable and bounded; historical reads keep the tier shape."""
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.path = Path(self.temp.name) / 'audit.db'
+        self.store = ContextStore(self.path, 'audit', budget=4096)
+
+    def tearDown(self):
+        self.store.close()
+        self.temp.cleanup()
+
+    def test_history_exposes_bounded_metadata_and_read_version_includes_current_tier(self):
+        store = self.store
+        other = store.write('linked page', title='link')['page']['id']
+        original = '原始内容🌏' * 30
+        page = store.write(original, title='原始标题', summary='原始摘要', importance=0.75,
+                           tags=['审计', 'alpha'], links=[other], source='handbook',
+                           tier='working')['page']
+        second_content = '第二版内容' * 50
+        store.write(second_content, title='第二版标题', summary='第二版摘要', importance=0.25,
+                    tags=['beta'], links=[], source='rev2', tier='working',
+                    page_id=page['id'], expected_version=1)
+        store.page_out(page['id'])
+        current = store.read(page['id'])
+        old = store.read(page['id'], 1)
+        self.assertEqual(current['tier'], 'archive')
+        self.assertEqual(old['tier'], 'archive')
+        self.assertEqual(set(old), set(current))
+        self.assertEqual(old['content'], original)
+        self.assertEqual(old['title'], '原始标题')
+        self.assertEqual(current['content'], second_content)
+        history = store.history(page['id'])
+        self.assertEqual([entry['version'] for entry in history], [1, 2])
+        first, second = history
+        self.assertEqual(set(first), set(second))
+        self.assertEqual(first['title'], '原始标题')
+        self.assertEqual(first['summary'], '原始摘要')
+        self.assertEqual(first['tags'], ['alpha', '审计'])
+        self.assertEqual(first['importance'], 0.75)
+        self.assertEqual(first['links'], [other])
+        self.assertEqual(first['source'], 'handbook')
+        self.assertEqual(first['content_bytes'], len(original.encode('utf-8')))
+        self.assertEqual(first['content_hash'], hashlib.sha256(original.encode('utf-8')).hexdigest())
+        self.assertFalse(first['title_truncated'])
+        self.assertFalse(first['summary_truncated'])
+        self.assertFalse(first['source_truncated'])
+        self.assertIn('created', first)
+        self.assertNotIn('content', first)
+        self.assertEqual(second['title'], '第二版标题')
+        self.assertEqual(second['summary'], '第二版摘要')
+        self.assertEqual(second['tags'], ['beta'])
+        self.assertEqual(second['links'], [])
+        self.assertEqual(second['importance'], 0.25)
+        self.assertEqual(second['source'], 'rev2')
+        self.assertEqual(second['content_bytes'], len(second_content.encode('utf-8')))
+        self.assertEqual(second['content_hash'], hashlib.sha256(second_content.encode('utf-8')).hexdigest())
+        limited = store.history(page['id'], limit=1)
+        self.assertEqual([entry['version'] for entry in limited], [2])
+        self.assertEqual(limited[0]['title'], '第二版标题')
+        long_title = '长标题' * 1200
+        long_summary = '摘要' * 1400
+        long_source = '来源' * 800
+        huge = store.write('big meta content', title=long_title, summary=long_summary,
+                           source=long_source, tags=['x'], importance=0.1)['page']['id']
+        entry = store.history(huge)[0]
+        self.assertTrue(entry['title_truncated'])
+        self.assertTrue(entry['summary_truncated'])
+        self.assertTrue(entry['source_truncated'])
+        self.assertLessEqual(len(entry['title'].encode('utf-8')), 256)
+        self.assertLessEqual(len(entry['summary'].encode('utf-8')), 512)
+        self.assertLessEqual(len(entry['source'].encode('utf-8')), 256)
+        self.assertTrue(entry['title'].endswith('…'))
+        self.assertNotIn('\ufffd', entry['title'] + entry['summary'] + entry['source'])
+        self.assertEqual(entry['content_hash'], hashlib.sha256(b'big meta content').hexdigest())
+        self.assertEqual(entry['content_bytes'], len(b'big meta content'))
+        self.assertNotIn('big meta content', json.dumps(entry, ensure_ascii=False))
+
+    def test_ingest_merges_or_rebalances_tiny_tail_losslessly_within_page_bytes(self):
+        store = self.store
+        original = 'a' * 75 + '。' + '尾巴'
+        pages = store.ingest(original, title='doc', page_bytes=80)['pages']
+        chunks = [store.read(page['id'])['content'] for page in pages]
+        self.assertEqual(''.join(chunks), original)
+        self.assertTrue(all(0 < len(chunk.encode('utf-8')) <= 80 for chunk in chunks))
+        self.assertEqual(len(chunks), 2)
+        self.assertGreaterEqual(len(chunks[-1].encode('utf-8')), 20)
+        merged_source = 'a' * 60 + '。' + '尾巴'
+        merged_pages = store.ingest(merged_source, title='merge', page_bytes=80)['pages']
+        merged_chunks = [store.read(page['id'])['content'] for page in merged_pages]
+        self.assertEqual(''.join(merged_chunks), merged_source)
+        self.assertEqual(len(merged_chunks), 1)
+        self.assertTrue(all(len(chunk.encode('utf-8')) <= 80 for chunk in merged_chunks))
+        emoji = '中文🌏第一段。' * 12 + '尾🌏'
+        for page_bytes in (32, 64, 80, 200):
+            pages = store.ingest(emoji, title='emoji', page_bytes=page_bytes)['pages']
+            contents = [store.read(page['id'])['content'] for page in pages]
+            self.assertEqual(''.join(contents), emoji)
+            self.assertTrue(all(0 < len(chunk.encode('utf-8')) <= page_bytes for chunk in contents))
+            if len(contents) > 1:
+                self.assertGreaterEqual(len(contents[-1].encode('utf-8')), page_bytes // 4)
 
 if __name__ == '__main__': unittest.main()

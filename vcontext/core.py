@@ -1,4 +1,5 @@
 """SQLite-backed page manager. Every public operation is one serialized transaction."""
+import bisect
 import functools
 import hashlib
 import json
@@ -19,6 +20,7 @@ from .migrations import backup_legacy
 from .quota import (OPERATIONS as QUOTA_OPERATIONS, QuotaExceeded, QuotaLedger,
                    install_quota_schema)
 from .automation import Automation, OPERATIONS as AUTO_OPERATIONS, install_automation_schema
+from .control_policy import REASONS
 from .evidence import EvidenceNotes, OPERATIONS as EVIDENCE_OPERATIONS, install_evidence_schema
 from .effects import EffectsState, OPERATIONS as EFFECT_OPERATIONS, install_effect_schema
 from .catalog import CatalogState, OPERATIONS as CATALOG_OPERATIONS, install_catalog_schema
@@ -81,6 +83,189 @@ def byte_cost(text):
 # append-only prefix small enough to stay reused.
 OUTLINE_SUMMARY_BYTES = 240
 OUTLINE_LIMIT = 32
+
+# Distinguishes an omitted write() field (inherit on update, default on create)
+# from an explicit empty value that clears the stored metadata.
+_UNSET = object()
+
+HISTORY_TITLE_BYTES = 256
+HISTORY_SUMMARY_BYTES = 512
+HISTORY_SOURCE_BYTES = 256
+INGEST_TAIL_RATIO = 0.5
+
+
+def _bounded_history_text(value, limit):
+    # Return (text, truncated) capped to at most 'limit' UTF-8 bytes.
+    text = value if isinstance(value, str) else ''
+    data = text.encode('utf-8')
+    if len(data) <= limit:
+        return text, False
+    marker = '…'
+    prefix = data[:max(0, limit - len(marker.encode('utf-8')))].decode('utf-8', 'ignore')
+    return prefix + marker, True
+
+
+def _char_boundaries(raw):
+    # Cumulative UTF-8 byte offsets after each character of raw bytes.
+    boundaries, offset = [], 0
+    for ch in raw.decode('utf-8'):
+        offset += len(ch.encode('utf-8'))
+        boundaries.append(offset)
+    return boundaries
+
+
+def _fold_summary(details, limit=OUTLINE_SUMMARY_BYTES):
+    # Fairly compress folded outline entries into a bounded milestone summary.
+    # Every entry keeps a visible, UTF-8-safe title prefix (its full title when
+    # the fair share allows, otherwise a code-point-aligned prefix plus an
+    # ellipsis). Remaining bytes are shared fairly between summaries, and only
+    # complete entries are joined, so no dangling separator or split code point
+    # can occur.
+    entries = []
+    for item in details:
+        title = ' '.join(str(item.get('title', '')).split()) or '(untitled)'
+        summary = ' '.join(str(item.get('summary', '')).split())
+        entries.append((title, summary))
+    if not entries:
+        return ''
+    count = len(entries)
+    titles = [title for title, _ in entries]
+    title_raw = [title.encode('utf-8') for title in titles]
+    title_bounds = [_char_boundaries(raw) for raw in title_raw]
+    max_title = max(len(raw) for raw in title_raw)
+
+    def plan_titles(cap, ellipsis):
+        marker_len = len(ellipsis.encode('utf-8'))
+        rendered, total, content_total, full_count = [], 0, 0, 0
+        for title, raw, boundaries in zip(titles, title_raw, title_bounds):
+            length = len(raw)
+            if cap >= length:
+                rendered.append(title)
+                total += length
+                content_total += length
+                full_count += 1
+                continue
+            room = cap - marker_len
+            index = bisect.bisect_right(boundaries, room) - 1 if room > 0 else -1
+            if index < 0:
+                return None
+            cut = boundaries[index]
+            rendered.append(raw[:cut].decode('utf-8') + ellipsis)
+            total += cut + marker_len
+            content_total += cut
+        return dict(rendered=rendered, total=total, content=content_total, full=full_count)
+
+    best_titles = None
+    for separator in ('；', '; ', '|'):
+        separator_bytes = len(separator.encode('utf-8'))
+        budget = limit - separator_bytes * (count - 1)
+        if budget <= 0:
+            continue
+        if sum(len(raw) for raw in title_raw) <= budget:
+            total_titles = sum(len(raw) for raw in title_raw)
+            best_titles = dict(separator=separator, rendered=titles, total=total_titles,
+                               content=total_titles, full=count, ellipsis=True,
+                               used=total_titles + separator_bytes * (count - 1))
+            break
+        for ellipsis in ('…', ''):
+            marker_len = len(ellipsis.encode('utf-8'))
+            minimum_cap = 0
+            for title, raw in zip(titles, title_raw):
+                length = len(raw)
+                first = len(title[0].encode('utf-8'))
+                minimum_cap = max(minimum_cap, min(length, first + marker_len))
+            if minimum_cap > max_title:
+                continue
+            low, high, chosen = minimum_cap, max_title, None
+            while low <= high:
+                middle = (low + high) // 2
+                plan = plan_titles(middle, ellipsis)
+                if plan is not None and plan['total'] <= budget:
+                    chosen = plan
+                    low = middle + 1
+                else:
+                    high = middle - 1
+            if chosen is None:
+                continue
+            candidate = dict(separator=separator, rendered=chosen['rendered'],
+                             total=chosen['total'], content=chosen['content'], full=chosen['full'],
+                             ellipsis=bool(ellipsis),
+                             used=chosen['total'] + separator_bytes * (count - 1))
+            if best_titles is None or (
+                    candidate['content'], candidate['full'], candidate['ellipsis']) > (
+                    best_titles['content'], best_titles['full'], best_titles.get('ellipsis', True)):
+                best_titles = candidate
+    if best_titles is None:
+        separator = '|'
+        rendered = [title[0] for title in titles if title]
+        best_titles = dict(separator=separator, rendered=rendered,
+                           used=min(limit, sum(len(x.encode('utf-8')) for x in rendered)
+                                    + len(separator) * (count - 1)))
+    separator = best_titles['separator']
+    rendered = best_titles['rendered']
+    remaining = limit - best_titles['used']
+    if remaining <= 0:
+        return separator.join(rendered).rstrip('；;，,：:、| ')
+
+    summaries = [summary for _, summary in entries]
+    summary_raw = [summary.encode('utf-8') for summary in summaries]
+    summary_bounds = [_char_boundaries(raw) for raw in summary_raw]
+    overhead = len(': '.encode('utf-8'))
+    full_cost = sum(overhead + len(raw) for raw in summary_raw if raw)
+    if full_cost <= remaining:
+        pieces = []
+        for title, summary in zip(rendered, summaries):
+            cleaned = summary.rstrip('；;，,：:、| ')
+            pieces.append(title + ': ' + cleaned if summary and cleaned else title)
+        return separator.join(pieces).rstrip('；;，,：:、| ')
+
+    max_summary = max((len(raw) for raw in summary_raw), default=0)
+    chosen = None
+    for ellipsis in ('…', ''):
+        marker_len = len(ellipsis.encode('utf-8'))
+
+        def summary_plan(cap):
+            pieces, total, has_any = [], 0, False
+            for title, raw, boundaries in zip(rendered, summary_raw, summary_bounds):
+                if not raw:
+                    pieces.append((title, None))
+                    continue
+                length = len(raw)
+                if cap >= length:
+                    total += overhead + length
+                    has_any = True
+                    pieces.append((title, raw.decode('utf-8')))
+                    continue
+                room = cap - marker_len
+                index = bisect.bisect_right(boundaries, room) - 1 if room > 0 else -1
+                if index < 0:
+                    pieces.append((title, None))
+                    continue
+                cut = boundaries[index]
+                total += overhead + cut + marker_len
+                has_any = True
+                pieces.append((title, raw[:cut].decode('utf-8') + ellipsis))
+            return total, pieces, has_any
+
+        low, high, best = 0, max_summary, None
+        while low <= high:
+            middle = (low + high) // 2
+            total, pieces, has_any = summary_plan(middle)
+            if total <= remaining:
+                if has_any:
+                    best = (middle, pieces)
+                low = middle + 1
+            else:
+                high = middle - 1
+        if best is not None and (chosen is None or best[0] > chosen[0]):
+            chosen = best
+    if chosen is None:
+        return separator.join(rendered).rstrip('；;，,：:、| ')
+    pieces = []
+    for title, piece in chosen[1]:
+        cleaned = piece.rstrip('；;，,：:、| ') if piece else ''
+        pieces.append(title + ': ' + cleaned if cleaned else title)
+    return separator.join(pieces).rstrip('；;，,：:、| ')
 
 
 # Operations that can change stored or resident state. Callers that cannot kill
@@ -470,21 +655,36 @@ class ContextStore:
         return evicted
 
     @mutation
-    def write(self, content, title='', tags=None, summary='', importance=0.5,
-              tier=None, page_id=None, expected_version=None, links=None, source='',
+    def write(self, content, title=_UNSET, tags=_UNSET, summary=_UNSET, importance=_UNSET,
+              tier=None, page_id=None, expected_version=None, links=_UNSET, source=_UNSET,
               outline=None):
         requested_tier = tier
+        old = self._head(page_id) if page_id is not None else None
+        old_data = json.loads(old['data']) if old is not None else None
         if tier is None:
-            tier = self._head(page_id)['tier'] if page_id is not None else 'archive'
+            tier = old['tier'] if old is not None else 'archive'
         if tier not in ('core', 'working', 'archive'):
             raise ContextError('invalid tier')
         if not isinstance(content, str) or not content or len(content.encode()) > 1_000_000:
             raise ContextError('content must contain 1..1000000 UTF-8 bytes; use ingest for documents')
+        def inherit(value, name, default):
+            if value is _UNSET:
+                return old_data.get(name, default) if old_data is not None else default
+            return value
+        title = inherit(title, 'title', '')
+        summary = inherit(summary, 'summary', '')
+        source = inherit(source, 'source', '')
+        importance = inherit(importance, 'importance', 0.5)
+        tags = inherit(tags, 'tags', [])
+        links = inherit(links, 'links', [])
+        if tags is None:
+            tags = []
+        if links is None:
+            links = []
         if any(not isinstance(x, str) for x in [title, summary, source]) or max(map(len, [title, summary, source])) > 4096:
             raise ContextError('title, summary, source must be strings of at most 4096 characters')
         if not isinstance(importance, (int, float)) or not math.isfinite(importance) or not 0 <= importance <= 1:
             raise ContextError('importance must be between 0 and 1')
-        tags, links = tags or [], links or []
         if not isinstance(tags, list) or len(tags) > 64 or any(not isinstance(t, str) or len(t) > 128 for t in tags):
             raise ContextError('tags must be a list of <=64 short strings')
         if not isinstance(links, list) or len(links) > 32 or any(not isinstance(x, str) for x in links):
@@ -498,7 +698,6 @@ class ContextStore:
         previous_version = None
         previous_outline = 0
         if page_id is not None:
-            old = self._head(page_id)
             if type(expected_version) is not int or old['version'] != expected_version:
                 raise ContextError('version conflict: read the current version before editing')
             version = old['version'] + 1
@@ -511,8 +710,8 @@ class ContextStore:
             page_id, version = uuid.uuid4().hex, 1
             seq = self.db.execute('SELECT COALESCE(MAX(seq),0)+1 FROM pages WHERE scope=?',
                                   (self.scope,)).fetchone()[0]
-            self.db.execute('''INSERT INTO pages(id,scope,version,tier,touched,hits,seq,outline)
-                VALUES(?,?,?,?,?,0,?,0)''', (page_id, self.scope, version, tier, now, seq))
+            self.db.execute('INSERT INTO pages(id,scope,version,tier,touched,hits,seq,outline) VALUES(?,?,?,?,?,0,?,0)',
+                            (page_id, self.scope, version, tier, now, seq))
         if outline is None:
             outline = bool(previous_outline)
         if outline:
@@ -569,19 +768,40 @@ class ContextStore:
         # Prefer paragraph/sentence boundaries. All original characters are preserved.
         chunks, current, size = [], '', 0
         import re
+        def flush():
+            nonlocal current, size
+            chunks.append(current)
+            current, size = '', 0
         for piece in re.split(r'(?<=[。！？.!?\n])', content):
             for char in piece:
                 n = len(char.encode())
-                if size+n > page_bytes:
-                    chunks.append(current)
-                    current, size = '', 0
+                if size+n > page_bytes and current:
+                    flush()
                 current += char
                 size += n
-            if size >= page_bytes*0.65:
-                chunks.append(current)
-                current, size = '', 0
+            if size >= page_bytes*0.65 and current:
+                flush()
         if current:
             chunks.append(current)
+        # Merge or rebalance a too-small final fragment so a short suffix does
+        # not become a standalone tiny page; order and page_bytes stay intact.
+        if len(chunks) >= 2:
+            tail_bytes = len(chunks[-1].encode('utf-8'))
+            if tail_bytes < page_bytes * INGEST_TAIL_RATIO:
+                combined = chunks[-2] + chunks[-1]
+                combined_raw = combined.encode('utf-8')
+                if len(combined_raw) <= page_bytes:
+                    chunks[-2:] = [combined]
+                else:
+                    boundaries = _char_boundaries(combined_raw)
+                    cut_index = bisect.bisect_left(boundaries, len(combined_raw) / 2)
+                    if cut_index >= len(boundaries):
+                        cut_index = len(boundaries) - 1
+                    cut = boundaries[cut_index]
+                    left = combined_raw[:cut].decode('utf-8')
+                    right = combined_raw[cut:].decode('utf-8')
+                    if left and right and len(left.encode('utf-8')) <= page_bytes and len(right.encode('utf-8')) <= page_bytes:
+                        chunks[-2:] = [left, right]
         return dict(pages=[self.write(chunk, title=f'{title} [{i+1}/{len(chunks)}]', tags=tags,
                                      source=source)['page'] for i, chunk in enumerate(chunks)])
 
@@ -595,7 +815,23 @@ class ContextStore:
         row = self.db.execute('SELECT data FROM revisions WHERE id=? AND version=?', (page_id, version)).fetchone()
         if row is None:
             raise ContextError('revision not found')
-        return dict(id=page_id, version=version, **json.loads(row[0]))
+        return dict(id=page_id, version=version, tier=head['tier'], **json.loads(row[0]))
+
+    def _history_entry(self, version, created, data):
+        title, title_truncated = _bounded_history_text(data.get('title', ''), HISTORY_TITLE_BYTES)
+        summary, summary_truncated = _bounded_history_text(data.get('summary', ''), HISTORY_SUMMARY_BYTES)
+        source, source_truncated = _bounded_history_text(data.get('source', ''), HISTORY_SOURCE_BYTES)
+        content = data.get('content', '')
+        if not isinstance(content, str):
+            content = ''
+        encoded = content.encode('utf-8')
+        return dict(version=version, created=created, title=title, summary=summary,
+                    tags=list(data.get('tags', [])), importance=data.get('importance', 0.5),
+                    links=list(data.get('links', [])), source=source,
+                    content_bytes=len(encoded),
+                    content_hash=hashlib.sha256(encoded).hexdigest(),
+                    title_truncated=title_truncated, summary_truncated=summary_truncated,
+                    source_truncated=source_truncated)
 
     @atomic
     def history(self, page_id, limit=None):
@@ -603,10 +839,13 @@ class ContextStore:
         if limit is not None:
             if type(limit) is not int or not 1 <= limit <= 32:
                 raise ContextError('history limit must be 1..32')
-            return [dict(version=r[0], created=r[1]) for r in reversed(self.db.execute(
-                'SELECT version,created FROM revisions WHERE id=? ORDER BY version DESC LIMIT ?', (page_id, limit)).fetchall())]
-        return [dict(version=r[0], created=r[1]) for r in self.db.execute(
-            'SELECT version,created FROM revisions WHERE id=? ORDER BY version', (page_id,))]
+            rows = list(reversed(self.db.execute(
+                'SELECT version,created,data FROM revisions WHERE id=? ORDER BY version DESC LIMIT ?',
+                (page_id, limit)).fetchall()))
+        else:
+            rows = self.db.execute(
+                'SELECT version,created,data FROM revisions WHERE id=? ORDER BY version', (page_id,)).fetchall()
+        return [self._history_entry(row['version'], row['created'], json.loads(row['data'])) for row in rows]
 
     @atomic
     def search(self, query, limit=5, expand_links=True):
@@ -708,7 +947,12 @@ class ContextStore:
                 evicted = self._fit(protect=protected+[page_id], relevance=relevance, operation='recall')
                 self.db.execute('RELEASE admission')
                 protected.append(page_id)
-                admitted.append(dict(id=page_id, score=hit['score'], evicted=evicted))
+                already_resident = before['tier'] in ('core', 'working')
+                admitted.append(dict(id=page_id, score=hit['score'], evicted=evicted,
+                                     previous_tier=before['tier'], tier=target,
+                                     already_resident=already_resident,
+                                     newly_admitted=not already_resident,
+                                     status='reaffirmed' if already_resident else 'admitted'))
             except QuotaExceeded:
                 self.db.execute('ROLLBACK TO admission')
                 self.db.execute('RELEASE admission')
@@ -717,7 +961,9 @@ class ContextStore:
                 self.db.execute('ROLLBACK TO admission')
                 self.db.execute('RELEASE admission')
                 skipped.append(dict(id=page_id, reason='budget'))
-        return dict(admitted=admitted, skipped=skipped, context=self.render())
+        return dict(admitted=admitted, skipped=skipped, context=self.render(),
+                    newly_admitted=[item['id'] for item in admitted if item['newly_admitted']],
+                    reaffirmed=[item['id'] for item in admitted if item['already_resident']])
 
     @mutation
     def render(self):
@@ -965,13 +1211,43 @@ class ContextStore:
         result = dict(triggered=True, evicted=[], before=before, after=before, target=target,
                       turns=turns, runs=runs, outcome='unchanged', noop_reason='not_triggered',
                       armed=armed_before, armed_before=armed_before)
-        protections = ({p['page_id'] for p in self.automation.page_reasons(rows) if p['reasons']}
-                       if self.automation.state()['config']['l2_enabled'] else set(self.automation.dependencies()['pages']))
-        candidates = [r for r in rows if r['tier'] == 'working']
-        recent = {r['id'] for r in sorted(candidates, key=lambda r: (-r['touched'], -r['seq']))[:policy['keep_recent']]}
-        working_count = len(candidates)
-        candidates = [r for r in candidates if r['id'] not in recent and r['id'] not in protections]
-        result.update(working_pages=working_count, protected_pages=len(recent), eligible_pages=len(candidates))
+        working_rows = [r for r in rows if r['tier'] == 'working']
+        working_ids = {r['id'] for r in working_rows}
+        deps = set(self.automation.dependencies()['pages'])
+        recent = {r['id'] for r in sorted(working_rows, key=lambda r: (-r['touched'], -r['seq']))[:policy['keep_recent']]}
+        policy_protected = {}
+        if self.automation.state()['config']['l2_enabled']:
+            # policy_tick keeps recent working pages through its own keep_recent
+            # setting; L2 RECENT would otherwise shield every page inside the
+            # budget and turn armed replacement into a no-op. Every other
+            # protection (TASK_DEPENDENCY, PINNED/outline, MIN_RESIDENT,
+            # COLD_RESTORE, MIGRATION_BACKOFF) still applies.
+            for page in self.automation.page_reasons(rows):
+                reasons = [reason for reason in page['reasons'] if reason != REASONS['RECENT']]
+                if page['page_id'] in deps and REASONS['TASK_DEPENDENCY'] not in reasons:
+                    reasons.append(REASONS['TASK_DEPENDENCY'])
+                if reasons:
+                    policy_protected[page['page_id']] = reasons
+        else:
+            for page_id in deps:
+                policy_protected[page_id] = [REASONS['TASK_DEPENDENCY']]
+        policy_ids = {page_id for page_id in policy_protected if page_id in working_ids}
+        protected_ids = recent | policy_ids
+        candidates = [r for r in working_rows if r['id'] not in protected_ids]
+        working_count = len(working_rows)
+        by_reason = {}
+        for page_id in policy_ids:
+            for reason in policy_protected[page_id]:
+                by_reason[reason] = by_reason.get(reason, 0) + 1
+        result.update(working_pages=working_count, protected_pages=len(protected_ids),
+                      eligible_pages=len(candidates), recent_pages=len(recent),
+                      policy_protected_pages=len(policy_ids),
+                      protection_summary=dict(recent_pages=len(recent),
+                                              policy_protected_pages=len(policy_ids),
+                                              overlap_pages=len(recent & policy_ids),
+                                              protected_pages=len(protected_ids),
+                                              eligible_pages=len(candidates),
+                                              by_reason=by_reason))
         if policy['strategy'] == 'lru':
             candidates.sort(key=lambda r: (r['touched'], r['seq']))
         else:
@@ -1181,8 +1457,7 @@ class ContextStore:
         if len(victims) < 2:
             raise ContextError('fold needs at least two older outline entries')
         details = [json.loads(row['data']) for row in victims]
-        summary = '；'.join(f'{data["title"]}: {data["summary"]}' for data in details)
-        summary = summary.encode('utf-8')[:OUTLINE_SUMMARY_BYTES].decode('utf-8', 'ignore')
+        summary = _fold_summary(details)
         content = '\n'.join(f'[{row["id"]}] {json.loads(row["data"])["title"]}' for row in victims)
         # Retire the folded span first: its bodies stay readable in archive, and
         # the outline drops below its limit before the milestone takes their place.

@@ -77,6 +77,8 @@ resolveConfig 对 virtualContext、historyRead、storage 分层合并。线上�
 
 以上默认值只用于**尚无 `replacement_policies` 保存行**的命名空间；已有保存策略保持原配置生效，不会因升级被改写。`threshold_then_turns` 分两阶段执行：渲染占用满足 `before*100 >= budget*threshold_pct` 且尚未 armed 时，只进入待替换（armed）并把本轮轮次计数清零，不立即归档；armed 后每个新的真实用户轮次累计计数，达到 `every_n` 时按现有 `strategy` 归档可替换的 `working` 页（仍保留 core、受保护页、`keep_recent` 与原文），直到 `after <= int(budget*target_pct/100)` 或没有可驱逐页。达到目标即解除 armed；否则保持 armed、轮次清零并在下个 N 轮重试。非新轮次的 pre-step 可以发现阈值并武装，但不会单独触发归档。`manual`/`/vctx/replace` 的强制调用仍立即执行，并在达到目标时解除 armed、未达目标时保持或按阈值进入 armed。`policy_tick` 结果与 `replacement_state` 会暴露 `armed`（及结果中的 `armed_before`）与 `reason`；`threshold_then_turns` 自动归档的 `reason` 为 `threshold_then_turns`，仅武装为 `threshold`，强制调用为 `manual`。旧模式 `manual`/`turns`/`threshold`/`either` 保持原有语义（不维护 armed）。轮次状态按会话持久化，重复的 `turn_id` 不重复计数。
 
+`policy_tick`（含 legacy 模式）在 `l2_enabled=true` 时仍检查自动保护原因，但忽略 L2 的 `RECENT`，以策略自身的 `keep_recent` 作为近期 working 页保留语义；`TASK_DEPENDENCY`、`PINNED`/core、outline、`MIN_RESIDENT`、`COLD_RESTORE`、`MIGRATION_BACKOFF` 等保护继续生效，L2 的 `auto_tick` 自身仍保护 `RECENT`。结果里的 `protected_pages` 是实际被排除的 working 页数，`recent_pages`/`policy_protected_pages`/`eligible_pages`/`protection_summary` 给出可审计拆分；新页仍受 `MIN_RESIDENT` 保护时保持 `armed` 并在后续新用户轮次重试。
+
 ## 控制层共享策略
 
 [control-policy.json](../../vcontext/control-policy.json) 由 Node 和 Python 共用，防止保护原因、动作边界和恢复额度各说各话。关键限制：单次恢复完整响应65536字节，每步131072字节，来源展开最多16节点/3层，定位缓存最多256项/131072字节，工具结果外置支持上限8388608字节。

@@ -410,5 +410,193 @@ class ThresholdThenTurnsTests(unittest.TestCase):
             self.assertFalse(store.replacement_state()['armed'])
 
 
+
+class DefaultL2PolicyTickTests(unittest.TestCase):
+    """Default l2_enabled=True must not block armed policy replacement via RECENT."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.path = Path(self.tmp.name) / 'l2-policy.db'
+        self.scope = json.dumps(['project', 'l2-user'])
+        self.store = ContextStore(self.path, self.scope, budget=8000)
+        self.assertTrue(self.store.automation.state()['config']['l2_enabled'])
+        self.store.set_policy(mode='threshold_then_turns', every_n=1, threshold_pct=60,
+                              target_pct=50, strategy='lru', keep_recent=2)
+
+    def tearDown(self):
+        self.store.close()
+        self.tmp.cleanup()
+
+    def attach_task(self, page_ids):
+        from vcontext.task_state import TaskState
+        tasks = TaskState(self.store.db, self.scope)
+        tasks.state_bind('project', 'C:/project')
+        task = tasks.task_create('create', 0, title='active')['task']
+        tasks.state_sync([{'seq': 0, 'type': 'user/message', 'inherited': False}], through_seq=0)
+        tasks.task_attach('attach', tasks.task_status()['revision'], task['ref'],
+                          task['version'], page_ids=page_ids)
+
+    def test_saved_60_50_lru_keep_two_archives_after_min_resident_with_default_l2(self):
+        core = self.store.write('C' * 300, title='core', tier='core')['page']['id']
+        working = [self.store.write(chr(97 + i) * 700, title=f'w{i}', tier='working')['page']['id']
+                   for i in range(7)]
+        self.attach_task([working[0]])
+        armed = self.store.policy_tick()
+        self.assertFalse(armed['triggered'])
+        self.assertTrue(armed['armed'])
+        self.assertEqual(armed['reason'], 'threshold')
+        self.assertEqual(armed['evicted'], [])
+        blocked = self.store.policy_tick(turn_id='u1')
+        self.assertTrue(blocked['triggered'])
+        self.assertTrue(blocked['armed'])
+        self.assertEqual(blocked['evicted'], [])
+        self.assertEqual(blocked['outcome'], 'unchanged')
+        self.assertEqual(blocked['noop_reason'], 'protected_pages')
+        self.assertEqual(blocked['after'], blocked['before'])
+        self.assertGreater(blocked['after'], blocked['target'])
+        self.assertEqual(blocked['working_pages'], 7)
+        self.assertEqual(blocked['recent_pages'], 2)
+        self.assertEqual(blocked['protected_pages'], 7)
+        self.assertEqual(blocked['eligible_pages'], 0)
+        summary = blocked['protection_summary']
+        self.assertEqual(summary['recent_pages'], 2)
+        self.assertEqual(summary['overlap_pages'], 2)
+        self.assertEqual(summary['by_reason']['MIN_RESIDENT'], 7)
+        self.assertEqual(summary['by_reason']['TASK_DEPENDENCY'], 1)
+        self.assertEqual(summary['protected_pages'], 7)
+        self.assertEqual((blocked['turns'], blocked['runs']), (0, 0))
+        self.store.dispatch('auto_step', {'seq': 10})
+        self.store.dispatch('auto_step', {'seq': 20})
+        self.assertEqual(self.store.automation.state()['step'], 2)
+        result = self.store.policy_tick(turn_id='u2')
+        self.assertTrue(result['triggered'])
+        self.assertEqual(result['outcome'], 'replaced')
+        self.assertTrue(result['evicted'])
+        self.assertFalse(result['armed'])
+        self.assertTrue(result['target_reached'])
+        self.assertLessEqual(result['after'], result['target'])
+        self.assertEqual((result['turns'], result['runs']), (0, 1))
+        self.assertEqual(result['recent_pages'], 2)
+        self.assertEqual(result['policy_protected_pages'], 1)
+        self.assertEqual(result['protected_pages'], 3)
+        self.assertEqual(result['eligible_pages'], 4)
+        self.assertEqual(result['protection_summary']['by_reason'], {'TASK_DEPENDENCY': 1})
+        self.assertEqual(result['protection_summary']['overlap_pages'], 0)
+        evicted = set(result['evicted'])
+        self.assertEqual(evicted, set(working[1:4]))
+        self.assertNotIn(core, evicted)
+        self.assertNotIn(working[0], evicted)
+        self.assertNotIn(working[-1], evicted)
+        self.assertNotIn(working[-2], evicted)
+        self.assertEqual(self.store.read(core)['tier'], 'core')
+        self.assertEqual(self.store.read(core)['content'], 'C' * 300)
+        for index, page_id in enumerate(working):
+            view = self.store.read(page_id)
+            self.assertEqual(view['content'], chr(97 + index) * 700)
+            self.assertEqual(view['tier'], 'archive' if page_id in evicted else 'working')
+        state = self.store.replacement_state()
+        self.assertFalse(state['armed'])
+        self.assertEqual(state['last']['evicted'], result['evicted'])
+
+    def test_new_page_blocked_by_min_resident_keeps_armed_and_retries(self):
+        self.store.set_policy(mode='threshold_then_turns', every_n=1, threshold_pct=60,
+                              target_pct=50, strategy='lru', keep_recent=0)
+        core = self.store.write('C' * 3200, title='core', tier='core')['page']['id']
+        old = [self.store.write(chr(97 + i) * 350, title=f'old{i}', tier='working')['page']['id']
+               for i in range(4)]
+        self.store.dispatch('auto_step', {'seq': 10})
+        self.store.dispatch('auto_step', {'seq': 20})
+        fresh = self.store.write('F' * 700, title='fresh', tier='working')['page']['id']
+        armed = self.store.policy_tick()
+        self.assertFalse(armed['triggered'])
+        self.assertTrue(armed['armed'])
+        first = self.store.policy_tick(turn_id='u1')
+        self.assertTrue(first['triggered'])
+        self.assertEqual(first['outcome'], 'replaced')
+        self.assertEqual(set(first['evicted']), set(old))
+        self.assertEqual(first['working_pages'], 5)
+        self.assertEqual(first['protected_pages'], 1)
+        self.assertEqual(first['policy_protected_pages'], 1)
+        self.assertEqual(first['protection_summary']['by_reason'], {'MIN_RESIDENT': 1})
+        self.assertGreater(first['after'], first['target'])
+        self.assertTrue(first['armed'])
+        self.assertFalse(first['target_reached'])
+        self.assertEqual((first['turns'], first['runs']), (0, 1))
+        self.assertEqual(self.store.read(fresh)['tier'], 'working')
+        self.assertEqual(self.store.read(fresh)['content'], 'F' * 700)
+        for index, page_id in enumerate(old):
+            self.assertEqual(self.store.read(page_id)['tier'], 'archive')
+            self.assertEqual(self.store.read(page_id)['content'], chr(97 + index) * 350)
+        self.assertTrue(self.store.replacement_state()['armed'])
+        self.store.dispatch('auto_step', {'seq': 30})
+        self.store.dispatch('auto_step', {'seq': 40})
+        second = self.store.policy_tick(turn_id='u2')
+        self.assertTrue(second['triggered'])
+        self.assertEqual(second['evicted'], [fresh])
+        self.assertFalse(second['armed'])
+        self.assertTrue(second['target_reached'])
+        self.assertLessEqual(second['after'], second['target'])
+        self.assertEqual((second['turns'], second['runs']), (0, 2))
+        self.assertEqual(self.store.read(fresh)['tier'], 'archive')
+        self.assertEqual(self.store.read(fresh)['content'], 'F' * 700)
+        self.assertEqual(self.store.read(core)['tier'], 'core')
+        self.assertEqual(self.store.read(core)['content'], 'C' * 3200)
+        self.assertFalse(self.store.replacement_state()['armed'])
+
+
+class LegacyL2ProtectionTests(unittest.TestCase):
+    """The same RECENT fix applies to legacy policy modes with default L2 on."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.path = Path(self.tmp.name) / 'legacy-l2.db'
+        self.store = ContextStore(self.path, json.dumps(['legacy', 'l2-user']), budget=6000)
+        self.assertTrue(self.store.automation.state()['config']['l2_enabled'])
+        self.store.set_policy(mode='threshold', every_n=1, threshold_pct=50, target_pct=25,
+                              strategy='lru', keep_recent=1)
+
+    def tearDown(self):
+        self.store.close()
+        self.tmp.cleanup()
+
+    def test_legacy_threshold_ignores_recent_but_respects_min_resident_and_keep_recent(self):
+        core = self.store.write('must stay', title='core', tier='core')['page']['id']
+        working = [self.store.write(str(i) * 550, title=str(i), tier='working')['page']['id']
+                   for i in range(5)]
+        preview = self.store.dispatch('auto_preview', {})
+        reasons = {page['page_id']: page['reasons'] for page in preview['pages']}
+        self.assertTrue(all('RECENT' in reasons[page_id] for page_id in working))
+        blocked = self.store.policy_tick()
+        self.assertTrue(blocked['triggered'])
+        self.assertFalse(blocked['armed'])
+        self.assertEqual(blocked['evicted'], [])
+        self.assertEqual(blocked['outcome'], 'unchanged')
+        self.assertEqual(blocked['noop_reason'], 'protected_pages')
+        self.assertEqual(blocked['working_pages'], 5)
+        self.assertEqual(blocked['recent_pages'], 1)
+        self.assertEqual(blocked['policy_protected_pages'], 5)
+        self.assertEqual(blocked['protected_pages'], 5)
+        self.assertEqual(blocked['eligible_pages'], 0)
+        self.assertEqual(blocked['protection_summary']['by_reason'], {'MIN_RESIDENT': 5})
+        self.store.dispatch('auto_step', {'seq': 10})
+        self.store.dispatch('auto_step', {'seq': 20})
+        result = self.store.policy_tick(turn_id='u1')
+        self.assertTrue(result['triggered'])
+        self.assertEqual(result['outcome'], 'replaced')
+        self.assertTrue(result['evicted'])
+        self.assertLessEqual(result['after'], result['target'])
+        self.assertEqual(set(result['evicted']), set(working[:-1]))
+        self.assertEqual(self.store.read(working[-1])['tier'], 'working')
+        self.assertEqual(self.store.read(working[-1])['content'], '4' * 550)
+        self.assertEqual(self.store.read(core)['tier'], 'core')
+        self.assertEqual(self.store.read(core)['content'], 'must stay')
+        for index, page_id in enumerate(working[:-1]):
+            self.assertEqual(self.store.read(page_id)['tier'], 'archive')
+            self.assertEqual(self.store.read(page_id)['content'], str(index) * 550)
+        self.assertEqual(result['recent_pages'], 1)
+        self.assertEqual(result['protected_pages'], 1)
+        self.assertEqual(result['eligible_pages'], 4)
+        self.assertEqual(result['protection_summary']['by_reason'], {})
+
 if __name__ == '__main__':
     unittest.main()

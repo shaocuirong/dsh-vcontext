@@ -68,6 +68,8 @@ HTTP 路由由宿主注册，服务于同源本机客户端。需要会话的查
 
 命名空间工作页替换策略的默认模式为 `threshold_then_turns`（`threshold_pct=63`、`target_pct=50`、`every_n=1`、`keep_recent=3`、`strategy=value`），仅对尚无 `replacement_policies` 保存行的命名空间生效，已有保存策略不变。该模式达到阈值时只武装待替换（`armed`）并清零轮次，不立即驱逐；armed 后每 `every_n` 个新的真实用户轮次触发一次 working→archive 归档，直到 `after <= target` 或受保护/无可驱逐页。达到目标解除 armed，否则保持 armed 并在下个 N 轮重试；非新轮次的 pre-step 只负责发现阈值并武装。`policy_tick` 结果与 `replacement_state` 暴露 `armed`/`armed_before` 与 `reason`（自动归档 `threshold_then_turns`、仅武装 `threshold`、强制 `manual`）。`/vctx/replace` 手动强制调用仍立即执行并按目标维护 armed；旧模式语义保持不变。完整说明见[配置](../interfaces/CONFIGURATION.md#工作页策略)。
 
+`policy_tick`（包括 legacy 模式）在评估可归档 working 页时忽略 L2 的 `RECENT` 保护，近期工作页由策略自身的 `keep_recent` 保留；`TASK_DEPENDENCY`、`PINNED`/core、outline、`MIN_RESIDENT`、`COLD_RESTORE`、`MIGRATION_BACKOFF` 等保护仍然生效，L2 的 `auto_tick` 自身仍保护 `RECENT`。结果中的 `protected_pages` 是被排除的 working 页总数，同时返回 `recent_pages`、`policy_protected_pages`、`eligible_pages` 与 `protection_summary`（含按原因计数与重叠数）；若新页仍被 `MIN_RESIDENT` 挡住而无法达到目标，保持 `armed` 并在后续新用户轮次重试。
+
 `l1_enabled`、`l2_enabled`、`l1_open_results_enabled`、`evidence_directory_enabled`、`adaptive_policy_enabled` 分别控制历史、在线页、开放轮次结果、目录和有限调优。缺少有效压力或保护未解除时不会强制整理。
 
 宿主挂载开关包括 `contextIntegration`、`requestAdmission`、`nativeEvidence`、`stageSummaries`。在插件配置修改并重新加载后生效。`resourceCapture` 默认关闭；启用也只通过宿主 fs 有界读取绑定项目内的文件，不自动扫描整个仓库。
@@ -107,17 +109,17 @@ Node/宿主包装层有时比 Python 更严格：例如 `read` 会被接入统�
 
 | operation | input 字段 | 结果含义 |
 |---|---|---|
-| `write` | content:string；title?、tags?、summary?、importance?、tier?、page_id?、expected_version?、links?、source?、outline? | 新页或追加修订；新页默认archive，更新可继承原层 |
-| `ingest` | content；title?、tags?、page_bytes?:int=2048、source? | 大文本分块保存 |
-| `read` | page_id；version?；模型入口还支持有界分页 | 经过resolver读取固定页原文；不自动恢复驻留 |
-| `history` | page_id；limit? | 页面修订历史 |
+| `write` | content:string；title?、tags?、summary?、importance?、tier?、page_id?、expected_version?、links?、source?、outline? | 新页或追加修订；新页默认archive；更新省略的元数据继承旧修订，显式空值清空，tier/outline继承原规则 |
+| `ingest` | content；title?、tags?、page_bytes?:int=2048、source? | 大文本按页上限分块保存；过小尾块合并或与上一块均衡重分，字符顺序无损 |
+| `read` | page_id；version?；模型入口还支持有界分页 | 经过resolver读取固定页原文；指定version时返回该修订元数据并附带当前tier，不自动恢复驻留 |
+| `history` | page_id；limit? | 页面修订历史；每项含version/created及有界审计元数据title、summary、tags、importance、links、source、content_bytes、content_hash与截断标记 |
 | `search` | query；limit?:int=5、expand_links?:boolean=true | 相关页引用和分数，不返回所有正文 |
 | `page_in` | page_id；tier?:working | 显式驻留申请，受预算与配额限制 |
 | `page_out` | page_id | 移出插件常驻集合；不直接删除宿主原消息 |
 | `unpin` | page_id | 解除core固定保护 |
-| `recall` | query；limit?:int=5 | 检索后尝试放入工作集合 |
+| `recall` | query；limit?:int=5 | 检索后尝试放入工作集合；admitted逐项标注previous_tier/already_resident/newly_admitted/status，顶层给newly_admitted与reaffirmed；返回命中的hits会递增（含已驻留页） |
 | `compact` | page_id、summary、expected_version | 调用方提供更短摘要，追加修订；原版本保留 |
-| `fold` | keep?:int=12 | 旧目录行变里程碑，保留原文，keep须小于目录上限32 |
+| `fold` | keep?:int=12 | 旧目录行变里程碑，保留原文与links，keep须小于目录上限32；里程碑摘要按240 UTF-8字节公平压缩，尽量保留各折项标题与要点，无悬空分隔符 |
 | `organize` | page_id；threshold?:number=0.55、limit?:int=3 | 候选双向关联，不能当成人工确认关系 |
 | `checkpoint` | label?:string | 页版本/驻留检查点身份 |
 | `checkpoints` | 空对象 | 当前作用域检查点列表 |
@@ -129,6 +131,10 @@ Node/宿主包装层有时比 Python 更严格：例如 `read` 会被接入统�
 | `prepare_task` | query、holder、executors；congestion?:number=0、limit?:int=5 | 先召回，再算放置建议；与task_create不同 |
 
 content 非空且受页正文1,000,000字节上限约束。core页和outline受额外保护/数量限制。更新页必须使用已读版本，不能靠猜测 expected_version 覆盖新内容。
+
+`write` 更新已有页时，省略的 `title`、`summary`、`importance`、`tags`、`links`、`source` 会继承上一修订的生效值；显式传入空串、`[]` 或 `0` 才会清空/覆盖。新建页仍采用默认值（title/summary/source为空串、tags/links为空、importance=0.5、tier=archive）。`tier`/`outline` 的现有继承与校验规则不变；embedding、revision 数据均使用生效值。
+
+`history` 返回的不可变元数据中，`title`/`summary`/`source` 分别按 UTF-8 字节有界截断并附带 `title_truncated`/`summary_truncated`/`source_truncated`，`content_bytes` 与 `content_hash`（SHA-256）描述该修订正文；`read(version=N)` 的 `tier` 是当前驻留层，形状与当前读取一致。`recall` 的 `admitted` 保留兼容列表，但逐项区分已驻留的 reaffirmed 与新接纳，不能把每项都当作新接纳。
 
 ## 资源和普通来源摘要
 
