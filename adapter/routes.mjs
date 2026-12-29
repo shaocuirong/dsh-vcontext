@@ -101,6 +101,38 @@ export function createHandler(config, transport, liveContext, diagnostics, repla
       } catch { return send(response, 400, { ok: false, error: '历史版本不可读取。' }); }
     }
 
+    if (url.pathname === `${ROUTE_PREFIX}request-page`) {
+      if (!localCarrier(request)) return send(response, 403, { ok: false, error: '仅接受本机同源请求。' });
+      if (request.method !== 'GET') return send(response, 405, { ok: false, error: 'GET only' });
+      try {
+        const keys = [...url.searchParams.keys()];
+        const allowed = ['session', 'capture', 'page', 'offset', 'limit'];
+        if (keys.some(key => !allowed.includes(key)) || new Set(keys).size !== keys.length)
+          throw new Error('invalid query');
+        const session = sessionOf(url);
+        const capture = url.searchParams.get('capture'), page = url.searchParams.get('page');
+        if (!session
+          || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/iu.test(capture ?? '')
+          || !/^request-(?:(?:page-)?\d+|tools)$/u.test(page ?? '')) throw new Error('invalid selector');
+        let pageOffset = 0, pageLimit = 32768;
+        if (url.searchParams.has('offset')) {
+          const raw = url.searchParams.get('offset') ?? '';
+          if (!/^\d+$/u.test(raw) || !Number.isSafeInteger(Number(raw))) throw new Error('invalid offset');
+          pageOffset = Number(raw);
+        }
+        if (url.searchParams.has('limit')) {
+          const raw = url.searchParams.get('limit') ?? '';
+          if (!/^\d+$/u.test(raw)) throw new Error('invalid limit');
+          pageLimit = Number(raw);
+          if (!Number.isSafeInteger(pageLimit) || pageLimit < 1 || pageLimit > 32768) throw new Error('invalid limit');
+        }
+        const result = await liveContext?.readOriginal?.(session, { capture_id: capture, page_id: page,
+          offset: pageOffset, limit: pageLimit }) ?? null;
+        if (!result) return send(response, 404, { ok: false, error: '实际请求原文不可读取。' });
+        return send(response, 200, { ok: true, result });
+      } catch { return send(response, 400, { ok: false, error: '实际请求原文读取参数无效。' }); }
+    }
+
     if (url.pathname === `${ROUTE_PREFIX}page-preview`) {
       if (!localCarrier(request)) return send(response, 403, { ok: false, error: '仅接受本机同源请求。' });
       if (request.method !== 'GET') return send(response, 405, { ok: false, error: 'GET only' });

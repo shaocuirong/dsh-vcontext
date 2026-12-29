@@ -631,3 +631,88 @@ test('manual replacement accepts only an explicit session and never model-suppli
     assert.equal((await invoke(handler, 'POST', '/vctx/replace', JSON.stringify(body))).status, 400);
   assert.equal(stub.calls.length, 1);
 });
+
+test('request-page 路由仅允许本机同源 GET，严格校验并区分 400 与 404', async () => {
+  const calls = [];
+  const capture = '123e4567-e89b-42d3-a456-426614174000';
+  const pageResult = { content: '完整正文🙂', offset: 3, next_offset: 8, total_chars: 20, has_more: true,
+    bytes: 40, content_hash: 'a'.repeat(64), page_id: 'request-page-0', capture_id: capture };
+  const live = {
+    async readOriginal(session, input) {
+      calls.push([session, input]);
+      if (session === 'other' || input.page_id === 'request-tools') return null;
+      return pageResult;
+    },
+    async read() { throw new Error('dashboard must not read originals'); },
+  };
+  const handler = createHandler(CONFIG, transport(), live);
+  const base = `/vctx/request-page?session=s&capture=${capture}&page=request-page-0`;
+  const ok = await invoke(handler, 'GET', `${base}&offset=3&limit=5`);
+  assert.equal(ok.status, 200);
+  assert.equal(ok.body.ok, true);
+  assert.deepEqual(ok.body.result, pageResult);
+  assert.deepEqual(calls[0], ['s', { capture_id: capture, page_id: 'request-page-0', offset: 3, limit: 5 }]);
+  const defaults = await invoke(handler, 'GET', `/vctx/request-page?session=s&capture=${capture}&page=request-0`);
+  assert.equal(defaults.status, 200);
+  assert.deepEqual(calls.at(-1), ['s', { capture_id: capture, page_id: 'request-0', offset: 0, limit: 32768 }]);
+  const tools = await invoke(handler, 'GET', `/vctx/request-page?session=s&capture=${capture}&page=request-tools`);
+  assert.equal(tools.status, 404);
+  assert.equal(calls.at(-1)[1].page_id, 'request-tools');
+  const missing = await invoke(handler, 'GET', `/vctx/request-page?session=other&capture=${capture}&page=request-page-0`);
+  assert.equal(missing.status, 404);
+  const before = calls.length;
+  const invalid = [
+    '/vctx/request-page',
+    `/vctx/request-page?session=s&capture=${capture}`,
+    `/vctx/request-page?session=s&page=request-page-0`,
+    `/vctx/request-page?session=s&capture=not-a-uuid&page=request-page-0`,
+    `/vctx/request-page?session=s&capture=${capture}&page=evil`,
+    `/vctx/request-page?session=s&capture=${capture}&page=request-page-x`,
+    `${base}&offset=-1`,
+    `${base}&offset=1.5`,
+    `${base}&offset=abc`,
+    `${base}&offset=`,
+    `${base}&limit=0`,
+    `${base}&limit=32769`,
+    `${base}&limit=abc`,
+    `${base}&extra=1`,
+    `${base}&limit=1&limit=2`,
+    `/vctx/request-page?session=${'s'.repeat(257)}&capture=${capture}&page=request-page-0`,
+  ];
+  for (const url of invalid) assert.equal((await invoke(handler, 'GET', url)).status, 400, url);
+  assert.equal(calls.length, before, '非法参数不得到达原文读取');
+  assert.equal((await invoke(handler, 'POST', base, '{}')).status, 405);
+  for (const [headers, peer] of [
+    [{ host: 'public.example', origin: 'http://public.example' }, '127.0.0.1'],
+    [{ host: 'localhost', origin: 'https://evil.example' }, '127.0.0.1'],
+    [{ host: 'localhost', origin: 'http://localhost' }, '192.168.1.20'],
+  ]) {
+    const req = request('GET', base);
+    req.headers = headers; req.socket = { remoteAddress: peer };
+    const res = response(); await handler(req, res);
+    assert.equal(res.captured.status, 403);
+  }
+  assert.equal(calls.length, before);
+});
+
+test('dashboard 不读取也不包含实际请求完整原文', async () => {
+  const capture = '123e4567-e89b-42d3-a456-426614174000';
+  let originalReads = 0;
+  const live = {
+    async read(session) {
+      assert.equal(session, 's-1');
+      return { last_request: { capture_id: capture, bytes: 200000, preview: '公开的首尾节选',
+        window: { pages: [{ id: 'request-page-0', kind: 'history', title: '请求页 1', bytes: 199000,
+          preview: '页节选', excerpt: '可读节选' }], tools_bytes: 0, other_bytes: 1000 } },
+        originals_available: true };
+    },
+    readOriginal() { originalReads++; throw new Error('dashboard must not read originals'); },
+  };
+  const handler = createHandler(CONFIG, transport({ dashboard: () => ({ budget: 2048 }) }), live);
+  const result = await invoke(handler, 'GET', '/vctx/dashboard?session=s-1');
+  assert.equal(result.status, 200);
+  assert.equal(result.body.ok, true);
+  assert.equal(result.body.dashboard.live_context.originals_available, true);
+  assert.equal(originalReads, 0);
+  assert.ok(!('originals' in result.body.dashboard.live_context));
+});
