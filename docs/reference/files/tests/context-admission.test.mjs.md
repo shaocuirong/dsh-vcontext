@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -73,7 +73,7 @@
 <a id="s-19-0-45-1"></a>
 ### `fixture`
 
-[源码 19–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L19) · FunctionDeclaration
+[源码 19–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L19) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -99,7 +99,7 @@ async fixture(t, { integration = true, protectedText = '', window = 8192 } = {})
 <a id="s-27-2-35-3"></a>
 ### `fixture.Offline`
 
-[源码 27–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L27) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 27–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L27) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 Offline，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -118,7 +118,7 @@ Offline()
 <a id="s-28-22-28-124"></a>
 ### `fixture.Offline.resolveModel`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L28) · FunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L28) · FunctionExpression
 
 内部辅助声明 resolveModel，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -142,7 +142,7 @@ async resolveModel(provider, model)
 <a id="s-29-17-34-5"></a>
 ### `fixture.Offline.stream`
 
-[源码 29–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L29) · FunctionExpression
+[源码 29–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L29) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -161,7 +161,7 @@ async *stream()
 <a id="s-37-25-37-58"></a>
 ### `fixture.回调:root.on@37:25`
 
-[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L37) · ArrowFunctionExpression
+[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L37) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -182,7 +182,7 @@ async *stream()
 <a id="s-37-86-37-94"></a>
 ### `fixture.回调:root.on@37:86`
 
-[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L37) · ArrowFunctionExpression
+[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L37) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -201,7 +201,7 @@ async *stream()
 <a id="s-41-10-41-132"></a>
 ### `fixture.回调:t.after@41:10`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L41) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -222,7 +222,7 @@ async 回调:t.after@41:10()
 <a id="s-42-79-42-99"></a>
 ### `fixture.calls`
 
-[源码 42–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L42) · FunctionExpression
+[源码 42–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L42) · FunctionExpression
 
 内部辅助声明 calls，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -241,7 +241,7 @@ calls()
 <a id="s-43-16-44-76"></a>
 ### `fixture.follow`
 
-[源码 43–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L43) · FunctionExpression
+[源码 43–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L43) · FunctionExpression
 
 记录后续读取或来源使用反馈。
 
@@ -262,7 +262,7 @@ async follow(text)
 <a id="s-47-44-57-1"></a>
 ### `回调:test@47:44`
 
-[源码 47–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L47) · ArrowFunctionExpression
+[源码 47–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L47) · ArrowFunctionExpression
 
 验证场景：真实主请求超过硬容量时适配器调用为零，原始用户证据保留，不触发压缩兜底。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -283,7 +283,7 @@ async 回调:test@47:44(t)
 <a id="s-54-26-54-65"></a>
 ### `回调:test@47:44.回调:f.errors.some@54:26`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L54) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@47:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -302,7 +302,7 @@ async 回调:test@47:44(t)
 <a id="s-55-50-55-90"></a>
 ### `回调:test@47:44.回调:f.agent.session.snapshotEvents(…).some@55:50`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L55) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@47:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -321,7 +321,7 @@ async 回调:test@47:44(t)
 <a id="s-56-55-56-89"></a>
 ### `回调:test@47:44.回调:f.agent.session.snapshotEvents(…).filter@56:55`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L56) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@47:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -340,7 +340,7 @@ async 回调:test@47:44(t)
 <a id="s-59-50-66-1"></a>
 ### `回调:test@59:50`
 
-[源码 59–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L59) · ArrowFunctionExpression
+[源码 59–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L59) · ArrowFunctionExpression
 
 验证场景：宿主契约本身超限报告 protected_capacity，不能靠驱逐活动状态解决。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -361,7 +361,7 @@ async 回调:test@59:50(t)
 <a id="s-68-36-77-1"></a>
 ### `回调:test@68:36`
 
-[源码 68–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L68) · ArrowFunctionExpression
+[源码 68–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L68) · ArrowFunctionExpression
 
 验证场景：容量内主请求通过；辅助调用不使用主请求预算也不覆盖观测。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -382,7 +382,7 @@ async 回调:test@68:36(t)
 <a id="s-79-45-84-1"></a>
 ### `回调:test@79:45`
 
-[源码 79–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L79) · ArrowFunctionExpression
+[源码 79–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L79) · ArrowFunctionExpression
 
 验证场景：缺少公开计量时明确 unknown，透传请求但不冒称已经拦截或保证可容纳。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -403,7 +403,7 @@ async 回调:test@79:45(t)
 <a id="s-86-49-101-1"></a>
 ### `回调:test@86:49`
 
-[源码 86–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L86) · ArrowFunctionExpression
+[源码 86–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L86) · ArrowFunctionExpression
 
 验证场景：恢复候选使用 detached Session 计量，不注册新会话或改动真实日志。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -424,7 +424,7 @@ async 回调:test@86:49(t)
 <a id="s-103-37-112-1"></a>
 ### `回调:test@103:37`
 
-[源码 103–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L103) · ArrowFunctionExpression
+[源码 103–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L103) · ArrowFunctionExpression
 
 验证场景：失效投影或路由不授予容量结论，明确输出预留超限时返回缺口。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -445,7 +445,7 @@ async 回调:test@86:49(t)
 <a id="s-104-44-104-102"></a>
 ### `回调:test@103:37.requestContext`
 
-[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L104) · ArrowFunctionExpression
+[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L104) · ArrowFunctionExpression
 
 内部辅助声明 requestContext，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -464,7 +464,7 @@ requestContext()
 <a id="s-105-18-107-12"></a>
 ### `回调:test@103:37.context`
 
-[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L105) · ArrowFunctionExpression
 
 生成当前模块的有界上下文投影。
 
@@ -483,7 +483,7 @@ context(asOfSeq)
 <a id="s-105-37-107-9"></a>
 ### `回调:test@103:37.context.get`
 
-[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L105) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -502,7 +502,7 @@ get()
 <a id="s-105-56-107-6"></a>
 ### `回调:test@103:37.context.get.snapshot`
 
-[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-admission.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-admission.test.mjs#L105) · ArrowFunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 

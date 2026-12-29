@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -44,7 +44,7 @@
 <a id="s-12-0-62-1"></a>
 ### `startPreview`
 
-[源码 12–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L12) · FunctionDeclaration
+[源码 12–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L12) · FunctionDeclaration
 
 内部辅助声明 startPreview，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -69,7 +69,7 @@ startPreview()
 <a id="s-22-26-22-55"></a>
 ### `startPreview.回调:child.stdout.on@22:26`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L22) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 startPreview 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -88,7 +88,7 @@ startPreview()
 <a id="s-23-26-23-55"></a>
 ### `startPreview.回调:child.stderr.on@23:26`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L23) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 startPreview 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -107,7 +107,7 @@ startPreview()
 <a id="s-24-29-27-4"></a>
 ### `startPreview.匿名函数@24`
 
-[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L24) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -128,7 +128,7 @@ startPreview()
 <a id="s-24-59-27-3"></a>
 ### `startPreview.匿名函数@24.回调:child.once@24:59`
 
-[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L24) · ArrowFunctionExpression
 
 执行 child.once 在此位置委托的工作。它属于 startPreview.匿名函数@24 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -150,7 +150,7 @@ startPreview()
 <a id="s-28-28-38-3"></a>
 ### `startPreview.匿名函数@28`
 
-[源码 28–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L28) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -172,7 +172,7 @@ startPreview()
 <a id="s-29-29-29-114"></a>
 ### `startPreview.匿名函数@28.回调:setTimeout@29:29`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L29) · ArrowFunctionExpression
 
 在计时结束时处理当前等待。它属于 startPreview.匿名函数@28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -193,7 +193,7 @@ startPreview()
 <a id="s-30-28-33-5"></a>
 ### `startPreview.匿名函数@28.回调:child.stdout.on@30:28`
 
-[源码 30–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L30) · ArrowFunctionExpression
+[源码 30–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L30) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 startPreview.匿名函数@28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -214,7 +214,7 @@ startPreview()
 <a id="s-34-16-37-5"></a>
 ### `startPreview.匿名函数@28.回调:exited.then@34:16`
 
-[源码 34–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L34) · ArrowFunctionExpression
+[源码 34–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L34) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 startPreview.匿名函数@28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -235,7 +235,7 @@ startPreview()
 <a id="s-41-2-59-3"></a>
 ### `startPreview.stop`
 
-[源码 41–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L41) · FunctionDeclaration
+[源码 41–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L41) · FunctionDeclaration
 
 内部辅助声明 stop，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -261,7 +261,7 @@ async stop()
 <a id="s-49-20-49-83"></a>
 ### `startPreview.stop.匿名函数@49`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L49) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -282,7 +282,7 @@ async stop()
 <a id="s-49-52-49-71"></a>
 ### `startPreview.stop.匿名函数@49.回调:setTimeout@49:52`
 
-[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L49) · ArrowFunctionExpression
+[源码 49–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L49) · ArrowFunctionExpression
 
 在计时结束时处理当前等待。它属于 startPreview.stop.匿名函数@49 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -303,7 +303,7 @@ async stop()
 <a id="s-60-14-60-67"></a>
 ### `startPreview.log`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L60) · ArrowFunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L60) · ArrowFunctionExpression
 
 记录筛选后的状态和错误码，避免泄漏完整正文。
 
@@ -322,7 +322,7 @@ log()
 <a id="s-64-0-70-1"></a>
 ### `getJson`
 
-[源码 64–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L64) · FunctionDeclaration
+[源码 64–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L64) · FunctionDeclaration
 
 内部辅助声明 getJson，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -348,7 +348,7 @@ async getJson(url, init)
 <a id="s-72-116-152-1"></a>
 ### `回调:test@72:116`
 
-[源码 72–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/examples.test.mjs#L72) · ArrowFunctionExpression
+[源码 72–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/examples.test.mjs#L72) · ArrowFunctionExpression
 
 验证场景：dashboard-preview boots on DSH 0.3, serves the workbench over HTTP, and closes cleanly。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 

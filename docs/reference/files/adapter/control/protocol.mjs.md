@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs)
 
 ## 这个文件解决什么问题
 
@@ -33,7 +33,7 @@
 <a id="s-4-0-10-1"></a>
 ### `freeze`
 
-[源码 4–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L4) · FunctionDeclaration
+[源码 4–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L4) · FunctionDeclaration
 
 递归冻结对象，阻止执行计划被后续代码原地修改。
 
@@ -54,7 +54,7 @@ freeze(value)
 <a id="s-13-88-13-105"></a>
 ### `回调:Object.keys(…).map@13:88`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L13) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:Object.keys(…).map@13:88 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -73,7 +73,7 @@ freeze(value)
 <a id="s-15-7-21-1"></a>
 ### `protectionBasis`
 
-[源码 15–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L15) · FunctionDeclaration
+[源码 15–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L15) · FunctionDeclaration
 
 按共享策略生成保护原因、依据版本和解除条件。
 
@@ -103,7 +103,7 @@ protectionBasis(code, context = {})
 <a id="s-23-7-35-1"></a>
 ### `createControlPlan`
 
-[源码 23–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L23) · FunctionDeclaration
+[源码 23–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L23) · FunctionDeclaration
 
 验证请求身份、动作和版本读集，并冻结不可随意修改的执行计划。
 
@@ -128,7 +128,7 @@ createControlPlan({ request_id, session_id, action, read_set, budget_before })
 <a id="s-25-18-26-38"></a>
 ### `createControlPlan.validId`
 
-[源码 25–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L25) · ArrowFunctionExpression
+[源码 25–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L25) · ArrowFunctionExpression
 
 校验非空、有界且不含禁止字符的身份字符串。
 
@@ -149,7 +149,7 @@ validId(value)
 <a id="s-28-46-30-69"></a>
 ### `createControlPlan.回调:read_set.some@28:46`
 
-[源码 28–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L28) · ArrowFunctionExpression
+[源码 28–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L28) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createControlPlan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -170,7 +170,7 @@ validId(value)
 <a id="s-37-7-41-1"></a>
 ### `controlReadSetMatches`
 
-[源码 37–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L37) · FunctionDeclaration
+[源码 37–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L37) · FunctionDeclaration
 
 比较计划读集与当前读集，判断依据是否仍相同。
 
@@ -197,7 +197,7 @@ controlReadSetMatches(plan, current)
 <a id="s-39-29-40-74"></a>
 ### `controlReadSetMatches.回调:plan.read_set.every@39:29`
 
-[源码 39–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L39) · ArrowFunctionExpression
+[源码 39–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L39) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 controlReadSetMatches 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -218,7 +218,7 @@ controlReadSetMatches(plan, current)
 <a id="s-39-54-40-73"></a>
 ### `controlReadSetMatches.回调:plan.read_set.every@39:29.回调:current.some@39:54`
 
-[源码 39–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/protocol.mjs#L39) · ArrowFunctionExpression
+[源码 39–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/protocol.mjs#L39) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 controlReadSetMatches 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

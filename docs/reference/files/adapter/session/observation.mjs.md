@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs)
 
 ## 这个文件解决什么问题
 
@@ -40,7 +40,7 @@
 <a id="s-4-7-21-1"></a>
 ### `validateObservation`
 
-[源码 4–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L4) · FunctionDeclaration
+[源码 4–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L4) · FunctionDeclaration
 
 核对观察所属会话、事件序列和所需一致性。
 
@@ -72,7 +72,7 @@ validateObservation(observation, id, agent, consistency)
 <a id="s-23-7-31-1"></a>
 ### `observationReleaser`
 
-[源码 23–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L23) · FunctionDeclaration
+[源码 23–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L23) · FunctionDeclaration
 
 创建观察释放函数，并记录有界诊断。
 
@@ -97,7 +97,7 @@ observationReleaser(diagnostics)
 <a id="s-25-9-30-3"></a>
 ### `observationReleaser.匿名函数@25`
 
-[源码 25–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L25) · ArrowFunctionExpression
+[源码 25–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L25) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -118,7 +118,7 @@ observationReleaser(diagnostics)
 <a id="s-34-7-55-1"></a>
 ### `withObservation`
 
-[源码 34–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L34) · FunctionDeclaration
+[源码 34–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L34) · FunctionDeclaration
 
 取得观察、调用消费者，并确保结束时释放观察。
 
@@ -144,7 +144,7 @@ async withObservation(scope, observe, id, release, consume, retain = () => {})
 <a id="s-34-85-34-93"></a>
 ### `withObservation.匿名函数@34`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L34) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -163,7 +163,7 @@ async withObservation(scope, observe, id, release, consume, retain = () => {})
 <a id="s-35-41-38-3"></a>
 ### `withObservation.回调:Promise.resolve(…).then@35:41`
 
-[源码 35–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L35) · ArrowFunctionExpression
+[源码 35–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L35) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 withObservation 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -184,7 +184,7 @@ async withObservation(scope, observe, id, release, consume, retain = () => {})
 <a id="s-41-16-41-42"></a>
 ### `withObservation.abort`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L41) · ArrowFunctionExpression
 
 处理取消，释放允许释放的资源并拒绝未完成等待。
 
@@ -205,7 +205,7 @@ abort()
 <a id="s-45-56-48-5"></a>
 ### `withObservation.回调:Promise.resolve(…).then@45:56`
 
-[源码 45–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L45) · ArrowFunctionExpression
+[源码 45–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L45) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 withObservation 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -226,7 +226,7 @@ abort()
 <a id="s-58-7-80-1"></a>
 ### `readView`
 
-[源码 58–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L58) · FunctionDeclaration
+[源码 58–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L58) · FunctionDeclaration
 
 封装日志及投影读取能力，同时保留生命周期检查。
 
@@ -252,7 +252,7 @@ readView(ctx, session, id, source, scope, observation)
 <a id="s-59-17-59-87"></a>
 ### `readView.method`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L59) · ArrowFunctionExpression
 
 封装受只读视图检查约束的宿主方法。
 
@@ -274,7 +274,7 @@ method(name)
 <a id="s-59-25-59-87"></a>
 ### `readView.method.匿名函数@59`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L59) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -295,7 +295,7 @@ method(name)
 <a id="s-62-11-62-52"></a>
 ### `readView.seq`
 
-[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L62) · FunctionExpression
+[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L62) · FunctionExpression
 
 返回当前只读视图可确认的事件水位。
 
@@ -316,7 +316,7 @@ seq()
 <a id="s-63-14-63-75"></a>
 ### `readView.header`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L63) · FunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L63) · FunctionExpression
 
 返回当前会话头的只读元数据。
 
@@ -337,7 +337,7 @@ header()
 <a id="s-64-27-64-89"></a>
 ### `readView.inheritedEventCount`
 
-[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L64) · FunctionExpression
+[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L64) · FunctionExpression
 
 返回从父会话继承的事件数量。
 
@@ -358,7 +358,7 @@ inheritedEventCount()
 <a id="s-65-23-71-5"></a>
 ### `readView.snapshotProjections`
 
-[源码 65–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/observation.mjs#L65) · FunctionExpression
+[源码 65–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/observation.mjs#L65) · FunctionExpression
 
 在当前观察切面内读取宿主公开投影快照。
 

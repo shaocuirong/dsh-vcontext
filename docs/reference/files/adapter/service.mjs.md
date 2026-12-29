@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs)
 
 ## 这个文件解决什么问题
 
@@ -50,7 +50,7 @@
 <a id="s-16-7-180-1"></a>
 ### `Service`
 
-[源码 16–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L16) · ClassDeclaration
+[源码 16–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L16) · ClassDeclaration
 
 管理 Python 子进程或服务作用域的生命周期；具体语言和职责见所在文件。
 
@@ -71,7 +71,7 @@ Service()
 <a id="s-26-13-29-3"></a>
 ### `Service.constructor`
 
-[源码 26–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L26) · FunctionExpression
+[源码 26–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L26) · FunctionExpression
 
 function Object() { [native code] }
 
@@ -93,7 +93,7 @@ constructor(config, { spawnProcess = spawn } = {})
 <a id="s-31-13-33-3"></a>
 ### `Service.running`
 
-[源码 31–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L31) · FunctionExpression
+[源码 31–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L31) · FunctionExpression
 
 报告常驻子进程是否已启动。
 
@@ -112,7 +112,7 @@ running()
 <a id="s-35-12-37-3"></a>
 ### `Service.health`
 
-[源码 35–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L35) · FunctionExpression
+[源码 35–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L35) · FunctionExpression
 
 返回当前传输模式、服务代次和生命周期状态。
 
@@ -135,7 +135,7 @@ health()
 <a id="s-39-8-62-3"></a>
 ### `Service.#start`
 
-[源码 39–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L39) · FunctionExpression
+[源码 39–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L39) · FunctionExpression
 
 启动常驻 Python 子进程并连接 stdin/stdout/stderr。
 
@@ -156,7 +156,7 @@ health()
 <a id="s-51-28-51-64"></a>
 ### `Service.#start.回调:child.stdout.on@51:28`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L51) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Service.#start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -177,7 +177,7 @@ health()
 <a id="s-52-28-52-61"></a>
 ### `Service.#start.回调:child.stdin.on@52:28`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L52) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Service.#start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -198,7 +198,7 @@ health()
 <a id="s-53-28-53-92"></a>
 ### `Service.#start.回调:child.stderr.on@53:28`
 
-[源码 53–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L53) · ArrowFunctionExpression
+[源码 53–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L53) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Service.#start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -219,7 +219,7 @@ health()
 <a id="s-54-22-54-55"></a>
 ### `Service.#start.回调:child.on@54:22`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L54) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Service.#start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -240,7 +240,7 @@ health()
 <a id="s-55-22-56-68"></a>
 ### `Service.#start.回调:child.on@55:22`
 
-[源码 55–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L55) · ArrowFunctionExpression
+[源码 55–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L55) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Service.#start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -261,7 +261,7 @@ health()
 <a id="s-64-7-76-3"></a>
 ### `Service.#fail`
 
-[源码 64–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L64) · FunctionExpression
+[源码 64–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L64) · FunctionExpression
 
 处理进程级故障，拒绝受影响的在途请求。
 
@@ -283,7 +283,7 @@ health()
 <a id="s-78-10-110-3"></a>
 ### `Service.#receive`
 
-[源码 78–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L78) · FunctionExpression
+[源码 78–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L78) · FunctionExpression
 
 解析一行服务响应并按请求编号分发。
 
@@ -305,7 +305,7 @@ health()
 <a id="s-112-13-123-3"></a>
 ### `Service.#stop`
 
-[源码 112–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L112) · FunctionExpression
+[源码 112–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L112) · FunctionExpression
 
 停止当前服务进程并结束其生命周期。
 
@@ -326,7 +326,7 @@ async #stop(reason)
 <a id="s-117-20-117-59"></a>
 ### `Service.#stop.匿名函数@117`
 
-[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L117) · ArrowFunctionExpression
+[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L117) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -347,7 +347,7 @@ async #stop(reason)
 <a id="s-125-12-174-3"></a>
 ### `Service.call`
 
-[源码 125–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L125) · FunctionExpression
+[源码 125–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L125) · FunctionExpression
 
 给常驻Python进程发送带唯一编号的一行JSON，登记响应、超时与取消，按编号结算Promise。
 
@@ -381,7 +381,7 @@ async call(sessionId, operation, input = {}, signal)
 <a id="s-141-23-173-5"></a>
 ### `Service.call.匿名函数@141`
 
-[源码 141–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L141) · ArrowFunctionExpression
+[源码 141–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L141) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -403,7 +403,7 @@ async call(sessionId, operation, input = {}, signal)
 <a id="s-143-22-146-7"></a>
 ### `Service.call.匿名函数@141.cleanup`
 
-[源码 143–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L143) · ArrowFunctionExpression
+[源码 143–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L143) · ArrowFunctionExpression
 
 解除计时器、监听器和在途登记。
 
@@ -424,7 +424,7 @@ cleanup()
 <a id="s-147-21-147-60"></a>
 ### `Service.call.匿名函数@141.settle`
 
-[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L147) · ArrowFunctionExpression
+[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L147) · ArrowFunctionExpression
 
 只结算一次请求，随后清理其等待状态。
 
@@ -445,7 +445,7 @@ settle(value)
 <a id="s-148-23-148-61"></a>
 ### `Service.call.匿名函数@141.failcall`
 
-[源码 148–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L148) · ArrowFunctionExpression
+[源码 148–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L148) · ArrowFunctionExpression
 
 拒绝当前调用并清除相关资源。
 
@@ -466,7 +466,7 @@ failcall(error)
 <a id="s-149-20-157-7"></a>
 ### `Service.call.匿名函数@141.abort`
 
-[源码 149–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L149) · ArrowFunctionExpression
+[源码 149–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L149) · ArrowFunctionExpression
 
 处理取消，释放允许释放的资源并拒绝未完成等待。
 
@@ -487,7 +487,7 @@ abort()
 <a id="s-161-31-165-7"></a>
 ### `Service.call.匿名函数@141.回调:setTimeout@161:31`
 
-[源码 161–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L161) · ArrowFunctionExpression
+[源码 161–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L161) · ArrowFunctionExpression
 
 在计时结束时处理当前等待。它属于 Service.call.匿名函数@141 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -508,7 +508,7 @@ abort()
 <a id="s-170-33-172-7"></a>
 ### `Service.call.匿名函数@141.回调:child.stdin.write@170:33`
 
-[源码 170–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L170) · ArrowFunctionExpression
+[源码 170–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L170) · ArrowFunctionExpression
 
 执行 child.stdin.write 在此位置委托的工作。它属于 Service.call.匿名函数@141 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -529,7 +529,7 @@ abort()
 <a id="s-176-15-179-3"></a>
 ### `Service.dispose`
 
-[源码 176–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/service.mjs#L176) · FunctionExpression
+[源码 176–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/service.mjs#L176) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

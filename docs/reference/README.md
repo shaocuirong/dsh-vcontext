@@ -2,7 +2,7 @@
 
 先读 [从零理解设计](../DESIGN.md)，再按下方目录查文件。接口调用从 [API](../guides/API.md) 开始，论文见 [研究参考](../REFERENCES.md)。
 
-本次清点 218 个文件、3950 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
+本次清点 218 个文件、4176 个声明（包含类、方法、嵌套函数、匿名回调与 Python lambda）。源码和测试、脚本、配置、维护契约、文档、图片、客户端产物都进入文件清单。
 
 每页提供：文件中文职责、依赖、完整声明目录、签名与默认值、参数解释、直接返回路径、直接异常和调用对象。没有方法的文件明确写出用途。
 
@@ -63,16 +63,16 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 | [`history-planner.mjs`](files/adapter/history-planner.mjs.md) | 从历史页候选中制定换出计划，试算配额和保护限制。这里只做计划，不等于已经改变宿主 Surface。 | 5 |
 | [`history-preview.mjs`](files/adapter/history-preview.mjs.md) | 将归档 JSON 证据整理成适合用户阅读的文本。UI 阅读投影的偏移与模型 history_read 的原始 JSON 文本偏移分开，不能混用。 | 3 |
 | [`history-segmenter.mjs`](files/adapter/history-segmenter.mjs.md) | 把宿主消息按回合和工具组切成可管理的历史页。未完成步骤、不配对工具结果和不支持结构的消息会保留保护原因，不能为了省空间随意截断。 | 22 |
-| [`live-context.mjs`](files/adapter/live-context.mjs.md) | 观察实际模型请求与可用的宿主上下文信息，保存当前和最近一次请求的计量。缺少观测就报告未知，不把插件页预算当成模型完整窗口。 | 14 |
+| [`live-context.mjs`](files/adapter/live-context.mjs.md) | 观察实际模型请求与可用的宿主上下文信息，保存当前和最近一次请求的计量。缺少观测就报告未知，不把插件页预算当成模型完整窗口。 | 22 |
 | [`open-result-planner.mjs`](files/adapter/open-result-planner.mjs.md) | 选择开放回合内已经合法完成的工具结果候选，限制数量、大小与保护条件。开放回合并不意味着开放步骤中的任意消息都能替换。 | 5 |
 | [`operations.mjs`](files/adapter/operations.mjs.md) | 集中定义读操作、可能写入的操作和影响驻留的操作。名称看起来像 read 也可能更新访问记录；未知操作保守地按写入处理，避免取消时留下无法核实的修改。 | 1 |
 | [`plugin.mjs`](files/adapter/plugin.mjs.md) | 宿主和模型的交界处。注册 vctx 工具和提示词变量，在 Agent 创建、步骤边界及销毁时同步数据，限制模型可调用的入口，并把读取交给有预算约束的解析器。 | 45 |
 | [`replacement.mjs`](files/adapter/replacement.mjs.md) | 管理宿主压缩作业及其回执。用户发起后先拿合法维护入口，再调用宿主摘要引擎；摘要可能使用宿主配置的模型，因此与离线换出页不同。 | 12 |
-| [`request-window.mjs`](files/adapter/request-window.mjs.md) | 把模型窗口、输入估算和输出预留整理成一个可解释的窗口视图。展示哪些量已知、剩余空间如何算，避免把来源大小当成请求大小。 | 3 |
+| [`request-window.mjs`](files/adapter/request-window.mjs.md) | 把模型窗口、输入估算和输出预留整理成一个可解释的窗口视图。展示哪些量已知、剩余空间如何算，避免把来源大小当成请求大小。 | 16 |
 | [`resource-capture.mjs`](files/adapter/resource-capture.mjs.md) | 显式采集绑定项目内一个 UTF-8 文件。检查开关、路径和宿主 fs 能力后存成不可变资源；不会自动遍历整个磁盘，也不允许模型冒充宿主版本证明。 | 3 |
 | [`result-jobs.mjs`](files/adapter/result-jobs.mjs.md) | 为界面封装工具结果操作的后台作业。start 返回排队状态，read 查询进度；收到作业不等于宿主消息已经替换。 | 15 |
 | [`result-projection.mjs`](files/adapter/result-projection.mjs.md) | 工具结果外置与恢复的主流程。先确认来源并保存完整证据，再在合法步骤边界替换成引用；恢复同样要通过准入。SQLite 记录与宿主日志分属两个提交域，必须对账。 | 56 |
-| [`routes.mjs`](files/adapter/routes.mjs.md) | 本机工作台的 HTTP 入口。浏览器不能直接访问 Python stdin，因此本文件验证请求来源、会话、字段、正文大小和方法后，再转给对应服务。HTTP 成功状态仍须检查 JSON 中的 ok。 | 41 |
+| [`routes.mjs`](files/adapter/routes.mjs.md) | 本机工作台的 HTTP 入口。浏览器不能直接访问 Python stdin，因此本文件验证请求来源、会话、字段、正文大小和方法后，再转给对应服务。HTTP 成功状态仍须检查 JSON 中的 ok。 | 42 |
 | [`service.mjs`](files/adapter/service.mjs.md) | 常驻进程通道。复用 Python 服务、按请求编号匹配响应、维护服务代次并处理超时和取消。读操作取消可以丢弃响应；写操作取消后不能证明未写入，因此需要停止进程并把结果视为未确认。 | 23 |
 | [`session-bridge.mjs`](files/adapter/session-bridge.mjs.md) | 把宿主日志的只读切面同步到 SQLite。同步游标只在确认写入后推进；重复事件按原有身份核对，工具调用和结果合成结构化操作记录。 | 23 |
 | [`session-snapshots.mjs`](files/adapter/session-snapshots.mjs.md) | 资源快照的宿主控制器。冻结请求身份和载荷、验证修订、同步会话，再调用内核；切换的是已登记资源清单，不会切换磁盘文件或清空聊天。 | 36 |
@@ -120,7 +120,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 
 | 文件 | 用途 | 声明数 |
 |---|---|---:|
-| [`canvas-view.js`](files/client/canvas-view.js.md) | 渲染单一画布、列表和同级检查器；窄容器使用模态抽屉。点击只是预览来源，不会暗中恢复驻留。 | 34 |
+| [`canvas-view.js`](files/client/canvas-view.js.md) | 渲染单一画布、列表和同级检查器；窄容器使用模态抽屉。点击只是预览来源，不会暗中恢复驻留。 | 36 |
 | [`create-client.js`](files/client/create-client.js.md) | 创建客户端并注册会话按钮、工作台和设置入口。组合请求 hooks、展示偏好和各视图，让宿主注入服务只在一个位置连接。 | 28 |
 | [`dashboard.js`](files/client/dashboard.js.md) | 工作台顶层组件。组合上下文、变化与调度、设置三个入口，把状态和实际渲染分开。 | 8 |
 | [`index.js`](files/client/index.js.md) | 浏览器构建入口，连接宿主提供的 UI 能力并创建客户端。最终打包进 lib/client.js，运行时不另装一份 React。 | 0 |
@@ -130,7 +130,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 | [`styles.js`](files/client/styles.js.md) | 客户端样式常量。跟随宿主主题并覆盖画布、列表、检查器和窄屏布局；这是数据声明文件，没有可调用方法。 | 0 |
 | [`tiles.js`](files/client/tiles.js.md) | 按相同计量口径把面积分给页面，递归切分矩形。零值、未知大小和小块的显示需要保留可读入口，面积不表示内容可信度。 | 6 |
 | [`window-meter.js`](files/client/window-meter.js.md) | 将请求占用和完整模型窗口归一化为可显示的范围与比例。允许低占用仍看清实际内容，未知容量不编造百分比。 | 4 |
-| [`workbench.js`](files/client/workbench.js.md) | 上下文画布的交互状态：实际/虚拟切换、分类展开、选择固定来源、分页正文和版本选择。切换对象时清理旧读取，迟到正文不能落到新选择上。 | 37 |
+| [`workbench.js`](files/client/workbench.js.md) | 上下文画布的交互状态：实际/虚拟切换、分类展开、选择固定来源、分页正文和版本选择。切换对象时清理旧读取，迟到正文不能落到新选择上。 | 54 |
 
 ## `docs/`
 
@@ -144,7 +144,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 | [`READER-GUIDE.md`](files/docs/READER-GUIDE.md.md) | 说明文档：不写代码也能读懂：关键角色、主流程与设计取舍。没有运行方法；章节结构见下方。 | 0 |
 | [`README.md`](files/docs/README.md.md) | 说明文档：文档阅读入口。没有运行方法；章节结构见下方。 | 0 |
 | [`REFERENCES.md`](files/docs/REFERENCES.md.md) | 说明文档：论文参考与实现对应。没有运行方法；章节结构见下方。 | 0 |
-| [`VALIDATION.md`](files/docs/VALIDATION.md.md) | 说明文档：v0.19.1 验证记录。没有运行方法；章节结构见下方。 | 0 |
+| [`VALIDATION.md`](files/docs/VALIDATION.md.md) | 说明文档：v0.20.0 验证记录。没有运行方法；章节结构见下方。 | 0 |
 
 ## `docs/guides/`
 
@@ -197,7 +197,7 @@ JavaScript 宿主适配层：能接触 Harness 服务，负责权限、时机和
 
 | 文件 | 用途 | 声明数 |
 |---|---|---:|
-| [`client.js`](files/lib/client.js.md) | 由 client/index.js 构建出的浏览器脚本。以下方法为打包后的实际声明，业务解释对应 client/ 原文件；应修改源文件并运行 build:client，不能手改产物。 | 218 |
+| [`client.js`](files/lib/client.js.md) | 由 client/index.js 构建出的浏览器脚本。以下方法为打包后的实际声明，业务解释对应 client/ 原文件；应修改源文件并运行 build:client，不能手改产物。 | 237 |
 
 ## `scripts/`
 
@@ -299,7 +299,7 @@ Node/真实 SDK 和 Python 回归。测试名称说明约束场景，辅助函�
 |---|---|---:|
 | [`adapter.test.mjs`](files/tests/adapter.test.mjs.md) | 回归测试：adapter。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 35 |
 | [`automation.test.mjs`](files/tests/automation.test.mjs.md) | 回归测试：automation。对应模块的职责是：自动调度的宿主编排器。在合法边界同步数据、判断压力、申请协调器执行，并记录停止原因。保护条件或可用计量不足时不会强行换出。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 57 |
-| [`client.test.mjs`](files/tests/client.test.mjs.md) | 回归测试：client。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 85 |
+| [`client.test.mjs`](files/tests/client.test.mjs.md) | 回归测试：client。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 224 |
 | [`config.test.mjs`](files/tests/config.test.mjs.md) | 回归测试：config。对应模块的职责是：计算可迁移的默认配置。先找 DSH_HOME 或用户目录，再选择 Python 和数据库路径；显式配置覆盖默认值，virtualContext 的两层子配置单独合并，避免只改一个字段就丢掉其余默认值。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 1 |
 | [`context-admission.test.mjs`](files/tests/context-admission.test.mjs.md) | 回归测试：context-admission。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 22 |
 | [`context-catalog.test.mjs`](files/tests/context-catalog.test.mjs.md) | 回归测试：context-catalog。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 18 |
@@ -322,18 +322,18 @@ Node/真实 SDK 和 Python 回归。测试名称说明约束场景，辅助函�
 | [`existing-session.test.mjs`](files/tests/existing-session.test.mjs.md) | 回归测试：existing-session。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 26 |
 | [`history-archive.test.mjs`](files/tests/history-archive.test.mjs.md) | 回归测试：history-archive。对应模块的职责是：保存归档标记、定位宿主原始事件、预览并提交历史替换，以及按固定引用恢复阅读。原始日志继续保留；真正减少后续输入需要宿主接受新的消息投影。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 108 |
 | [`history-segmenter.test.mjs`](files/tests/history-segmenter.test.mjs.md) | 回归测试：history-segmenter。对应模块的职责是：把宿主消息按回合和工具组切成可管理的历史页。未完成步骤、不配对工具结果和不支持结构的消息会保留保护原因，不能为了省空间随意截断。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 75 |
-| [`live-context.test.mjs`](files/tests/live-context.test.mjs.md) | 回归测试：live-context。对应模块的职责是：观察实际模型请求与可用的宿主上下文信息，保存当前和最近一次请求的计量。缺少观测就报告未知，不把插件页预算当成模型完整窗口。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 22 |
+| [`live-context.test.mjs`](files/tests/live-context.test.mjs.md) | 回归测试：live-context。对应模块的职责是：观察实际模型请求与可用的宿主上下文信息，保存当前和最近一次请求的计量。缺少观测就报告未知，不把插件页预算当成模型完整窗口。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 32 |
 | [`open-result-planner.test.mjs`](files/tests/open-result-planner.test.mjs.md) | 回归测试：open-result-planner。对应模块的职责是：选择开放回合内已经合法完成的工具结果候选，限制数量、大小与保护条件。开放回合并不意味着开放步骤中的任意消息都能替换。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 13 |
 | [`open-result-request.test.mjs`](files/tests/open-result-request.test.mjs.md) | 回归测试：open-result-request。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 34 |
 | [`quota-transport.test.mjs`](files/tests/quota-transport.test.mjs.md) | 回归测试：quota-transport。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 5 |
 | [`real-sdk.test.mjs`](files/tests/real-sdk.test.mjs.md) | 回归测试：real-sdk。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 10 |
 | [`replacement.test.mjs`](files/tests/replacement.test.mjs.md) | 回归测试：replacement。对应模块的职责是：管理宿主压缩作业及其回执。用户发起后先拿合法维护入口，再调用宿主摘要引擎；摘要可能使用宿主配置的模型，因此与离线换出页不同。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 41 |
-| [`request-window.test.mjs`](files/tests/request-window.test.mjs.md) | 回归测试：request-window。对应模块的职责是：把模型窗口、输入估算和输出预留整理成一个可解释的窗口视图。展示哪些量已知、剩余空间如何算，避免把来源大小当成请求大小。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 5 |
+| [`request-window.test.mjs`](files/tests/request-window.test.mjs.md) | 回归测试：request-window。对应模块的职责是：把模型窗口、输入估算和输出预留整理成一个可解释的窗口视图。展示哪些量已知、剩余空间如何算，避免把来源大小当成请求大小。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 15 |
 | [`resource-capture.test.mjs`](files/tests/resource-capture.test.mjs.md) | 回归测试：resource-capture。对应模块的职责是：显式采集绑定项目内一个 UTF-8 文件。检查开关、路径和宿主 fs 能力后存成不可变资源；不会自动遍历整个磁盘，也不允许模型冒充宿主版本证明。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 21 |
 | [`result-jobs.test.mjs`](files/tests/result-jobs.test.mjs.md) | 回归测试：result-jobs。对应模块的职责是：为界面封装工具结果操作的后台作业。start 返回排队状态，read 查询进度；收到作业不等于宿主消息已经替换。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 42 |
 | [`result-projection.test.mjs`](files/tests/result-projection.test.mjs.md) | 回归测试：result-projection。对应模块的职责是：工具结果外置与恢复的主流程。先确认来源并保存完整证据，再在合法步骤边界替换成引用；恢复同样要通过准入。SQLite 记录与宿主日志分属两个提交域，必须对账。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 68 |
 | [`result-request.test.mjs`](files/tests/result-request.test.mjs.md) | 回归测试：result-request。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 20 |
-| [`routes.test.mjs`](files/tests/routes.test.mjs.md) | 回归测试：routes。对应模块的职责是：本机工作台的 HTTP 入口。浏览器不能直接访问 Python stdin，因此本文件验证请求来源、会话、字段、正文大小和方法后，再转给对应服务。HTTP 成功状态仍须检查 JSON 中的 ok。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 106 |
+| [`routes.test.mjs`](files/tests/routes.test.mjs.md) | 回归测试：routes。对应模块的职责是：本机工作台的 HTTP 入口。浏览器不能直接访问 Python stdin，因此本文件验证请求来源、会话、字段、正文大小和方法后，再转给对应服务。HTTP 成功状态仍须检查 JSON 中的 ok。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 113 |
 | [`service.test.mjs`](files/tests/service.test.mjs.md) | 回归测试：service。对应模块的职责是：常驻进程通道。复用 Python 服务、按请求编号匹配响应、维护服务代次并处理超时和取消。读操作取消可以丢弃响应；写操作取消后不能证明未写入，因此需要停止进程并把结果视为未确认。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 14 |
 | [`session-access.test.mjs`](files/tests/session-access.test.mjs.md) | 回归测试：session-access。覆盖同名功能的输入、边界和结果约束。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 96 |
 | [`session-bridge.test.mjs`](files/tests/session-bridge.test.mjs.md) | 回归测试：session-bridge。对应模块的职责是：把宿主日志的只读切面同步到 SQLite。同步游标只在确认写入后推进；重复事件按原有身份核对，工具调用和结果合成结构化操作记录。 下方列出测试场景与所有辅助声明；fixture 是合成环境，不是生产会话。 | 93 |

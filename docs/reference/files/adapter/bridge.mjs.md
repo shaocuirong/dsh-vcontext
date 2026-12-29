@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs)
 
 ## 这个文件解决什么问题
 
@@ -42,7 +42,7 @@
 <a id="s-7-7-71-1"></a>
 ### `validateConfig`
 
-[源码 7–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L7) · FunctionDeclaration
+[源码 7–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L7) · FunctionDeclaration
 
 拒绝不符合约束的宿主配置，并规范化可用值。
 
@@ -88,7 +88,7 @@ validateConfig(config)
 <a id="s-73-7-77-1"></a>
 ### `quotaDefaults`
 
-[源码 73–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L73) · FunctionDeclaration
+[源码 73–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L73) · FunctionDeclaration
 
 把宿主配额配置转换为 Python 内核接受的字段名。
 
@@ -111,7 +111,7 @@ quotaDefaults(config)
 <a id="s-79-7-155-1"></a>
 ### `Bridge`
 
-[源码 79–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L79) · ClassDeclaration
+[源码 79–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L79) · ClassDeclaration
 
 通过独立 Python CLI 执行一次操作的 Node 通道类。
 
@@ -132,7 +132,7 @@ Bridge()
 <a id="s-82-13-82-63"></a>
 ### `Bridge.constructor`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L82) · FunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L82) · FunctionExpression
 
 function Object() { [native code] }
 
@@ -153,7 +153,7 @@ constructor(config)
 <a id="s-84-12-84-101"></a>
 ### `Bridge.health`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L84) · FunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L84) · FunctionExpression
 
 返回当前传输模式、服务代次和生命周期状态。
 
@@ -176,7 +176,7 @@ health()
 <a id="s-86-12-147-3"></a>
 ### `Bridge.call`
 
-[源码 86–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L86) · FunctionExpression
+[源码 86–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L86) · FunctionExpression
 
 验证会话与操作，启动独立Python CLI，通过stdin发送JSON并解析stdout；不拼接shell命令。
 
@@ -209,7 +209,7 @@ async call(sessionId, operation, input = {}, signal)
 <a id="s-107-35-107-65"></a>
 ### `Bridge.call.匿名函数@107`
 
-[源码 107–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L107) · ArrowFunctionExpression
+[源码 107–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L107) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -228,7 +228,7 @@ async call(sessionId, operation, input = {}, signal)
 <a id="s-111-31-142-7"></a>
 ### `Bridge.call.匿名函数@111`
 
-[源码 111–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L111) · ArrowFunctionExpression
+[源码 111–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L111) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -250,7 +250,7 @@ async call(sessionId, operation, input = {}, signal)
 <a id="s-113-21-113-68"></a>
 ### `Bridge.call.匿名函数@111.fail`
 
-[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L113) · ArrowFunctionExpression
+[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L113) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -271,7 +271,7 @@ fail(error)
 <a id="s-114-22-114-73"></a>
 ### `Bridge.call.匿名函数@111.abort`
 
-[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L114) · ArrowFunctionExpression
+[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L114) · ArrowFunctionExpression
 
 处理取消，释放允许释放的资源并拒绝未完成等待。
 
@@ -292,7 +292,7 @@ abort()
 <a id="s-115-33-115-131"></a>
 ### `Bridge.call.匿名函数@111.回调:setTimeout@115:33`
 
-[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L115) · ArrowFunctionExpression
+[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L115) · ArrowFunctionExpression
 
 在计时结束时处理当前等待。它属于 Bridge.call.匿名函数@111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -313,7 +313,7 @@ abort()
 <a id="s-120-32-124-9"></a>
 ### `Bridge.call.匿名函数@111.回调:child.stdout.on@120:32`
 
-[源码 120–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L120) · ArrowFunctionExpression
+[源码 120–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L120) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Bridge.call.匿名函数@111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -334,7 +334,7 @@ abort()
 <a id="s-125-32-125-82"></a>
 ### `Bridge.call.匿名函数@111.回调:child.stderr.on@125:32`
 
-[源码 125–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L125) · ArrowFunctionExpression
+[源码 125–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L125) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Bridge.call.匿名函数@111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -355,7 +355,7 @@ abort()
 <a id="s-126-26-126-57"></a>
 ### `Bridge.call.匿名函数@111.回调:child.on@126:26`
 
-[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L126) · ArrowFunctionExpression
+[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L126) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Bridge.call.匿名函数@111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -374,7 +374,7 @@ abort()
 <a id="s-127-32-127-63"></a>
 ### `Bridge.call.匿名函数@111.回调:child.stdin.on@127:32`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L127) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Bridge.call.匿名函数@111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -393,7 +393,7 @@ abort()
 <a id="s-128-26-140-9"></a>
 ### `Bridge.call.匿名函数@111.回调:child.on@128:26`
 
-[源码 128–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L128) · ArrowFunctionExpression
+[源码 128–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L128) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 Bridge.call.匿名函数@111 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -418,7 +418,7 @@ abort()
 <a id="s-149-15-154-3"></a>
 ### `Bridge.dispose`
 
-[源码 149–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L149) · FunctionExpression
+[源码 149–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L149) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -439,7 +439,7 @@ async dispose()
 <a id="s-153-34-153-57"></a>
 ### `Bridge.dispose.回调:pending.map@153:34`
 
-[源码 153–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/bridge.mjs#L153) · ArrowFunctionExpression
+[源码 153–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/bridge.mjs#L153) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 Bridge.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

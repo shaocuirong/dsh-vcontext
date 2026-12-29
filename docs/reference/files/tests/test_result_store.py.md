@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py)
 
 ## 这个文件解决什么问题
 
@@ -57,7 +57,7 @@
 <a id="s-13-0-18-88"></a>
 ### `encoded_data`
 
-[源码 13–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L13) · FunctionDef
+[源码 13–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L13) · FunctionDef
 
 内部辅助声明 encoded_data，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -79,7 +79,7 @@ encoded_data(text='精确原文\r\n {{literal}}', call_id='call-one')
 <a id="s-21-0-296-88"></a>
 ### `ResultEvidenceTests`
 
-[源码 21–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L21) · ClassDef · 继承 `unittest.TestCase`
+[源码 21–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L21) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 ResultEvidenceTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -98,7 +98,7 @@ ResultEvidenceTests()
 <a id="s-22-4-27-34"></a>
 ### `ResultEvidenceTests.setUp`
 
-[源码 22–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L22) · FunctionDef
+[源码 22–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L22) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -119,7 +119,7 @@ setUp(self)
 <a id="s-29-4-31-27"></a>
 ### `ResultEvidenceTests.tearDown`
 
-[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L29) · FunctionDef
+[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L29) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -140,7 +140,7 @@ tearDown(self)
 <a id="s-33-4-38-29"></a>
 ### `ResultEvidenceTests.bind_sync`
 
-[源码 33–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L33) · FunctionDef
+[源码 33–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L33) · FunctionDef
 
 内部辅助声明 bind_sync，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -163,7 +163,7 @@ bind_sync(self, store, project='project')
 <a id="s-40-4-44-56"></a>
 ### `ResultEvidenceTests.save`
 
-[源码 40–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L40) · FunctionDef
+[源码 40–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L40) · FunctionDef
 
 保存当前面板或偏好中的显式修改。
 
@@ -185,7 +185,7 @@ save(self, **changes)
 <a id="s-46-4-71-46"></a>
 ### `ResultEvidenceTests.test_original_bytes_and_identity_survive_paging_and_restart_without_residency_change`
 
-[源码 46–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L46) · FunctionDef
+[源码 46–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L46) · FunctionDef
 
 验证 original bytes and identity survive paging and restart without residency change 场景；输入与期望由该测试方法内的断言定义。
 
@@ -206,7 +206,7 @@ test_original_bytes_and_identity_survive_paging_and_restart_without_residency_ch
 <a id="s-73-4-87-99"></a>
 ### `ResultEvidenceTests.test_request_id_and_source_identity_are_immutable_across_connections`
 
-[源码 73–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L73) · FunctionDef
+[源码 73–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L73) · FunctionDef
 
 验证 request id and source identity are immutable across connections 场景；输入与期望由该测试方法内的断言定义。
 
@@ -227,7 +227,7 @@ test_request_id_and_source_identity_are_immutable_across_connections(self)
 <a id="s-89-4-103-99"></a>
 ### `ResultEvidenceTests.test_namespace_and_session_are_required_even_for_explicit_refs`
 
-[源码 89–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L89) · FunctionDef
+[源码 89–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L89) · FunctionDef
 
 验证 namespace and session are required even for explicit refs 场景；输入与期望由该测试方法内的断言定义。
 
@@ -248,7 +248,7 @@ test_namespace_and_session_are_required_even_for_explicit_refs(self)
 <a id="s-105-4-130-42"></a>
 ### `ResultEvidenceTests.test_marks_are_append_only_ordered_idempotent_observation_mirrors`
 
-[源码 105–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L105) · FunctionDef
+[源码 105–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L105) · FunctionDef
 
 验证 marks are append only ordered idempotent observation mirrors 场景；输入与期望由该测试方法内的断言定义。
 
@@ -269,7 +269,7 @@ test_marks_are_append_only_ordered_idempotent_observation_mirrors(self)
 <a id="s-132-4-144-100"></a>
 ### `ResultEvidenceTests.test_source_must_be_synced_native_original_and_match_identity`
 
-[源码 132–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L132) · FunctionDef
+[源码 132–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L132) · FunctionDef
 
 验证 source must be synced native original and match identity 场景；输入与期望由该测试方法内的断言定义。
 
@@ -290,7 +290,7 @@ test_source_must_be_synced_native_original_and_match_identity(self)
 <a id="s-146-4-155-101"></a>
 ### `ResultEvidenceTests.test_body_requires_bounded_valid_json_and_preserves_exact_serialization`
 
-[源码 146–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L146) · FunctionDef
+[源码 146–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L146) · FunctionDef
 
 验证 body requires bounded valid json and preserves exact serialization 场景；输入与期望由该测试方法内的断言定义。
 
@@ -311,7 +311,7 @@ test_body_requires_bounded_valid_json_and_preserves_exact_serialization(self)
 <a id="s-157-4-171-54"></a>
 ### `ResultEvidenceTests.test_read_limits_and_dispatch_reject_invalid_arguments`
 
-[源码 157–171 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L157) · FunctionDef
+[源码 157–171 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L157) · FunctionDef
 
 验证 read limits and dispatch reject invalid arguments 场景；输入与期望由该测试方法内的断言定义。
 
@@ -332,7 +332,7 @@ test_read_limits_and_dispatch_reject_invalid_arguments(self)
 <a id="s-173-4-181-23"></a>
 ### `ResultEvidenceTests.test_damaged_objects_fail_before_read_or_replayed_store`
 
-[源码 173–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L173) · FunctionDef
+[源码 173–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L173) · FunctionDef
 
 验证 damaged objects fail before read or replayed store 场景；输入与期望由该测试方法内的断言定义。
 
@@ -353,7 +353,7 @@ test_damaged_objects_fail_before_read_or_replayed_store(self)
 <a id="s-183-4-194-19"></a>
 ### `ResultEvidenceTests.test_failure_inside_caught_outer_transaction_leaves_no_partial_object_or_request`
 
-[源码 183–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L183) · FunctionDef
+[源码 183–194 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L183) · FunctionDef
 
 验证 failure inside caught outer transaction leaves no partial object or request 场景；输入与期望由该测试方法内的断言定义。
 
@@ -374,7 +374,7 @@ test_failure_inside_caught_outer_transaction_leaves_no_partial_object_or_request
 <a id="s-196-4-211-92"></a>
 ### `ResultEvidenceTests.test_plan_is_persistent_idempotent_and_does_not_claim_surface_applied`
 
-[源码 196–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L196) · FunctionDef
+[源码 196–211 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L196) · FunctionDef
 
 验证 plan is persistent idempotent and does not claim surface applied 场景；输入与期望由该测试方法内的断言定义。
 
@@ -395,7 +395,7 @@ test_plan_is_persistent_idempotent_and_does_not_claim_surface_applied(self)
 <a id="s-213-4-226-95"></a>
 ### `ResultEvidenceTests.test_opposite_plan_cancels_queued_intent_and_stale_completion_cannot_finish_it`
 
-[源码 213–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L213) · FunctionDef
+[源码 213–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L213) · FunctionDef
 
 验证 opposite plan cancels queued intent and stale completion cannot finish it 场景；输入与期望由该测试方法内的断言定义。
 
@@ -416,7 +416,7 @@ test_opposite_plan_cancels_queued_intent_and_stale_completion_cannot_finish_it(s
 <a id="s-228-4-246-75"></a>
 ### `ResultEvidenceTests.test_plan_failure_is_not_automatically_retried_and_manual_requeue_increments_revision`
 
-[源码 228–246 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L228) · FunctionDef
+[源码 228–246 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L228) · FunctionDef
 
 验证 plan failure is not automatically retried and manual requeue increments revision 场景；输入与期望由该测试方法内的断言定义。
 
@@ -437,7 +437,7 @@ test_plan_failure_is_not_automatically_retried_and_manual_requeue_increments_rev
 <a id="s-248-4-264-48"></a>
 ### `ResultEvidenceTests.test_plan_scope_and_revision_cas_hold_across_connections`
 
-[源码 248–264 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L248) · FunctionDef
+[源码 248–264 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L248) · FunctionDef
 
 验证 plan scope and revision cas hold across connections 场景；输入与期望由该测试方法内的断言定义。
 
@@ -458,7 +458,7 @@ test_plan_scope_and_revision_cas_hold_across_connections(self)
 <a id="s-266-4-283-73"></a>
 ### `ResultEvidenceTests.test_plan_validations_reject_bad_statuses_revisions_and_unbounded_error_text`
 
-[源码 266–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L266) · FunctionDef
+[源码 266–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L266) · FunctionDef
 
 验证 plan validations reject bad statuses revisions and unbounded error text 场景；输入与期望由该测试方法内的断言定义。
 
@@ -479,7 +479,7 @@ test_plan_validations_reject_bad_statuses_revisions_and_unbounded_error_text(sel
 <a id="s-285-4-296-88"></a>
 ### `ResultEvidenceTests.test_plan_changes_are_rolled_back_with_the_callers_outer_transaction`
 
-[源码 285–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L285) · FunctionDef
+[源码 285–296 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L285) · FunctionDef
 
 验证 plan changes are rolled back with the callers outer transaction 场景；输入与期望由该测试方法内的断言定义。
 
@@ -500,7 +500,7 @@ test_plan_changes_are_rolled_back_with_the_callers_outer_transaction(self)
 <a id="s-299-0-362-18"></a>
 ### `PublishedSchemaSevenUpgradeTests`
 
-[源码 299–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L299) · ClassDef · 继承 `unittest.TestCase`
+[源码 299–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L299) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 PublishedSchemaSevenUpgradeTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -519,7 +519,7 @@ PublishedSchemaSevenUpgradeTests()
 <a id="s-300-4-314-18"></a>
 ### `PublishedSchemaSevenUpgradeTests.setUp`
 
-[源码 300–314 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L300) · FunctionDef
+[源码 300–314 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L300) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -540,7 +540,7 @@ setUp(self)
 <a id="s-316-4-317-27"></a>
 ### `PublishedSchemaSevenUpgradeTests.tearDown`
 
-[源码 316–317 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L316) · FunctionDef
+[源码 316–317 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L316) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -561,7 +561,7 @@ tearDown(self)
 <a id="s-319-4-335-70"></a>
 ### `PublishedSchemaSevenUpgradeTests.test_schema_seven_addition_is_backed_up_once_and_preserves_page_state`
 
-[源码 319–335 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L319) · FunctionDef
+[源码 319–335 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L319) · FunctionDef
 
 验证 schema seven addition is backed up once and preserves page state 场景；输入与期望由该测试方法内的断言定义。
 
@@ -582,7 +582,7 @@ test_schema_seven_addition_is_backed_up_once_and_preserves_page_state(self)
 <a id="s-337-4-349-80"></a>
 ### `PublishedSchemaSevenUpgradeTests.test_failed_extension_rolls_back_tables_and_retries_from_published_schema_seven`
 
-[源码 337–349 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L337) · FunctionDef
+[源码 337–349 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L337) · FunctionDef
 
 验证 failed extension rolls back tables and retries from published schema seven 场景；输入与期望由该测试方法内的断言定义。
 
@@ -603,7 +603,7 @@ test_failed_extension_rolls_back_tables_and_retries_from_published_schema_seven(
 <a id="s-338-8-340-60"></a>
 ### `PublishedSchemaSevenUpgradeTests.test_failed_extension_rolls_back_tables_and_retries_from_published_schema_seven.broken`
 
-[源码 338–340 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L338) · FunctionDef
+[源码 338–340 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L338) · FunctionDef
 
 内部辅助声明 broken，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -628,7 +628,7 @@ broken(db)
 <a id="s-351-4-362-18"></a>
 ### `PublishedSchemaSevenUpgradeTests.test_future_result_extension_is_rejected_without_mutation`
 
-[源码 351–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_store.py#L351) · FunctionDef
+[源码 351–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_store.py#L351) · FunctionDef
 
 验证 future result extension is rejected without mutation 场景；输入与期望由该测试方法内的断言定义。
 

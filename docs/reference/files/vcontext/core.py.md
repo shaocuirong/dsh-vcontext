@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py)
 
 ## 这个文件解决什么问题
 
@@ -135,7 +135,7 @@
 <a id="s-33-0-34-8"></a>
 ### `ContextError`
 
-[源码 33–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L33) · ClassDef · 继承 `ValueError`
+[源码 33–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L33) · ClassDef · 继承 `ValueError`
 
 页面内核输入或状态不合法时抛出的异常类型。
 
@@ -154,7 +154,7 @@ ContextError()
 <a id="s-37-0-38-88"></a>
 ### `pack`
 
-[源码 37–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L37) · FunctionDef
+[源码 37–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L37) · FunctionDef
 
 以紧凑且保留 Unicode 的 JSON 格式序列化值。
 
@@ -175,7 +175,7 @@ pack(value)
 <a id="s-41-0-48-104"></a>
 ### `pack_sorted`
 
-[源码 41–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L41) · FunctionDef
+[源码 41–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L41) · FunctionDef
 
 按稳定键顺序序列化 JSON，便于哈希与比较。
 
@@ -196,7 +196,7 @@ pack_sorted(value)
 <a id="s-59-0-73-14"></a>
 ### `common_prefix_length`
 
-[源码 59–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L59) · FunctionDef
+[源码 59–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L59) · FunctionDef
 
 按 UTF-8 字节计算两段文本共享的前缀长度。
 
@@ -224,7 +224,7 @@ common_prefix_length(a, b)
 <a id="s-76-0-78-36"></a>
 ### `byte_cost`
 
-[源码 76–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L76) · FunctionDef
+[源码 76–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L76) · FunctionDef
 
 计算文本 UTF-8 字节数，作为默认页预算口径。
 
@@ -245,7 +245,7 @@ byte_cost(text)
 <a id="s-97-0-105-32"></a>
 ### `_bounded_history_text`
 
-[源码 97–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L97) · FunctionDef
+[源码 97–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L97) · FunctionDef
 
 将有界审计文本截断到指定 UTF-8 字节上限，保持码点完整并用省略号标记截断。
 
@@ -268,7 +268,7 @@ _bounded_history_text(value, limit)
 <a id="s-108-0-114-21"></a>
 ### `_char_boundaries`
 
-[源码 108–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L108) · FunctionDef
+[源码 108–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L108) · FunctionDef
 
 列出正文字符累计 UTF-8 字节边界，供公平摘要与分块按码点安全切分。
 
@@ -289,7 +289,7 @@ _char_boundaries(raw)
 <a id="s-117-0-268-61"></a>
 ### `_fold_summary`
 
-[源码 117–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L117) · FunctionDef
+[源码 117–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L117) · FunctionDef
 
 在里程碑索引摘要字节上限内，为全部被折目录项公平分配标题与要点空间。
 
@@ -317,7 +317,7 @@ _fold_summary(details, limit=OUTLINE_SUMMARY_BYTES)
 <a id="s-137-4-156-91"></a>
 ### `_fold_summary.plan_titles`
 
-[源码 137–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L137) · FunctionDef
+[源码 137–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L137) · FunctionDef
 
 按给定每项字节上限尝试压缩全部标题，保留码点边界并统计可分配摘要空间。
 
@@ -345,7 +345,7 @@ plan_titles(cap, ellipsis)
 <a id="s-227-8-248-41"></a>
 ### `_fold_summary.summary_plan`
 
-[源码 227–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L227) · FunctionDef
+[源码 227–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L227) · FunctionDef
 
 按给定每项摘要字节上限构造标题加要点的候选并计算总占用。
 
@@ -366,7 +366,7 @@ summary_plan(cap)
 <a id="s-294-0-311-14"></a>
 ### `atomic`
 
-[源码 294–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L294) · FunctionDef
+[源码 294–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L294) · FunctionDef
 
 给方法添加 SQLite 原子事务边界，失败回滚。
 
@@ -385,7 +385,7 @@ atomic(method)
 <a id="s-296-4-310-17"></a>
 ### `atomic.run`
 
-[源码 296–310 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L296) · FunctionDef
+[源码 296–310 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L296) · FunctionDef
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -411,7 +411,7 @@ run(self, *args, **kwargs)
 <a id="s-314-0-324-22"></a>
 ### `mutation`
 
-[源码 314–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L314) · FunctionDef
+[源码 314–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L314) · FunctionDef
 
 在原子事务内执行修改，并让渲染缓存按需失效。
 
@@ -432,7 +432,7 @@ mutation(method)
 <a id="s-321-4-323-44"></a>
 ### `mutation.run`
 
-[源码 321–323 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L321) · FunctionDef
+[源码 321–323 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L321) · FunctionDef
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -457,7 +457,7 @@ run(self, *args, **kwargs)
 <a id="s-327-0-1618-34"></a>
 ### `ContextStore`
 
-[源码 327–1618 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L327) · ClassDef
+[源码 327–1618 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L327) · ClassDef
 
 集中管理页面存储、驻留、版本和操作分发的内核对象。
 
@@ -476,7 +476,7 @@ ContextStore()
 <a id="s-328-4-354-17"></a>
 ### `ContextStore.__init__`
 
-[源码 328–354 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L328) · FunctionDef
+[源码 328–354 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L328) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -508,7 +508,7 @@ __init__(self, path, scope, budget=8192, embedder=None, count_tokens=None, quota
 <a id="s-357-4-446-79"></a>
 ### `ContextStore._initialize`
 
-[源码 357–446 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L357) · FunctionDef
+[源码 357–446 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L357) · FunctionDef
 
 检查核心 schema 并增量创建表、索引和运行状态。
 
@@ -536,7 +536,7 @@ _initialize(self)
 <a id="s-448-4-449-23"></a>
 ### `ContextStore.close`
 
-[源码 448–449 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L448) · FunctionDef
+[源码 448–449 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L448) · FunctionDef
 
 关闭连接或服务，并释放当前持有资源。
 
@@ -557,7 +557,7 @@ close(self)
 <a id="s-451-4-452-19"></a>
 ### `ContextStore.__enter__`
 
-[源码 451–452 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L451) · FunctionDef
+[源码 451–452 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L451) · FunctionDef
 
 进入 with 上下文并返回当前存储对象。
 
@@ -576,7 +576,7 @@ __enter__(self)
 <a id="s-454-4-455-20"></a>
 ### `ContextStore.__exit__`
 
-[源码 454–455 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L454) · FunctionDef
+[源码 454–455 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L454) · FunctionDef
 
 离开 with 上下文时释放数据库连接。
 
@@ -598,7 +598,7 @@ __exit__(self, *_)
 <a id="s-457-4-463-24"></a>
 ### `ContextStore._head`
 
-[源码 457–463 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L457) · FunctionDef
+[源码 457–463 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L457) · FunctionDef
 
 在当前作用域内查找页的最新修订。
 
@@ -628,7 +628,7 @@ _head(self, page_id)
 <a id="s-465-4-469-27"></a>
 ### `ContextStore._all`
 
-[源码 465–469 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L465) · FunctionDef
+[源码 465–469 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L465) · FunctionDef
 
 读取当前作用域内满足条件的多行数据。
 
@@ -654,7 +654,7 @@ _all(self, resident=False)
 <a id="s-471-4-472-102"></a>
 ### `ContextStore._view`
 
-[源码 471–472 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L471) · FunctionDef
+[源码 471–472 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L471) · FunctionDef
 
 把数据库页行转换成对外的页面内容对象。
 
@@ -680,7 +680,7 @@ _view(self, row)
 <a id="s-474-4-476-96"></a>
 ### `ContextStore._ref`
 
-[源码 474–476 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L474) · FunctionDef
+[源码 474–476 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L474) · FunctionDef
 
 把页行转换成带身份与版本的元数据引用。
 
@@ -706,7 +706,7 @@ _ref(self, row)
 <a id="s-478-4-490-56"></a>
 ### `ContextStore._render_parts`
 
-[源码 478–490 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L478) · FunctionDef
+[源码 478–490 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L478) · FunctionDef
 
 将常驻页拆成稳定核心前缀和工作尾部。
 
@@ -728,7 +728,7 @@ _render_parts(self, rows)
 <a id="s-492-4-495-42"></a>
 ### `ContextStore._text`
 
-[源码 492–495 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L492) · FunctionDef
+[源码 492–495 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L492) · FunctionDef
 
 把选中的页按稳定键顺序序列化为插件上下文JSON。
 
@@ -750,7 +750,7 @@ _text(self, rows=None)
 <a id="s-497-4-502-93"></a>
 ### `ContextStore._bump_epoch`
 
-[源码 497–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L497) · FunctionDef
+[源码 497–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L497) · FunctionDef
 
 推进内容变化代次，使旧渲染观察失效。
 
@@ -771,7 +771,7 @@ _bump_epoch(self)
 <a id="s-504-4-507-75"></a>
 ### `ContextStore._ensure_column`
 
-[源码 504–507 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L504) · FunctionDef
+[源码 504–507 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L504) · FunctionDef
 
 在旧表缺少列时做增量扩展。
 
@@ -795,7 +795,7 @@ _ensure_column(self, table, column, definition)
 <a id="s-509-4-513-94"></a>
 ### `ContextStore._outline_row`
 
-[源码 509–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L509) · FunctionDef
+[源码 509–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L509) · FunctionDef
 
 生成仅含标题和摘要的目录行。
 
@@ -817,7 +817,7 @@ _outline_row(self, row)
 <a id="s-515-4-529-19"></a>
 ### `ContextStore._row_text`
 
-[源码 515–529 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L515) · FunctionDef
+[源码 515–529 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L515) · FunctionDef
 
 按页表示模式生成注入文本。
 
@@ -839,7 +839,7 @@ _row_text(self, row)
 <a id="s-531-4-532-55"></a>
 ### `ContextStore._page_bytes`
 
-[源码 531–532 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L531) · FunctionDef
+[源码 531–532 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L531) · FunctionDef
 
 计算该页当前注入表示的字节成本。
 
@@ -861,7 +861,7 @@ _page_bytes(self, row)
 <a id="s-534-4-537-52"></a>
 ### `ContextStore._resident_units`
 
-[源码 534–537 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L534) · FunctionDef
+[源码 534–537 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L534) · FunctionDef
 
 把当前常驻页转换成配额逻辑单元。
 
@@ -886,7 +886,7 @@ _resident_units(self)
 <a id="s-539-4-541-56"></a>
 ### `ContextStore._ordered`
 
-[源码 539–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L539) · FunctionDef
+[源码 539–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L539) · FunctionDef
 
 按层级、目录模式和顺序筛选排序页。
 
@@ -910,7 +910,7 @@ _ordered(self, rows, tier, outline)
 <a id="s-541-26-541-55"></a>
 ### `ContextStore._ordered.lambda@541`
 
-[源码 541–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L541) · Lambda
+[源码 541–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L541) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -929,7 +929,7 @@ lambda@541(r)
 <a id="s-543-4-545-59"></a>
 ### `ContextStore._epoch_now`
 
-[源码 543–545 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L543) · FunctionDef
+[源码 543–545 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L543) · FunctionDef
 
 读取当前存储变更代次。
 
@@ -950,7 +950,7 @@ _epoch_now(self)
 <a id="s-547-4-565-47"></a>
 ### `ContextStore._record_residency`
 
-[源码 547–565 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L547) · FunctionDef
+[源码 547–565 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L547) · FunctionDef
 
 追加页进入或离开驻留层的审计事件。
 
@@ -977,7 +977,7 @@ _record_residency(self, page_id, from_tier, to_tier, operation, reason, row=None
 <a id="s-568-4-611-95"></a>
 ### `ContextStore._current_render`
 
-[源码 568–611 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L568) · FunctionDef
+[源码 568–611 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L568) · FunctionDef
 
 复用或重算当前提示词投影，返回代次及前缀计量。
 
@@ -1007,7 +1007,7 @@ _current_render(self, since=None, force=False)
 <a id="s-613-4-655-22"></a>
 ### `ContextStore._fit`
 
-[源码 613–655 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L613) · FunctionDef
+[源码 613–655 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L613) · FunctionDef
 
 在预算内选择工作页，保留保护页并记录换出原因。
 
@@ -1035,7 +1035,7 @@ _fit(self, protect=(), relevance=None, operation='fit')
 <a id="s-619-8-624-66"></a>
 ### `ContextStore._fit.utility`
 
-[源码 619–624 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L619) · FunctionDef
+[源码 619–624 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L619) · FunctionDef
 
 为工作页计算排序效用，供预算适配选择。
 
@@ -1056,7 +1056,7 @@ utility(row)
 <a id="s-626-38-626-83"></a>
 ### `ContextStore._fit.lambda@626`
 
-[源码 626–626 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L626) · Lambda
+[源码 626–626 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L626) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1077,7 +1077,7 @@ lambda@626(r)
 <a id="s-658-4-760-73"></a>
 ### `ContextStore.write`
 
-[源码 658–760 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L658) · FunctionDef
+[源码 658–760 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L658) · FunctionDef
 
 校验正文和预期版本，追加不可变页修订，更新页头，并在同一事务内处理驻留预算与配额。
 
@@ -1133,7 +1133,7 @@ write(self, content, title=_UNSET, tags=_UNSET, summary=_UNSET, importance=_UNSE
 <a id="s-670-8-673-24"></a>
 ### `ContextStore.write.inherit`
 
-[源码 670–673 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L670) · FunctionDef
+[源码 670–673 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L670) · FunctionDef
 
 更新时对省略字段继承旧修订值，对新建页或显式传值使用调用方选择。
 
@@ -1157,7 +1157,7 @@ inherit(value, name, default)
 <a id="s-763-4-806-95"></a>
 ### `ContextStore.ingest`
 
-[源码 763–806 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L763) · FunctionDef
+[源码 763–806 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L763) · FunctionDef
 
 将较大文本按页预算分块保存。
 
@@ -1194,7 +1194,7 @@ ingest(self, content, title='', tags=None, page_bytes=2048, source='')
 <a id="s-771-8-774-33"></a>
 ### `ContextStore.ingest.flush`
 
-[源码 771–774 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L771) · FunctionDef
+[源码 771–774 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L771) · FunctionDef
 
 在 ingest 分块时结束当前块并开始下一块，保持字符顺序。
 
@@ -1215,7 +1215,7 @@ flush()
 <a id="s-809-4-818-89"></a>
 ### `ContextStore.read`
 
-[源码 809–818 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L809) · FunctionDef
+[源码 809–818 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L809) · FunctionDef
 
 在当前作用域读取指定页修订，并记录页访问；version省略时读取当前头。模型入口会额外经过有界恢复。
 
@@ -1249,7 +1249,7 @@ read(self, page_id, version=None)
 <a id="s-820-4-834-54"></a>
 ### `ContextStore._history_entry`
 
-[源码 820–834 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L820) · FunctionDef
+[源码 820–834 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L820) · FunctionDef
 
 把单个不可变修订转换为带截断标记、标签、重要度与正文哈希的有界审计元数据。
 
@@ -1277,7 +1277,7 @@ _history_entry(self, version, created, data)
 <a id="s-837-4-848-109"></a>
 ### `ContextStore.history`
 
-[源码 837–848 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L837) · FunctionDef
+[源码 837–848 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L837) · FunctionDef
 
 返回指定对象已保存的历史修订。
 
@@ -1310,7 +1310,7 @@ history(self, page_id, limit=None)
 <a id="s-851-4-886-23"></a>
 ### `ContextStore.search`
 
-[源码 851–886 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L851) · FunctionDef
+[源码 851–886 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L851) · FunctionDef
 
 按词法或可选语义向量查找相关页，按需要扩展关联并记录访问；返回引用和分数。
 
@@ -1341,7 +1341,7 @@ search(self, query, limit=5, expand_links=True)
 <a id="s-868-24-868-56"></a>
 ### `ContextStore.search.lambda@868`
 
-[源码 868–868 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L868) · Lambda
+[源码 868–868 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L868) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1360,7 +1360,7 @@ lambda@868(r)
 <a id="s-880-28-880-60"></a>
 ### `ContextStore.search.lambda@880`
 
-[源码 880–880 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L880) · Lambda
+[源码 880–880 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L880) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1379,7 +1379,7 @@ lambda@880(r)
 <a id="s-889-4-902-73"></a>
 ### `ContextStore.page_in`
 
-[源码 889–902 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L889) · FunctionDef
+[源码 889–902 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L889) · FunctionDef
 
 显式把归档页放入常驻层，并接受保护与配额校验。
 
@@ -1412,7 +1412,7 @@ page_in(self, page_id, tier='working')
 <a id="s-905-4-916-45"></a>
 ### `ContextStore.page_out`
 
-[源码 905–916 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L905) · FunctionDef
+[源码 905–916 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L905) · FunctionDef
 
 将页面移出插件常驻集合，历史正文仍可读取。
 
@@ -1442,7 +1442,7 @@ page_out(self, page_id)
 <a id="s-919-4-926-45"></a>
 ### `ContextStore.unpin`
 
-[源码 919–926 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L919) · FunctionDef
+[源码 919–926 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L919) · FunctionDef
 
 显式解除页的核心固定保护。
 
@@ -1470,7 +1470,7 @@ unpin(self, page_id)
 <a id="s-929-4-966-93"></a>
 ### `ContextStore.recall`
 
-[源码 929–966 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L929) · FunctionDef
+[源码 929–966 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L929) · FunctionDef
 
 检索相关页并尝试放入工作集合。
 
@@ -1499,7 +1499,7 @@ recall(self, query, limit=5)
 <a id="s-969-4-976-98"></a>
 ### `ContextStore.render`
 
-[源码 969–976 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L969) · FunctionDef
+[源码 969–976 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L969) · FunctionDef
 
 生成插件注入文本；只有宿主后续请求使用它才影响模型输入。
 
@@ -1526,7 +1526,7 @@ render(self)
 <a id="s-979-4-1001-36"></a>
 ### `ContextStore.record_usage`
 
-[源码 979–1001 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L979) · FunctionDef
+[源码 979–1001 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L979) · FunctionDef
 
 记录宿主返回的供应商用量字段，不凭本地估算编造。
 
@@ -1562,7 +1562,7 @@ record_usage(self, input_tokens=0, cache_read_tokens=0, cache_write_tokens=0, ou
 <a id="s-1003-4-1031-58"></a>
 ### `ContextStore._usage_summary`
 
-[源码 1003–1031 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1003) · FunctionDef
+[源码 1003–1031 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1003) · FunctionDef
 
 汇总已记录的宿主用量观测。
 
@@ -1588,7 +1588,7 @@ _usage_summary(self, limit=200)
 <a id="s-1034-4-1038-21"></a>
 ### `ContextStore.usage`
 
-[源码 1034–1038 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1034) · FunctionDef
+[源码 1034–1038 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1034) · FunctionDef
 
 返回有界的用量历史与汇总。
 
@@ -1616,7 +1616,7 @@ usage(self, limit=200)
 <a id="s-1041-4-1058-21"></a>
 ### `ContextStore.snapshot`
 
-[源码 1041–1058 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1041) · FunctionDef
+[源码 1041–1058 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1041) · FunctionDef
 
 返回当前插件页渲染文本与代次；since匹配且内容没变时可省略重复正文。
 
@@ -1644,7 +1644,7 @@ snapshot(self, since=None)
 <a id="s-1061-4-1067-103"></a>
 ### `ContextStore.prefix`
 
-[源码 1061–1067 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1061) · FunctionDef
+[源码 1061–1067 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1061) · FunctionDef
 
 返回稳定核心前缀及其身份信息。
 
@@ -1671,7 +1671,7 @@ prefix(self)
 <a id="s-1070-4-1083-76"></a>
 ### `ContextStore.metrics`
 
-[源码 1070–1083 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1070) · FunctionDef
+[源码 1070–1083 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1070) · FunctionDef
 
 返回最近渲染事件、稳定前缀及改写成本的本地统计，不代表供应商缓存命中。
 
@@ -1703,7 +1703,7 @@ metrics(self, limit=50)
 <a id="s-1085-4-1092-25"></a>
 ### `ContextStore._policy_namespace`
 
-[源码 1085–1092 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1085) · FunctionDef
+[源码 1085–1092 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1085) · FunctionDef
 
 取得当前命名空间共享的策略作用域。
 
@@ -1725,7 +1725,7 @@ _policy_namespace(self)
 <a id="s-1095-4-1103-23"></a>
 ### `ContextStore.replacement_policy`
 
-[源码 1095–1103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1095) · FunctionDef
+[源码 1095–1103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1095) · FunctionDef
 
 返回当前工作页替换策略。
 
@@ -1748,7 +1748,7 @@ replacement_policy(self)
 <a id="s-1106-4-1123-22"></a>
 ### `ContextStore.set_policy`
 
-[源码 1106–1123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1106) · FunctionDef
+[源码 1106–1123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1106) · FunctionDef
 
 验证并保存替换策略参数。
 
@@ -1780,7 +1780,7 @@ set_policy(self, **config)
 <a id="s-1126-4-1129-112"></a>
 ### `ContextStore.replacement_state`
 
-[源码 1126–1129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1126) · FunctionDef
+[源码 1126–1129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1126) · FunctionDef
 
 读取当前会话的替换计数与状态。
 
@@ -1803,7 +1803,7 @@ replacement_state(self)
 <a id="s-1131-4-1134-94"></a>
 ### `ContextStore._store_replacement_state`
 
-[源码 1131–1134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1131) · FunctionDef
+[源码 1131–1134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1131) · FunctionDef
 
 持久化当前会话的替换轮次、运行次数、待替换状态与上次结果。
 
@@ -1829,7 +1829,7 @@ _store_replacement_state(self, last_turn, turns, runs, armed, stored_result)
 <a id="s-1137-4-1287-21"></a>
 ### `ContextStore.policy_tick`
 
-[源码 1137–1287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1137) · FunctionDef
+[源码 1137–1287 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1137) · FunctionDef
 
 在新回合或显式触发时推进替换策略。
 
@@ -1859,7 +1859,7 @@ policy_tick(self, turn_id=None, force=False)
 <a id="s-1217-60-1217-96"></a>
 ### `ContextStore.policy_tick.lambda@1217`
 
-[源码 1217–1217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1217) · Lambda
+[源码 1217–1217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1217) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1878,7 +1878,7 @@ lambda@1217(r)
 <a id="s-1252-32-1252-66"></a>
 ### `ContextStore.policy_tick.lambda@1252`
 
-[源码 1252–1252 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1252) · Lambda
+[源码 1252–1252 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1252) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1897,7 +1897,7 @@ lambda@1252(r)
 <a id="s-1254-32-1255-109"></a>
 ### `ContextStore.policy_tick.lambda@1254`
 
-[源码 1254–1255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1254) · Lambda
+[源码 1254–1255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1254) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1918,7 +1918,7 @@ lambda@1254(r)
 <a id="s-1290-4-1300-105"></a>
 ### `ContextStore.session_state`
 
-[源码 1290–1300 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1290) · FunctionDef
+[源码 1290–1300 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1290) · FunctionDef
 
 读取会话工作台显示开关及参数。
 
@@ -1947,7 +1947,7 @@ session_state(self, default_enabled=False)
 <a id="s-1303-4-1322-35"></a>
 ### `ContextStore.set_session_enabled`
 
-[源码 1303–1322 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1303) · FunctionDef
+[源码 1303–1322 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1303) · FunctionDef
 
 保存会话显示开关与允许的参数。
 
@@ -1979,7 +1979,7 @@ set_session_enabled(self, enabled, params=None)
 <a id="s-1325-4-1395-84"></a>
 ### `ContextStore.dashboard`
 
-[源码 1325–1395 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1325) · FunctionDef
+[源码 1325–1395 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1325) · FunctionDef
 
 组合页面、渲染、驻留、用量和策略数据供工作台查看。
 
@@ -2011,7 +2011,7 @@ dashboard(self, events=200)
 <a id="s-1384-36-1384-109"></a>
 ### `ContextStore.dashboard.lambda@1384`
 
-[源码 1384–1384 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1384) · Lambda
+[源码 1384–1384 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1384) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -2030,7 +2030,7 @@ lambda@1384(p)
 <a id="s-1398-4-1401-46"></a>
 ### `ContextStore.status`
 
-[源码 1398–1401 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1398) · FunctionDef
+[源码 1398–1401 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1398) · FunctionDef
 
 返回作用域、检索编码器、所有页引用、当前渲染与在线配额。
 
@@ -2057,7 +2057,7 @@ status(self)
 <a id="s-1404-4-1412-60"></a>
 ### `ContextStore.checkpoint`
 
-[源码 1404–1412 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1404) · FunctionDef
+[源码 1404–1412 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1404) · FunctionDef
 
 冻结当前页版本与驻留状态为一个检查点。
 
@@ -2089,7 +2089,7 @@ checkpoint(self, label='')
 <a id="s-1415-4-1416-140"></a>
 ### `ContextStore.checkpoints`
 
-[源码 1415–1416 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1415) · FunctionDef
+[源码 1415–1416 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1415) · FunctionDef
 
 列出当前作用域的页检查点。
 
@@ -2116,7 +2116,7 @@ checkpoints(self)
 <a id="s-1419-4-1441-28"></a>
 ### `ContextStore.restore`
 
-[源码 1419–1441 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1419) · FunctionDef
+[源码 1419–1441 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1419) · FunctionDef
 
 发起所在模块的恢复动作；页恢复、结果恢复和快照目标的语义不同。
 
@@ -2144,7 +2144,7 @@ restore(self, checkpoint_id)
 <a id="s-1444-4-1477-112"></a>
 ### `ContextStore.fold`
 
-[源码 1444–1477 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1444) · FunctionDef
+[源码 1444–1477 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1444) · FunctionDef
 
 把旧目录条目折成里程碑，保留被折叠页原文。
 
@@ -2178,7 +2178,7 @@ fold(self, keep=12)
 <a id="s-1480-4-1486-100"></a>
 ### `ContextStore.compact`
 
-[源码 1480–1486 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1480) · FunctionDef
+[源码 1480–1486 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1480) · FunctionDef
 
 执行所在模块的摘要替换入口；页摘要与宿主模型摘要的边界不同。
 
@@ -2208,7 +2208,7 @@ compact(self, page_id, summary, expected_version)
 <a id="s-1489-4-1509-101"></a>
 ### `ContextStore.organize`
 
-[源码 1489–1509 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1489) · FunctionDef
+[源码 1489–1509 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1489) · FunctionDef
 
 按相似度阈值为页面追加候选双向链接。
 
@@ -2243,7 +2243,7 @@ organize(self, page_id, threshold=0.55, limit=3)
 <a id="s-1499-8-1505-42"></a>
 ### `ContextStore.organize.update`
 
-[源码 1499–1505 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1499) · FunctionDef
+[源码 1499–1505 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1499) · FunctionDef
 
 在所在内核流程中追加一个经过校验的页面链接或版本变化。
 
@@ -2265,7 +2265,7 @@ update(old, linked)
 <a id="s-1512-4-1519-89"></a>
 ### `ContextStore.prepare_task`
 
-[源码 1512–1519 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1512) · FunctionDef
+[源码 1512–1519 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1512) · FunctionDef
 
 先召回相关页，再根据缓存与传输代价建议执行器。
 
@@ -2297,7 +2297,7 @@ prepare_task(self, query, holder, executors, congestion=0.0, limit=5)
 <a id="s-1522-4-1616-51"></a>
 ### `ContextStore.dispatch`
 
-[源码 1522–1616 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/core.py#L1522) · FunctionDef
+[源码 1522–1616 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/core.py#L1522) · FunctionDef
 
 将操作名映射到允许的方法，拒绝未知操作和无效参数。
 

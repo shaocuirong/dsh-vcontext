@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs)
 
 ## 这个文件解决什么问题
 
@@ -73,7 +73,7 @@
 <a id="s-29-0-35-1"></a>
 ### `PreviewSessionDataService`
 
-[源码 29–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L29) · ClassDeclaration · 继承 `SessionDataService`
+[源码 29–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L29) · ClassDeclaration · 继承 `SessionDataService`
 
 预览专用的纯内存会话数据服务，把合成事件保存在独立数组里，不连接持久化存储。
 
@@ -92,7 +92,7 @@ PreviewSessionDataService()
 <a id="s-30-18-33-3"></a>
 ### `PreviewSessionDataService.createData`
 
-[源码 30–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L30) · FunctionExpression
+[源码 30–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L30) · FunctionExpression
 
 为隔离预览创建纯内存会话数据，不打开或写入持久化会话库。
 
@@ -114,7 +114,7 @@ async createData(header, options)
 <a id="s-34-12-34-74"></a>
 ### `PreviewSessionDataService.open`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L34) · FunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L34) · FunctionExpression
 
 拒绝预览会话的持久化打开请求，确保示例只使用临时内存状态。
 
@@ -139,7 +139,7 @@ async open()
 <a id="s-37-0-52-1"></a>
 ### `PreviewSessionStore`
 
-[源码 37–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L37) · ClassDeclaration · 继承 `RuntimeSessionStore`
+[源码 37–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L37) · ClassDeclaration · 继承 `RuntimeSessionStore`
 
 预览专用的真实 SessionStore 子类，沿用 DSH 0.3 生命周期但只创建内存会话。
 
@@ -158,7 +158,7 @@ PreviewSessionStore()
 <a id="s-38-13-42-3"></a>
 ### `PreviewSessionStore.constructor`
 
-[源码 38–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L38) · FunctionExpression
+[源码 38–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L38) · FunctionExpression
 
 function Object() { [native code] }
 
@@ -179,7 +179,7 @@ constructor(ctx)
 <a id="s-43-8-51-3"></a>
 ### `PreviewSessionStore.create`
 
-[源码 43–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L43) · FunctionExpression
+[源码 43–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L43) · FunctionExpression
 
 通过 DSH 0.3 的校验、准备、进入和宣布原语创建预览会话。
 
@@ -201,7 +201,7 @@ create(id, { meta } = {})
 <a id="s-60-77-60-130"></a>
 ### `runMaintenance`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L60) · FunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L60) · FunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -222,7 +222,7 @@ async runMaintenance(work)
 <a id="s-62-77-65-1"></a>
 ### `observeSession`
 
-[源码 62–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L62) · FunctionExpression
+[源码 62–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L62) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -251,7 +251,7 @@ async observeSession(id)
 <a id="s-66-77-69-6"></a>
 ### `snapshot`
 
-[源码 66–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L66) · FunctionExpression
+[源码 66–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L66) · FunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 
@@ -276,7 +276,7 @@ snapshot(s)
 <a id="s-70-25-70-33"></a>
 ### `回调:root.on@70:25`
 
-[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L70) · ArrowFunctionExpression
+[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L70) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:root.on@70:25 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -295,7 +295,7 @@ snapshot(s)
 <a id="s-74-0-92-1"></a>
 ### `appendTurn`
 
-[源码 74–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L74) · FunctionDeclaration
+[源码 74–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L74) · FunctionDeclaration
 
 为隔离预览追加一组合成用户和助手回合。
 
@@ -316,7 +316,7 @@ appendTurn(extra = '')
 <a id="s-94-103-94-113"></a>
 ### `回调:root.waterfall@94:103`
 
-[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L94) · ArrowFunctionExpression
+[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L94) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:root.waterfall@94:103 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -335,7 +335,7 @@ appendTurn(extra = '')
 <a id="s-97-39-97-92"></a>
 ### `回调:firstPlan.pages.find@97:39`
 
-[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L97) · ArrowFunctionExpression
+[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L97) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:firstPlan.pages.find@97:39 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -354,7 +354,7 @@ appendTurn(extra = '')
 <a id="s-117-70-117-84"></a>
 ### `回调:createAutomation@117:70`
 
-[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L117) · ArrowFunctionExpression
+[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L117) · ArrowFunctionExpression
 
 执行 createAutomation 在此位置委托的工作。它属于 回调:createAutomation@117:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -373,7 +373,7 @@ async 回调:createAutomation@117:70()
 <a id="s-126-2-126-86"></a>
 ### `回调:root.waterfall@126:2`
 
-[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L126) · ArrowFunctionExpression
+[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L126) · ArrowFunctionExpression
 
 执行 root.waterfall 在此位置委托的工作。它属于 回调:root.waterfall@126:2 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -394,7 +394,7 @@ async 回调:createAutomation@117:70()
 <a id="s-126-9-126-83"></a>
 ### `回调:root.waterfall@126:2.回调:IIFE@126:9`
 
-[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L126) · FunctionExpression
+[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L126) · FunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 回调:root.waterfall@126:2 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -413,7 +413,7 @@ async *回调:IIFE@126:9()
 <a id="s-145-28-167-1"></a>
 ### `回调:createServer@145:28`
 
-[源码 145–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L145) · ArrowFunctionExpression
+[源码 145–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L145) · ArrowFunctionExpression
 
 执行 createServer 在此位置委托的工作。它属于 回调:createServer@145:28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -444,7 +444,7 @@ async 回调:createServer@145:28(req, res)
 <a id="s-156-39-156-128"></a>
 ### `回调:createServer@145:28.回调:plan.pages.find@156:39`
 
-[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L156) · ArrowFunctionExpression
+[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L156) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:createServer@145:28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -466,7 +466,7 @@ async 回调:createServer@145:28(req, res)
 <a id="s-168-58-168-139"></a>
 ### `回调:server.listen@168:58`
 
-[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L168) · ArrowFunctionExpression
+[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L168) · ArrowFunctionExpression
 
 执行 server.listen 在此位置委托的工作。它属于 回调:server.listen@168:58 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -487,7 +487,7 @@ async 回调:createServer@145:28(req, res)
 <a id="s-169-0-172-1"></a>
 ### `close`
 
-[源码 169–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L169) · FunctionDeclaration
+[源码 169–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L169) · FunctionDeclaration
 
 关闭连接或服务，并释放当前持有资源。
 
@@ -508,7 +508,7 @@ async close()
 <a id="s-173-23-173-66"></a>
 ### `回调:process.once@173:23`
 
-[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L173) · ArrowFunctionExpression
+[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L173) · ArrowFunctionExpression
 
 执行 process.once 在此位置委托的工作。它属于 回调:process.once@173:23 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -529,7 +529,7 @@ async close()
 <a id="s-173-45-173-65"></a>
 ### `回调:process.once@173:23.回调:close(…).finally@173:45`
 
-[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L173) · ArrowFunctionExpression
+[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L173) · ArrowFunctionExpression
 
 在异步操作结束时清理。它属于 回调:process.once@173:23 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -550,7 +550,7 @@ async close()
 <a id="s-174-24-174-67"></a>
 ### `回调:process.once@174:24`
 
-[源码 174–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L174) · ArrowFunctionExpression
+[源码 174–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L174) · ArrowFunctionExpression
 
 执行 process.once 在此位置委托的工作。它属于 回调:process.once@174:24 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -571,7 +571,7 @@ async close()
 <a id="s-174-46-174-66"></a>
 ### `回调:process.once@174:24.回调:close(…).finally@174:46`
 
-[源码 174–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L174) · ArrowFunctionExpression
+[源码 174–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L174) · ArrowFunctionExpression
 
 在异步操作结束时清理。它属于 回调:process.once@174:24 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -592,7 +592,7 @@ async close()
 <a id="s-177-45-180-1"></a>
 ### `回调:process.on@177:45`
 
-[源码 177–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L177) · ArrowFunctionExpression
+[源码 177–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L177) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:process.on@177:45 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -613,7 +613,7 @@ async close()
 <a id="s-179-15-179-36"></a>
 ### `回调:process.on@177:45.回调:close(…).then@179:15`
 
-[源码 179–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L179) · ArrowFunctionExpression
+[源码 179–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L179) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 回调:process.on@177:45 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -634,7 +634,7 @@ async close()
 <a id="s-179-38-179-89"></a>
 ### `回调:process.on@177:45.回调:close(…).then@179:38`
 
-[源码 179–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/dashboard-preview.mjs#L179) · ArrowFunctionExpression
+[源码 179–179 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/dashboard-preview.mjs#L179) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 回调:process.on@177:45 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

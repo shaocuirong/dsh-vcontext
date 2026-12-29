@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/window-meter.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/window-meter.js)
 
 ## 这个文件解决什么问题
 
@@ -26,7 +26,7 @@
 <a id="s-2-7-15-1"></a>
 ### `windowMeter`
 
-[源码 2–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/window-meter.js#L2) · FunctionDeclaration
+[源码 2–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/window-meter.js#L2) · FunctionDeclaration
 
 把上下文占用和容量转成可显示的窗口比例与范围。
 
@@ -53,7 +53,7 @@ windowMeter(meter)
 <a id="s-9-35-9-103"></a>
 ### `windowMeter.回调:definitions.filter@9:35`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/window-meter.js#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/window-meter.js#L9) · ArrowFunctionExpression
 
 筛选保留项。它属于 windowMeter 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -74,7 +74,7 @@ windowMeter(meter)
 <a id="s-10-9-10-99"></a>
 ### `windowMeter.回调:definitions.filter(…).map@10:9`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/window-meter.js#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/window-meter.js#L10) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 windowMeter 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -93,7 +93,7 @@ windowMeter(meter)
 <a id="s-11-27-11-62"></a>
 ### `windowMeter.回调:items.reduce@11:27`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/window-meter.js#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/window-meter.js#L11) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 windowMeter 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

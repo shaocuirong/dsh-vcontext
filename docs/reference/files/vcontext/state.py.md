@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py)
 
 ## 这个文件解决什么问题
 
@@ -69,7 +69,7 @@
 <a id="s-25-0-26-104"></a>
 ### `_json`
 
-[源码 25–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L25) · FunctionDef
+[源码 25–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L25) · FunctionDef
 
 生成稳定紧凑 JSON 表示，供存储、哈希与重放比较。
 
@@ -90,7 +90,7 @@ _json(value)
 <a id="s-29-0-32-16"></a>
 ### `_text`
 
-[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L29) · FunctionDef
+[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L29) · FunctionDef
 
 验证字符串类型、长度和允许内容。
 
@@ -118,7 +118,7 @@ _text(value, label, maximum=512, empty=False)
 <a id="s-35-0-38-16"></a>
 ### `_integer`
 
-[源码 35–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L35) · FunctionDef
+[源码 35–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L35) · FunctionDef
 
 验证整数范围，并排除布尔值冒充整数。
 
@@ -146,7 +146,7 @@ _integer(value, label, minimum=0, maximum=9007199254740991)
 <a id="s-41-0-50-26"></a>
 ### `_path`
 
-[源码 41–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L41) · FunctionDef
+[源码 41–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L41) · FunctionDef
 
 规范化并验证相对项目路径或构造当前任务路径；以所在文件为准。
 
@@ -172,7 +172,7 @@ _path(value)
 <a id="s-53-0-56-32"></a>
 ### `_resource_id`
 
-[源码 53–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L53) · FunctionDef
+[源码 53–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L53) · FunctionDef
 
 校验资源固定引用并提取资源身份。
 
@@ -197,7 +197,7 @@ _resource_id(ref)
 <a id="s-59-0-85-18"></a>
 ### `_atomic`
 
-[源码 59–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L59) · FunctionDef
+[源码 59–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L59) · FunctionDef
 
 给状态或配额方法添加事务/保存点及失败回滚。
 
@@ -216,7 +216,7 @@ _atomic(method)
 <a id="s-61-4-84-17"></a>
 ### `_atomic.execute`
 
-[源码 61–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L61) · FunctionDef
+[源码 61–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L61) · FunctionDef
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -241,7 +241,7 @@ execute(self, *args, **kwargs)
 <a id="s-88-0-178-87"></a>
 ### `install_schema`
 
-[源码 88–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L88) · FunctionDef
+[源码 88–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L88) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -267,7 +267,7 @@ install_schema(db)
 <a id="s-181-0-552-53"></a>
 ### `StructuredState`
 
-[源码 181–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L181) · ClassDef
+[源码 181–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L181) · ClassDef
 
 提供会话绑定、事件、资源和请求重放的基础存储类。
 
@@ -286,7 +286,7 @@ StructuredState()
 <a id="s-182-4-203-77"></a>
 ### `StructuredState.__init__`
 
-[源码 182–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L182) · FunctionDef
+[源码 182–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L182) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -314,7 +314,7 @@ __init__(self, db, scope)
 <a id="s-205-4-208-94"></a>
 ### `StructuredState._one`
 
-[源码 205–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L205) · FunctionDef
+[源码 205–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L205) · FunctionDef
 
 执行参数化查询并返回单行字典或空值。
 
@@ -337,7 +337,7 @@ _one(self, sql, parameters=())
 <a id="s-210-4-213-67"></a>
 ### `StructuredState._all`
 
-[源码 210–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L210) · FunctionDef
+[源码 210–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L210) · FunctionDef
 
 读取当前作用域内满足条件的多行数据。
 
@@ -364,7 +364,7 @@ _all(self, sql, parameters=())
 <a id="s-216-4-217-46"></a>
 ### `StructuredState._scope`
 
-[源码 216–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L216) · FunctionDef
+[源码 216–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L216) · FunctionDef
 
 返回数据库查询所用的命名空间和会话身份。
 
@@ -385,7 +385,7 @@ _scope(self)
 <a id="s-219-4-225-21"></a>
 ### `StructuredState._binding`
 
-[源码 219–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L219) · FunctionDef
+[源码 219–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L219) · FunctionDef
 
 读取并验证当前会话的项目绑定。
 
@@ -411,7 +411,7 @@ _binding(self, required=True)
 <a id="s-227-4-242-70"></a>
 ### `StructuredState.dispatch`
 
-[源码 227–242 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L227) · FunctionDef
+[源码 227–242 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L227) · FunctionDef
 
 将操作名映射到允许的方法，拒绝未知操作和无效参数。
 
@@ -440,7 +440,7 @@ dispatch(self, op, args)
 <a id="s-245-4-265-60"></a>
 ### `StructuredState.state_bind`
 
-[源码 245–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L245) · FunctionDef
+[源码 245–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L245) · FunctionDef
 
 由宿主登记会话与项目绑定，拒绝冲突身份。
 
@@ -477,7 +477,7 @@ state_bind(self, project_id, root_path, target_commit=None)
 <a id="s-267-4-294-21"></a>
 ### `StructuredState._event`
 
-[源码 267–294 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L267) · FunctionDef
+[源码 267–294 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L267) · FunctionDef
 
 校验并转换一条宿主事件的存储形状。
 
@@ -509,7 +509,7 @@ _event(self, event)
 <a id="s-296-4-324-126"></a>
 ### `StructuredState._aggregate`
 
-[源码 296–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L296) · FunctionDef
+[源码 296–324 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L296) · FunctionDef
 
 将工具调用、结果与结束状态汇总成操作记录。
 
@@ -537,7 +537,7 @@ _aggregate(self, event)
 <a id="s-327-4-361-98"></a>
 ### `StructuredState.state_sync`
 
-[源码 327–361 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L327) · FunctionDef
+[源码 327–361 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L327) · FunctionDef
 
 按宿主事件序列同步结构化状态，并保持确认游标一致。
 
@@ -576,7 +576,7 @@ state_sync(self, events, through_seq)
 <a id="s-363-4-370-103"></a>
 ### `StructuredState.state_status`
 
-[源码 363–370 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L363) · FunctionDef
+[源码 363–370 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L363) · FunctionDef
 
 返回会话绑定、同步游标和结构化状态摘要。
 
@@ -601,7 +601,7 @@ state_status(self)
 <a id="s-372-4-384-21"></a>
 ### `StructuredState._operation`
 
-[源码 372–384 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L372) · FunctionDef
+[源码 372–384 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L372) · FunctionDef
 
 在当前会话内定位一个工具操作。
 
@@ -627,7 +627,7 @@ _operation(self, operation_id)
 <a id="s-386-4-390-85"></a>
 ### `StructuredState.operation_list`
 
-[源码 386–390 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L386) · FunctionDef
+[源码 386–390 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L386) · FunctionDef
 
 有界列出已同步的工具操作元数据。
 
@@ -653,7 +653,7 @@ operation_list(self, limit=20)
 <a id="s-392-4-393-59"></a>
 ### `StructuredState.operation_read`
 
-[源码 392–393 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L392) · FunctionDef
+[源码 392–393 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L392) · FunctionDef
 
 按操作身份读取一个持久工具操作。
 
@@ -679,7 +679,7 @@ operation_read(self, operation_id)
 <a id="s-395-4-402-21"></a>
 ### `StructuredState._object`
 
-[源码 395–402 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L395) · FunctionDef
+[源码 395–402 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L395) · FunctionDef
 
 按内容哈希保存正文对象，复用完全相同的字节内容。
 
@@ -701,7 +701,7 @@ _object(self, content)
 <a id="s-404-4-416-22"></a>
 ### `StructuredState._object_text`
 
-[源码 404–416 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L404) · FunctionDef
+[源码 404–416 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L404) · FunctionDef
 
 校验哈希后读取保存的正文。
 
@@ -729,7 +729,7 @@ _object_text(self, content_hash)
 <a id="s-418-4-424-71"></a>
 ### `StructuredState._request`
 
-[源码 418–424 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L418) · FunctionDef
+[源码 418–424 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L418) · FunctionDef
 
 核对请求身份和载荷指纹，识别可重放结果或冲突。
 
@@ -757,7 +757,7 @@ _request(self, kind, request_id, payload)
 <a id="s-426-4-427-128"></a>
 ### `StructuredState._remember`
 
-[源码 426–427 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L426) · FunctionDef
+[源码 426–427 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L426) · FunctionDef
 
 保存本次请求对应的确定结果，供相同请求重放。
 
@@ -782,7 +782,7 @@ _remember(self, kind, request_id, fingerprint, result_id)
 <a id="s-429-4-436-18"></a>
 ### `StructuredState._resource`
 
-[源码 429–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L429) · FunctionDef
+[源码 429–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L429) · FunctionDef
 
 读取属于当前会话的固定资源记录。
 
@@ -809,7 +809,7 @@ _resource(self, resource_id, binding=None)
 <a id="s-438-4-444-134"></a>
 ### `StructuredState._resource_metadata`
 
-[源码 438–444 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L438) · FunctionDef
+[源码 438–444 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L438) · FunctionDef
 
 整理资源身份、内容哈希和大小等元数据。
 
@@ -835,7 +835,7 @@ _resource_metadata(self, row)
 <a id="s-446-4-447-61"></a>
 ### `StructuredState._resource_metadata_many`
 
-[源码 446–447 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L446) · FunctionDef
+[源码 446–447 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L446) · FunctionDef
 
 批量生成资源元数据，减少重复查询。
 
@@ -861,7 +861,7 @@ _resource_metadata_many(self, rows)
 <a id="s-449-4-450-82"></a>
 ### `StructuredState._check_resource_capacity`
 
-[源码 449–450 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L449) · FunctionDef
+[源码 449–450 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L449) · FunctionDef
 
 在保存新资源前检查登记数量和存储边界。
 
@@ -881,7 +881,7 @@ _check_resource_capacity(self, current)
 <a id="s-453-4-483-109"></a>
 ### `StructuredState.resource_store`
 
-[源码 453–483 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L453) · FunctionDef
+[源码 453–483 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L453) · FunctionDef
 
 保存调用方提供的资源正文，追加固定版本而不写磁盘。
 
@@ -919,7 +919,7 @@ resource_store(self, path, content, request_id, operation_id=None, expected_ref=
 <a id="s-485-4-502-99"></a>
 ### `StructuredState.resource_read`
 
-[源码 485–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L485) · FunctionDef
+[源码 485–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L485) · FunctionDef
 
 按固定引用或当前资源目标中的路径读取已保存正文。
 
@@ -949,7 +949,7 @@ resource_read(self, ref=None, path=None, offset=0, limit=65536)
 <a id="s-502-28-502-98"></a>
 ### `StructuredState.resource_read.lambda@502`
 
-[源码 502–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L502) · Lambda
+[源码 502–502 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L502) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -971,7 +971,7 @@ lambda@502(content, page)
 <a id="s-504-4-511-64"></a>
 ### `StructuredState.resource_history`
 
-[源码 504–511 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L504) · FunctionDef
+[源码 504–511 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L504) · FunctionDef
 
 列出指定路径已登记的资源版本。
 
@@ -998,7 +998,7 @@ resource_history(self, path, limit=20)
 <a id="s-514-4-539-72"></a>
 ### `StructuredState.summary_store`
 
-[源码 514–539 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L514) · FunctionDef
+[源码 514–539 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L514) · FunctionDef
 
 保存带固定来源的摘要，保持未验证状态。
 
@@ -1038,7 +1038,7 @@ summary_store(self, request_id, content, sources, level='operation', verificatio
 <a id="s-541-4-549-18"></a>
 ### `StructuredState._summary`
 
-[源码 541–549 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L541) · FunctionDef
+[源码 541–549 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L541) · FunctionDef
 
 定位并核验摘要记录。
 
@@ -1064,7 +1064,7 @@ _summary(self, summary_id)
 <a id="s-551-4-552-53"></a>
 ### `StructuredState.summary_read`
 
-[源码 551–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/state.py#L551) · FunctionDef
+[源码 551–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/state.py#L551) · FunctionDef
 
 读取摘要内容与来源。
 

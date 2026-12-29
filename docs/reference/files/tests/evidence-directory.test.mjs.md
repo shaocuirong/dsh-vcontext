@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -76,7 +76,7 @@
 <a id="s-20-0-63-1"></a>
 ### `fixture`
 
-[源码 20–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L20) · FunctionDeclaration
+[源码 20–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L20) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -101,7 +101,7 @@ async fixture(t)
 <a id="s-27-2-42-3"></a>
 ### `fixture.Offline`
 
-[源码 27–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L27) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 27–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L27) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 Offline，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -120,7 +120,7 @@ Offline()
 <a id="s-28-17-41-5"></a>
 ### `fixture.Offline.stream`
 
-[源码 28–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L28) · FunctionExpression
+[源码 28–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L28) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -141,7 +141,7 @@ async *stream()
 <a id="s-44-24-44-139"></a>
 ### `fixture.回调:root.on@44:24`
 
-[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L44) · ArrowFunctionExpression
+[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L44) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -163,7 +163,7 @@ async *stream()
 <a id="s-45-27-45-35"></a>
 ### `fixture.回调:root.on@45:27`
 
-[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L45) · ArrowFunctionExpression
+[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L45) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -182,7 +182,7 @@ async *stream()
 <a id="s-45-61-45-94"></a>
 ### `fixture.回调:root.on@45:61`
 
-[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L45) · ArrowFunctionExpression
+[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L45) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -203,7 +203,7 @@ async *stream()
 <a id="s-50-10-50-132"></a>
 ### `fixture.回调:t.after@50:10`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L50) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -224,7 +224,7 @@ async 回调:t.after@50:10()
 <a id="s-57-31-58-71"></a>
 ### `fixture.回调:plan.pages.find@57:31`
 
-[源码 57–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L57) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -245,7 +245,7 @@ async 回调:t.after@50:10()
 <a id="s-57-96-58-70"></a>
 ### `fixture.回调:plan.pages.find@57:31.回调:p.source_seqs.some@57:96`
 
-[源码 57–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L57) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -266,7 +266,7 @@ async 回调:t.after@50:10()
 <a id="s-62-76-62-107"></a>
 ### `fixture.setNote`
 
-[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L62) · ArrowFunctionExpression
+[源码 62–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L62) · ArrowFunctionExpression
 
 内部辅助声明 setNote，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -285,7 +285,7 @@ setNote(input)
 <a id="s-65-124-100-1"></a>
 ### `回调:test@65:124`
 
-[源码 65–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L65) · ArrowFunctionExpression
+[源码 65–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L65) · ArrowFunctionExpression
 
 验证场景：a real admitted AgentLoop tool saves a source-bound note and the next request sees the note, not archived full text。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -306,7 +306,7 @@ async 回调:test@65:124(t)
 <a id="s-82-36-82-58"></a>
 ### `回调:test@65:124.回调:directory.items.find@82:36`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L82) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@65:124 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -325,7 +325,7 @@ async 回调:test@65:124(t)
 <a id="s-95-34-95-56"></a>
 ### `回调:test@65:124.回调:directory.items.filter@95:34`
 
-[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L95) · ArrowFunctionExpression
+[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L95) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@65:124 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -344,7 +344,7 @@ async 回调:test@65:124(t)
 <a id="s-99-76-99-99"></a>
 ### `回调:test@65:124.回调:await f.control.evidenceDirectory.list(f.agent.id).items.some@99:76`
 
-[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L99) · ArrowFunctionExpression
+[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L99) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@65:124 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -363,7 +363,7 @@ async 回调:test@65:124(t)
 <a id="s-102-34-121-1"></a>
 ### `回调:test@102:34`
 
-[源码 102–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L102) · ArrowFunctionExpression
+[源码 102–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L102) · ArrowFunctionExpression
 
 验证场景：辅助、失败、取消、缺失视图和未消费流不推进接续基线。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -384,7 +384,7 @@ async 回调:test@102:34(t)
 <a id="s-108-14-110-7"></a>
 ### `回调:test@102:34.run`
 
-[源码 108–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L108) · ArrowFunctionExpression
+[源码 108–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L108) · ArrowFunctionExpression
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -406,7 +406,7 @@ run(input, reason)
 <a id="s-108-71-110-6"></a>
 ### `回调:test@102:34.run.回调:f.root.waterfall@108:71`
 
-[源码 108–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L108) · ArrowFunctionExpression
+[源码 108–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L108) · ArrowFunctionExpression
 
 执行 f.root.waterfall 在此位置委托的工作。它属于 回调:test@102:34.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -427,7 +427,7 @@ run(input, reason)
 <a id="s-108-78-110-3"></a>
 ### `回调:test@102:34.run.回调:f.root.waterfall@108:71.回调:IIFE@108:78`
 
-[源码 108–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L108) · FunctionExpression
+[源码 108–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L108) · FunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 回调:test@102:34.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -446,7 +446,7 @@ async *回调:IIFE@108:78()
 <a id="s-123-112-148-1"></a>
 ### `回调:test@123:112`
 
-[源码 123–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L123) · ArrowFunctionExpression
+[源码 123–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L123) · ArrowFunctionExpression
 
 验证场景：directory validates ownership, versions, actor, hierarchy, bounded search and immutable note provenance。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -467,7 +467,7 @@ async 回调:test@123:112(t)
 <a id="s-144-38-144-60"></a>
 ### `回调:test@123:112.回调:outline.entries.filter@144:38`
 
-[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L144) · ArrowFunctionExpression
+[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L144) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@123:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -486,7 +486,7 @@ async 回调:test@123:112(t)
 <a id="s-146-36-146-63"></a>
 ### `回调:test@123:112.回调:outline.entries.some@146:36`
 
-[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L146) · ArrowFunctionExpression
+[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L146) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@123:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -505,7 +505,7 @@ async 回调:test@123:112(t)
 <a id="s-147-55-147-89"></a>
 ### `回调:test@123:112.回调:f.agent.session.snapshotEvents(…).filter@147:55`
 
-[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L147) · ArrowFunctionExpression
+[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L147) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@123:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -524,7 +524,7 @@ async 回调:test@123:112(t)
 <a id="s-150-90-166-1"></a>
 ### `回调:test@150:90`
 
-[源码 150–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L150) · ArrowFunctionExpression
+[源码 150–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L150) · ArrowFunctionExpression
 
 验证场景：note submissions freeze caller data before waiting and bound concurrent mutations。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -545,7 +545,7 @@ async 回调:test@150:90()
 <a id="s-152-27-152-60"></a>
 ### `回调:test@150:90.匿名函数@152`
 
-[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L152) · ArrowFunctionExpression
+[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L152) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -564,7 +564,7 @@ async 回调:test@150:90()
 <a id="s-155-54-155-128"></a>
 ### `回调:test@150:90.call`
 
-[源码 155–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L155) · FunctionExpression
+[源码 155–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L155) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -591,7 +591,7 @@ async call(id, op, input)
 <a id="s-156-19-156-52"></a>
 ### `回调:test@150:90.catalog`
 
-[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/evidence-directory.test.mjs#L156) · FunctionExpression
+[源码 156–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/evidence-directory.test.mjs#L156) · FunctionExpression
 
 取得固定历史来源的目录元数据及覆盖信息。
 

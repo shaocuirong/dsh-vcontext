@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/resource-capture.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/resource-capture.mjs)
 
 ## 这个文件解决什么问题
 
@@ -29,7 +29,7 @@
 <a id="s-7-7-48-1"></a>
 ### `captureResource`
 
-[源码 7–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/resource-capture.mjs#L7) · FunctionDeclaration
+[源码 7–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/resource-capture.mjs#L7) · FunctionDeclaration
 
 验证显式采集参数后保存项目文件的固定版本。
 
@@ -70,7 +70,7 @@ async captureResource(ctx, transport, bridge, exec, input, { enabled = false } =
 <a id="s-9-40-9-116"></a>
 ### `captureResource.回调:Object.keys(…).some@9:40`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/resource-capture.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/resource-capture.mjs#L9) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 captureResource 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -91,7 +91,7 @@ async captureResource(ctx, transport, bridge, exec, input, { enabled = false } =
 <a id="s-13-56-13-102"></a>
 ### `captureResource.回调:input.path.replaceAll(…).split(…).some@13:56`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/resource-capture.mjs#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/resource-capture.mjs#L13) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 captureResource 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

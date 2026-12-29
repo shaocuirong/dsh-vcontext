@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs)
 
 ## 这个文件解决什么问题
 
@@ -47,7 +47,7 @@
 <a id="s-2-13-4-76"></a>
 ### `fail`
 
-[源码 2–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L2) · ArrowFunctionExpression
+[源码 2–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L2) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -72,7 +72,7 @@ fail(code)
 <a id="s-5-16-5-81"></a>
 ### `validId`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L5) · ArrowFunctionExpression
 
 校验非空、有界且不含禁止字符的身份字符串。
 
@@ -91,7 +91,7 @@ validId(id)
 <a id="s-6-14-7-55"></a>
 ### `shape`
 
-[源码 6–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L6) · ArrowFunctionExpression
+[源码 6–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L6) · ArrowFunctionExpression
 
 验证来源查询或笔记输入的字段与形状。
 
@@ -113,7 +113,7 @@ shape(value, allowed)
 <a id="s-7-30-7-54"></a>
 ### `shape.回调:Object.keys(…).every@7:30`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L7) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 shape 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -134,7 +134,7 @@ shape(value, allowed)
 <a id="s-9-7-117-1"></a>
 ### `createEvidenceDirectory`
 
-[源码 9–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L9) · FunctionDeclaration
+[源码 9–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L9) · FunctionDeclaration
 
 创建来源目录搜索、笔记保存、正文读取和有界注入能力。
 
@@ -161,7 +161,7 @@ createEvidenceDirectory(ctx, transport, historyArchive)
 <a id="s-12-16-12-89"></a>
 ### `createEvidenceDirectory.check`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L12) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -182,7 +182,7 @@ check(signal)
 <a id="s-13-2-17-3"></a>
 ### `createEvidenceDirectory.call`
 
-[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L13) · FunctionDeclaration
+[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L13) · FunctionDeclaration
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -206,7 +206,7 @@ async call(id, op, input = {}, signal = lifetime.signal)
 <a id="s-18-2-27-3"></a>
 ### `createEvidenceDirectory.source`
 
-[源码 18–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L18) · FunctionDeclaration
+[源码 18–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L18) · FunctionDeclaration
 
 解析并校验某个来源的身份及版本。
 
@@ -235,7 +235,7 @@ async source(id, ref, signal)
 <a id="s-28-16-29-63"></a>
 ### `createEvidenceDirectory.brief`
 
-[源码 28–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L28) · ArrowFunctionExpression
+[源码 28–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L28) · ArrowFunctionExpression
 
 生成保留来源身份的短导航表示。
 
@@ -256,7 +256,7 @@ brief(note)
 <a id="s-30-2-42-3"></a>
 ### `createEvidenceDirectory.scan`
 
-[源码 30–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L30) · FunctionDeclaration
+[源码 30–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L30) · FunctionDeclaration
 
 在限定范围内扫描候选来源。
 
@@ -282,7 +282,7 @@ async scan(id, signal = lifetime.signal)
 <a id="s-36-64-38-81"></a>
 ### `createEvidenceDirectory.scan.回调:results.results.map@36:64`
 
-[源码 36–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L36) · ArrowFunctionExpression
+[源码 36–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L36) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createEvidenceDirectory.scan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -301,7 +301,7 @@ async scan(id, signal = lifetime.signal)
 <a id="s-43-2-60-3"></a>
 ### `createEvidenceDirectory.list`
 
-[源码 43–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L43) · FunctionDeclaration
+[源码 43–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L43) · FunctionDeclaration
 
 有界列出当前模块可见对象的元数据。
 
@@ -324,7 +324,7 @@ async list(id, input = {}, signal = lifetime.signal)
 <a id="s-51-40-51-99"></a>
 ### `createEvidenceDirectory.list.回调:all.filter@51:40`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L51) · ArrowFunctionExpression
 
 筛选保留项。它属于 createEvidenceDirectory.list 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -345,7 +345,7 @@ async list(id, input = {}, signal = lifetime.signal)
 <a id="s-52-60-52-97"></a>
 ### `createEvidenceDirectory.list.回调:matches.slice(…).map@52:60`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L52) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createEvidenceDirectory.list 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -366,7 +366,7 @@ async list(id, input = {}, signal = lifetime.signal)
 <a id="s-61-2-82-3"></a>
 ### `createEvidenceDirectory.note`
 
-[源码 61–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L61) · FunctionDeclaration
+[源码 61–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L61) · FunctionDeclaration
 
 保存携带固定来源的导航笔记。
 
@@ -389,7 +389,7 @@ async note(id, input, { origin = 'model', signal = lifetime.signal } = {})
 <a id="s-70-23-79-5"></a>
 ### `createEvidenceDirectory.note.回调:IIFE@70:23`
 
-[源码 70–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L70) · ArrowFunctionExpression
+[源码 70–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L70) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createEvidenceDirectory.note 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -410,7 +410,7 @@ async 回调:IIFE@70:23()
 <a id="s-83-2-96-3"></a>
 ### `createEvidenceDirectory.read`
 
-[源码 83–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L83) · FunctionDeclaration
+[源码 83–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L83) · FunctionDeclaration
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -435,7 +435,7 @@ async read(id, input, signal = lifetime.signal)
 <a id="s-98-17-114-5"></a>
 ### `createEvidenceDirectory.outline`
 
-[源码 98–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L98) · FunctionExpression
+[源码 98–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L98) · FunctionExpression
 
 生成有界导航目录，不能替代完整正文。
 
@@ -461,7 +461,7 @@ async outline(id)
 <a id="s-103-49-103-104"></a>
 ### `createEvidenceDirectory.outline.回调:data.items.flatMap@103:49`
 
-[源码 103–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L103) · ArrowFunctionExpression
+[源码 103–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L103) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 createEvidenceDirectory.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -482,7 +482,7 @@ async outline(id)
 <a id="s-103-88-103-98"></a>
 ### `createEvidenceDirectory.outline.回调:data.items.flatMap@103:49.回调:i.sources.map@103:88`
 
-[源码 103–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L103) · ArrowFunctionExpression
+[源码 103–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L103) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createEvidenceDirectory.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -501,7 +501,7 @@ async outline(id)
 <a id="s-104-38-104-62"></a>
 ### `createEvidenceDirectory.outline.回调:data.items.filter@104:38`
 
-[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L104) · ArrowFunctionExpression
+[源码 104–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L104) · ArrowFunctionExpression
 
 筛选保留项。它属于 createEvidenceDirectory.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -522,7 +522,7 @@ async outline(id)
 <a id="s-105-44-109-69"></a>
 ### `createEvidenceDirectory.outline.回调:roots.slice(…).map@105:44`
 
-[源码 105–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L105) · ArrowFunctionExpression
+[源码 105–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L105) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createEvidenceDirectory.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -541,7 +541,7 @@ async outline(id)
 <a id="s-115-17-115-107"></a>
 ### `createEvidenceDirectory.dispose`
 
-[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/evidence-directory.mjs#L115) · FunctionExpression
+[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/evidence-directory.mjs#L115) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -69,7 +69,7 @@
 <a id="s-11-0-37-1"></a>
 ### `fixture`
 
-[源码 11–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L11) · FunctionDeclaration
+[源码 11–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L11) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -94,7 +94,7 @@ async fixture(t)
 <a id="s-21-47-21-62"></a>
 ### `fixture.回调:createContextResolver@21:47`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L21) · ArrowFunctionExpression
 
 执行 createContextResolver 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -113,7 +113,7 @@ async fixture(t)
 <a id="s-21-79-23-3"></a>
 ### `fixture.catalog`
 
-[源码 21–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L21) · FunctionExpression
+[源码 21–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L21) · FunctionExpression
 
 取得固定历史来源的目录元数据及覆盖信息。
 
@@ -139,7 +139,7 @@ async catalog(id, input)
 <a id="s-23-19-23-105"></a>
 ### `fixture.list`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L23) · FunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L23) · FunctionExpression
 
 有界列出当前模块可见对象的元数据。
 
@@ -165,7 +165,7 @@ async list(id, input)
 <a id="s-24-10-25-88"></a>
 ### `fixture.回调:t.after@24:10`
 
-[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L24) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -186,7 +186,7 @@ async 回调:t.after@24:10()
 <a id="s-24-75-24-91"></a>
 ### `fixture.回调:t.after@24:10.回调:services.map@24:75`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L24) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -207,7 +207,7 @@ async 回调:t.after@24:10()
 <a id="s-28-16-28-46"></a>
 ### `fixture.setTransport`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L28) · FunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L28) · FunctionExpression
 
 内部辅助声明 setTransport，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -226,7 +226,7 @@ setTransport(value)
 <a id="s-29-15-32-5"></a>
 ### `fixture.other`
 
-[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L29) · FunctionExpression
+[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L29) · FunctionExpression
 
 内部辅助声明 other，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -247,7 +247,7 @@ async other(namespace = 'other')
 <a id="s-33-18-35-5"></a>
 ### `fixture.resource`
 
-[源码 33–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L33) · FunctionExpression
+[源码 33–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L33) · FunctionExpression
 
 内部辅助声明 resource，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -269,7 +269,7 @@ async resource(content = '原始证据', path = 'a.py')
 <a id="s-39-43-55-1"></a>
 ### `回调:test@39:43`
 
-[源码 39–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L39) · ArrowFunctionExpression
+[源码 39–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L39) · ArrowFunctionExpression
 
 验证场景：固定引用命中只缓存定位元数据，新 seq 不清空；同文页保持不同身份。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -290,7 +290,7 @@ async 回调:test@39:43(t)
 <a id="s-50-26-50-75"></a>
 ### `回调:test@39:43.回调:[a, b].map@50:26`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L50) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@39:43 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -309,7 +309,7 @@ async 回调:test@39:43(t)
 <a id="s-57-46-66-1"></a>
 ### `回调:test@57:46`
 
-[源码 57–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L57) · ArrowFunctionExpression
 
 验证场景：作用域包含会话、工作树与后端；同 commit 不让不同 cwd 共用定位。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -330,7 +330,7 @@ async 回调:test@57:46(t)
 <a id="s-68-36-80-1"></a>
 ### `回调:test@68:36`
 
-[源码 68–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L68) · ArrowFunctionExpression
+[源码 68–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L68) · ArrowFunctionExpression
 
 验证场景：进程后端重启失效旧定位，固定证据仍能读；不因读自动驻留。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -351,7 +351,7 @@ async 回调:test@68:36(t)
 <a id="s-82-45-101-1"></a>
 ### `回调:test@82:45`
 
-[源码 82–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L82) · ArrowFunctionExpression
 
 验证场景：Unicode、转义与每步累计预算有界；下一真实步骤才能重新取得证据额度。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -372,7 +372,7 @@ async 回调:test@82:45(t)
 <a id="s-96-120-96-139"></a>
 ### `回调:test@82:45.回调:f.resolver.legacy@96:120`
 
-[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L96) · ArrowFunctionExpression
+[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L96) · ArrowFunctionExpression
 
 执行 f.resolver.legacy 在此位置委托的工作。它属于 回调:test@82:45 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -393,7 +393,7 @@ async 回调:test@82:45(t)
 <a id="s-103-39-117-1"></a>
 ### `回调:test@103:39`
 
-[源码 103–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L103) · ArrowFunctionExpression
+[源码 103–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L103) · ArrowFunctionExpression
 
 验证场景：摘要展开分页精确来源，有深度/节点/响应预算，不隐式恢复正文。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -414,7 +414,7 @@ async 回调:test@103:39(t)
 <a id="s-110-43-110-61"></a>
 ### `回调:test@103:39.回调:graph.continuation.find@110:43`
 
-[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L110) · ArrowFunctionExpression
+[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L110) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@103:39 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -433,7 +433,7 @@ async 回调:test@103:39(t)
 <a id="s-112-30-112-59"></a>
 ### `回调:test@103:39.回调:graph.edges.every@112:30`
 
-[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L112) · ArrowFunctionExpression
+[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L112) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 回调:test@103:39 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -452,7 +452,7 @@ async 回调:test@103:39(t)
 <a id="s-119-44-130-1"></a>
 ### `回调:test@119:44`
 
-[源码 119–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L119) · ArrowFunctionExpression
+[源码 119–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L119) · ArrowFunctionExpression
 
 验证场景：已知引用 miss 不触发搜索，未知查询显式搜索；不缓存失败或当前路径。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -473,7 +473,7 @@ async 回调:test@119:44(t)
 <a id="s-132-37-144-1"></a>
 ### `回调:test@132:37`
 
-[源码 132–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L132) · ArrowFunctionExpression
+[源码 132–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L132) · ArrowFunctionExpression
 
 验证场景：缓存大小有界且不接受正文，即使权威适配器意外带回额外字段。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -494,7 +494,7 @@ async 回调:test@132:37(t)
 <a id="s-135-67-138-3"></a>
 ### `回调:test@132:37.call`
 
-[源码 135–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L135) · FunctionExpression
+[源码 135–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L135) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -521,7 +521,7 @@ async call(_id, op, { ref })
 <a id="s-146-40-158-1"></a>
 ### `回调:test@146:40`
 
-[源码 146–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L146) · ArrowFunctionExpression
+[源码 146–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L146) · ArrowFunctionExpression
 
 验证场景：读取返回期间后端身份变化，旧定位不能授予新正文，取消的额度释放。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -542,7 +542,7 @@ async 回调:test@146:40(t)
 <a id="s-149-31-149-60"></a>
 ### `回调:test@146:40.identity`
 
-[源码 149–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L149) · FunctionExpression
+[源码 149–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L149) · FunctionExpression
 
 取得当前模块所需的会话、来源或传输身份。
 
@@ -565,7 +565,7 @@ identity()
 <a id="s-149-72-153-3"></a>
 ### `回调:test@146:40.call`
 
-[源码 149–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-resolver.test.mjs#L149) · FunctionExpression
+[源码 149–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-resolver.test.mjs#L149) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 

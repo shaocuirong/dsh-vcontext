@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_migrations.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_migrations.py)
 
 ## 这个文件解决什么问题
 
@@ -32,7 +32,7 @@
 <a id="s-10-0-65-79"></a>
 ### `SchemaSevenMigrationTests`
 
-[源码 10–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_migrations.py#L10) · ClassDef · 继承 `unittest.TestCase`
+[源码 10–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_migrations.py#L10) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 SchemaSevenMigrationTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -51,7 +51,7 @@ SchemaSevenMigrationTests()
 <a id="s-11-4-29-22"></a>
 ### `SchemaSevenMigrationTests.setUp`
 
-[源码 11–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_migrations.py#L11) · FunctionDef
+[源码 11–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_migrations.py#L11) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -72,7 +72,7 @@ setUp(self)
 <a id="s-31-4-32-27"></a>
 ### `SchemaSevenMigrationTests.tearDown`
 
-[源码 31–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_migrations.py#L31) · FunctionDef
+[源码 31–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_migrations.py#L31) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -93,7 +93,7 @@ tearDown(self)
 <a id="s-34-4-51-70"></a>
 ### `SchemaSevenMigrationTests.test_published_schema_six_is_backed_up_and_preserved_without_new_residency`
 
-[源码 34–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_migrations.py#L34) · FunctionDef
+[源码 34–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_migrations.py#L34) · FunctionDef
 
 验证 published schema six is backed up and preserved without new residency 场景；输入与期望由该测试方法内的断言定义。
 
@@ -114,7 +114,7 @@ test_published_schema_six_is_backed_up_and_preserved_without_new_residency(self)
 <a id="s-53-4-65-79"></a>
 ### `SchemaSevenMigrationTests.test_failed_migration_rolls_back_metadata_and_keeps_legacy_data_readable`
 
-[源码 53–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_migrations.py#L53) · FunctionDef
+[源码 53–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_migrations.py#L53) · FunctionDef
 
 验证 failed migration rolls back metadata and keeps legacy data readable 场景；输入与期望由该测试方法内的断言定义。
 

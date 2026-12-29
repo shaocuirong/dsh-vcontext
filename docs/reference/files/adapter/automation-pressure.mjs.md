@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation-pressure.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/automation-pressure.mjs)
 
 ## 这个文件解决什么问题
 
@@ -27,7 +27,7 @@
 <a id="s-3-7-16-1"></a>
 ### `automationPressure`
 
-[源码 3–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation-pressure.mjs#L3) · FunctionDeclaration
+[源码 3–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/automation-pressure.mjs#L3) · FunctionDeclaration
 
 分别计算真实输入与在线集合的压力，并说明计量可用性。
 

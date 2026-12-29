@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs)
 
 ## 这个文件解决什么问题
 
@@ -57,7 +57,7 @@
 <a id="s-10-7-159-1"></a>
 ### `createSessionAccess`
 
-[源码 10–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L10) · FunctionDeclaration
+[源码 10–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L10) · FunctionDeclaration
 
 创建统一会话读写访问门面，并共享生命周期与读写门。
 
@@ -83,7 +83,7 @@ createSessionAccess(ctx, { diagnostics } = {})
 <a id="s-13-2-17-3"></a>
 ### `createSessionAccess.faces`
 
-[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L13) · FunctionDeclaration
+[源码 13–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L13) · FunctionDeclaration
 
 取得当前宿主能力，并绑定服务身份观察。
 
@@ -104,7 +104,7 @@ faces(scope)
 <a id="s-18-2-22-3"></a>
 ### `createSessionAccess.getLive`
 
-[源码 18–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L18) · FunctionDeclaration
+[源码 18–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L18) · FunctionDeclaration
 
 查询当前活跃会话并核对身份。
 
@@ -130,7 +130,7 @@ getLive(current, id)
 <a id="s-23-2-26-3"></a>
 ### `createSessionAccess.consumeLive`
 
-[源码 23–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L23) · FunctionDeclaration
+[源码 23–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L23) · FunctionDeclaration
 
 把活跃会话的受控只读视图交给消费者。
 
@@ -154,7 +154,7 @@ consumeLive(scope, session, id, consume)
 <a id="s-27-2-33-3"></a>
 ### `createSessionAccess.observe`
 
-[源码 27–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L27) · FunctionDeclaration
+[源码 27–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L27) · FunctionDeclaration
 
 等待宿主公开observe结果，检查取消，并把底层异常映射为稳定访问错误。
 
@@ -181,7 +181,7 @@ async observe(scope, current, ...args)
 <a id="s-35-2-47-3"></a>
 ### `createSessionAccess.writeAgent`
 
-[源码 35–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L35) · FunctionDeclaration
+[源码 35–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L35) · FunctionDeclaration
 
 经会话控制器或现有 Agent 表取得允许写入的 Agent。
 
@@ -214,7 +214,7 @@ async writeAgent(scope, current, id)
 <a id="s-49-2-56-3"></a>
 ### `createSessionAccess.engineFor`
 
-[源码 49–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L49) · FunctionDeclaration
+[源码 49–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L49) · FunctionDeclaration
 
 按宿主服务优先级选择可用压缩引擎。
 
@@ -243,7 +243,7 @@ engineFor(current, agent)
 <a id="s-58-16-62-5"></a>
 ### `createSessionAccess.capabilities`
 
-[源码 58–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L58) · FunctionExpression
+[源码 58–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L58) · FunctionExpression
 
 返回当前可用的读、写、投影和生命周期能力。
 
@@ -268,7 +268,7 @@ capabilities()
 <a id="s-63-13-74-5"></a>
 ### `createSessionAccess.projectOf`
 
-[源码 63–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L63) · FunctionExpression
+[源码 63–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L63) · FunctionExpression
 
 在生命周期约束下解析 Agent 所属项目。
 
@@ -290,7 +290,7 @@ projectOf(agent, { signal } = {})
 <a id="s-64-34-73-7"></a>
 ### `createSessionAccess.projectOf.回调:lifetime.run@64:34`
 
-[源码 64–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L64) · ArrowFunctionExpression
+[源码 64–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L64) · ArrowFunctionExpression
 
 执行 lifetime.run 在此位置委托的工作。它属于 createSessionAccess.projectOf 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -315,7 +315,7 @@ async 回调:lifetime.run@64:34(scope)
 <a id="s-75-12-109-5"></a>
 ### `createSessionAccess.withRead`
 
-[源码 75–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L75) · FunctionExpression
+[源码 75–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L75) · FunctionExpression
 
 在不激活冷 Agent 的前提下取得会话只读视图并交给回调。
 
@@ -338,7 +338,7 @@ withRead(id, { signal } = {}, consume)
 <a id="s-76-34-108-7"></a>
 ### `createSessionAccess.withRead.回调:lifetime.run@76:34`
 
-[源码 76–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L76) · ArrowFunctionExpression
+[源码 76–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L76) · ArrowFunctionExpression
 
 执行 lifetime.run 在此位置委托的工作。它属于 createSessionAccess.withRead 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -364,7 +364,7 @@ async 回调:lifetime.run@76:34(scope)
 <a id="s-80-40-107-9"></a>
 ### `createSessionAccess.withRead.回调:lifetime.run@76:34.回调:cold.admit@80:40`
 
-[源码 80–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L80) · ArrowFunctionExpression
+[源码 80–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L80) · ArrowFunctionExpression
 
 执行 cold.admit 在此位置委托的工作。它属于 createSessionAccess.withRead 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -393,7 +393,7 @@ async 回调:cold.admit@80:40(retain)
 <a id="s-87-48-87-93"></a>
 ### `createSessionAccess.withRead.回调:lifetime.run@76:34.回调:cold.admit@80:40.回调:withObservation@87:48`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L87) · ArrowFunctionExpression
+[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L87) · ArrowFunctionExpression
 
 执行 withObservation 在此位置委托的工作。它属于 createSessionAccess.withRead 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -414,7 +414,7 @@ async 回调:cold.admit@80:40(retain)
 <a id="s-87-108-99-13"></a>
 ### `createSessionAccess.withRead.回调:lifetime.run@76:34.回调:cold.admit@80:40.回调:withObservation@87:108`
 
-[源码 87–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L87) · ArrowFunctionExpression
+[源码 87–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L87) · ArrowFunctionExpression
 
 执行 withObservation 在此位置委托的工作。它属于 createSessionAccess.withRead 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -440,7 +440,7 @@ async 回调:withObservation@87:108(observation)
 <a id="s-110-15-122-5"></a>
 ### `createSessionAccess.withLiveCut`
 
-[源码 110–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L110) · FunctionExpression
+[源码 110–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L110) · FunctionExpression
 
 取得活跃会话的固定日志切面，并验证前缀或精确一致性。
 
@@ -463,7 +463,7 @@ withLiveCut(agent, { signal, consistency = 'prefix' } = {}, consume)
 <a id="s-111-34-121-7"></a>
 ### `createSessionAccess.withLiveCut.回调:lifetime.run@111:34`
 
-[源码 111–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L111) · ArrowFunctionExpression
+[源码 111–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L111) · ArrowFunctionExpression
 
 执行 lifetime.run 在此位置委托的工作。它属于 createSessionAccess.withLiveCut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -489,7 +489,7 @@ async 回调:lifetime.run@111:34(scope)
 <a id="s-117-38-117-83"></a>
 ### `createSessionAccess.withLiveCut.回调:lifetime.run@111:34.回调:withObservation@117:38`
 
-[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L117) · ArrowFunctionExpression
+[源码 117–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L117) · ArrowFunctionExpression
 
 执行 withObservation 在此位置委托的工作。它属于 createSessionAccess.withLiveCut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -510,7 +510,7 @@ async 回调:lifetime.run@111:34(scope)
 <a id="s-117-104-120-9"></a>
 ### `createSessionAccess.withLiveCut.回调:lifetime.run@111:34.回调:withObservation@117:104`
 
-[源码 117–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L117) · ArrowFunctionExpression
+[源码 117–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L117) · ArrowFunctionExpression
 
 执行 withObservation 在此位置委托的工作。它属于 createSessionAccess.withLiveCut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -531,7 +531,7 @@ async 回调:lifetime.run@111:34(scope)
 <a id="s-124-13-156-5"></a>
 ### `createSessionAccess.withWrite`
 
-[源码 124–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L124) · FunctionExpression
+[源码 124–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L124) · FunctionExpression
 
 检查授权、会话和生命周期后，暂借宿主写入口给回调。
 
@@ -554,7 +554,7 @@ withWrite(id, { signal, grant, capability = 'host_compact', activate = true, age
 <a id="s-125-34-155-7"></a>
 ### `createSessionAccess.withWrite.回调:lifetime.run@125:34`
 
-[源码 125–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L125) · ArrowFunctionExpression
+[源码 125–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L125) · ArrowFunctionExpression
 
 执行 lifetime.run 在此位置委托的工作。它属于 createSessionAccess.withWrite 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -582,7 +582,7 @@ async 回调:lifetime.run@125:34(scope)
 <a id="s-132-29-132-85"></a>
 ### `createSessionAccess.withWrite.回调:lifetime.run@125:34.releaseWrite`
 
-[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L132) · ArrowFunctionExpression
+[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L132) · ArrowFunctionExpression
 
 释放本次写租约，结束对宿主入口的占用。
 
@@ -603,7 +603,7 @@ releaseWrite()
 <a id="s-144-22-144-49"></a>
 ### `createSessionAccess.withWrite.回调:lifetime.run@125:34.signal`
 
-[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L144) · FunctionExpression
+[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L144) · FunctionExpression
 
 提供或派生当前操作的取消信号。
 
@@ -622,7 +622,7 @@ signal()
 <a id="s-145-17-145-38"></a>
 ### `createSessionAccess.withWrite.回调:lifetime.run@125:34.check`
 
-[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L145) · FunctionExpression
+[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L145) · FunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -643,7 +643,7 @@ check()
 <a id="s-146-19-151-13"></a>
 ### `createSessionAccess.withWrite.回调:lifetime.run@125:34.compact`
 
-[源码 146–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L146) · FunctionExpression
+[源码 146–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L146) · FunctionExpression
 
 在有效写入口中调用按宿主优先级解析的压缩引擎，保留生命周期检查。
 
@@ -668,7 +668,7 @@ compact(observerSignal)
 <a id="s-157-11-157-44"></a>
 ### `createSessionAccess.dispose`
 
-[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/access.mjs#L157) · FunctionExpression
+[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/session/access.mjs#L157) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/quota-transport.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/quota-transport.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -35,7 +35,7 @@
 <a id="s-10-101-36-3"></a>
 ### `回调:test@10:101`
 
-[源码 10–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/quota-transport.test.mjs#L10) · ArrowFunctionExpression
+[源码 10–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/quota-transport.test.mjs#L10) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@10:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -56,7 +56,7 @@ async 回调:test@10:101(t)
 <a id="s-13-12-16-5"></a>
 ### `回调:test@10:101.回调:t.after@13:12`
 
-[源码 13–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/quota-transport.test.mjs#L13) · ArrowFunctionExpression
+[源码 13–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/quota-transport.test.mjs#L13) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@10:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -77,7 +77,7 @@ async 回调:t.after@13:12()
 <a id="s-14-36-14-62"></a>
 ### `回调:test@10:101.回调:t.after@13:12.回调:clients.map@14:36`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/quota-transport.test.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/quota-transport.test.mjs#L14) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@10:101 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -98,7 +98,7 @@ async 回调:t.after@13:12()
 <a id="s-38-102-48-3"></a>
 ### `回调:test@38:102`
 
-[源码 38–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/quota-transport.test.mjs#L38) · ArrowFunctionExpression
+[源码 38–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/quota-transport.test.mjs#L38) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@38:102 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -119,7 +119,7 @@ async 回调:test@38:102(t)
 <a id="s-41-12-41-100"></a>
 ### `回调:test@38:102.回调:t.after@41:12`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/quota-transport.test.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/quota-transport.test.mjs#L41) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@38:102 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -62,7 +62,7 @@
 <a id="s-12-13-13-71"></a>
 ### `call`
 
-[源码 12–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L12) · ArrowFunctionExpression
+[源码 12–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L12) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -85,7 +85,7 @@ call(name, args, seq = 0)
 <a id="s-15-31-25-1"></a>
 ### `回调:test@15:31`
 
-[源码 15–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L15) · ArrowFunctionExpression
+[源码 15–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L15) · ArrowFunctionExpression
 
 验证场景：提取精确路径，正文与其他参数不进入变更元数据。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -106,7 +106,7 @@ call(name, args, seq = 0)
 <a id="s-27-48-38-1"></a>
 ### `回调:test@27:48`
 
-[源码 27–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L27) · ArrowFunctionExpression
+[源码 27–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L27) · ArrowFunctionExpression
 
 验证场景：未知工具、超大参数、范围溢出和冲突字段公开 unknown，不返回部分完整路径。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -127,7 +127,7 @@ call(name, args, seq = 0)
 <a id="s-33-6-33-51"></a>
 ### `回调:test@27:48.回调:Array.from@33:6`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L33) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@27:48 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -147,7 +147,7 @@ call(name, args, seq = 0)
 <a id="s-40-51-47-1"></a>
 ### `回调:test@40:51`
 
-[源码 40–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L40) · ArrowFunctionExpression
+[源码 40–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L40) · ArrowFunctionExpression
 
 验证场景：补丁覆盖新增/删除/移动两端，PTC 使用锁定 SDK 的 arguments 对象。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -168,7 +168,7 @@ call(name, args, seq = 0)
 <a id="s-49-41-59-1"></a>
 ### `回调:test@49:41`
 
-[源码 49–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L49) · ArrowFunctionExpression
+[源码 49–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L49) · ArrowFunctionExpression
 
 验证场景：继承和 Surface 投影不算新执行，失败结果仍可关联部分写入。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -189,7 +189,7 @@ call(name, args, seq = 0)
 <a id="s-61-0-79-1"></a>
 ### `fixture`
 
-[源码 61–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L61) · FunctionDeclaration
+[源码 61–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L61) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -215,7 +215,7 @@ async fixture(t, { count = 0 } = {})
 <a id="s-69-79-73-3"></a>
 ### `fixture.observeSession`
 
-[源码 69–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L69) · FunctionExpression
+[源码 69–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L69) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -240,7 +240,7 @@ async observeSession()
 <a id="s-72-71-72-89"></a>
 ### `fixture.observeSession.Symbol.dispose`
 
-[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L72) · FunctionExpression
+[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L72) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -259,7 +259,7 @@ Symbol.dispose()
 <a id="s-76-10-77-60"></a>
 ### `fixture.回调:t.after@76:10`
 
-[源码 76–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L76) · ArrowFunctionExpression
+[源码 76–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L76) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -280,7 +280,7 @@ async 回调:t.after@76:10()
 <a id="s-78-60-78-81"></a>
 ### `fixture.leases`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L78) · FunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L78) · FunctionExpression
 
 内部辅助声明 leases，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -299,7 +299,7 @@ leases()
 <a id="s-78-95-78-118"></a>
 ### `fixture.released`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L78) · FunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L78) · FunctionExpression
 
 内部辅助声明 released，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -318,7 +318,7 @@ released()
 <a id="s-81-41-102-1"></a>
 ### `回调:test@81:41`
 
-[源码 81–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L81) · ArrowFunctionExpression
+[源码 81–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L81) · ArrowFunctionExpression
 
 验证场景：同一原始切片推进独立游标；丢 ACK 后重放不重复登记或改写宿主。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -339,7 +339,7 @@ async 回调:test@81:41(t)
 <a id="s-89-19-93-3"></a>
 ### `回调:test@81:41.匿名函数@89`
 
-[源码 89–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L89) · ArrowFunctionExpression
+[源码 89–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L89) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -364,7 +364,7 @@ async 匿名函数@89(...args)
 <a id="s-104-41-113-1"></a>
 ### `回调:test@104:41`
 
-[源码 104–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L104) · ArrowFunctionExpression
+[源码 104–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L104) · ArrowFunctionExpression
 
 验证场景：历史回填有界，未赶上时不标成 synced，后续从已确认位置继续。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -385,7 +385,7 @@ async 回调:test@104:41(t)
 <a id="s-115-29-124-1"></a>
 ### `回调:test@115:29`
 
-[源码 115–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L115) · ArrowFunctionExpression
+[源码 115–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L115) · ArrowFunctionExpression
 
 验证场景：回填后台续批可自行追上，不需要新步骤唤醒。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -406,7 +406,7 @@ async 回调:test@115:29(t)
 <a id="s-120-22-120-56"></a>
 ### `回调:test@115:29.匿名函数@120`
 
-[源码 120–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-effects.test.mjs#L120) · ArrowFunctionExpression
+[源码 120–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-effects.test.mjs#L120) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

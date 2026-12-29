@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py)
 
 ## 这个文件解决什么问题
 
@@ -42,7 +42,7 @@
 <a id="s-13-0-134-92"></a>
 ### `CommitTests`
 
-[源码 13–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L13) · ClassDef · 继承 `unittest.TestCase`
+[源码 13–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L13) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 CommitTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -61,7 +61,7 @@ CommitTests()
 <a id="s-14-4-18-56"></a>
 ### `CommitTests.setUp`
 
-[源码 14–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L14) · FunctionDef
+[源码 14–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L14) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -82,7 +82,7 @@ setUp(self)
 <a id="s-20-4-22-26"></a>
 ### `CommitTests.tearDown`
 
-[源码 20–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L20) · FunctionDef
+[源码 20–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L20) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -103,7 +103,7 @@ tearDown(self)
 <a id="s-24-4-25-44"></a>
 ### `CommitTests.call`
 
-[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L24) · FunctionDef
+[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L24) · FunctionDef
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -126,7 +126,7 @@ call(self, op, **args)
 <a id="s-27-4-29-78"></a>
 ### `CommitTests.record`
 
-[源码 27–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L27) · FunctionDef
+[源码 27–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L27) · FunctionDef
 
 记录当前模块的已观察事件或回执。
 
@@ -150,7 +150,7 @@ record(self, state, request_id='request', **args)
 <a id="s-31-4-42-68"></a>
 ### `CommitTests.test_phase_machine_replay_immutable_descriptor_and_terminal_states`
 
-[源码 31–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L31) · FunctionDef
+[源码 31–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L31) · FunctionDef
 
 验证 phase machine replay immutable descriptor and terminal states 场景；输入与期望由该测试方法内的断言定义。
 
@@ -171,7 +171,7 @@ test_phase_machine_replay_immutable_descriptor_and_terminal_states(self)
 <a id="s-44-4-56-109"></a>
 ### `CommitTests.test_restart_keeps_intent_and_unknown_operations_are_not_expired`
 
-[源码 44–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L44) · FunctionDef
+[源码 44–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L44) · FunctionDef
 
 验证 restart keeps intent and unknown operations are not expired 场景；输入与期望由该测试方法内的断言定义。
 
@@ -192,7 +192,7 @@ test_restart_keeps_intent_and_unknown_operations_are_not_expired(self)
 <a id="s-58-4-69-87"></a>
 ### `CommitTests.test_pending_and_response_limits_do_not_hide_the_unresolved_ids`
 
-[源码 58–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L58) · FunctionDef
+[源码 58–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L58) · FunctionDef
 
 验证 pending and response limits do not hide the unresolved ids 场景；输入与期望由该测试方法内的断言定义。
 
@@ -213,7 +213,7 @@ test_pending_and_response_limits_do_not_hide_the_unresolved_ids(self)
 <a id="s-71-4-83-115"></a>
 ### `CommitTests.test_l2_tick_is_atomic_and_retries_replay_same_result`
 
-[源码 71–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L71) · FunctionDef
+[源码 71–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L71) · FunctionDef
 
 验证 l2 tick is atomic and retries replay same result 场景；输入与期望由该测试方法内的断言定义。
 
@@ -234,7 +234,7 @@ test_l2_tick_is_atomic_and_retries_replay_same_result(self)
 <a id="s-76-8-78-42"></a>
 ### `CommitTests.test_l2_tick_is_atomic_and_retries_replay_same_result.partial`
 
-[源码 76–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L76) · FunctionDef
+[源码 76–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L76) · FunctionDef
 
 内部辅助声明 partial，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -259,7 +259,7 @@ partial()
 <a id="s-85-4-95-25"></a>
 ### `CommitTests.test_scope_isolation_and_read_only_status`
 
-[源码 85–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L85) · FunctionDef
+[源码 85–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L85) · FunctionDef
 
 验证 scope isolation and read only status 场景；输入与期望由该测试方法内的断言定义。
 
@@ -280,7 +280,7 @@ test_scope_isolation_and_read_only_status(self)
 <a id="s-97-4-107-82"></a>
 ### `CommitTests.test_many_protected_pages_do_not_overflow_the_atomic_receipt`
 
-[源码 97–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L97) · FunctionDef
+[源码 97–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L97) · FunctionDef
 
 验证 many protected pages do not overflow the atomic receipt 场景；输入与期望由该测试方法内的断言定义。
 
@@ -301,7 +301,7 @@ test_many_protected_pages_do_not_overflow_the_atomic_receipt(self)
 <a id="s-109-4-134-92"></a>
 ### `CommitTests.test_schema9_is_backed_up_once_and_future_commit_schema_rejected`
 
-[源码 109–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_commit.py#L109) · FunctionDef
+[源码 109–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_commit.py#L109) · FunctionDef
 
 验证 schema9 is backed up once and future commit schema rejected 场景；输入与期望由该测试方法内的断言定义。
 

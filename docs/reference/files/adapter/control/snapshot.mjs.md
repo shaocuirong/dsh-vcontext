@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/snapshot.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/snapshot.mjs)
 
 ## 这个文件解决什么问题
 
@@ -24,7 +24,7 @@
 <a id="s-2-7-10-1"></a>
 ### `controlBudgetSnapshot`
 
-[源码 2–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/snapshot.mjs#L2) · FunctionDeclaration
+[源码 2–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/snapshot.mjs#L2) · FunctionDeclaration
 
 把当前请求容量与在线配额封装为同一观察快照。
 
@@ -50,7 +50,7 @@ controlBudgetSnapshot(pressure, quota)
 <a id="s-6-17-8-125"></a>
 ### `controlBudgetSnapshot.online`
 
-[源码 6–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/snapshot.mjs#L6) · ArrowFunctionExpression
+[源码 6–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/snapshot.mjs#L6) · ArrowFunctionExpression
 
 整理当前在线容量观测。
 

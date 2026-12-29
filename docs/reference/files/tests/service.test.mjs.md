@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -54,7 +54,7 @@
 <a id="s-10-0-30-1"></a>
 ### `fixture`
 
-[源码 10–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L10) · FunctionDeclaration
+[源码 10–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L10) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -80,7 +80,7 @@ fixture(t, options = {})
 <a id="s-13-16-26-5"></a>
 ### `fixture.spawnProcess`
 
-[源码 13–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L13) · FunctionExpression
+[源码 13–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L13) · FunctionExpression
 
 内部辅助声明 spawnProcess，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -101,7 +101,7 @@ spawnProcess()
 <a id="s-17-29-17-74"></a>
 ### `fixture.spawnProcess.回调:child.stdin.on@17:29`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L17) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture.spawnProcess 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -122,7 +122,7 @@ spawnProcess()
 <a id="s-18-19-23-7"></a>
 ### `fixture.spawnProcess.匿名函数@18`
 
-[源码 18–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L18) · ArrowFunctionExpression
+[源码 18–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L18) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -147,7 +147,7 @@ spawnProcess()
 <a id="s-21-23-21-54"></a>
 ### `fixture.spawnProcess.匿名函数@18.回调:queueMicrotask@21:23`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L21) · ArrowFunctionExpression
 
 执行 queueMicrotask 在此位置委托的工作。它属于 fixture.spawnProcess.匿名函数@18 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -168,7 +168,7 @@ spawnProcess()
 <a id="s-28-10-28-33"></a>
 ### `fixture.回调:t.after@28:10`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L28) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -189,7 +189,7 @@ spawnProcess()
 <a id="s-29-35-29-127"></a>
 ### `fixture.reply`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L29) · FunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L29) · FunctionExpression
 
 内部辅助声明 reply，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -212,7 +212,7 @@ reply(child, id, result)
 <a id="s-32-83-42-1"></a>
 ### `回调:test@32:83`
 
-[源码 32–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L32) · ArrowFunctionExpression
+[源码 32–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L32) · ArrowFunctionExpression
 
 验证场景：resident service bounds admission and matches out-of-order responses by id。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -233,7 +233,7 @@ async 回调:test@32:83(t)
 <a id="s-44-87-55-1"></a>
 ### `回调:test@44:87`
 
-[源码 44–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L44) · ArrowFunctionExpression
+[源码 44–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L44) · ArrowFunctionExpression
 
 验证场景：malformed frames kill the old worker and stale output cannot corrupt a restart。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -254,7 +254,7 @@ async 回调:test@44:87(t)
 <a id="s-57-77-65-1"></a>
 ### `回调:test@57:77`
 
-[源码 57–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L57) · ArrowFunctionExpression
 
 验证场景：unterminated oversized response is bounded and rejects pending calls。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -275,7 +275,7 @@ async 回调:test@57:77(t)
 <a id="s-67-85-74-1"></a>
 ### `回调:test@67:85`
 
-[源码 67–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L67) · ArrowFunctionExpression
+[源码 67–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L67) · ArrowFunctionExpression
 
 验证场景：stdin failure rejects all calls and does not become an uncaught stream error。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -296,7 +296,7 @@ async 回调:test@67:85(t)
 <a id="s-76-92-93-1"></a>
 ### `回调:test@76:92`
 
-[源码 76–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L76) · ArrowFunctionExpression
+[源码 76–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L76) · ArrowFunctionExpression
 
 验证场景：aborting usage accounting kills the worker; aborting a read only discards its reply。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -317,7 +317,7 @@ async 回调:test@76:92(t)
 <a id="s-95-77-103-1"></a>
 ### `回调:test@95:77`
 
-[源码 95–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L95) · ArrowFunctionExpression
+[源码 95–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L95) · ArrowFunctionExpression
 
 验证场景：timeout rejects pending work and the next call starts a fresh worker。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -338,7 +338,7 @@ async 回调:test@95:77(t)
 <a id="s-100-20-100-52"></a>
 ### `回调:test@95:77.匿名函数@100`
 
-[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/service.test.mjs#L100) · ArrowFunctionExpression
+[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/service.test.mjs#L100) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

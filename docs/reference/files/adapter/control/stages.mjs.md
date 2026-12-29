@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs)
 
 ## 这个文件解决什么问题
 
@@ -42,7 +42,7 @@
 <a id="s-1-13-1-72"></a>
 ### `fail`
 
-[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L1) · ArrowFunctionExpression
+[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L1) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -67,7 +67,7 @@ fail(code)
 <a id="s-2-13-4-1"></a>
 ### `only`
 
-[源码 2–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L2) · ArrowFunctionExpression
+[源码 2–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L2) · ArrowFunctionExpression
 
 拒绝对象中白名单以外的字段。
 
@@ -89,7 +89,7 @@ only(input, keys)
 <a id="s-3-40-3-62"></a>
 ### `only.回调:Object.keys(…).some@3:40`
 
-[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L3) · ArrowFunctionExpression
+[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L3) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 only 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -110,7 +110,7 @@ only(input, keys)
 <a id="s-7-7-85-1"></a>
 ### `createStageController`
 
-[源码 7–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L7) · FunctionDeclaration
+[源码 7–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L7) · FunctionDeclaration
 
 创建阶段摘要准备、候选提交、激活和失效守卫。
 
@@ -133,7 +133,7 @@ createStageController({ transport, bridge, coordinator, native, resolver, getAge
 <a id="s-8-15-8-88"></a>
 ### `createStageController.call`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L8) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -157,7 +157,7 @@ call(agent, op, input, signal)
 <a id="s-9-16-9-119"></a>
 ### `createStageController.local`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L9) · ArrowFunctionExpression
 
 通过协调器执行只需本地事务的动作。
 
@@ -181,7 +181,7 @@ local(agent, op, input, signal)
 <a id="s-9-74-9-110"></a>
 ### `createStageController.local.回调:coordinator.local@9:74`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L9) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 createStageController.local 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -202,7 +202,7 @@ local(agent, op, input, signal)
 <a id="s-10-15-13-3"></a>
 ### `createStageController.sync`
 
-[源码 10–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L10) · ArrowFunctionExpression
+[源码 10–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L10) · ArrowFunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -223,7 +223,7 @@ async sync(exec)
 <a id="s-14-2-22-3"></a>
 ### `createStageController.check`
 
-[源码 14–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L14) · FunctionDeclaration
+[源码 14–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L14) · FunctionDeclaration
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -252,7 +252,7 @@ async check(agent, basis, signal)
 <a id="s-15-41-15-71"></a>
 ### `createStageController.check.回调:basis.sources.filter@15:41`
 
-[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L15) · ArrowFunctionExpression
+[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L15) · ArrowFunctionExpression
 
 筛选保留项。它属于 createStageController.check 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -271,7 +271,7 @@ async check(agent, basis, signal)
 <a id="s-19-56-19-140"></a>
 ### `createStageController.check.回调:actual.some@19:56`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L19) · ArrowFunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L19) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createStageController.check 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -291,7 +291,7 @@ async check(agent, basis, signal)
 <a id="s-21-62-21-117"></a>
 ### `createStageController.check.回调:sources.map@21:62`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L21) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createStageController.check 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -310,7 +310,7 @@ async check(agent, basis, signal)
 <a id="s-24-17-27-5"></a>
 ### `createStageController.context`
 
-[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L24) · FunctionExpression
+[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L24) · FunctionExpression
 
 生成当前模块的有界上下文投影。
 
@@ -332,7 +332,7 @@ async context(exec, input)
 <a id="s-28-17-40-5"></a>
 ### `createStageController.prepare`
 
-[源码 28–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L28) · FunctionExpression
+[源码 28–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L28) · FunctionExpression
 
 冻结本次操作依据或准备候选输入。
 
@@ -354,7 +354,7 @@ async prepare(exec, input)
 <a id="s-41-17-61-5"></a>
 ### `createStageController.propose`
 
-[源码 41–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L41) · FunctionExpression
+[源码 41–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L41) · FunctionExpression
 
 基于固定依据保存候选，不自动激活。
 
@@ -376,7 +376,7 @@ async propose(exec, input)
 <a id="s-50-42-50-73"></a>
 ### `createStageController.propose.回调:basis.sources.find@50:42`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L50) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createStageController.propose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -395,7 +395,7 @@ async propose(exec, input)
 <a id="s-62-18-68-5"></a>
 ### `createStageController.activate`
 
-[源码 62–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L62) · FunctionExpression
+[源码 62–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L62) · FunctionExpression
 
 核对预期修订与依据后切换生效指针。
 
@@ -417,7 +417,7 @@ async activate(exec, input)
 <a id="s-69-15-83-5"></a>
 ### `createStageController.guard`
 
-[源码 69–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/stages.mjs#L69) · FunctionExpression
+[源码 69–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/stages.mjs#L69) · FunctionExpression
 
 核查当前阶段摘要的来源及任务依据是否仍有效。
 

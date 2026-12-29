@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -49,7 +49,7 @@
 <a id="s-6-16-6-95"></a>
 ### `history`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L6) · ArrowFunctionExpression
 
 返回指定对象已保存的历史修订。
 
@@ -68,7 +68,7 @@ history()
 <a id="s-6-39-6-92"></a>
 ### `history.deriveMessages`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L6) · FunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L6) · FunctionExpression
 
 内部辅助声明 deriveMessages，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -91,7 +91,7 @@ deriveMessages()
 <a id="s-7-0-14-1"></a>
 ### `finish`
 
-[源码 7–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L7) · FunctionDeclaration
+[源码 7–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L7) · FunctionDeclaration
 
 完成读取响应或当前操作结算。
 
@@ -116,7 +116,7 @@ async finish(replacement)
 <a id="s-11-22-11-54"></a>
 ### `finish.匿名函数@11`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L11) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -137,7 +137,7 @@ async finish(replacement)
 <a id="s-15-36-39-1"></a>
 ### `回调:test@15:36`
 
-[源码 15–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L15) · ArrowFunctionExpression
+[源码 15–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L15) · ArrowFunctionExpression
 
 验证场景：共享写门仲裁压缩使用方，借用者卸载不关闭 Access。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -158,7 +158,7 @@ async 回调:test@15:36(t)
 <a id="s-17-30-17-63"></a>
 ### `回调:test@15:36.匿名函数@17`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L17) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -177,7 +177,7 @@ async 回调:test@15:36(t)
 <a id="s-18-36-18-66"></a>
 ### `回调:test@15:36.get`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L18) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -198,7 +198,7 @@ get()
 <a id="s-19-20-24-5"></a>
 ### `回调:test@15:36.compactNow`
 
-[源码 19–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L19) · FunctionExpression
+[源码 19–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L19) · FunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -223,7 +223,7 @@ async compactNow()
 <a id="s-22-24-22-63"></a>
 ### `回调:test@15:36.compactNow.匿名函数@22`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L22) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -242,7 +242,7 @@ async compactNow()
 <a id="s-26-21-26-43"></a>
 ### `回调:test@15:36.get`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L26) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -261,7 +261,7 @@ get(name)
 <a id="s-29-10-29-96"></a>
 ### `回调:test@15:36.回调:t.after@29:10`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L29) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@15:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -282,7 +282,7 @@ async 回调:t.after@29:10()
 <a id="s-40-40-51-1"></a>
 ### `回调:test@40:40`
 
-[源码 40–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L40) · ArrowFunctionExpression
+[源码 40–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L40) · ArrowFunctionExpression
 
 验证场景：压缩任务身份进入 scoped grant，公共结果仍保持兼容。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -303,7 +303,7 @@ async 回调:test@40:40(t)
 <a id="s-42-34-45-3"></a>
 ### `回调:test@40:40.withWrite`
 
-[源码 42–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L42) · FunctionExpression
+[源码 42–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L42) · FunctionExpression
 
 检查授权、会话和生命周期后，暂借宿主写入口给回调。
 
@@ -326,7 +326,7 @@ async withWrite(id, options, use)
 <a id="s-44-53-44-58"></a>
 ### `回调:test@40:40.withWrite.check`
 
-[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L44) · FunctionExpression
+[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L44) · FunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -345,7 +345,7 @@ check()
 <a id="s-44-73-44-92"></a>
 ### `回调:test@40:40.withWrite.compact`
 
-[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L44) · FunctionExpression
+[源码 44–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L44) · FunctionExpression
 
 执行所在模块的摘要替换入口；页摘要与宿主模型摘要的边界不同。
 
@@ -368,7 +368,7 @@ async compact()
 <a id="s-46-45-46-50"></a>
 ### `回调:test@40:40.get`
 
-[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L46) · FunctionExpression
+[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L46) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -387,7 +387,7 @@ get()
 <a id="s-47-10-47-37"></a>
 ### `回调:test@40:40.回调:t.after@47:10`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-commit.test.mjs#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-commit.test.mjs#L47) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@40:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

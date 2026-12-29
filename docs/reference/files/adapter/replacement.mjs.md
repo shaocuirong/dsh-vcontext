@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs)
 
 ## 这个文件解决什么问题
 
@@ -38,7 +38,7 @@
 <a id="s-17-0-21-1"></a>
 ### `metrics`
 
-[源码 17–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L17) · FunctionDeclaration
+[源码 17–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L17) · FunctionDeclaration
 
 整理当前模块的大小、时间或计量数据。
 
@@ -63,7 +63,7 @@ metrics(session)
 <a id="s-27-7-105-1"></a>
 ### `createReplacement`
 
-[源码 27–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L27) · FunctionDeclaration
+[源码 27–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L27) · FunctionDeclaration
 
 创建宿主摘要作业管理器。
 
@@ -90,7 +90,7 @@ createReplacement(ctx, diagnostics, { access: suppliedAccess, coordinator } = {}
 <a id="s-32-15-32-61"></a>
 ### `createReplacement.view`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L32) · ArrowFunctionExpression
 
 把内部状态转换成对外只读视图。
 
@@ -111,7 +111,7 @@ view(job)
 <a id="s-33-2-76-3"></a>
 ### `createReplacement.execute`
 
-[源码 33–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L33) · FunctionDeclaration
+[源码 33–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L33) · FunctionDeclaration
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -133,7 +133,7 @@ async execute(sessionId, job)
 <a id="s-38-22-54-8"></a>
 ### `createReplacement.execute.compact`
 
-[源码 38–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L38) · ArrowFunctionExpression
+[源码 38–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L38) · ArrowFunctionExpression
 
 执行所在模块的摘要替换入口；页摘要与宿主模型摘要的边界不同。
 
@@ -154,7 +154,7 @@ compact(transaction)
 <a id="s-40-9-54-7"></a>
 ### `createReplacement.execute.compact.回调:access.withWrite@40:9`
 
-[源码 40–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L40) · ArrowFunctionExpression
+[源码 40–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L40) · ArrowFunctionExpression
 
 在受控写租约内执行本次操作。它属于 createReplacement.execute.compact 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -175,7 +175,7 @@ async 回调:access.withWrite@40:9(handle)
 <a id="s-78-8-78-57"></a>
 ### `createReplacement.read`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L78) · FunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L78) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -196,7 +196,7 @@ read(sessionId)
 <a id="s-79-9-96-5"></a>
 ### `createReplacement.start`
 
-[源码 79–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L79) · FunctionExpression
+[源码 79–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L79) · FunctionExpression
 
 冻结当前显式意图并启动后台作业，返回作业状态。
 
@@ -223,7 +223,7 @@ start(sessionId)
 <a id="s-85-38-85-81"></a>
 ### `createReplacement.start.回调:[...jobs].find@85:38`
 
-[源码 85–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L85) · ArrowFunctionExpression
+[源码 85–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L85) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createReplacement.start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -242,7 +242,7 @@ start(sessionId)
 <a id="s-94-43-94-72"></a>
 ### `createReplacement.start.回调:Promise.resolve(…).then@94:43`
 
-[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L94) · ArrowFunctionExpression
+[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L94) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createReplacement.start 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -263,7 +263,7 @@ start(sessionId)
 <a id="s-97-17-103-5"></a>
 ### `createReplacement.dispose`
 
-[源码 97–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L97) · FunctionExpression
+[源码 97–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L97) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -284,7 +284,7 @@ async dispose()
 <a id="s-100-54-100-72"></a>
 ### `createReplacement.dispose.回调:[...jobs.values()].map@100:54`
 
-[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/replacement.mjs#L100) · ArrowFunctionExpression
+[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/replacement.mjs#L100) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createReplacement.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

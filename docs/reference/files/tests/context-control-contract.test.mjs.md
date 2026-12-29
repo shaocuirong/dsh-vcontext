@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -39,7 +39,7 @@
 <a id="s-6-34-19-1"></a>
 ### `回调:test@6:34`
 
-[源码 6–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs#L6) · ArrowFunctionExpression
+[源码 6–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs#L6) · ArrowFunctionExpression
 
 验证场景：未知请求压力保持不可用，在线估算和实际请求量不相加。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -60,7 +60,7 @@
 <a id="s-21-38-30-1"></a>
 ### `回调:test@21:38`
 
-[源码 21–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs#L21) · ArrowFunctionExpression
 
 验证场景：保护依据是隔离 DTO，不能被调用方篡改共享策略或来源版本。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -81,7 +81,7 @@
 <a id="s-27-16-27-65"></a>
 ### `回调:test@21:38.回调:assert.throws@27:16`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs#L27) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@21:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -100,7 +100,7 @@
 <a id="s-28-16-28-48"></a>
 ### `回调:test@21:38.回调:assert.throws@28:16`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs#L28) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@21:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -121,7 +121,7 @@
 <a id="s-32-33-45-1"></a>
 ### `回调:test@32:33`
 
-[源码 32–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs#L32) · ArrowFunctionExpression
+[源码 32–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs#L32) · ArrowFunctionExpression
 
 验证场景：计划固定动作边界和必要读集，无关追加不使计划过期。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -142,7 +142,7 @@
 <a id="s-43-16-43-110"></a>
 ### `回调:test@32:33.回调:assert.throws@43:16`
 
-[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-contract.test.mjs#L43) · ArrowFunctionExpression
+[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-contract.test.mjs#L43) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@32:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

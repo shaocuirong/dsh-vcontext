@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../README.md) · [方法总索引](../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/CHANGELOG.md)
+[全部目录](../README.md) · [方法总索引](../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/CHANGELOG.md)
 
 ## 这个文件解决什么问题
 
@@ -17,6 +17,10 @@
 ## 正文章节
 
 - 更新日志
+- [0.20.0] - 2026-12-29
+- 新增与修复（实际上下文原文可读）
+- 验证
+- 升级说明
 - [0.19.1] - 2026-12-29
 - 修复
 - 验证

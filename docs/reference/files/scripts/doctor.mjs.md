@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs)
 
 ## 这个文件解决什么问题
 
@@ -33,7 +33,7 @@
 <a id="s-10-18-10-150"></a>
 ### `versionOf`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs#L10) · ArrowFunctionExpression
 
 读取已安装依赖的 package.json 版本，用于只读诊断。
 
@@ -59,7 +59,7 @@ versionOf(name)
 <a id="s-11-23-11-82"></a>
 ### `numericVersion`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs#L11) · ArrowFunctionExpression
 
 解析版本号前三段数字，供最低版本比较。
 
@@ -80,7 +80,7 @@ numericVersion(value)
 <a id="s-12-16-16-1"></a>
 ### `atLeast`
 
-[源码 12–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs#L12) · ArrowFunctionExpression
+[源码 12–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs#L12) · ArrowFunctionExpression
 
 按数字段比较版本，判断运行时是否满足最低要求。
 
@@ -107,7 +107,7 @@ atLeast(actual, minimum)
 <a id="s-19-52-19-83"></a>
 ### `回调:sdkPackages.map@19:52`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs#L19) · ArrowFunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs#L19) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:sdkPackages.map@19:52 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -128,7 +128,7 @@ atLeast(actual, minimum)
 <a id="s-23-77-23-115"></a>
 ### `回调:sdkPackages.filter@23:77`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs#L23) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:sdkPackages.filter@23:77 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -147,7 +147,7 @@ atLeast(actual, minimum)
 <a id="s-23-123-28-1"></a>
 ### `回调:sdkPackages.filter(…).every@23:123`
 
-[源码 23–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/doctor.mjs#L23) · ArrowFunctionExpression
+[源码 23–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/scripts/doctor.mjs#L23) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 回调:sdkPackages.filter(…).every@23:123 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

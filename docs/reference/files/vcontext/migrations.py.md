@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/migrations.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/migrations.py)
 
 ## 这个文件解决什么问题
 
@@ -25,7 +25,7 @@
 <a id="s-7-0-45-22"></a>
 ### `backup_legacy`
 
-[源码 7–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/migrations.py#L7) · FunctionDef
+[源码 7–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/migrations.py#L7) · FunctionDef
 
 在需要增量扩展旧库时创建不覆盖的一致性备份。
 

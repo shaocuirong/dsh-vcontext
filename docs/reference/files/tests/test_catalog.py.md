@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py)
 
 ## 这个文件解决什么问题
 
@@ -43,7 +43,7 @@
 <a id="s-14-0-108-92"></a>
 ### `CatalogTests`
 
-[源码 14–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L14) · ClassDef · 继承 `unittest.TestCase`
+[源码 14–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L14) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 CatalogTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -62,7 +62,7 @@ CatalogTests()
 <a id="s-15-4-20-71"></a>
 ### `CatalogTests.setUp`
 
-[源码 15–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L15) · FunctionDef
+[源码 15–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L15) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -83,7 +83,7 @@ setUp(self)
 <a id="s-22-4-24-26"></a>
 ### `CatalogTests.tearDown`
 
-[源码 22–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L22) · FunctionDef
+[源码 22–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L22) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -104,7 +104,7 @@ tearDown(self)
 <a id="s-26-4-27-44"></a>
 ### `CatalogTests.call`
 
-[源码 26–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L26) · FunctionDef
+[源码 26–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L26) · FunctionDef
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -127,7 +127,7 @@ call(self, op, **args)
 <a id="s-29-4-30-114"></a>
 ### `CatalogTests.resource`
 
-[源码 29–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L29) · FunctionDef
+[源码 29–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L29) · FunctionDef
 
 内部辅助声明 resource，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -152,7 +152,7 @@ resource(self, path='a.py', content='原始正文', request_id='r', **extra)
 <a id="s-32-4-34-99"></a>
 ### `CatalogTests.baseline`
 
-[源码 32–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L32) · FunctionDef
+[源码 32–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L32) · FunctionDef
 
 内部辅助声明 baseline，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -177,7 +177,7 @@ baseline(self)
 <a id="s-36-4-45-72"></a>
 ### `CatalogTests.test_read_is_metadata_only_and_never_manufactures_freshness`
 
-[源码 36–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L36) · FunctionDef
+[源码 36–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L36) · FunctionDef
 
 验证 read is metadata only and never manufactures freshness 场景；输入与期望由该测试方法内的断言定义。
 
@@ -198,7 +198,7 @@ test_read_is_metadata_only_and_never_manufactures_freshness(self)
 <a id="s-47-4-54-109"></a>
 ### `CatalogTests.test_summary_is_derived_with_exact_sources_and_never_verified`
 
-[源码 47–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L47) · FunctionDef
+[源码 47–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L47) · FunctionDef
 
 验证 summary is derived with exact sources and never verified 场景；输入与期望由该测试方法内的断言定义。
 
@@ -219,7 +219,7 @@ test_summary_is_derived_with_exact_sources_and_never_verified(self)
 <a id="s-56-4-61-96"></a>
 ### `CatalogTests.test_lagging_effect_cursor_is_unknown_and_saved_source_stays_readable`
 
-[源码 56–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L56) · FunctionDef
+[源码 56–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L56) · FunctionDef
 
 验证 lagging effect cursor is unknown and saved source stays readable 场景；输入与期望由该测试方法内的断言定义。
 
@@ -240,7 +240,7 @@ test_lagging_effect_cursor_is_unknown_and_saved_source_stays_readable(self)
 <a id="s-63-4-81-41"></a>
 ### `CatalogTests.test_delivery_cas_survives_restart_and_invalid_payload_rolls_back`
 
-[源码 63–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L63) · FunctionDef
+[源码 63–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L63) · FunctionDef
 
 验证 delivery cas survives restart and invalid payload rolls back 场景；输入与期望由该测试方法内的断言定义。
 
@@ -261,7 +261,7 @@ test_delivery_cas_survives_restart_and_invalid_payload_rolls_back(self)
 <a id="s-83-4-108-92"></a>
 ### `CatalogTests.test_catalog_upgrade_backup_and_future_schema_are_non_destructive`
 
-[源码 83–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_catalog.py#L83) · FunctionDef
+[源码 83–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_catalog.py#L83) · FunctionDef
 
 验证 catalog upgrade backup and future schema are non destructive 场景；输入与期望由该测试方法内的断言定义。
 

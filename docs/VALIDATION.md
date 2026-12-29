@@ -1,27 +1,25 @@
-# v0.19.1 验证记录
+# v0.20.0 验证记录
 
-验证日期：2026-12-29。本版修复 v0.19.0 实机验收发现的问题，重点为达量自动换页在默认 L2 配置下无法实际归档。验证在隔离工作树、临时数据库/会话及真实桌面只读检查中进行。
+验证日期：2026-12-29。本版解决实际上下文工作台只能看到字节/有界节选、无法读取完整原文与其他内容对比的问题。
 
 | 范围 | 本版结果 |
 |---|---|
-| 根因复现 | 实机子测试体会话默认 `l2_enabled=true`、已保存策略60%→50%/每1轮/lru/keep2、预算8192；6个working页占用5690字节并自动 `armed=true`，下一轮触发时 `noop_reason=protected_pages`、`eligible_pages=0`、`evicted=[]`。根因为 L2 `RECENT` 保护覆盖预算内所有页，而策略单元测试隔离关闭了 L2。 |
-| 换页修复 | `policy_tick` 仅排除 L2 `RECENT`，保留 `MIN_RESIDENT/COLD_RESTORE/MIGRATION_BACKOFF/TASK_DEPENDENCY/PINNED/core/outline` 与显式 `keep_recent`；默认 L2 回归实际归档后 `after<=target`、解除 armed、core/任务/最近页与全部原文保留；新页受 `MIN_RESIDENT` 阻挡时保持 armed，后续轮次重试成功；legacy threshold 同根因覆盖。 |
-| 审计字段 | `protected_pages` 等于被排除 working 页总数；`recent_pages/policy_protected_pages/eligible_pages/protection_summary.by_reason` 与实际候选一致。 |
-| fold 摘要 | 多字节中文与31项长标题/emoji 回归：里程碑摘要不超过240 UTF-8字节、每个折叠项有可见标题前缀、摘要公平压缩、无悬空分隔符/拆分码点；被折原文、版本和 links 完整。 |
-| 元数据继承 | 更新省略的 title/summary/importance/tags/links/source 继承旧修订；显式空值清空；普通页与 outline 页、compact/fold/organize/restore 回归通过。 |
-| recall/history/ingest | recall 输出区分 reaffirmed/newly admitted 且 hits 语义写入文档；history 元数据有界且哈希/字节数正确、read(version) 附当前 tier；ingest 小尾块合并/均衡重分并保持字符顺序、无损、不超 page_bytes（含多字节与随机回归）。 |
-| 预览示例 | `examples/dashboard-preview.mjs` 用 DSH 0.3 真实内存会话生命周期启动；集成测试实际请求 `/`、`/client.js`、`/vctx/health`、`/vctx/dashboard` 与新建/切出会话，跨源写被拒绝，IPC 正常关闭退出码0且清理临时目录；其余示例基准/Python示例实跑成功。 |
-| 工作台标签 | `client/workbench.js` 按 `tier` 映射核心页/工作页/归档页并用于块副标题、页面列表与检查器；`lib/client.js` 重建；渲染回归与 `check:client` 通过。 |
-| Node / SDK 回归 | 宿主内嵌 Node 24.22.3：**356 通过，0 失败，0 取消，0 跳过**。 |
-| Python 回归 | **301 通过，0 失败，0 跳过**。 |
-| 文档与发布检查 | `npm run docs:build`、`npm run docs:check`、`npm run check:release` 通过（最终文件数量见生成索引）；发布说明同步 `0.19.1`。 |
-| 环境检查 | 宿主内嵌 Node 24.22.3 运行 `scripts/doctor.mjs` 通过；依赖树为 DSH 0.3.0-rc.3/Cordis 4.2.1。正式主副本同步后仍建议用户完整重启宿主使新客户端生效。 |
-| 实机覆盖边界 | 原始问题来自真实 DSH Desktop + 3个独立子测试会话；修复以真实数据同构的默认 L2 集成回归验证。未执行真实供应商付费调用；完整工作台像素截图受桌面遮挡限制，标签改动以真实渲染单元测试和 DOM 映射验证，未冒充已完成重启后的实机截图。 |
-| 远端 CI / GitHub Release | 以推送与发布后的实际结果为准。 |
+| 根因确认 | 旧版 `describeRequestWindow` 只保存每页最多2048字符的预览、合计32768；空预算页只剩字节；未保留完整捕获原文，工作台没有原文读取来源，导致“有界节选，完整正文未保存在观察窗口”。 |
+| 完整原文闭包 | 主请求捕获 UUID 与脱敏原文快照，保留页尾和工具全文；公开 dashboard/view 不含正文；跨会话不可读；LRU按最近最多32份和总预算逐出、刷新最近命中、单份超大仍保留最新、dispose清空；默认与限额回归通过。 |
+| 原文分页路由 | `GET /vctx/request-page` 仅本机同源；错误方法405、非法参数400、不可读404；严格校验会话/UUID/页ID/offset/limit/未知及重复参数；Unicode码点分页不拆emoji；分页测试覆盖越界空页。 |
+| 预览与工具定义 | 32768码点预算在128页与工具定义间公平分配；每页 preview 非空且等额；120码点可读摘要；工具定义独立 `request-tools` 页/分类，不混入历史页，不重复计字节；字节守恒测试通过。 |
+| 敏感信息剔除 | 深层对象中的 apiKey/authorization/headers/replay/replayState 等不进入 public view 或 originals；尾部标记仅完整原文可见，小页预览预算边界用例通过。 |
+| 工作台原文与回退 | 13项新增渲染回归覆盖完整原文分页、上一段/下一段、切页/切模式清空防串页、加载中显示 preview、`originals_available=false`/缺capture/读取失败回退有界节选并提示原因、工具定义独立、实际注入说明、同哈希一致/变更按行差异/新收入/无基准/原文不可用/读取失败/超长截断。 |
+| 构建与静态检查 | `npm run build:client`、`npm run check:client`、`npm run docs:build`、`npm run docs:check`、`npm run check:release`、宿主Node24下`doctor`通过；生成文档与发布说明同步至0.20.0。 |
+| Node / SDK 回归 | 宿主内嵌 Node 24.22.3：**377 通过，0失败，0取消，0跳过**（前版356，新增21项）。 |
+| Python 回归 | **301 通过，0失败，0跳过**（未改Python内核，复验通过）。 |
+| 实机覆盖边界 | 本轮开发环境自动审核间歇不可用且子智能体后端因配额中断，后端剩余3个测试夹具问题由lead修复并全量复跑；未重新在重启后的真实桌面点击验证新原文视图。实现依据真实请求窗口单元/路由/渲染集成测试，需用户完整重启后以新的主请求实际确认。 |
+| GitHub CI / Release | 以推送后实际结果为准。 |
 
 主要复验命令（Node 测试通过宿主内嵌 Node）：
 
 ```sh
+npm run build:client
 npm run docs:build
 npm run docs:check
 npm run check:release
@@ -31,8 +29,7 @@ ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" --test tests/*.test.mjs
 python -m unittest discover -s tests
 ```
 
-
-## 历史发布验证记录（v0.19.0）
+## 历史发布验证记录（v0.19.1）
 
 验证日期：2026-12-28。修复 DSH 0.3 兼容并新增两阶段自动换页。宿主 Node/SDK回归354通过、Python291通过；后续实机验收发现默认L2下换页不生效等问题，已在 v0.19.1 修复并补默认L2回归。
 

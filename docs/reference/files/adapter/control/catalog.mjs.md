@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs)
 
 ## 这个文件解决什么问题
 
@@ -92,7 +92,7 @@
 <a id="s-4-25-5-85"></a>
 ### `canonical`
 
-[源码 4–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L4) · ArrowFunctionExpression
+[源码 4–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L4) · ArrowFunctionExpression
 
 将对象或资源内容规范化为稳定表示。
 
@@ -113,7 +113,7 @@ canonical(value)
 <a id="s-4-56-5-84"></a>
 ### `canonical.回调:JSON.stringify@4:56`
 
-[源码 4–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L4) · ArrowFunctionExpression
+[源码 4–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L4) · ArrowFunctionExpression
 
 执行 JSON.stringify 在此位置委托的工作。它属于 canonical 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -135,7 +135,7 @@ canonical(value)
 <a id="s-5-52-5-75"></a>
 ### `canonical.回调:JSON.stringify@4:56.回调:Object.keys(…).sort(…).map@5:52`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L5) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 canonical 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -154,7 +154,7 @@ canonical(value)
 <a id="s-6-22-6-102"></a>
 ### `digest`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L6) · ArrowFunctionExpression
 
 为规范化内容计算稳定哈希，供身份比较或完整性验证。
 
@@ -175,7 +175,7 @@ digest(value)
 <a id="s-7-14-7-72"></a>
 ### `short`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L7) · ArrowFunctionExpression
 
 生成有界的短文本表示。
 
@@ -197,7 +197,7 @@ short(s, n)
 <a id="s-10-7-77-1"></a>
 ### `adaptCatalog`
 
-[源码 10–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L10) · FunctionDeclaration
+[源码 10–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L10) · FunctionDeclaration
 
 把不同来源元数据统一成目录对象。
 
@@ -224,7 +224,7 @@ adaptCatalog(id, evidence, resources)
 <a id="s-12-40-12-62"></a>
 ### `adaptCatalog.回调:evidence.items.filter@12:40`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L12) · ArrowFunctionExpression
 
 筛选保留项。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -243,7 +243,7 @@ adaptCatalog(id, evidence, resources)
 <a id="s-12-68-22-4"></a>
 ### `adaptCatalog.回调:evidence.items.filter(…).map@12:68`
 
-[源码 12–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L12) · ArrowFunctionExpression
+[源码 12–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L12) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -264,7 +264,7 @@ adaptCatalog(id, evidence, resources)
 <a id="s-32-36-32-70"></a>
 ### `adaptCatalog.回调:entries.map@32:36`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L32) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -283,7 +283,7 @@ adaptCatalog(id, evidence, resources)
 <a id="s-33-46-33-68"></a>
 ### `adaptCatalog.回调:evidence.items.filter@33:46`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L33) · ArrowFunctionExpression
 
 筛选保留项。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -302,7 +302,7 @@ adaptCatalog(id, evidence, resources)
 <a id="s-33-74-33-89"></a>
 ### `adaptCatalog.回调:evidence.items.filter(…).map@33:74`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L33) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -321,7 +321,7 @@ adaptCatalog(id, evidence, resources)
 <a id="s-34-2-42-3"></a>
 ### `adaptCatalog.sources`
 
-[源码 34–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L34) · FunctionDeclaration
+[源码 34–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L34) · FunctionDeclaration
 
 将目录表示中的来源边规范化为统一列表。
 
@@ -350,7 +350,7 @@ sources(ref, version, seen = new Set())
 <a id="s-40-69-40-112"></a>
 ### `adaptCatalog.sources.回调:note.sources.map@40:69`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L40) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog.sources 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -371,7 +371,7 @@ sources(ref, version, seen = new Set())
 <a id="s-41-51-41-65"></a>
 ### `adaptCatalog.sources.回调:children.flatMap@41:51`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L41) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 adaptCatalog.sources 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -390,7 +390,7 @@ sources(ref, version, seen = new Set())
 <a id="s-41-95-41-110"></a>
 ### `adaptCatalog.sources.回调:children.every@41:95`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L41) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 adaptCatalog.sources 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -409,7 +409,7 @@ sources(ref, version, seen = new Set())
 <a id="s-46-53-46-74"></a>
 ### `adaptCatalog.回调:summary.exact_source_versions.map@46:53`
 
-[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L46) · ArrowFunctionExpression
+[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L46) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -430,7 +430,7 @@ sources(ref, version, seen = new Set())
 <a id="s-47-86-47-95"></a>
 ### `adaptCatalog.回调:linked.filter(…).map@47:86`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L47) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -449,7 +449,7 @@ sources(ref, version, seen = new Set())
 <a id="s-54-36-54-73"></a>
 ### `adaptCatalog.回调:note.sources.map@54:36`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L54) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -470,7 +470,7 @@ sources(ref, version, seen = new Set())
 <a id="s-55-47-55-61"></a>
 ### `adaptCatalog.回调:linked.flatMap@55:47`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L55) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -489,7 +489,7 @@ sources(ref, version, seen = new Set())
 <a id="s-56-34-56-49"></a>
 ### `adaptCatalog.回调:linked.every@56:34`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L56) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -508,7 +508,7 @@ sources(ref, version, seen = new Set())
 <a id="s-61-49-61-58"></a>
 ### `adaptCatalog.回调:covered.slice(…).map@61:49`
 
-[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L61) · ArrowFunctionExpression
+[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L61) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -527,7 +527,7 @@ sources(ref, version, seen = new Set())
 <a id="s-73-25-73-57"></a>
 ### `adaptCatalog.回调:entries.some@73:25`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L73) · ArrowFunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L73) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -546,7 +546,7 @@ sources(ref, version, seen = new Set())
 <a id="s-75-43-75-91"></a>
 ### `adaptCatalog.回调:derived.map@75:43`
 
-[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L75) · ArrowFunctionExpression
+[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L75) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 adaptCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -565,7 +565,7 @@ sources(ref, version, seen = new Set())
 <a id="s-79-7-86-1"></a>
 ### `catalogBaseline`
 
-[源码 79–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L79) · FunctionDeclaration
+[源码 79–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L79) · FunctionDeclaration
 
 规范化用于比较的目录基线。
 
@@ -590,7 +590,7 @@ catalogBaseline(catalog)
 <a id="s-80-38-83-7"></a>
 ### `catalogBaseline.回调:catalog.entries.map@80:38`
 
-[源码 80–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L80) · ArrowFunctionExpression
+[源码 80–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L80) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 catalogBaseline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -611,7 +611,7 @@ catalogBaseline(catalog)
 <a id="s-82-47-82-95"></a>
 ### `catalogBaseline.回调:catalog.entries.map@80:38.回调:entry.representations.map@82:47`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L82) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 catalogBaseline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -630,7 +630,7 @@ catalogBaseline(catalog)
 <a id="s-83-14-83-54"></a>
 ### `catalogBaseline.回调:catalog.entries.map(…).sort@83:14`
 
-[源码 83–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L83) · ArrowFunctionExpression
+[源码 83–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L83) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 catalogBaseline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -652,7 +652,7 @@ catalogBaseline(catalog)
 <a id="s-88-7-101-1"></a>
 ### `catalogDelta`
 
-[源码 88–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L88) · FunctionDeclaration
+[源码 88–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L88) · FunctionDeclaration
 
 比较目录与已确认基线，生成新增或变化信息。
 
@@ -680,7 +680,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-90-54-90-76"></a>
 ### `catalogDelta.回调:base.objects.map@90:54`
 
-[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L90) · ArrowFunctionExpression
+[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L90) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -699,7 +699,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-91-41-91-112"></a>
 ### `catalogDelta.回调:catalog.entries.filter@91:41`
 
-[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L91) · ArrowFunctionExpression
+[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L91) · ArrowFunctionExpression
 
 筛选保留项。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -720,7 +720,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-91-84-91-102"></a>
 ### `catalogDelta.回调:catalog.entries.filter@91:41.回调:target.objects.find@91:84`
 
-[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L91) · ArrowFunctionExpression
+[源码 91–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L91) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -739,7 +739,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-92-53-92-98"></a>
 ### `catalogDelta.回调:base.objects.filter@92:53`
 
-[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L92) · ArrowFunctionExpression
+[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L92) · ArrowFunctionExpression
 
 筛选保留项。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -760,7 +760,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-92-79-92-97"></a>
 ### `catalogDelta.回调:base.objects.filter@92:53.回调:target.objects.some@92:79`
 
-[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L92) · ArrowFunctionExpression
+[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L92) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -779,7 +779,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-95-49-96-87"></a>
 ### `catalogDelta.回调:changed.slice(…).map@95:49`
 
-[源码 95–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L95) · ArrowFunctionExpression
+[源码 95–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L95) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -800,7 +800,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-97-73-97-82"></a>
 ### `catalogDelta.回调:missing.slice(…).map@97:73`
 
-[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L97) · ArrowFunctionExpression
+[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L97) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 catalogDelta 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -819,7 +819,7 @@ catalogDelta(base, target, catalog, limit = 8)
 <a id="s-103-7-144-1"></a>
 ### `projectCatalog`
 
-[源码 103–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L103) · FunctionDeclaration
+[源码 103–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L103) · FunctionDeclaration
 
 在字节预算内生成目录注入文本。
 
@@ -848,7 +848,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-113-54-113-96"></a>
 ### `projectCatalog.回调:catalog.entries.flatMap@113:54`
 
-[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L113) · ArrowFunctionExpression
+[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L113) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -869,7 +869,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-113-81-113-95"></a>
 ### `projectCatalog.回调:catalog.entries.flatMap@113:54.回调:e.representations.map@113:81`
 
-[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L113) · ArrowFunctionExpression
+[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L113) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -888,7 +888,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-114-75-115-87"></a>
 ### `projectCatalog.回调:[...represented.values()].flatMap@114:75`
 
-[源码 114–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L114) · ArrowFunctionExpression
+[源码 114–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L114) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -909,7 +909,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-115-12-115-70"></a>
 ### `projectCatalog.回调:[...represented.values()].flatMap@114:75.回调:r.exact_source_versions.filter@115:12`
 
-[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L115) · ArrowFunctionExpression
+[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L115) · ArrowFunctionExpression
 
 筛选保留项。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -930,7 +930,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-115-76-115-86"></a>
 ### `projectCatalog.回调:[...represented.values()].flatMap@114:75.回调:r.exact_source_versions.filter(…).map@115:76`
 
-[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L115) · ArrowFunctionExpression
+[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L115) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -949,7 +949,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-116-52-116-90"></a>
 ### `projectCatalog.回调:[...represented.values()].filter@116:52`
 
-[源码 116–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L116) · ArrowFunctionExpression
+[源码 116–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L116) · ArrowFunctionExpression
 
 筛选保留项。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -970,7 +970,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-117-49-118-50"></a>
 ### `projectCatalog.回调:selected.filter@117:49`
 
-[源码 117–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L117) · ArrowFunctionExpression
+[源码 117–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L117) · ArrowFunctionExpression
 
 筛选保留项。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -991,7 +991,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-118-60-118-83"></a>
 ### `projectCatalog.回调:selected.filter(…).flatMap@118:60`
 
-[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L118) · ArrowFunctionExpression
+[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L118) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1010,7 +1010,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-119-70-119-108"></a>
 ### `projectCatalog.回调:catalog.entries.find@119:70`
 
-[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L119) · ArrowFunctionExpression
+[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L119) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1031,7 +1031,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-123-49-123-75"></a>
 ### `projectCatalog.回调:catalog.entries.filter@123:49`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L123) · ArrowFunctionExpression
 
 筛选保留项。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1050,7 +1050,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-123-81-123-133"></a>
 ### `projectCatalog.回调:catalog.entries.filter(…).map@123:81`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L123) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1071,7 +1071,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-124-40-124-70"></a>
 ### `projectCatalog.回调:catalog.entries.filter@124:40`
 
-[源码 124–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L124) · ArrowFunctionExpression
+[源码 124–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L124) · ArrowFunctionExpression
 
 筛选保留项。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1092,7 +1092,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-124-76-125-106"></a>
 ### `projectCatalog.回调:catalog.entries.filter(…).map@124:76`
 
-[源码 124–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L124) · ArrowFunctionExpression
+[源码 124–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L124) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 projectCatalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1111,7 +1111,7 @@ projectCatalog(catalog, baseline, previous, { maxBytes = 4096, maxItems = 8 } = 
 <a id="s-146-7-233-1"></a>
 ### `createContextCatalog`
 
-[源码 146–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L146) · FunctionDeclaration
+[源码 146–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L146) · FunctionDeclaration
 
 创建目录读取、分页、准备及交付确认服务。
 
@@ -1138,7 +1138,7 @@ createContextCatalog(transport, evidence, { guardStage = async (_id, stage) => s
 <a id="s-146-73-146-100"></a>
 ### `createContextCatalog.匿名函数@146`
 
-[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L146) · ArrowFunctionExpression
+[源码 146–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L146) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1158,7 +1158,7 @@ async 匿名函数@146(_id, stage)
 <a id="s-147-15-147-79"></a>
 ### `createContextCatalog.call`
 
-[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L147) · ArrowFunctionExpression
+[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L147) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -1182,7 +1182,7 @@ call(id, op, input, signal)
 <a id="s-148-23-161-3"></a>
 ### `createContextCatalog.resourcesFor`
 
-[源码 148–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L148) · ArrowFunctionExpression
+[源码 148–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L148) · ArrowFunctionExpression
 
 读取目标会话的登记资源目录。
 
@@ -1205,7 +1205,7 @@ async resourcesFor(id, input, signal)
 <a id="s-151-75-151-113"></a>
 ### `createContextCatalog.resourcesFor.回调:resources.representations ?? [].filter@151:75`
 
-[源码 151–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L151) · ArrowFunctionExpression
+[源码 151–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L151) · ArrowFunctionExpression
 
 筛选保留项。它属于 createContextCatalog.resourcesFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1226,7 +1226,7 @@ async resourcesFor(id, input, signal)
 <a id="s-158-13-158-108"></a>
 ### `createContextCatalog.resourcesFor.回调:resources.representations ?? [].map@158:13`
 
-[源码 158–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L158) · ArrowFunctionExpression
+[源码 158–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L158) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createContextCatalog.resourcesFor 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1245,7 +1245,7 @@ async resourcesFor(id, input, signal)
 <a id="s-165-12-165-72"></a>
 ### `createContextCatalog.delivery`
 
-[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L165) · FunctionExpression
+[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L165) · FunctionExpression
 
 取得或创建本次目录交付跟踪状态。
 
@@ -1266,7 +1266,7 @@ delivery(id)
 <a id="s-166-11-166-71"></a>
 ### `createContextCatalog.metrics`
 
-[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L166) · FunctionExpression
+[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L166) · FunctionExpression
 
 整理当前模块的大小、时间或计量数据。
 
@@ -1287,7 +1287,7 @@ metrics(id)
 <a id="s-167-14-170-5"></a>
 ### `createContextCatalog.read`
 
-[源码 167–170 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L167) · FunctionExpression
+[源码 167–170 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L167) · FunctionExpression
 
 并行取得有界历史/结果/笔记来源和资源来源，再合并成统一目录。
 
@@ -1309,7 +1309,7 @@ async read(id, signal)
 <a id="s-171-14-193-5"></a>
 ### `createContextCatalog.list`
 
-[源码 171–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L171) · FunctionExpression
+[源码 171–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L171) · FunctionExpression
 
 按page/resource类型分页，保留扫描覆盖；超过完整响应预算时缩短items并返回继续偏移。
 
@@ -1336,7 +1336,7 @@ async list(id, input = {}, signal)
 <a id="s-173-34-173-79"></a>
 ### `createContextCatalog.list.回调:Object.keys(…).some@173:34`
 
-[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L173) · ArrowFunctionExpression
+[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L173) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createContextCatalog.list 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1357,7 +1357,7 @@ async list(id, input = {}, signal)
 <a id="s-185-84-185-113"></a>
 ### `createContextCatalog.list.回调:catalog.entries.filter@185:84`
 
-[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L185) · ArrowFunctionExpression
+[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L185) · ArrowFunctionExpression
 
 筛选保留项。它属于 createContextCatalog.list 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1376,7 +1376,7 @@ async list(id, input = {}, signal)
 <a id="s-194-17-220-5"></a>
 ### `createContextCatalog.prepare`
 
-[源码 194–220 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L194) · FunctionExpression
+[源码 194–220 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L194) · FunctionExpression
 
 对比已交付基线生成有界注入；相同内容版本复用原文字节，减少无意义重写。
 
@@ -1407,7 +1407,7 @@ async prepare(id, signal, { adaptive = true } = {})
 <a id="s-198-19-204-7"></a>
 ### `createContextCatalog.prepare.make`
 
-[源码 198–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L198) · ArrowFunctionExpression
+[源码 198–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L198) · ArrowFunctionExpression
 
 组装当前模块的有界响应或固定证据对象。
 
@@ -1432,7 +1432,7 @@ make(options)
 <a id="s-203-107-203-117"></a>
 ### `createContextCatalog.prepare.make.回调:view.entries.map@203:107`
 
-[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L203) · ArrowFunctionExpression
+[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L203) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createContextCatalog.prepare.make 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1451,7 +1451,7 @@ make(options)
 <a id="s-218-56-219-64"></a>
 ### `createContextCatalog.prepare.回调:catalog.entries.map@218:56`
 
-[源码 218–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L218) · ArrowFunctionExpression
+[源码 218–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L218) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createContextCatalog.prepare 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1470,7 +1470,7 @@ make(options)
 <a id="s-221-19-229-5"></a>
 ### `createContextCatalog.delivered`
 
-[源码 221–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L221) · FunctionExpression
+[源码 221–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L221) · FunctionExpression
 
 核对准备时的交付代次，成功后推进持久基线并记录本次确实发送的引用。
 
@@ -1493,7 +1493,7 @@ async delivered(id, prepared, signal)
 <a id="s-230-10-230-59"></a>
 ### `createContextCatalog.forget`
 
-[源码 230–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L230) · FunctionExpression
+[源码 230–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L230) · FunctionExpression
 
 移除指定会话的缓存或统计状态。
 
@@ -1514,7 +1514,7 @@ forget(id)
 <a id="s-231-11-231-52"></a>
 ### `createContextCatalog.dispose`
 
-[源码 231–231 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/catalog.mjs#L231) · FunctionExpression
+[源码 231–231 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/catalog.mjs#L231) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs)
 
 ## 这个文件解决什么问题
 
@@ -34,7 +34,7 @@
 <a id="s-5-0-10-1"></a>
 ### `git`
 
-[源码 5–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs#L5) · FunctionDeclaration
+[源码 5–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs#L5) · FunctionDeclaration
 
 在绑定项目中执行有界的只读 Git 查询，获取版本描述。
 
@@ -57,7 +57,7 @@ git(root, args, signal)
 <a id="s-6-21-9-3"></a>
 ### `git.匿名函数@6`
 
-[源码 6–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs#L6) · ArrowFunctionExpression
+[源码 6–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs#L6) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -78,7 +78,7 @@ git(root, args, signal)
 <a id="s-8-70-8-119"></a>
 ### `git.匿名函数@6.回调:execFile@8:70`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs#L8) · ArrowFunctionExpression
 
 执行 execFile 在此位置委托的工作。它属于 git.匿名函数@6 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -100,7 +100,7 @@ git(root, args, signal)
 <a id="s-11-7-28-1"></a>
 ### `describeWorkspaceVersion`
 
-[源码 11–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs#L11) · FunctionDeclaration
+[源码 11–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs#L11) · FunctionDeclaration
 
 用内容哈希及可用 Git 状态描述一次工作区文件观察。
 
@@ -130,7 +130,7 @@ async describeWorkspaceVersion(project, agent, resourcePath, source, basis, sign
 <a id="s-30-7-42-1"></a>
 ### `recordWorkspaceObservation`
 
-[源码 30–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs#L30) · FunctionDeclaration
+[源码 30–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs#L30) · FunctionDeclaration
 
 将宿主读取到的资源版本观察存入依赖状态。
 
@@ -162,7 +162,7 @@ async recordWorkspaceObservation(transport, exec, resource, source, basis, descr
 <a id="s-44-7-81-1"></a>
 ### `readResourceWithVersion`
 
-[源码 44–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/versions.mjs#L44) · FunctionDeclaration
+[源码 44–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/control/versions.mjs#L44) · FunctionDeclaration
 
 读取保存资源并补充当前工作区版本观察。
 

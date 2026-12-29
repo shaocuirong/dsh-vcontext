@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -168,7 +168,7 @@
 <a id="s-18-13-19-45"></a>
 ### `text`
 
-[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L18) · ArrowFunctionExpression
+[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L18) · ArrowFunctionExpression
 
 规范化或读取文本值；所处模块决定是校验、展示还是 AST 源码切片。
 
@@ -190,7 +190,7 @@ text(id, role, value, source)
 <a id="s-21-103-102-1"></a>
 ### `回调:test@21:103`
 
-[源码 21–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L21) · ArrowFunctionExpression
 
 验证场景：native Surface archive removes old chat and tool content while V4 replay keeps original events。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -211,7 +211,7 @@ async 回调:test@21:103(t)
 <a id="s-25-27-25-35"></a>
 ### `回调:test@21:103.回调:root.on@25:27`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L25) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@21:103 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -230,7 +230,7 @@ async 回调:test@21:103(t)
 <a id="s-51-63-53-3"></a>
 ### `回调:test@21:103.runMaintenance`
 
-[源码 51–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L51) · FunctionExpression
+[源码 51–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L51) · FunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -251,7 +251,7 @@ async runMaintenance(work)
 <a id="s-56-10-56-78"></a>
 ### `回调:test@21:103.回调:t.after@56:10`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L56) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@21:103 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -272,7 +272,7 @@ async 回调:t.after@56:10()
 <a id="s-84-23-84-74"></a>
 ### `回调:test@21:103.回调:assert.rejects@84:23`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L84) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@21:103 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -293,7 +293,7 @@ async 回调:t.after@56:10()
 <a id="s-104-83-160-1"></a>
 ### `回调:test@104:83`
 
-[源码 104–160 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L104) · ArrowFunctionExpression
+[源码 104–160 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L104) · ArrowFunctionExpression
 
 验证场景：next real AgentLoop request uses archived Surface rather than the old chat。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -314,7 +314,7 @@ async 回调:test@104:83(t)
 <a id="s-114-2-121-3"></a>
 ### `回调:test@104:83.OfflineAdapter`
 
-[源码 114–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L114) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 114–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L114) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 OfflineAdapter，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -333,7 +333,7 @@ OfflineAdapter()
 <a id="s-115-17-120-5"></a>
 ### `回调:test@104:83.OfflineAdapter.stream`
 
-[源码 115–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L115) · FunctionExpression
+[源码 115–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L115) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -352,7 +352,7 @@ async *stream()
 <a id="s-123-24-126-3"></a>
 ### `回调:test@104:83.回调:root.on@123:24`
 
-[源码 123–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L123) · ArrowFunctionExpression
+[源码 123–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L123) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@104:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -374,7 +374,7 @@ async *stream()
 <a id="s-127-27-127-35"></a>
 ### `回调:test@104:83.回调:root.on@127:27`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L127) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@104:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -393,7 +393,7 @@ async *stream()
 <a id="s-132-10-132-102"></a>
 ### `回调:test@104:83.回调:t.after@132:10`
 
-[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L132) · ArrowFunctionExpression
+[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L132) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@104:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -414,7 +414,7 @@ async 回调:t.after@132:10()
 <a id="s-143-53-143-95"></a>
 ### `回调:test@104:83.回调:agent.session.snapshotEvents(…).find@143:53`
 
-[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L143) · ArrowFunctionExpression
+[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L143) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@104:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -433,7 +433,7 @@ async 回调:t.after@132:10()
 <a id="s-145-46-145-76"></a>
 ### `回调:test@104:83.回调:marker.data.content.find@145:46`
 
-[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L145) · ArrowFunctionExpression
+[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L145) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@104:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -452,7 +452,7 @@ async 回调:t.after@132:10()
 <a id="s-147-47-147-80"></a>
 ### `回调:test@104:83.回调:markerText.split(…).find@147:47`
 
-[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L147) · ArrowFunctionExpression
+[源码 147–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L147) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@104:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -473,7 +473,7 @@ async 回调:t.after@132:10()
 <a id="s-164-17-168-1"></a>
 ### `deferred`
 
-[源码 164–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L164) · ArrowFunctionExpression
+[源码 164–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L164) · ArrowFunctionExpression
 
 内部辅助声明 deferred，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -498,7 +498,7 @@ deferred()
 <a id="s-166-30-166-57"></a>
 ### `deferred.匿名函数@166`
 
-[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L166) · ArrowFunctionExpression
+[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L166) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -517,7 +517,7 @@ deferred()
 <a id="s-171-57-218-3"></a>
 ### `回调:test@171:57`
 
-[源码 171–218 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L171) · ArrowFunctionExpression
+[源码 171–218 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L171) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@171:57 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -538,7 +538,7 @@ async 回调:test@171:57(t)
 <a id="s-173-12-173-35"></a>
 ### `回调:test@171:57.回调:t.after@173:12`
 
-[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L173) · ArrowFunctionExpression
+[源码 173–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L173) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@171:57 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -559,7 +559,7 @@ async 回调:test@171:57(t)
 <a id="s-180-12-180-35"></a>
 ### `回调:test@171:57.回调:t.after@180:12`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L180) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@171:57 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -580,7 +580,7 @@ async 回调:test@171:57(t)
 <a id="s-183-56-185-7"></a>
 ### `回调:test@171:57.resolveAgent`
 
-[源码 183–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L183) · FunctionExpression
+[源码 183–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L183) · FunctionExpression
 
 内部辅助声明 resolveAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -605,7 +605,7 @@ async resolveAgent()
 <a id="s-187-29-190-7"></a>
 ### `回调:test@171:57.匿名函数@187`
 
-[源码 187–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L187) · ArrowFunctionExpression
+[源码 187–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L187) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -626,7 +626,7 @@ async 匿名函数@187(work)
 <a id="s-193-31-199-7"></a>
 ### `回调:test@171:57.回调:root.on@193:31`
 
-[源码 193–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L193) · ArrowFunctionExpression
+[源码 193–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L193) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@171:57 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -647,7 +647,7 @@ async 回调:root.on@193:31()
 <a id="s-205-44-205-70"></a>
 ### `回调:test@171:57.回调:archive.dispose(…).then@205:44`
 
-[源码 205–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L205) · ArrowFunctionExpression
+[源码 205–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L205) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 回调:test@171:57 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -666,7 +666,7 @@ async 回调:root.on@193:31()
 <a id="s-206-22-206-48"></a>
 ### `回调:test@171:57.匿名函数@206`
 
-[源码 206–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L206) · ArrowFunctionExpression
+[源码 206–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L206) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -687,7 +687,7 @@ async 回调:root.on@193:31()
 <a id="s-216-22-216-48"></a>
 ### `回调:test@171:57.匿名函数@216`
 
-[源码 216–216 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L216) · ArrowFunctionExpression
+[源码 216–216 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L216) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -708,7 +708,7 @@ async 回调:root.on@193:31()
 <a id="s-221-71-236-1"></a>
 ### `回调:test@221:71`
 
-[源码 221–236 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L221) · ArrowFunctionExpression
+[源码 221–236 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L221) · ArrowFunctionExpression
 
 验证场景：archive reserves its session while agent resolution is pending。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -729,7 +729,7 @@ async 回调:test@221:71(t)
 <a id="s-223-10-223-33"></a>
 ### `回调:test@221:71.回调:t.after@223:10`
 
-[源码 223–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L223) · ArrowFunctionExpression
+[源码 223–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L223) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@221:71 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -750,7 +750,7 @@ async 回调:test@221:71(t)
 <a id="s-226-10-226-33"></a>
 ### `回调:test@221:71.回调:t.after@226:10`
 
-[源码 226–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L226) · ArrowFunctionExpression
+[源码 226–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L226) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@221:71 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -771,7 +771,7 @@ async 回调:test@221:71(t)
 <a id="s-228-52-230-3"></a>
 ### `回调:test@221:71.resolveAgent`
 
-[源码 228–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L228) · FunctionExpression
+[源码 228–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L228) · FunctionExpression
 
 内部辅助声明 resolveAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -796,7 +796,7 @@ async resolveAgent()
 <a id="s-238-76-248-1"></a>
 ### `回调:test@238:76`
 
-[源码 238–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L238) · ArrowFunctionExpression
+[源码 238–248 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L238) · ArrowFunctionExpression
 
 验证场景：host cancellation during the first flush prevents an archive append。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -817,7 +817,7 @@ async 回调:test@238:76(t)
 <a id="s-240-10-240-33"></a>
 ### `回调:test@238:76.回调:t.after@240:10`
 
-[源码 240–240 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L240) · ArrowFunctionExpression
+[源码 240–240 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L240) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@238:76 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -838,7 +838,7 @@ async 回调:test@238:76(t)
 <a id="s-243-25-243-56"></a>
 ### `回调:test@238:76.匿名函数@243`
 
-[源码 243–243 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L243) · ArrowFunctionExpression
+[源码 243–243 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L243) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -859,7 +859,7 @@ async 回调:test@238:76(t)
 <a id="s-244-27-244-51"></a>
 ### `回调:test@238:76.回调:root.on@244:27`
 
-[源码 244–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L244) · ArrowFunctionExpression
+[源码 244–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L244) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@238:76 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -880,7 +880,7 @@ async 回调:test@238:76(t)
 <a id="s-253-89-288-3"></a>
 ### `回调:test@253:89`
 
-[源码 253–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L253) · ArrowFunctionExpression
+[源码 253–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L253) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@253:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -901,7 +901,7 @@ async 回调:test@253:89(t)
 <a id="s-255-12-255-35"></a>
 ### `回调:test@253:89.回调:t.after@255:12`
 
-[源码 255–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L255) · ArrowFunctionExpression
+[源码 255–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L255) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@253:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -922,7 +922,7 @@ async 回调:test@253:89(t)
 <a id="s-291-0-328-1"></a>
 ### `historyFixture`
 
-[源码 291–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L291) · FunctionDeclaration
+[源码 291–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L291) · FunctionDeclaration
 
 内部辅助声明 historyFixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -947,7 +947,7 @@ historyFixture(options = {})
 <a id="s-295-27-295-35"></a>
 ### `historyFixture.回调:root.on@295:27`
 
-[源码 295–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L295) · ArrowFunctionExpression
+[源码 295–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L295) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 historyFixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -966,7 +966,7 @@ historyFixture(options = {})
 <a id="s-321-63-323-3"></a>
 ### `historyFixture.runMaintenance`
 
-[源码 321–323 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L321) · FunctionExpression
+[源码 321–323 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L321) · FunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -987,7 +987,7 @@ async runMaintenance(work)
 <a id="s-327-17-327-76"></a>
 ### `historyFixture.dispose`
 
-[源码 327–327 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L327) · FunctionExpression
+[源码 327–327 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L327) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -1008,7 +1008,7 @@ async dispose()
 <a id="s-330-59-358-1"></a>
 ### `回调:test@330:59`
 
-[源码 330–358 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L330) · ArrowFunctionExpression
+[源码 330–358 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L330) · ArrowFunctionExpression
 
 验证场景：archive request_id replays without a second marker。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1029,7 +1029,7 @@ async 回调:test@330:59(t)
 <a id="s-332-10-332-33"></a>
 ### `回调:test@330:59.回调:t.after@332:10`
 
-[源码 332–332 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L332) · ArrowFunctionExpression
+[源码 332–332 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L332) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@330:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1050,7 +1050,7 @@ async 回调:test@330:59(t)
 <a id="s-335-35-335-58"></a>
 ### `回调:test@330:59.回调:fixture.root.on@335:35`
 
-[源码 335–335 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L335) · ArrowFunctionExpression
+[源码 335–335 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L335) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@330:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1069,7 +1069,7 @@ async 回调:test@330:59(t)
 <a id="s-356-50-356-92"></a>
 ### `回调:test@330:59.回调:session.snapshotEvents(…).filter@356:50`
 
-[源码 356–356 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L356) · ArrowFunctionExpression
+[源码 356–356 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L356) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@330:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1088,7 +1088,7 @@ async 回调:test@330:59(t)
 <a id="s-360-70-370-1"></a>
 ### `回调:test@360:70`
 
-[源码 360–370 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L360) · ArrowFunctionExpression
+[源码 360–370 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L360) · ArrowFunctionExpression
 
 验证场景：archive rejects a stale expected_surface_seq before appending。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1109,7 +1109,7 @@ async 回调:test@360:70(t)
 <a id="s-362-10-362-33"></a>
 ### `回调:test@360:70.回调:t.after@362:10`
 
-[源码 362–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L362) · ArrowFunctionExpression
+[源码 362–362 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L362) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@360:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1130,7 +1130,7 @@ async 回调:test@360:70(t)
 <a id="s-366-23-366-88"></a>
 ### `回调:test@360:70.回调:assert.rejects@366:23`
 
-[源码 366–366 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L366) · ArrowFunctionExpression
+[源码 366–366 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L366) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@360:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1151,7 +1151,7 @@ async 回调:test@360:70(t)
 <a id="s-367-47-367-89"></a>
 ### `回调:test@360:70.回调:session.snapshotEvents(…).filter@367:47`
 
-[源码 367–367 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L367) · ArrowFunctionExpression
+[源码 367–367 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L367) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@360:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1170,7 +1170,7 @@ async 回调:test@360:70(t)
 <a id="s-372-64-378-1"></a>
 ### `回调:test@372:64`
 
-[源码 372–378 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L372) · ArrowFunctionExpression
+[源码 372–378 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L372) · ArrowFunctionExpression
 
 验证场景：same request_id with a different keep_turns is rejected。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1191,7 +1191,7 @@ async 回调:test@372:64(t)
 <a id="s-374-10-374-33"></a>
 ### `回调:test@372:64.回调:t.after@374:10`
 
-[源码 374–374 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L374) · ArrowFunctionExpression
+[源码 374–374 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L374) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@372:64 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1212,7 +1212,7 @@ async 回调:test@372:64(t)
 <a id="s-377-23-377-82"></a>
 ### `回调:test@372:64.回调:assert.rejects@377:23`
 
-[源码 377–377 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L377) · ArrowFunctionExpression
+[源码 377–377 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L377) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@372:64 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1233,7 +1233,7 @@ async 回调:test@372:64(t)
 <a id="s-380-51-414-1"></a>
 ### `回调:test@380:51`
 
-[源码 380–414 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L380) · ArrowFunctionExpression
+[源码 380–414 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L380) · ArrowFunctionExpression
 
 验证场景：history_list exposes bounded metadata only。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1254,7 +1254,7 @@ async 回调:test@380:51(t)
 <a id="s-382-10-382-33"></a>
 ### `回调:test@380:51.回调:t.after@382:10`
 
-[源码 382–382 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L382) · ArrowFunctionExpression
+[源码 382–382 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L382) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@380:51 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1275,7 +1275,7 @@ async 回调:test@380:51(t)
 <a id="s-385-47-385-89"></a>
 ### `回调:test@380:51.回调:session.snapshotEvents(…).find@385:47`
 
-[源码 385–385 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L385) · ArrowFunctionExpression
+[源码 385–385 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L385) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@380:51 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1294,7 +1294,7 @@ async 回调:test@380:51(t)
 <a id="s-396-64-396-97"></a>
 ### `回调:test@380:51.回调:marker.data.content.computed.text.split(…).find@396:64`
 
-[源码 396–396 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L396) · ArrowFunctionExpression
+[源码 396–396 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L396) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@380:51 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1315,7 +1315,7 @@ async 回调:test@380:51(t)
 <a id="s-412-23-412-54"></a>
 ### `回调:test@380:51.回调:assert.rejects@412:23`
 
-[源码 412–412 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L412) · ArrowFunctionExpression
+[源码 412–412 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L412) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@380:51 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1336,7 +1336,7 @@ async 回调:test@380:51(t)
 <a id="s-413-23-413-56"></a>
 ### `回调:test@380:51.回调:assert.rejects@413:23`
 
-[源码 413–413 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L413) · ArrowFunctionExpression
+[源码 413–413 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L413) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@380:51 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1357,7 +1357,7 @@ async 回调:test@380:51(t)
 <a id="s-416-59-429-1"></a>
 ### `回调:test@416:59`
 
-[源码 416–429 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L416) · ArrowFunctionExpression
+[源码 416–429 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L416) · ArrowFunctionExpression
 
 验证场景：history_read with seq returns one original message。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1378,7 +1378,7 @@ async 回调:test@416:59(t)
 <a id="s-418-10-418-33"></a>
 ### `回调:test@416:59.回调:t.after@418:10`
 
-[源码 418–418 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L418) · ArrowFunctionExpression
+[源码 418–418 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L418) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@416:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1399,7 +1399,7 @@ async 回调:test@416:59(t)
 <a id="s-421-47-421-89"></a>
 ### `回调:test@416:59.回调:session.snapshotEvents(…).find@421:47`
 
-[源码 421–421 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L421) · ArrowFunctionExpression
+[源码 421–421 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L421) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@416:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1418,7 +1418,7 @@ async 回调:test@416:59(t)
 <a id="s-428-23-428-80"></a>
 ### `回调:test@416:59.回调:assert.rejects@428:23`
 
-[源码 428–428 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L428) · ArrowFunctionExpression
+[源码 428–428 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L428) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@416:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1439,7 +1439,7 @@ async 回调:test@416:59(t)
 <a id="s-432-83-464-3"></a>
 ### `回调:test@432:83`
 
-[源码 432–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L432) · ArrowFunctionExpression
+[源码 432–464 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L432) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@432:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1460,7 +1460,7 @@ async 回调:test@432:83(t)
 <a id="s-434-12-434-36"></a>
 ### `回调:test@432:83.回调:t.after@434:12`
 
-[源码 434–434 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L434) · ArrowFunctionExpression
+[源码 434–434 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L434) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@432:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1481,7 +1481,7 @@ async 回调:test@432:83(t)
 <a id="s-436-58-436-100"></a>
 ### `回调:test@432:83.回调:baseline.session.snapshotEvents(…).find@436:58`
 
-[源码 436–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L436) · ArrowFunctionExpression
+[源码 436–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L436) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@432:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1500,7 +1500,7 @@ async 回调:test@432:83(t)
 <a id="s-438-44-438-88"></a>
 ### `回调:test@432:83.回调:marker.sourceEventSeqs.find@438:44`
 
-[源码 438–438 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L438) · ArrowFunctionExpression
+[源码 438–438 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L438) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@432:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1519,7 +1519,7 @@ async 回调:test@432:83(t)
 <a id="s-442-12-442-35"></a>
 ### `回调:test@432:83.回调:t.after@442:12`
 
-[源码 442–442 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L442) · ArrowFunctionExpression
+[源码 442–442 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L442) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@432:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1540,7 +1540,7 @@ async 回调:test@432:83(t)
 <a id="s-472-82-508-3"></a>
 ### `回调:test@472:82`
 
-[源码 472–508 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L472) · ArrowFunctionExpression
+[源码 472–508 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L472) · ArrowFunctionExpression
 
 执行 test 在此位置委托的工作。它属于 回调:test@472:82 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1561,7 +1561,7 @@ async 回调:test@472:82(t)
 <a id="s-474-12-474-35"></a>
 ### `回调:test@472:82.回调:t.after@474:12`
 
-[源码 474–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L474) · ArrowFunctionExpression
+[源码 474–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L474) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@472:82 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1582,7 +1582,7 @@ async 回调:test@472:82(t)
 <a id="s-478-31-478-73"></a>
 ### `回调:test@472:82.回调:events.find@478:31`
 
-[源码 478–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L478) · ArrowFunctionExpression
+[源码 478–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L478) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@472:82 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1601,7 +1601,7 @@ async 回调:test@472:82(t)
 <a id="s-479-48-479-90"></a>
 ### `回调:test@472:82.回调:marker.sourceEventSeqs.find@479:48`
 
-[源码 479–479 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L479) · ArrowFunctionExpression
+[源码 479–479 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L479) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@472:82 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1620,7 +1620,7 @@ async 回调:test@472:82(t)
 <a id="s-481-20-482-60"></a>
 ### `回调:test@472:82.entry`
 
-[源码 481–482 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L481) · ArrowFunctionExpression
+[源码 481–482 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L481) · ArrowFunctionExpression
 
 内部辅助声明 entry，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1641,7 +1641,7 @@ entry(node)
 <a id="s-511-77-556-1"></a>
 ### `回调:test@511:77`
 
-[源码 511–556 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L511) · ArrowFunctionExpression
+[源码 511–556 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L511) · ArrowFunctionExpression
 
 验证场景：history_read paginates oversized messages within the response budget。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1662,7 +1662,7 @@ async 回调:test@511:77(t)
 <a id="s-514-10-514-33"></a>
 ### `回调:test@511:77.回调:t.after@514:10`
 
-[源码 514–514 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L514) · ArrowFunctionExpression
+[源码 514–514 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L514) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@511:77 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1683,7 +1683,7 @@ async 回调:test@511:77(t)
 <a id="s-517-47-517-89"></a>
 ### `回调:test@511:77.回调:session.snapshotEvents(…).find@517:47`
 
-[源码 517–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L517) · ArrowFunctionExpression
+[源码 517–517 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L517) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@511:77 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1702,7 +1702,7 @@ async 回调:test@511:77(t)
 <a id="s-519-42-519-86"></a>
 ### `回调:test@511:77.回调:marker.sourceEventSeqs.find@519:42`
 
-[源码 519–519 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L519) · ArrowFunctionExpression
+[源码 519–519 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L519) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@511:77 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1721,7 +1721,7 @@ async 回调:test@511:77(t)
 <a id="s-540-23-540-94"></a>
 ### `回调:test@511:77.回调:assert.rejects@540:23`
 
-[源码 540–540 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L540) · ArrowFunctionExpression
+[源码 540–540 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L540) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@511:77 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1742,7 +1742,7 @@ async 回调:test@511:77(t)
 <a id="s-555-31-555-57"></a>
 ### `回调:test@511:77.回调:parsed.source.some@555:31`
 
-[源码 555–555 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L555) · ArrowFunctionExpression
+[源码 555–555 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L555) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@511:77 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1761,7 +1761,7 @@ async 回调:test@511:77(t)
 <a id="s-558-62-606-1"></a>
 ### `回调:test@558:62`
 
-[源码 558–606 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L558) · ArrowFunctionExpression
+[源码 558–606 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L558) · ArrowFunctionExpression
 
 验证场景：legacy 0.9.0 markers without meta still list and read。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1782,7 +1782,7 @@ async 回调:test@558:62(t)
 <a id="s-562-27-562-35"></a>
 ### `回调:test@558:62.回调:root.on@562:27`
 
-[源码 562–562 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L562) · ArrowFunctionExpression
+[源码 562–562 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L562) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@558:62 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1801,7 +1801,7 @@ async 回调:test@558:62(t)
 <a id="s-580-63-582-3"></a>
 ### `回调:test@558:62.runMaintenance`
 
-[源码 580–582 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L580) · FunctionExpression
+[源码 580–582 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L580) · FunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -1822,7 +1822,7 @@ async runMaintenance(work)
 <a id="s-585-10-585-78"></a>
 ### `回调:test@558:62.回调:t.after@585:10`
 
-[源码 585–585 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L585) · ArrowFunctionExpression
+[源码 585–585 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L585) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@558:62 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1843,7 +1843,7 @@ async 回调:t.after@585:10()
 <a id="s-608-0-620-1"></a>
 ### `syntheticArchive`
 
-[源码 608–620 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L608) · FunctionDeclaration
+[源码 608–620 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L608) · FunctionDeclaration
 
 内部辅助声明 syntheticArchive，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1871,7 +1871,7 @@ syntheticArchive(session, index, sourceText, meta)
 <a id="s-622-84-659-1"></a>
 ### `回调:test@622:84`
 
-[源码 622–659 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L622) · ArrowFunctionExpression
+[源码 622–659 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L622) · ArrowFunctionExpression
 
 验证场景：a Fork-inherited foreign marker is never listed, searched, replayed or read。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1892,7 +1892,7 @@ async 回调:test@622:84(t)
 <a id="s-624-10-624-33"></a>
 ### `回调:test@622:84.回调:t.after@624:10`
 
-[源码 624–624 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L624) · ArrowFunctionExpression
+[源码 624–624 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L624) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1913,7 +1913,7 @@ async 回调:test@622:84(t)
 <a id="s-628-37-628-73"></a>
 ### `回调:test@622:84.回调:events.findIndex@628:37`
 
-[源码 628–628 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L628) · ArrowFunctionExpression
+[源码 628–628 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L628) · ArrowFunctionExpression
 
 执行 events.findIndex 在此位置委托的工作。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1932,7 +1932,7 @@ async 回调:test@622:84(t)
 <a id="s-629-35-629-69"></a>
 ### `回调:test@622:84.回调:events.findIndex@629:35`
 
-[源码 629–629 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L629) · ArrowFunctionExpression
+[源码 629–629 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L629) · ArrowFunctionExpression
 
 执行 events.findIndex 在此位置委托的工作。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1951,7 +1951,7 @@ async 回调:test@622:84(t)
 <a id="s-631-9-631-27"></a>
 ### `回调:test@622:84.回调:events.slice(…).map@631:9`
 
-[源码 631–631 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L631) · ArrowFunctionExpression
+[源码 631–631 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L631) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1970,7 +1970,7 @@ async 回调:test@622:84(t)
 <a id="s-631-36-631-62"></a>
 ### `回调:test@622:84.回调:events.slice(…).map(…).filter@631:36`
 
-[源码 631–631 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L631) · ArrowFunctionExpression
+[源码 631–631 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L631) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1991,7 +1991,7 @@ async 回调:test@622:84(t)
 <a id="s-650-23-650-63"></a>
 ### `回调:test@622:84.回调:assert.rejects@650:23`
 
-[源码 650–650 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L650) · ArrowFunctionExpression
+[源码 650–650 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L650) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2012,7 +2012,7 @@ async 回调:test@622:84(t)
 <a id="s-652-23-652-68"></a>
 ### `回调:test@622:84.回调:assert.rejects@652:23`
 
-[源码 652–652 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L652) · ArrowFunctionExpression
+[源码 652–652 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L652) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2033,7 +2033,7 @@ async 回调:test@622:84(t)
 <a id="s-653-23-653-89"></a>
 ### `回调:test@622:84.回调:assert.rejects@653:23`
 
-[源码 653–653 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L653) · ArrowFunctionExpression
+[源码 653–653 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L653) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2054,7 +2054,7 @@ async 回调:test@622:84(t)
 <a id="s-656-94-656-108"></a>
 ### `回调:test@622:84.回调:archive.archive(…).catch@656:94`
 
-[源码 656–656 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L656) · ArrowFunctionExpression
+[源码 656–656 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L656) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 回调:test@622:84 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2073,7 +2073,7 @@ async 回调:test@622:84(t)
 <a id="s-661-53-725-1"></a>
 ### `回调:test@661:53`
 
-[源码 661–725 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L661) · ArrowFunctionExpression
+[源码 661–725 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L661) · ArrowFunctionExpression
 
 验证场景：outline is bounded and drops oldest archives。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2094,7 +2094,7 @@ async 回调:test@661:53(t)
 <a id="s-663-10-663-33"></a>
 ### `回调:test@661:53.回调:t.after@663:10`
 
-[源码 663–663 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L663) · ArrowFunctionExpression
+[源码 663–663 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L663) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@661:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2115,7 +2115,7 @@ async 回调:test@661:53(t)
 <a id="s-713-23-713-57"></a>
 ### `回调:test@661:53.回调:assert.rejects@713:23`
 
-[源码 713–713 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L713) · ArrowFunctionExpression
+[源码 713–713 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L713) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@661:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2136,7 +2136,7 @@ async 回调:test@661:53(t)
 <a id="s-723-23-723-57"></a>
 ### `回调:test@661:53.回调:assert.rejects@723:23`
 
-[源码 723–723 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L723) · ArrowFunctionExpression
+[源码 723–723 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L723) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@661:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2157,7 +2157,7 @@ async 回调:test@661:53(t)
 <a id="s-724-23-724-58"></a>
 ### `回调:test@661:53.回调:assert.rejects@724:23`
 
-[源码 724–724 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L724) · ArrowFunctionExpression
+[源码 724–724 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L724) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@661:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2178,7 +2178,7 @@ async 回调:test@661:53(t)
 <a id="s-727-65-745-1"></a>
 ### `回调:test@727:65`
 
-[源码 727–745 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L727) · ArrowFunctionExpression
+[源码 727–745 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L727) · ArrowFunctionExpression
 
 验证场景：history_search finds archived text with bounded excerpts。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2199,7 +2199,7 @@ async 回调:test@727:65(t)
 <a id="s-729-10-729-33"></a>
 ### `回调:test@727:65.回调:t.after@729:10`
 
-[源码 729–729 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L729) · ArrowFunctionExpression
+[源码 729–729 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L729) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@727:65 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2220,7 +2220,7 @@ async 回调:test@727:65(t)
 <a id="s-747-75-760-1"></a>
 ### `回调:test@747:75`
 
-[源码 747–760 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L747) · ArrowFunctionExpression
+[源码 747–760 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L747) · ArrowFunctionExpression
 
 验证场景：history_search scans all marker pages within event and byte bounds。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2241,7 +2241,7 @@ async 回调:test@747:75(t)
 <a id="s-749-10-749-33"></a>
 ### `回调:test@747:75.回调:t.after@749:10`
 
-[源码 749–749 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L749) · ArrowFunctionExpression
+[源码 749–749 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L749) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@747:75 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2262,7 +2262,7 @@ async 回调:test@747:75(t)
 <a id="s-759-38-759-56"></a>
 ### `回调:test@747:75.回调:result.matches.map@759:38`
 
-[源码 759–759 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L759) · ArrowFunctionExpression
+[源码 759–759 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L759) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@747:75 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2281,7 +2281,7 @@ async 回调:test@747:75(t)
 <a id="s-762-59-781-1"></a>
 ### `回调:test@762:59`
 
-[源码 762–781 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L762) · ArrowFunctionExpression
+[源码 762–781 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L762) · ArrowFunctionExpression
 
 验证场景：history_search bounds results and handles no match。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2302,7 +2302,7 @@ async 回调:test@762:59(t)
 <a id="s-764-10-764-33"></a>
 ### `回调:test@762:59.回调:t.after@764:10`
 
-[源码 764–764 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L764) · ArrowFunctionExpression
+[源码 764–764 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L764) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@762:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2323,7 +2323,7 @@ async 回调:test@762:59(t)
 <a id="s-777-23-777-60"></a>
 ### `回调:test@762:59.回调:assert.rejects@777:23`
 
-[源码 777–777 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L777) · ArrowFunctionExpression
+[源码 777–777 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L777) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@762:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2344,7 +2344,7 @@ async 回调:test@762:59(t)
 <a id="s-778-23-778-70"></a>
 ### `回调:test@762:59.回调:assert.rejects@778:23`
 
-[源码 778–778 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L778) · ArrowFunctionExpression
+[源码 778–778 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L778) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@762:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2365,7 +2365,7 @@ async 回调:test@762:59(t)
 <a id="s-779-23-779-61"></a>
 ### `回调:test@762:59.回调:assert.rejects@779:23`
 
-[源码 779–779 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L779) · ArrowFunctionExpression
+[源码 779–779 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L779) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@762:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2386,7 +2386,7 @@ async 回调:test@762:59(t)
 <a id="s-780-23-780-62"></a>
 ### `回调:test@762:59.回调:assert.rejects@780:23`
 
-[源码 780–780 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/history-archive.test.mjs#L780) · ArrowFunctionExpression
+[源码 780–780 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/history-archive.test.mjs#L780) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@762:59 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py)
 
 ## 这个文件解决什么问题
 
@@ -38,7 +38,7 @@
 <a id="s-12-0-22-60"></a>
 ### `install_proof_schema`
 
-[源码 12–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L12) · FunctionDef
+[源码 12–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L12) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -63,7 +63,7 @@ install_proof_schema(db)
 <a id="s-25-0-27-40"></a>
 ### `native_ref`
 
-[源码 25–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L25) · FunctionDef
+[源码 25–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L25) · FunctionDef
 
 识别宿主原生来源引用的类别与身份。
 
@@ -85,7 +85,7 @@ native_ref(session_id, seq)
 <a id="s-30-0-126-59"></a>
 ### `StageProofs`
 
-[源码 30–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L30) · ClassDef
+[源码 30–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L30) · ClassDef
 
 管理阶段摘要的宿主原生来源要求与证明。
 
@@ -104,7 +104,7 @@ StageProofs()
 <a id="s-31-4-33-26"></a>
 ### `StageProofs.__init__`
 
-[源码 31–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L31) · FunctionDef
+[源码 31–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L31) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -124,7 +124,7 @@ __init__(self, stage)
 <a id="s-35-4-61-60"></a>
 ### `StageProofs.requirements`
 
-[源码 35–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L35) · FunctionDef
+[源码 35–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L35) · FunctionDef
 
 根据任务来源找出必须由宿主提供的原生覆盖要求。
 
@@ -146,7 +146,7 @@ requirements(self, links)
 <a id="s-63-4-79-81"></a>
 ### `StageProofs.basis`
 
-[源码 63–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L63) · FunctionDef
+[源码 63–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L63) · FunctionDef
 
 核验阶段依据对象及其来源身份。
 
@@ -180,7 +180,7 @@ basis(self, basis, proof_ref=None, latest=False)
 <a id="s-81-4-89-131"></a>
 ### `StageProofs.stage_requirements`
 
-[源码 81–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L81) · FunctionDef
+[源码 81–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L81) · FunctionDef
 
 返回宿主应补齐的阶段来源证明需求。
 
@@ -212,7 +212,7 @@ stage_requirements(self, task_ref=None, basis_ref=None, candidate_ref=None)
 <a id="s-91-4-126-59"></a>
 ### `StageProofs.stage_attest`
 
-[源码 91–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stage_proofs.py#L91) · FunctionDef
+[源码 91–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/stage_proofs.py#L91) · FunctionDef
 
 登记由宿主产生的原生来源证明，模型不可伪造调用。
 

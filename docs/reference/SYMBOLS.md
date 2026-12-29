@@ -8,20 +8,21 @@
 |---|---|---|---:|
 | [第001页](symbols/001.md) | `adapter/automation-pressure.mjs` | `adapter/control/resolver.mjs` | 250 |
 | [第002页](symbols/002.md) | `adapter/control/resolver.mjs` | `adapter/live-context.mjs` | 250 |
-| [第003页](symbols/003.md) | `adapter/live-context.mjs` | `adapter/session-snapshots.mjs` | 250 |
-| [第004页](symbols/004.md) | `adapter/session-snapshots.mjs` | `client/panels.js` | 250 |
+| [第003页](symbols/003.md) | `adapter/live-context.mjs` | `adapter/session-bridge.mjs` | 250 |
+| [第004页](symbols/004.md) | `adapter/session-bridge.mjs` | `client/panels.js` | 250 |
 | [第005页](symbols/005.md) | `client/panels.js` | `lib/client.js` | 250 |
-| [第006页](symbols/006.md) | `lib/client.js` | `scripts/document-source.mjs` | 250 |
-| [第007页](symbols/007.md) | `scripts/document-source.mjs` | `tests/context-catalog.test.mjs` | 250 |
-| [第008页](symbols/008.md) | `tests/context-catalog.test.mjs` | `tests/diagnostics.test.mjs` | 250 |
-| [第009页](symbols/009.md) | `tests/diagnostics.test.mjs` | `tests/history-segmenter.test.mjs` | 250 |
-| [第010页](symbols/010.md) | `tests/history-segmenter.test.mjs` | `tests/result-projection.test.mjs` | 250 |
-| [第011页](symbols/011.md) | `tests/result-projection.test.mjs` | `tests/session-access.test.mjs` | 250 |
-| [第012页](symbols/012.md) | `tests/session-access.test.mjs` | `tests/task-controller.test.mjs` | 250 |
-| [第013页](symbols/013.md) | `tests/task-controller.test.mjs` | `tests/test_core_quota.py` | 250 |
-| [第014页](symbols/014.md) | `tests/test_core_quota.py` | `tests/test_state.py` | 250 |
-| [第015页](symbols/015.md) | `tests/test_state.py` | `vcontext/quota.py` | 250 |
-| [第016页](symbols/016.md) | `vcontext/quota.py` | `vcontext/task_state.py` | 200 |
+| [第006页](symbols/006.md) | `lib/client.js` | `scripts/document-render.mjs` | 250 |
+| [第007页](symbols/007.md) | `scripts/document-render.mjs` | `tests/client.test.mjs` | 250 |
+| [第008页](symbols/008.md) | `tests/client.test.mjs` | `tests/context-control-coordinator.test.mjs` | 250 |
+| [第009页](symbols/009.md) | `tests/context-control-coordinator.test.mjs` | `tests/examples.test.mjs` | 250 |
+| [第010页](symbols/010.md) | `tests/examples.test.mjs` | `tests/open-result-planner.test.mjs` | 250 |
+| [第011页](symbols/011.md) | `tests/open-result-planner.test.mjs` | `tests/result-request.test.mjs` | 250 |
+| [第012页](symbols/012.md) | `tests/result-request.test.mjs` | `tests/session-bridge.test.mjs` | 250 |
+| [第013页](symbols/013.md) | `tests/session-bridge.test.mjs` | `tests/task-controller.test.mjs` | 250 |
+| [第014页](symbols/014.md) | `tests/task-controller.test.mjs` | `tests/test_effects.py` | 250 |
+| [第015页](symbols/015.md) | `tests/test_effects.py` | `tests/test_state.py` | 250 |
+| [第016页](symbols/016.md) | `tests/test_state.py` | `vcontext/result_store.py` | 250 |
+| [第017页](symbols/017.md) | `vcontext/result_store.py` | `vcontext/task_state.py` | 176 |
 
 ## 按文件直接找方法
 
@@ -54,16 +55,16 @@
 | [`adapter/history-planner.mjs`](files/adapter/history-planner.mjs.md#声明与方法) | 5 |
 | [`adapter/history-preview.mjs`](files/adapter/history-preview.mjs.md#声明与方法) | 3 |
 | [`adapter/history-segmenter.mjs`](files/adapter/history-segmenter.mjs.md#声明与方法) | 22 |
-| [`adapter/live-context.mjs`](files/adapter/live-context.mjs.md#声明与方法) | 14 |
+| [`adapter/live-context.mjs`](files/adapter/live-context.mjs.md#声明与方法) | 22 |
 | [`adapter/open-result-planner.mjs`](files/adapter/open-result-planner.mjs.md#声明与方法) | 5 |
 | [`adapter/operations.mjs`](files/adapter/operations.mjs.md#声明与方法) | 1 |
 | [`adapter/plugin.mjs`](files/adapter/plugin.mjs.md#声明与方法) | 45 |
 | [`adapter/replacement.mjs`](files/adapter/replacement.mjs.md#声明与方法) | 12 |
-| [`adapter/request-window.mjs`](files/adapter/request-window.mjs.md#声明与方法) | 3 |
+| [`adapter/request-window.mjs`](files/adapter/request-window.mjs.md#声明与方法) | 16 |
 | [`adapter/resource-capture.mjs`](files/adapter/resource-capture.mjs.md#声明与方法) | 3 |
 | [`adapter/result-jobs.mjs`](files/adapter/result-jobs.mjs.md#声明与方法) | 15 |
 | [`adapter/result-projection.mjs`](files/adapter/result-projection.mjs.md#声明与方法) | 56 |
-| [`adapter/routes.mjs`](files/adapter/routes.mjs.md#声明与方法) | 41 |
+| [`adapter/routes.mjs`](files/adapter/routes.mjs.md#声明与方法) | 42 |
 | [`adapter/service.mjs`](files/adapter/service.mjs.md#声明与方法) | 23 |
 | [`adapter/session-bridge.mjs`](files/adapter/session-bridge.mjs.md#声明与方法) | 23 |
 | [`adapter/session-snapshots.mjs`](files/adapter/session-snapshots.mjs.md#声明与方法) | 36 |
@@ -77,7 +78,7 @@
 | [`adapter/task-controller.mjs`](files/adapter/task-controller.mjs.md#声明与方法) | 44 |
 | [`adapter/transport.mjs`](files/adapter/transport.mjs.md#声明与方法) | 6 |
 | [`adapter/workbench.mjs`](files/adapter/workbench.mjs.md#声明与方法) | 3 |
-| [`client/canvas-view.js`](files/client/canvas-view.js.md#声明与方法) | 34 |
+| [`client/canvas-view.js`](files/client/canvas-view.js.md#声明与方法) | 36 |
 | [`client/create-client.js`](files/client/create-client.js.md#声明与方法) | 28 |
 | [`client/dashboard.js`](files/client/dashboard.js.md#声明与方法) | 8 |
 | [`client/panels.js`](files/client/panels.js.md#声明与方法) | 65 |
@@ -85,7 +86,7 @@
 | [`client/runtime.js`](files/client/runtime.js.md#声明与方法) | 24 |
 | [`client/tiles.js`](files/client/tiles.js.md#声明与方法) | 6 |
 | [`client/window-meter.js`](files/client/window-meter.js.md#声明与方法) | 4 |
-| [`client/workbench.js`](files/client/workbench.js.md#声明与方法) | 37 |
+| [`client/workbench.js`](files/client/workbench.js.md#声明与方法) | 54 |
 | [`examples/bench-automation.mjs`](files/examples/bench-automation.mjs.md#声明与方法) | 3 |
 | [`examples/bench-control.mjs`](files/examples/bench-control.mjs.md#声明与方法) | 19 |
 | [`examples/bench-service.mjs`](files/examples/bench-service.mjs.md#声明与方法) | 8 |
@@ -93,7 +94,7 @@
 | [`examples/demo.py`](files/examples/demo.py.md#声明与方法) | 1 |
 | [`examples/make_patch.py`](files/examples/make_patch.py.md#声明与方法) | 1 |
 | [`index.mjs`](files/index.mjs.md#声明与方法) | 17 |
-| [`lib/client.js`](files/lib/client.js.md#声明与方法) | 218 |
+| [`lib/client.js`](files/lib/client.js.md#声明与方法) | 237 |
 | [`scripts/check-release.mjs`](files/scripts/check-release.mjs.md#声明与方法) | 3 |
 | [`scripts/doctor.mjs`](files/scripts/doctor.mjs.md#声明与方法) | 6 |
 | [`scripts/document-python.py`](files/scripts/document-python.py.md#声明与方法) | 6 |
@@ -103,7 +104,7 @@
 | [`skills/dsh-session-access/scripts/verify.mjs`](files/skills/dsh-session-access/scripts/verify.mjs.md#声明与方法) | 2 |
 | [`tests/adapter.test.mjs`](files/tests/adapter.test.mjs.md#声明与方法) | 35 |
 | [`tests/automation.test.mjs`](files/tests/automation.test.mjs.md#声明与方法) | 57 |
-| [`tests/client.test.mjs`](files/tests/client.test.mjs.md#声明与方法) | 85 |
+| [`tests/client.test.mjs`](files/tests/client.test.mjs.md#声明与方法) | 224 |
 | [`tests/config.test.mjs`](files/tests/config.test.mjs.md#声明与方法) | 1 |
 | [`tests/context-admission.test.mjs`](files/tests/context-admission.test.mjs.md#声明与方法) | 22 |
 | [`tests/context-catalog.test.mjs`](files/tests/context-catalog.test.mjs.md#声明与方法) | 18 |
@@ -126,18 +127,18 @@
 | [`tests/existing-session.test.mjs`](files/tests/existing-session.test.mjs.md#声明与方法) | 26 |
 | [`tests/history-archive.test.mjs`](files/tests/history-archive.test.mjs.md#声明与方法) | 108 |
 | [`tests/history-segmenter.test.mjs`](files/tests/history-segmenter.test.mjs.md#声明与方法) | 75 |
-| [`tests/live-context.test.mjs`](files/tests/live-context.test.mjs.md#声明与方法) | 22 |
+| [`tests/live-context.test.mjs`](files/tests/live-context.test.mjs.md#声明与方法) | 32 |
 | [`tests/open-result-planner.test.mjs`](files/tests/open-result-planner.test.mjs.md#声明与方法) | 13 |
 | [`tests/open-result-request.test.mjs`](files/tests/open-result-request.test.mjs.md#声明与方法) | 34 |
 | [`tests/quota-transport.test.mjs`](files/tests/quota-transport.test.mjs.md#声明与方法) | 5 |
 | [`tests/real-sdk.test.mjs`](files/tests/real-sdk.test.mjs.md#声明与方法) | 10 |
 | [`tests/replacement.test.mjs`](files/tests/replacement.test.mjs.md#声明与方法) | 41 |
-| [`tests/request-window.test.mjs`](files/tests/request-window.test.mjs.md#声明与方法) | 5 |
+| [`tests/request-window.test.mjs`](files/tests/request-window.test.mjs.md#声明与方法) | 15 |
 | [`tests/resource-capture.test.mjs`](files/tests/resource-capture.test.mjs.md#声明与方法) | 21 |
 | [`tests/result-jobs.test.mjs`](files/tests/result-jobs.test.mjs.md#声明与方法) | 42 |
 | [`tests/result-projection.test.mjs`](files/tests/result-projection.test.mjs.md#声明与方法) | 68 |
 | [`tests/result-request.test.mjs`](files/tests/result-request.test.mjs.md#声明与方法) | 20 |
-| [`tests/routes.test.mjs`](files/tests/routes.test.mjs.md#声明与方法) | 106 |
+| [`tests/routes.test.mjs`](files/tests/routes.test.mjs.md#声明与方法) | 113 |
 | [`tests/service.test.mjs`](files/tests/service.test.mjs.md#声明与方法) | 14 |
 | [`tests/session-access.test.mjs`](files/tests/session-access.test.mjs.md#声明与方法) | 96 |
 | [`tests/session-bridge.test.mjs`](files/tests/session-bridge.test.mjs.md#声明与方法) | 93 |

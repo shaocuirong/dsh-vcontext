@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_policy.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_policy.py)
 
 ## 这个文件解决什么问题
 
@@ -30,7 +30,7 @@
 <a id="s-10-0-48-68"></a>
 ### `ControlPolicyTests`
 
-[源码 10–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_policy.py#L10) · ClassDef · 继承 `unittest.TestCase`
+[源码 10–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_policy.py#L10) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 ControlPolicyTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -49,7 +49,7 @@ ControlPolicyTests()
 <a id="s-11-4-24-94"></a>
 ### `ControlPolicyTests.test_explanations_do_not_overflow_durable_receipt_with_256_protected_pages`
 
-[源码 11–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_policy.py#L11) · FunctionDef
+[源码 11–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_policy.py#L11) · FunctionDef
 
 验证 explanations do not overflow durable receipt with 256 protected pages 场景；输入与期望由该测试方法内的断言定义。
 
@@ -70,7 +70,7 @@ test_explanations_do_not_overflow_durable_receipt_with_256_protected_pages(self)
 <a id="s-26-4-48-68"></a>
 ### `ControlPolicyTests.test_task_basis_releases_and_preview_never_writes`
 
-[源码 26–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_control_policy.py#L26) · FunctionDef
+[源码 26–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_control_policy.py#L26) · FunctionDef
 
 验证 task basis releases and preview never writes 场景；输入与期望由该测试方法内的断言定义。
 

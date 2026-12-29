@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs)
 
 ## 这个文件解决什么问题
 
@@ -31,7 +31,7 @@
 <a id="s-13-7-29-1"></a>
 ### `createTransport`
 
-[源码 13–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs#L13) · FunctionDeclaration
+[源码 13–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs#L13) · FunctionDeclaration
 
 选择存储传输模式，并为统一调用添加诊断。
 
@@ -58,7 +58,7 @@ createTransport(config = {}, diagnostics)
 <a id="s-18-16-19-127"></a>
 ### `createTransport.identity`
 
-[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs#L18) · FunctionExpression
+[源码 18–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs#L18) · FunctionExpression
 
 取得当前模块所需的会话、来源或传输身份。
 
@@ -81,7 +81,7 @@ identity()
 <a id="s-20-14-20-89"></a>
 ### `createTransport.health`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs#L20) · FunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs#L20) · FunctionExpression
 
 返回当前传输模式、服务代次和生命周期状态。
 
@@ -100,7 +100,7 @@ health()
 <a id="s-21-8-23-5"></a>
 ### `createTransport.call`
 
-[源码 21–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs#L21) · FunctionExpression
+[源码 21–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs#L21) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -124,7 +124,7 @@ call(session, operation, input = {}, signal)
 <a id="s-22-51-22-103"></a>
 ### `createTransport.call.回调:diagnostics.track@22:51`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs#L22) · ArrowFunctionExpression
 
 执行 diagnostics.track 在此位置委托的工作。它属于 createTransport.call 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -145,7 +145,7 @@ call(session, operation, input = {}, signal)
 <a id="s-24-17-27-5"></a>
 ### `createTransport.dispose`
 
-[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/transport.mjs#L24) · FunctionExpression
+[源码 24–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/transport.mjs#L24) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -120,7 +120,7 @@
 <a id="s-24-15-25-52"></a>
 ### `status`
 
-[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L24) · ArrowFunctionExpression
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -139,7 +139,7 @@ status(revision)
 <a id="s-26-16-28-68"></a>
 ### `context`
 
-[源码 26–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L26) · ArrowFunctionExpression
+[源码 26–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L26) · ArrowFunctionExpression
 
 生成当前模块的有界上下文投影。
 
@@ -160,7 +160,7 @@ context(revision)
 <a id="s-27-120-27-147"></a>
 ### `context.回调:['ref', 'title', 'goal', 'status', 'summary', 'next_action', 'verification', 've.map@27:120`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L27) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 context 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -179,7 +179,7 @@ context(revision)
 <a id="s-30-13-30-64"></a>
 ### `tick`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L30) · ArrowFunctionExpression
 
 在当前合法边界驱动一次调度处理。
 
@@ -200,7 +200,7 @@ tick()
 <a id="s-30-31-30-63"></a>
 ### `tick.匿名函数@30`
 
-[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L30) · ArrowFunctionExpression
+[源码 30–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L30) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -221,7 +221,7 @@ tick()
 <a id="s-31-0-51-1"></a>
 ### `fake`
 
-[源码 31–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L31) · FunctionDeclaration
+[源码 31–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L31) · FunctionDeclaration
 
 内部辅助声明 fake，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -246,7 +246,7 @@ fake()
 <a id="s-33-60-37-3"></a>
 ### `fake.runMaintenance`
 
-[源码 33–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L33) · FunctionExpression
+[源码 33–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L33) · FunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -271,7 +271,7 @@ async runMaintenance(work)
 <a id="s-38-29-38-63"></a>
 ### `fake.sync`
 
-[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L38) · FunctionExpression
+[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L38) · FunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -294,7 +294,7 @@ async sync()
 <a id="s-39-32-45-3"></a>
 ### `fake.call`
 
-[源码 39–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L39) · FunctionExpression
+[源码 39–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L39) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -326,7 +326,7 @@ async call(id, name, input, signal)
 <a id="s-46-35-46-116"></a>
 ### `fake.resolveAgent`
 
-[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L46) · FunctionExpression
+[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L46) · FunctionExpression
 
 内部辅助声明 resolveAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -347,7 +347,7 @@ async resolveAgent(id)
 <a id="s-47-21-47-76"></a>
 ### `fake.get`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L47) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -366,7 +366,7 @@ get(name)
 <a id="s-48-74-48-104"></a>
 ### `fake.record`
 
-[源码 48–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L48) · FunctionExpression
+[源码 48–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L48) · FunctionExpression
 
 记录当前模块的已观察事件或回执。
 
@@ -387,7 +387,7 @@ record(...args)
 <a id="s-50-12-50-37"></a>
 ### `fake.held`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L50) · FunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L50) · FunctionExpression
 
 内部辅助声明 held，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -406,7 +406,7 @@ held(value)
 <a id="s-50-50-50-72"></a>
 ### `fake.entries`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L50) · FunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L50) · FunctionExpression
 
 内部辅助声明 entries，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -425,7 +425,7 @@ entries()
 <a id="s-53-104-61-1"></a>
 ### `回调:test@53:104`
 
-[源码 53–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L53) · ArrowFunctionExpression
+[源码 53–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L53) · ArrowFunctionExpression
 
 验证场景：task preview synchronizes bounded metadata without maintenance, content reads or history writes。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -446,7 +446,7 @@ async 回调:test@53:104(t)
 <a id="s-54-28-54-56"></a>
 ### `回调:test@53:104.回调:t.after@54:28`
 
-[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L54) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@53:104 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -467,7 +467,7 @@ async 回调:test@53:104(t)
 <a id="s-58-31-58-48"></a>
 ### `回调:test@53:104.回调:f.calls.map@58:31`
 
-[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L58) · ArrowFunctionExpression
+[源码 58–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L58) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@53:104 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -486,7 +486,7 @@ async 回调:test@53:104(t)
 <a id="s-63-94-78-1"></a>
 ### `回调:test@63:94`
 
-[源码 63–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L63) · ArrowFunctionExpression
+[源码 63–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L63) · ArrowFunctionExpression
 
 验证场景：task mutations use one host maintenance cut and redact response and diagnostic extras。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -507,7 +507,7 @@ async 回调:test@63:94(t)
 <a id="s-64-28-64-56"></a>
 ### `回调:test@63:94.回调:t.after@64:28`
 
-[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L64) · ArrowFunctionExpression
+[源码 64–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L64) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@63:94 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -528,7 +528,7 @@ async 回调:test@63:94(t)
 <a id="s-80-99-103-1"></a>
 ### `回调:test@80:99`
 
-[源码 80–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L80) · ArrowFunctionExpression
+[源码 80–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L80) · ArrowFunctionExpression
 
 验证场景：task validation rejects identity injection, forged verification, invalid refs and evidence。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -549,7 +549,7 @@ async 回调:test@80:99(t)
 <a id="s-81-28-81-56"></a>
 ### `回调:test@80:99.回调:t.after@81:28`
 
-[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L81) · ArrowFunctionExpression
+[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L81) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@80:99 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -570,7 +570,7 @@ async 回调:test@80:99(t)
 <a id="s-105-85-113-1"></a>
 ### `回调:test@105:85`
 
-[源码 105–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L105) · ArrowFunctionExpression
 
 验证场景：validated request cannot be changed by its caller while awaiting maintenance。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -591,7 +591,7 @@ async 回调:test@105:85(t)
 <a id="s-106-28-106-56"></a>
 ### `回调:test@105:85.回调:t.after@106:28`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L106) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@105:85 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -612,7 +612,7 @@ async 回调:test@105:85(t)
 <a id="s-107-31-107-83"></a>
 ### `回调:test@105:85.匿名函数@107`
 
-[源码 107–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L107) · ArrowFunctionExpression
+[源码 107–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L107) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -633,7 +633,7 @@ async 回调:test@105:85(t)
 <a id="s-107-49-107-82"></a>
 ### `回调:test@105:85.匿名函数@107.匿名函数@107`
 
-[源码 107–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L107) · ArrowFunctionExpression
+[源码 107–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L107) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -652,7 +652,7 @@ async 回调:test@105:85(t)
 <a id="s-115-78-124-1"></a>
 ### `回调:test@115:78`
 
-[源码 115–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L115) · ArrowFunctionExpression
+[源码 115–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L115) · ArrowFunctionExpression
 
 验证场景：busy host and same-session concurrent writes never bypass maintenance。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -673,7 +673,7 @@ async 回调:test@115:78(t)
 <a id="s-116-28-116-56"></a>
 ### `回调:test@115:78.回调:t.after@116:28`
 
-[源码 116–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L116) · ArrowFunctionExpression
+[源码 116–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L116) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@115:78 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -694,7 +694,7 @@ async 回调:test@115:78(t)
 <a id="s-120-31-120-83"></a>
 ### `回调:test@115:78.匿名函数@120`
 
-[源码 120–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L120) · ArrowFunctionExpression
+[源码 120–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L120) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -715,7 +715,7 @@ async 回调:test@115:78(t)
 <a id="s-120-49-120-82"></a>
 ### `回调:test@115:78.匿名函数@120.匿名函数@120`
 
-[源码 120–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L120) · ArrowFunctionExpression
+[源码 120–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L120) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -734,7 +734,7 @@ async 回调:test@115:78(t)
 <a id="s-126-82-138-1"></a>
 ### `回调:test@126:82`
 
-[源码 126–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L126) · ArrowFunctionExpression
+[源码 126–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L126) · ArrowFunctionExpression
 
 验证场景：restore failures, missing binding and changed project stop before storage。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -755,7 +755,7 @@ async 回调:test@126:82(t)
 <a id="s-127-28-127-56"></a>
 ### `回调:test@126:82.回调:t.after@127:28`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L127) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@126:82 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -776,7 +776,7 @@ async 回调:test@126:82(t)
 <a id="s-128-24-128-87"></a>
 ### `回调:test@126:82.匿名函数@128`
 
-[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L128) · ArrowFunctionExpression
+[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L128) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -797,7 +797,7 @@ async 匿名函数@128()
 <a id="s-130-24-130-56"></a>
 ### `回调:test@126:82.匿名函数@130`
 
-[源码 130–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L130) · ArrowFunctionExpression
+[源码 130–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L130) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -816,7 +816,7 @@ async 匿名函数@130()
 <a id="s-134-20-134-37"></a>
 ### `回调:test@126:82.匿名函数@134`
 
-[源码 134–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L134) · ArrowFunctionExpression
+[源码 134–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L134) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -835,7 +835,7 @@ async 匿名函数@134()
 <a id="s-140-70-148-1"></a>
 ### `回调:test@140:70`
 
-[源码 140–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L140) · ArrowFunctionExpression
+[源码 140–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L140) · ArrowFunctionExpression
 
 验证场景：fixed storage errors hide raw text and never retry a mutation。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -856,7 +856,7 @@ async 回调:test@140:70(t)
 <a id="s-141-28-141-56"></a>
 ### `回调:test@140:70.回调:t.after@141:28`
 
-[源码 141–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L141) · ArrowFunctionExpression
+[源码 141–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L141) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@140:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -877,7 +877,7 @@ async 回调:test@140:70(t)
 <a id="s-144-23-144-73"></a>
 ### `回调:test@140:70.匿名函数@144`
 
-[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L144) · ArrowFunctionExpression
+[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L144) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -902,7 +902,7 @@ async 匿名函数@144()
 <a id="s-145-86-145-148"></a>
 ### `回调:test@140:70.回调:assert.rejects@145:86`
 
-[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L145) · ArrowFunctionExpression
+[源码 145–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L145) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@140:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -923,7 +923,7 @@ async 匿名函数@144()
 <a id="s-150-91-163-1"></a>
 ### `回调:test@150:91`
 
-[源码 150–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L150) · ArrowFunctionExpression
+[源码 150–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L150) · ArrowFunctionExpression
 
 验证场景：consistent preview retries only bounded reads, and rejects oversized model context。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -944,7 +944,7 @@ async 回调:test@150:91(t)
 <a id="s-151-28-151-56"></a>
 ### `回调:test@150:91.回调:t.after@151:28`
 
-[源码 151–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L151) · ArrowFunctionExpression
+[源码 151–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L151) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@150:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -965,7 +965,7 @@ async 回调:test@150:91(t)
 <a id="s-153-21-154-78"></a>
 ### `回调:test@150:91.匿名函数@153`
 
-[源码 153–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L153) · ArrowFunctionExpression
+[源码 153–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L153) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -989,7 +989,7 @@ async 匿名函数@153(id, name, input, signal)
 <a id="s-156-21-157-85"></a>
 ### `回调:test@150:91.匿名函数@156`
 
-[源码 156–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L156) · ArrowFunctionExpression
+[源码 156–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L156) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1013,7 +1013,7 @@ async 匿名函数@156(id, name, input, signal)
 <a id="s-159-21-161-39"></a>
 ### `回调:test@150:91.匿名函数@159`
 
-[源码 159–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L159) · ArrowFunctionExpression
+[源码 159–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L159) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1037,7 +1037,7 @@ async 匿名函数@159(id, name, input, signal)
 <a id="s-165-93-175-1"></a>
 ### `回调:test@165:93`
 
-[源码 165–175 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L165) · ArrowFunctionExpression
+[源码 165–175 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L165) · ArrowFunctionExpression
 
 验证场景：unload cancels in-flight work and does not wait for an uncooperative public resolver。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1058,7 +1058,7 @@ async 回调:test@165:93()
 <a id="s-167-49-169-15"></a>
 ### `回调:test@165:93.get`
 
-[源码 167–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L167) · ArrowFunctionExpression
+[源码 167–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L167) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1077,7 +1077,7 @@ get(name)
 <a id="s-168-16-168-64"></a>
 ### `回调:test@165:93.get.resolveAgent`
 
-[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L168) · FunctionExpression
+[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L168) · FunctionExpression
 
 内部辅助声明 resolveAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1098,7 +1098,7 @@ resolveAgent()
 <a id="s-168-52-168-60"></a>
 ### `回调:test@165:93.get.resolveAgent.匿名函数@168`
 
-[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L168) · ArrowFunctionExpression
+[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L168) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1117,7 +1117,7 @@ resolveAgent()
 <a id="s-170-45-170-136"></a>
 ### `回调:test@165:93.回调:Array.from@170:45`
 
-[源码 170–170 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L170) · ArrowFunctionExpression
+[源码 170–170 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L170) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@165:93 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1139,7 +1139,7 @@ resolveAgent()
 <a id="s-177-82-184-1"></a>
 ### `回调:test@177:82`
 
-[源码 177–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L177) · ArrowFunctionExpression
+[源码 177–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L177) · ArrowFunctionExpression
 
 验证场景：unload cancels awaited worker reads and observes their eventual rejection。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1160,7 +1160,7 @@ async 回调:test@177:82()
 <a id="s-179-21-181-4"></a>
 ### `回调:test@177:82.匿名函数@179`
 
-[源码 179–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L179) · ArrowFunctionExpression
+[源码 179–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L179) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1184,7 +1184,7 @@ async 回调:test@177:82()
 <a id="s-179-65-181-3"></a>
 ### `回调:test@177:82.匿名函数@179.匿名函数@179`
 
-[源码 179–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L179) · ArrowFunctionExpression
+[源码 179–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L179) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1206,7 +1206,7 @@ async 回调:test@177:82()
 <a id="s-180-37-180-77"></a>
 ### `回调:test@177:82.匿名函数@179.匿名函数@179.回调:signal.addEventListener@180:37`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L180) · ArrowFunctionExpression
 
 执行 signal.addEventListener 在此位置委托的工作。它属于 回调:test@177:82.匿名函数@179.匿名函数@179 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1227,7 +1227,7 @@ async 回调:test@177:82()
 <a id="s-186-108-289-1"></a>
 ### `回调:test@186:108`
 
-[源码 186–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L186) · ArrowFunctionExpression
+[源码 186–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L186) · ArrowFunctionExpression
 
 验证场景：task controller uses real SDK maintenance and SQLite without altering history or requesting a model。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1248,7 +1248,7 @@ async 回调:test@186:108(t)
 <a id="s-195-2-195-115"></a>
 ### `回调:test@186:108.Offline`
 
-[源码 195–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L195) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 195–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L195) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 Offline，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1267,7 +1267,7 @@ Offline()
 <a id="s-195-50-195-113"></a>
 ### `回调:test@186:108.Offline.stream`
 
-[源码 195–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L195) · FunctionExpression
+[源码 195–195 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L195) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1292,7 +1292,7 @@ async *stream()
 <a id="s-198-79-202-3"></a>
 ### `回调:test@186:108.observeSession`
 
-[源码 198–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L198) · FunctionExpression
+[源码 198–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L198) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -1318,7 +1318,7 @@ async observeSession(id, { signal })
 <a id="s-201-72-201-77"></a>
 ### `回调:test@186:108.observeSession.Symbol.dispose`
 
-[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L201) · FunctionExpression
+[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L201) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1337,7 +1337,7 @@ Symbol.dispose()
 <a id="s-207-10-208-115"></a>
 ### `回调:test@186:108.回调:t.after@207:10`
 
-[源码 207–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L207) · ArrowFunctionExpression
+[源码 207–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L207) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@186:108 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1358,7 +1358,7 @@ async 回调:t.after@207:10()
 <a id="s-211-29-213-3"></a>
 ### `回调:test@186:108.回调:agent.runMaintenance@211:29`
 
-[源码 211–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L211) · ArrowFunctionExpression
+[源码 211–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L211) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 回调:test@186:108 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1379,7 +1379,7 @@ async 回调:agent.runMaintenance@211:29()
 <a id="s-221-50-221-99"></a>
 ### `回调:test@186:108.render`
 
-[源码 221–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L221) · ArrowFunctionExpression
+[源码 221–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L221) · ArrowFunctionExpression
 
 生成插件注入文本；只有宿主后续请求使用它才影响模型输入。
 
@@ -1399,7 +1399,7 @@ render(_args, value)
 <a id="s-222-17-222-134"></a>
 ### `回调:test@186:108.execute`
 
-[源码 222–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L222) · FunctionExpression
+[源码 222–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L222) · FunctionExpression
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -1428,7 +1428,7 @@ async execute()
 <a id="s-247-20-250-3"></a>
 ### `回调:test@186:108.readBasis`
 
-[源码 247–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L247) · ArrowFunctionExpression
+[源码 247–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L247) · ArrowFunctionExpression
 
 内部辅助声明 readBasis，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1453,7 +1453,7 @@ async readBasis()
 <a id="s-255-39-255-74"></a>
 ### `回调:test@186:108.回调:sources.operations.find@255:39`
 
-[源码 255–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L255) · ArrowFunctionExpression
+[源码 255–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L255) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@186:108 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1472,7 +1472,7 @@ async readBasis()
 <a id="s-255-107-255-139"></a>
 ### `回调:test@186:108.回调:sources.operations.find@255:107`
 
-[源码 255–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/task-controller.test.mjs#L255) · ArrowFunctionExpression
+[源码 255–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/task-controller.test.mjs#L255) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@186:108 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

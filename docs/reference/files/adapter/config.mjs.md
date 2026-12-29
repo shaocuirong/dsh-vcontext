@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/config.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/config.mjs)
 
 ## 这个文件解决什么问题
 
@@ -25,7 +25,7 @@
 <a id="s-6-7-41-1"></a>
 ### `resolveConfig`
 
-[源码 6–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/config.mjs#L6) · FunctionDeclaration
+[源码 6–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/config.mjs#L6) · FunctionDeclaration
 
 合并宿主配置与默认路径、预算和能力开关。
 

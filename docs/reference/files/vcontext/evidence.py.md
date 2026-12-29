@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py)
 
 ## 这个文件解决什么问题
 
@@ -36,7 +36,7 @@
 <a id="s-14-0-25-77"></a>
 ### `install_evidence_schema`
 
-[源码 14–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py#L14) · FunctionDef
+[源码 14–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py#L14) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -61,7 +61,7 @@ install_evidence_schema(db)
 <a id="s-28-0-105-45"></a>
 ### `EvidenceNotes`
 
-[源码 28–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py#L28) · ClassDef · 继承 `StructuredState`
+[源码 28–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py#L28) · ClassDef · 继承 `StructuredState`
 
 保存带来源的导航笔记的状态类。
 
@@ -80,7 +80,7 @@ EvidenceNotes()
 <a id="s-29-4-39-49"></a>
 ### `EvidenceNotes._note`
 
-[源码 29–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py#L29) · FunctionDef
+[源码 29–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py#L29) · FunctionDef
 
 按会话定位并核验来源笔记。
 
@@ -112,7 +112,7 @@ _note(self, ref)
 <a id="s-42-4-93-70"></a>
 ### `EvidenceNotes.ved_note_store`
 
-[源码 42–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py#L42) · FunctionDef
+[源码 42–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py#L42) · FunctionDef
 
 校验来源边和层数后保存不可变笔记。
 
@@ -158,7 +158,7 @@ ved_note_store(self, request_id, title, summary, sources, origin='model')
 <a id="s-95-4-96-30"></a>
 ### `EvidenceNotes.ved_note_read`
 
-[源码 95–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py#L95) · FunctionDef
+[源码 95–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py#L95) · FunctionDef
 
 读取来源笔记与依赖信息。
 
@@ -180,7 +180,7 @@ ved_note_read(self, ref)
 <a id="s-98-4-105-45"></a>
 ### `EvidenceNotes.ved_note_list`
 
-[源码 98–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/evidence.py#L98) · FunctionDef
+[源码 98–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/vcontext/evidence.py#L98) · FunctionDef
 
 分页列出本会话来源笔记。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -106,7 +106,7 @@
 <a id="s-14-17-14-120"></a>
 ### `deferred`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L14) · ArrowFunctionExpression
 
 内部辅助声明 deferred，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -131,7 +131,7 @@ deferred()
 <a id="s-14-66-14-87"></a>
 ### `deferred.匿名函数@14`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L14) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -150,7 +150,7 @@ deferred()
 <a id="s-15-0-24-1"></a>
 ### `fixture`
 
-[源码 15–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L15) · FunctionDeclaration
+[源码 15–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L15) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -175,7 +175,7 @@ async fixture(t)
 <a id="s-20-10-20-162"></a>
 ### `fixture.回调:t.after@20:10`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L20) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -196,7 +196,7 @@ async 回调:t.after@20:10()
 <a id="s-21-46-21-68"></a>
 ### `fixture.service`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L21) · FunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L21) · FunctionExpression
 
 内部辅助声明 service，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -215,7 +215,7 @@ service()
 <a id="s-21-85-21-111"></a>
 ### `fixture.coordinator`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L21) · FunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L21) · FunctionExpression
 
 内部辅助声明 coordinator，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -234,7 +234,7 @@ coordinator()
 <a id="s-22-17-23-82"></a>
 ### `fixture.restart`
 
-[源码 22–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L22) · FunctionExpression
+[源码 22–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L22) · FunctionExpression
 
 内部辅助声明 restart，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -255,7 +255,7 @@ async restart()
 <a id="s-26-35-38-1"></a>
 ### `回调:test@26:35`
 
-[源码 26–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L26) · ArrowFunctionExpression
+[源码 26–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L26) · ArrowFunctionExpression
 
 验证场景：同会话手动与后台写互斥，不排固定旧计划；其他会话可写。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -276,7 +276,7 @@ async 回调:test@26:35(t)
 <a id="s-28-98-28-117"></a>
 ### `回调:test@26:35.回调:f.coordinator.execute@28:98`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L28) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@26:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -297,7 +297,7 @@ async 回调:test@26:35(t)
 <a id="s-29-90-31-3"></a>
 ### `回调:test@26:35.回调:f.coordinator.execute@29:90`
 
-[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L29) · ArrowFunctionExpression
+[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L29) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@26:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -322,7 +322,7 @@ async 回调:f.coordinator.execute@29:90(tx)
 <a id="s-33-82-33-101"></a>
 ### `回调:test@26:35.回调:f.coordinator.execute@33:82`
 
-[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L33) · ArrowFunctionExpression
+[源码 33–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L33) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@26:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -343,7 +343,7 @@ async 回调:f.coordinator.execute@29:90(tx)
 <a id="s-34-48-34-67"></a>
 ### `回调:test@26:35.回调:f.coordinator.local@34:48`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L34) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 回调:test@26:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -364,7 +364,7 @@ async 回调:f.coordinator.execute@29:90(tx)
 <a id="s-35-76-35-122"></a>
 ### `回调:test@26:35.回调:f.coordinator.execute@35:76`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L35) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L35) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@26:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -389,7 +389,7 @@ async 回调:f.coordinator.execute@35:76(tx)
 <a id="s-40-36-64-1"></a>
 ### `回调:test@40:36`
 
-[源码 40–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L40) · ArrowFunctionExpression
+[源码 40–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L40) · ArrowFunctionExpression
 
 验证场景：步骤边界恢复等待已开始的后台内核事务；取消后不执行恢复。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -410,7 +410,7 @@ async 回调:test@40:36(t)
 <a id="s-42-46-44-3"></a>
 ### `回调:test@40:36.回调:f.coordinator.local@42:46`
 
-[源码 42–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L42) · ArrowFunctionExpression
+[源码 42–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L42) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 回调:test@40:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -431,7 +431,7 @@ async 回调:f.coordinator.local@42:46()
 <a id="s-47-75-49-3"></a>
 ### `回调:test@40:36.回调:f.coordinator.execute@47:75`
 
-[源码 47–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L47) · ArrowFunctionExpression
+[源码 47–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L47) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@40:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -456,7 +456,7 @@ async 回调:f.coordinator.execute@47:75(tx)
 <a id="s-51-30-51-50"></a>
 ### `回调:test@40:36.回调:restore.then@51:30`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L51) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 回调:test@40:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -475,7 +475,7 @@ async 回调:f.coordinator.execute@47:75(tx)
 <a id="s-51-52-51-72"></a>
 ### `回调:test@40:36.回调:restore.then@51:52`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L51) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 回调:test@40:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -494,7 +494,7 @@ async 回调:f.coordinator.execute@47:75(tx)
 <a id="s-57-40-59-3"></a>
 ### `回调:test@40:36.回调:f.coordinator.local@57:40`
 
-[源码 57–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L57) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 回调:test@40:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -515,7 +515,7 @@ async 回调:f.coordinator.local@57:40()
 <a id="s-61-106-61-125"></a>
 ### `回调:test@40:36.回调:f.coordinator.execute@61:106`
 
-[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L61) · ArrowFunctionExpression
+[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L61) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@40:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -536,7 +536,7 @@ async 回调:f.coordinator.local@57:40()
 <a id="s-66-50-83-1"></a>
 ### `回调:test@66:50`
 
-[源码 66–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L66) · ArrowFunctionExpression
+[源码 66–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L66) · ArrowFunctionExpression
 
 验证场景：后台需求合并、跨会话轮转、仅真实 admitted pre-step 执行步骤工作。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -557,7 +557,7 @@ async 回调:test@66:50(t)
 <a id="s-69-85-69-138"></a>
 ### `回调:test@66:50.resolveAgent`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L69) · FunctionExpression
+[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L69) · FunctionExpression
 
 内部辅助声明 resolveAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -582,7 +582,7 @@ resolveAgent()
 <a id="s-70-29-70-157"></a>
 ### `回调:test@66:50.回调:f.coordinator.registerIdle@70:29`
 
-[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L70) · ArrowFunctionExpression
+[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L70) · ArrowFunctionExpression
 
 执行 f.coordinator.registerIdle 在此位置委托的工作。它属于 回调:test@66:50 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -607,7 +607,7 @@ async 回调:f.coordinator.registerIdle@70:29(e)
 <a id="s-78-44-78-68"></a>
 ### `回调:test@66:50.回调:f.coordinator.registerStep@78:44`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L78) · ArrowFunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L78) · ArrowFunctionExpression
 
 执行 f.coordinator.registerStep 在此位置委托的工作。它属于 回调:test@66:50 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -626,7 +626,7 @@ async 回调:f.coordinator.registerStep@78:44()
 <a id="s-79-95-79-121"></a>
 ### `回调:test@66:50.回调:f.root.waterfall@79:95`
 
-[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L79) · ArrowFunctionExpression
+[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L79) · ArrowFunctionExpression
 
 执行 f.root.waterfall 在此位置委托的工作。它属于 回调:test@66:50 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -645,7 +645,7 @@ async 回调:f.coordinator.registerStep@78:44()
 <a id="s-81-95-81-123"></a>
 ### `回调:test@66:50.回调:f.root.waterfall@81:95`
 
-[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L81) · ArrowFunctionExpression
+[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L81) · ArrowFunctionExpression
 
 执行 f.root.waterfall 在此位置委托的工作。它属于 回调:test@66:50 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -664,7 +664,7 @@ async 回调:f.coordinator.registerStep@78:44()
 <a id="s-85-46-96-1"></a>
 ### `回调:test@85:46`
 
-[源码 85–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L85) · ArrowFunctionExpression
+[源码 85–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L85) · ArrowFunctionExpression
 
 验证场景：执行期间的新边界需求不会被旧 promise 吞掉；重复调用仍共用当前批次。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -685,7 +685,7 @@ async 回调:test@85:46(t)
 <a id="s-88-29-88-136"></a>
 ### `回调:test@85:46.回调:f.coordinator.registerIdle@88:29`
 
-[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L88) · ArrowFunctionExpression
+[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L88) · ArrowFunctionExpression
 
 执行 f.coordinator.registerIdle 在此位置委托的工作。它属于 回调:test@85:46 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -710,7 +710,7 @@ async 回调:f.coordinator.registerIdle@88:29()
 <a id="s-94-62-94-83"></a>
 ### `回调:test@85:46.匿名函数@94`
 
-[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L94) · ArrowFunctionExpression
+[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L94) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -731,7 +731,7 @@ async 回调:f.coordinator.registerIdle@88:29()
 <a id="s-98-47-113-1"></a>
 ### `回调:test@98:47`
 
-[源码 98–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L98) · ArrowFunctionExpression
+[源码 98–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L98) · ArrowFunctionExpression
 
 验证场景：无 intent 的崩溃可证明未执行；可能已执行的未知操作阻止新写和重复压缩。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -752,7 +752,7 @@ async 回调:test@98:47(t)
 <a id="s-105-98-107-3"></a>
 ### `回调:test@98:47.回调:f.coordinator.execute@105:98`
 
-[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L105) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@98:47 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -777,7 +777,7 @@ async 回调:f.coordinator.execute@105:98(tx)
 <a id="s-109-78-109-98"></a>
 ### `回调:test@98:47.回调:f.coordinator.execute@109:78`
 
-[源码 109–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L109) · ArrowFunctionExpression
+[源码 109–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L109) · ArrowFunctionExpression
 
 执行 f.coordinator.execute 在此位置委托的工作。它属于 回调:test@98:47 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -796,7 +796,7 @@ async 回调:f.coordinator.execute@105:98(tx)
 <a id="s-115-58-141-1"></a>
 ### `回调:test@115:58`
 
-[源码 115–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L115) · ArrowFunctionExpression
+[源码 115–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L115) · ArrowFunctionExpression
 
 验证场景：整页 append 后 flush 丢响应，重启后按同一 marker 确认且不重复 append。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -817,7 +817,7 @@ async 回调:test@115:58(t)
 <a id="s-123-75-123-117"></a>
 ### `回调:test@115:58.runMaintenance`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L123) · ArrowFunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -838,7 +838,7 @@ runMaintenance(work)
 <a id="s-126-29-128-5"></a>
 ### `回调:test@115:58.回调:f.root.on@126:29`
 
-[源码 126–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L126) · ArrowFunctionExpression
+[源码 126–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L126) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@115:58 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -863,7 +863,7 @@ runMaintenance(work)
 <a id="s-126-79-126-113"></a>
 ### `回调:test@115:58.回调:f.root.on@126:29.回调:session.snapshotEvents(…).some@126:79`
 
-[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L126) · ArrowFunctionExpression
+[源码 126–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L126) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@115:58 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -882,7 +882,7 @@ runMaintenance(work)
 <a id="s-136-10-136-33"></a>
 ### `回调:test@115:58.回调:t.after@136:10`
 
-[源码 136–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L136) · ArrowFunctionExpression
+[源码 136–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L136) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@115:58 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -903,7 +903,7 @@ runMaintenance(work)
 <a id="s-143-53-159-1"></a>
 ### `回调:test@143:53`
 
-[源码 143–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L143) · ArrowFunctionExpression
+[源码 143–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L143) · ArrowFunctionExpression
 
 验证场景：精细 Access 写不依赖 compaction；忽略取消的宿主回调停止前写名额不释放。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -924,7 +924,7 @@ async 回调:test@143:53(t)
 <a id="s-148-10-148-74"></a>
 ### `回调:test@143:53.回调:t.after@148:10`
 
-[源码 148–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L148) · ArrowFunctionExpression
+[源码 148–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L148) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@143:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -945,7 +945,7 @@ async 回调:t.after@148:10()
 <a id="s-151-121-153-3"></a>
 ### `回调:test@143:53.回调:control.execute@151:121`
 
-[源码 151–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L151) · ArrowFunctionExpression
+[源码 151–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L151) · ArrowFunctionExpression
 
 执行 control.execute 在此位置委托的工作。它属于 回调:test@143:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -966,7 +966,7 @@ async 回调:control.execute@151:121(tx)
 <a id="s-155-74-155-93"></a>
 ### `回调:test@143:53.回调:control.execute@155:74`
 
-[源码 155–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L155) · ArrowFunctionExpression
+[源码 155–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L155) · ArrowFunctionExpression
 
 执行 control.execute 在此位置委托的工作。它属于 回调:test@143:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -987,7 +987,7 @@ async 回调:control.execute@151:121(tx)
 <a id="s-161-44-178-1"></a>
 ### `回调:test@161:44`
 
-[源码 161–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L161) · ArrowFunctionExpression
+[源码 161–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L161) · ArrowFunctionExpression
 
 验证场景：原生压缩失败后不借新 request_id 盲跑，操作状态可跨实例恢复。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1008,7 +1008,7 @@ async 回调:test@161:44(t)
 <a id="s-166-75-167-68"></a>
 ### `回调:test@161:44.compactNow`
 
-[源码 166–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L166) · FunctionExpression
+[源码 166–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L166) · FunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1033,7 +1033,7 @@ async compactNow()
 <a id="s-169-10-169-78"></a>
 ### `回调:test@161:44.回调:t.after@169:10`
 
-[源码 169–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L169) · ArrowFunctionExpression
+[源码 169–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L169) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@161:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1054,7 +1054,7 @@ async 回调:t.after@169:10()
 <a id="s-170-17-173-28"></a>
 ### `回调:test@161:44.finish`
 
-[源码 170–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L170) · ArrowFunctionExpression
+[源码 170–173 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L170) · ArrowFunctionExpression
 
 完成读取响应或当前操作结算。
 
@@ -1075,7 +1075,7 @@ async finish()
 <a id="s-172-22-172-43"></a>
 ### `回调:test@161:44.finish.匿名函数@172`
 
-[源码 172–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L172) · ArrowFunctionExpression
+[源码 172–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L172) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1096,7 +1096,7 @@ async finish()
 <a id="s-180-35-196-1"></a>
 ### `回调:test@180:35`
 
-[源码 180–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L180) · ArrowFunctionExpression
 
 验证场景：原生压缩回执只保存计量，不复制摘要正文或大型来源数组。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1117,7 +1117,7 @@ async 回调:test@180:35(t)
 <a id="s-183-75-186-3"></a>
 ### `回调:test@180:35.compactNow`
 
-[源码 183–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L183) · FunctionExpression
+[源码 183–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L183) · FunctionExpression
 
 内部辅助声明 compactNow，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1142,7 +1142,7 @@ async compactNow()
 <a id="s-184-57-184-68"></a>
 ### `回调:test@180:35.compactNow.回调:Array.from@184:57`
 
-[源码 184–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L184) · ArrowFunctionExpression
+[源码 184–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L184) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@180:35.compactNow 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1162,7 +1162,7 @@ async compactNow()
 <a id="s-188-10-188-78"></a>
 ### `回调:test@180:35.回调:t.after@188:10`
 
-[源码 188–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L188) · ArrowFunctionExpression
+[源码 188–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L188) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@180:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1183,7 +1183,7 @@ async 回调:t.after@188:10()
 <a id="s-190-101-190-122"></a>
 ### `回调:test@180:35.匿名函数@190`
 
-[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L190) · ArrowFunctionExpression
+[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L190) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1204,7 +1204,7 @@ async 回调:t.after@188:10()
 <a id="s-198-41-223-1"></a>
 ### `回调:test@198:41`
 
-[源码 198–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L198) · ArrowFunctionExpression
+[源码 198–223 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L198) · ArrowFunctionExpression
 
 验证场景：确认回执已提交但响应丢失，重试只重放持久结果；服务替换阻止迟到写。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1225,7 +1225,7 @@ async 回调:test@198:41(t)
 <a id="s-201-32-205-3"></a>
 ### `回调:test@198:41.call`
 
-[源码 201–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L201) · FunctionExpression
+[源码 201–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L201) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -1253,7 +1253,7 @@ async call(id, op, input, signal)
 <a id="s-207-10-207-36"></a>
 ### `回调:test@198:41.回调:t.after@207:10`
 
-[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L207) · ArrowFunctionExpression
+[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L207) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@198:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1274,7 +1274,7 @@ async call(id, op, input, signal)
 <a id="s-208-16-208-87"></a>
 ### `回调:test@198:41.apply`
 
-[源码 208–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L208) · ArrowFunctionExpression
+[源码 208–208 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L208) · ArrowFunctionExpression
 
 将已经验证的候选应用到当前模块拥有的投影。
 
@@ -1299,7 +1299,7 @@ async apply(tx)
 <a id="s-213-44-213-64"></a>
 ### `回调:test@198:41.get`
 
-[源码 213–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L213) · ArrowFunctionExpression
+[源码 213–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L213) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1318,7 +1318,7 @@ get(key)
 <a id="s-215-10-215-74"></a>
 ### `回调:test@198:41.回调:t.after@215:10`
 
-[源码 215–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L215) · ArrowFunctionExpression
+[源码 215–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L215) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@198:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1339,7 +1339,7 @@ async 回调:t.after@215:10()
 <a id="s-217-89-219-3"></a>
 ### `回调:test@198:41.回调:changed.execute@217:89`
 
-[源码 217–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-control-coordinator.test.mjs#L217) · ArrowFunctionExpression
+[源码 217–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/context-control-coordinator.test.mjs#L217) · ArrowFunctionExpression
 
 执行 changed.execute 在此位置委托的工作。它属于 回调:test@198:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

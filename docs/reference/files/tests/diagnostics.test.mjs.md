@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -40,7 +40,7 @@
 <a id="s-5-87-19-1"></a>
 ### `回调:test@5:87`
 
-[源码 5–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L5) · ArrowFunctionExpression
+[源码 5–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L5) · ArrowFunctionExpression
 
 验证场景：diagnostics retain bounded metadata and never raw sessions, payloads or errors。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -61,7 +61,7 @@ async 回调:test@5:87()
 <a id="s-7-71-7-96"></a>
 ### `回调:test@5:87.warn`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L7) · ArrowFunctionExpression
 
 内部辅助声明 warn，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -82,7 +82,7 @@ warn(line)
 <a id="s-8-46-8-69"></a>
 ### `回调:test@5:87.回调:diag.track@8:46`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L8) · ArrowFunctionExpression
 
 执行 diag.track 在此位置委托的工作。它属于 回调:test@5:87 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -101,7 +101,7 @@ warn(line)
 <a id="s-9-62-9-105"></a>
 ### `回调:test@5:87.回调:diag.track@9:62`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L9) · ArrowFunctionExpression
 
 执行 diag.track 在此位置委托的工作。它属于 回调:test@5:87 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -126,7 +126,7 @@ warn(line)
 <a id="s-21-85-29-1"></a>
 ### `回调:test@21:85`
 
-[源码 21–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L21) · ArrowFunctionExpression
+[源码 21–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L21) · ArrowFunctionExpression
 
 验证场景：broken log sinks do not break successful calls or hide cancellation counters。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -147,7 +147,7 @@ async 回调:test@21:85()
 <a id="s-22-69-22-107"></a>
 ### `回调:test@21:85.debug`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L22) · FunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L22) · FunctionExpression
 
 内部辅助声明 debug，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -172,7 +172,7 @@ debug()
 <a id="s-23-49-23-57"></a>
 ### `回调:test@21:85.回调:diag.track@23:49`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L23) · ArrowFunctionExpression
 
 执行 diag.track 在此位置委托的工作。它属于 回调:test@21:85 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -191,7 +191,7 @@ debug()
 <a id="s-26-48-26-89"></a>
 ### `回调:test@21:85.回调:diag.track@26:48`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L26) · ArrowFunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L26) · ArrowFunctionExpression
 
 执行 diag.track 在此位置委托的工作。它属于 回调:test@21:85 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -214,7 +214,7 @@ debug()
 <a id="s-28-16-28-63"></a>
 ### `回调:test@21:85.回调:assert.throws@28:16`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/diagnostics.test.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/diagnostics.test.mjs#L28) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@21:85 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

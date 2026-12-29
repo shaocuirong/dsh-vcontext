@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py)
 
 ## 这个文件解决什么问题
 
@@ -38,7 +38,7 @@
 <a id="s-10-0-100-57"></a>
 ### `EvidenceTests`
 
-[源码 10–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L10) · ClassDef · 继承 `unittest.TestCase`
+[源码 10–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L10) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 EvidenceTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -57,7 +57,7 @@ EvidenceTests()
 <a id="s-11-4-17-96"></a>
 ### `EvidenceTests.setUp`
 
-[源码 11–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L11) · FunctionDef
+[源码 11–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L11) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -78,7 +78,7 @@ setUp(self)
 <a id="s-19-4-21-27"></a>
 ### `EvidenceTests.tearDown`
 
-[源码 19–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L19) · FunctionDef
+[源码 19–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L19) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -99,7 +99,7 @@ tearDown(self)
 <a id="s-23-4-25-115"></a>
 ### `EvidenceTests.note`
 
-[源码 23–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L23) · FunctionDef
+[源码 23–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L23) · FunctionDef
 
 保存携带固定来源的导航笔记。
 
@@ -123,7 +123,7 @@ note(self, request_id='n1', sources=None, **changes)
 <a id="s-27-4-45-58"></a>
 ### `EvidenceTests.test_immutable_notes_reopen_idempotently_and_preserve_contradictions`
 
-[源码 27–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L27) · FunctionDef
+[源码 27–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L27) · FunctionDef
 
 验证 immutable notes reopen idempotently and preserve contradictions 场景；输入与期望由该测试方法内的断言定义。
 
@@ -144,7 +144,7 @@ test_immutable_notes_reopen_idempotently_and_preserve_contradictions(self)
 <a id="s-47-4-59-78"></a>
 ### `EvidenceTests.test_three_levels_are_acyclic_and_keep_original_source_edges`
 
-[源码 47–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L47) · FunctionDef
+[源码 47–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L47) · FunctionDef
 
 验证 three levels are acyclic and keep original source edges 场景；输入与期望由该测试方法内的断言定义。
 
@@ -165,7 +165,7 @@ test_three_levels_are_acyclic_and_keep_original_source_edges(self)
 <a id="s-61-4-75-78"></a>
 ### `EvidenceTests.test_scoped_sources_versions_and_duplicate_rejection`
 
-[源码 61–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L61) · FunctionDef
+[源码 61–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L61) · FunctionDef
 
 验证 scoped sources versions and duplicate rejection 场景；输入与期望由该测试方法内的断言定义。
 
@@ -186,7 +186,7 @@ test_scoped_sources_versions_and_duplicate_rejection(self)
 <a id="s-77-4-91-104"></a>
 ### `EvidenceTests.test_payload_bounds_unicode_and_atomic_rollback`
 
-[源码 77–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L77) · FunctionDef
+[源码 77–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L77) · FunctionDef
 
 验证 payload bounds unicode and atomic rollback 场景；输入与期望由该测试方法内的断言定义。
 
@@ -207,7 +207,7 @@ test_payload_bounds_unicode_and_atomic_rollback(self)
 <a id="s-93-4-100-57"></a>
 ### `EvidenceTests.test_hash_corruption_detected_on_read_and_listing`
 
-[源码 93–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_evidence.py#L93) · FunctionDef
+[源码 93–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_evidence.py#L93) · FunctionDef
 
 验证 hash corruption detected on read and listing 场景；输入与期望由该测试方法内的断言定义。
 

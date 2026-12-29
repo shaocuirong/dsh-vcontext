@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs)
 
 ## 这个文件解决什么问题
 
@@ -53,7 +53,7 @@
 <a id="s-19-13-19-66"></a>
 ### `call`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L19) · ArrowFunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L19) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -76,7 +76,7 @@ call(id, op, input = {})
 <a id="s-20-13-20-84"></a>
 ### `bind`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L20) · ArrowFunctionExpression
 
 绑定当前操作所依赖的宿主服务身份，供后续检查是否被替换。
 
@@ -97,7 +97,7 @@ bind(id)
 <a id="s-21-12-21-76"></a>
 ### `p95`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L21) · ArrowFunctionExpression
 
 从样本计算第 95 百分位，反映较慢的一端。
 
@@ -118,7 +118,7 @@ p95(a)
 <a id="s-21-29-21-44"></a>
 ### `p95.回调:[...a].sort@21:29`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L21) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 p95 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -138,7 +138,7 @@ p95(a)
 <a id="s-24-15-24-161"></a>
 ### `task`
 
-[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L24) · ArrowFunctionExpression
+[源码 24–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L24) · ArrowFunctionExpression
 
 在控制基准中构造任务数据并执行对应操作。
 
@@ -160,7 +160,7 @@ async task(op, input)
 <a id="s-35-105-35-119"></a>
 ### `回调:['goals', 'decisions', 'constraints', 'unresolved', 'contradictions'].map@35:105`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L35) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L35) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:['goals', 'decisions', 'constraints', 'unresolved', 'contradictions'].map@35:105 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -179,7 +179,7 @@ async task(op, input)
 <a id="s-57-65-57-132"></a>
 ### `scan`
 
-[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L57) · FunctionExpression
+[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L57) · FunctionExpression
 
 在限定范围内扫描候选来源。
 
@@ -202,7 +202,7 @@ async scan()
 <a id="s-59-48-59-58"></a>
 ### `get`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L59) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -221,7 +221,7 @@ get()
 <a id="s-59-62-59-77"></a>
 ### `回调:createContextResolver@59:62`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L59) · ArrowFunctionExpression
 
 执行 createContextResolver 在此位置委托的工作。它属于 回调:createContextResolver@59:62 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -240,7 +240,7 @@ get()
 <a id="s-60-96-60-104"></a>
 ### `snapshotEvents`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L60) · ArrowFunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L60) · ArrowFunctionExpression
 
 在控制基准中取得当前合成事件快照。
 
@@ -259,7 +259,7 @@ snapshotEvents()
 <a id="s-71-2-90-3"></a>
 ### `scheduling`
 
-[源码 71–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L71) · FunctionDeclaration
+[源码 71–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L71) · FunctionDeclaration
 
 运行本地调度基准场景并收集观测。
 
@@ -281,7 +281,7 @@ async scheduling(prefix, observed)
 <a id="s-73-55-73-69"></a>
 ### `scheduling.on`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L73) · ArrowFunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L73) · ArrowFunctionExpression
 
 登记合成宿主事件监听或返回其清理动作。
 
@@ -300,7 +300,7 @@ on()
 <a id="s-73-61-73-69"></a>
 ### `scheduling.on.匿名函数@73`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L73) · ArrowFunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L73) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -319,7 +319,7 @@ on()
 <a id="s-73-76-73-86"></a>
 ### `scheduling.get`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L73) · ArrowFunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L73) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -338,7 +338,7 @@ get()
 <a id="s-74-45-74-91"></a>
 ### `scheduling.回调:Array.from@74:45`
 
-[源码 74–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L74) · ArrowFunctionExpression
+[源码 74–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L74) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 scheduling 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -358,7 +358,7 @@ get()
 <a id="s-77-29-77-130"></a>
 ### `scheduling.回调:coordinator.registerIdle@77:29`
 
-[源码 77–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L77) · ArrowFunctionExpression
+[源码 77–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L77) · ArrowFunctionExpression
 
 执行 coordinator.registerIdle 在此位置委托的工作。它属于 scheduling 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -383,7 +383,7 @@ async 回调:coordinator.registerIdle@77:29(state)
 <a id="s-78-55-78-83"></a>
 ### `scheduling.回调:agents.map@78:55`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L78) · ArrowFunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L78) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 scheduling 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -404,7 +404,7 @@ async 回调:coordinator.registerIdle@77:29(state)
 <a id="s-81-69-81-99"></a>
 ### `scheduling.回调:coordinator.local@81:69`
 
-[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L81) · ArrowFunctionExpression
+[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L81) · ArrowFunctionExpression
 
 在协调器本地事务入口运行工作。它属于 scheduling 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -425,7 +425,7 @@ async 回调:coordinator.registerIdle@77:29(state)
 <a id="s-88-57-88-128"></a>
 ### `scheduling.回调:agents.reduce@88:57`
 
-[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-control.mjs#L88) · ArrowFunctionExpression
+[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-control.mjs#L88) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 scheduling 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

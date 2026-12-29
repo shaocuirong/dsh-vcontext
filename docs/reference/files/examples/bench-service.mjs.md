@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs)
 
 ## 这个文件解决什么问题
 
@@ -36,7 +36,7 @@
 <a id="s-20-0-24-1"></a>
 ### `stats`
 
-[源码 20–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L20) · FunctionDeclaration
+[源码 20–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L20) · FunctionDeclaration
 
 返回模块统计，或计算本地基准样本分布。
 
@@ -61,7 +61,7 @@ stats(samples)
 <a id="s-21-35-21-50"></a>
 ### `stats.回调:[...samples].sort@21:35`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L21) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 stats 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -81,7 +81,7 @@ stats(samples)
 <a id="s-22-13-22-84"></a>
 ### `stats.at`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L22) · ArrowFunctionExpression
 
 取得基准当前时钟读数。
 
@@ -102,7 +102,7 @@ at(q)
 <a id="s-26-0-33-1"></a>
 ### `timed`
 
-[源码 26–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L26) · FunctionDeclaration
+[源码 26–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L26) · FunctionDeclaration
 
 测量一个本地异步操作的耗时样本。
 
@@ -125,7 +125,7 @@ async timed(samples, runs, body)
 <a id="s-41-53-41-120"></a>
 ### `回调:timed@41:53`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L41) · ArrowFunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L41) · ArrowFunctionExpression
 
 执行 timed 在此位置委托的工作。它属于 回调:timed@41:53 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -146,7 +146,7 @@ async timed(samples, runs, body)
 <a id="s-42-52-45-1"></a>
 ### `回调:timed@42:52`
 
-[源码 42–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L42) · ArrowFunctionExpression
+[源码 42–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L42) · ArrowFunctionExpression
 
 执行 timed 在此位置委托的工作。它属于 回调:timed@42:52 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -167,7 +167,7 @@ async 回调:timed@42:52(index)
 <a id="s-46-39-46-105"></a>
 ### `回调:timed@46:39`
 
-[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L46) · ArrowFunctionExpression
+[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L46) · ArrowFunctionExpression
 
 执行 timed 在此位置委托的工作。它属于 回调:timed@46:39 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -188,7 +188,7 @@ async 回调:timed@42:52(index)
 <a id="s-51-46-51-86"></a>
 ### `回调:timed@51:46`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/bench-service.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/examples/bench-service.mjs#L51) · ArrowFunctionExpression
 
 执行 timed 在此位置委托的工作。它属于 回调:timed@51:46 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

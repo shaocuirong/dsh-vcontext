@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs)
 
 ## 这个文件解决什么问题
 
@@ -28,7 +28,7 @@
 <a id="s-4-22-4-108"></a>
 ### `safeOperation`
 
-[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs#L4) · ArrowFunctionExpression
+[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs#L4) · ArrowFunctionExpression
 
 把操作名称限制为可安全记录的值。
 
@@ -49,7 +49,7 @@ safeOperation(value)
 <a id="s-5-0-16-1"></a>
 ### `errorCode`
 
-[源码 5–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs#L5) · FunctionDeclaration
+[源码 5–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs#L5) · FunctionDeclaration
 
 将异常转换成允许记录的稳定错误码。
 
@@ -83,7 +83,7 @@ errorCode(error, signal)
 <a id="s-19-7-78-1"></a>
 ### `createDiagnostics`
 
-[源码 19–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs#L19) · FunctionDeclaration
+[源码 19–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs#L19) · FunctionDeclaration
 
 创建有界操作诊断器，避免保存敏感正文。
 
@@ -114,7 +114,7 @@ createDiagnostics({ logger, logLevel = 'info', diagnosticLimit = 200, slowOperat
 <a id="s-29-2-44-3"></a>
 ### `createDiagnostics.record`
 
-[源码 29–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs#L29) · FunctionDeclaration
+[源码 29–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs#L29) · FunctionDeclaration
 
 记录当前模块的已观察事件或回执。
 
@@ -137,7 +137,7 @@ record(event, level = 'info', fields = {})
 <a id="s-48-15-75-5"></a>
 ### `createDiagnostics.track`
 
-[源码 48–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs#L48) · FunctionExpression
+[源码 48–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs#L48) · FunctionExpression
 
 包裹异步操作并记录其执行状态或诊断。
 
@@ -165,7 +165,7 @@ async track(session, operation, body, signal)
 <a id="s-76-12-76-74"></a>
 ### `createDiagnostics.snapshot`
 
-[源码 76–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/diagnostics.mjs#L76) · FunctionExpression
+[源码 76–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/adapter/diagnostics.mjs#L76) · FunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 

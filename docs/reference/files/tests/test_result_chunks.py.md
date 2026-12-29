@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py)
 
 ## 这个文件解决什么问题
 
@@ -40,7 +40,7 @@
 <a id="s-11-0-12-71"></a>
 ### `digest`
 
-[源码 11–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L11) · FunctionDef
+[源码 11–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L11) · FunctionDef
 
 为规范化内容计算稳定哈希，供身份比较或完整性验证。
 
@@ -61,7 +61,7 @@ digest(text)
 <a id="s-15-0-124-52"></a>
 ### `ChunkedResultTests`
 
-[源码 15–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L15) · ClassDef · 继承 `unittest.TestCase`
+[源码 15–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L15) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 ChunkedResultTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -80,7 +80,7 @@ ChunkedResultTests()
 <a id="s-16-4-23-120"></a>
 ### `ChunkedResultTests.setUp`
 
-[源码 16–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L16) · FunctionDef
+[源码 16–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L16) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -101,7 +101,7 @@ setUp(self)
 <a id="s-25-4-27-27"></a>
 ### `ChunkedResultTests.tearDown`
 
-[源码 25–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L25) · FunctionDef
+[源码 25–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L25) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -122,7 +122,7 @@ tearDown(self)
 <a id="s-29-4-30-51"></a>
 ### `ChunkedResultTests.call`
 
-[源码 29–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L29) · FunctionDef
+[源码 29–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L29) · FunctionDef
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -145,7 +145,7 @@ call(self, operation, **args)
 <a id="s-32-4-34-110"></a>
 ### `ChunkedResultTests.body`
 
-[源码 32–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L32) · FunctionDef
+[源码 32–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L32) · FunctionDef
 
 内部辅助声明 body，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -167,7 +167,7 @@ body(self, text)
 <a id="s-36-4-38-120"></a>
 ### `ChunkedResultTests.begin`
 
-[源码 36–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L36) · FunctionDef
+[源码 36–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L36) · FunctionDef
 
 内部辅助声明 begin，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -190,7 +190,7 @@ begin(self, body, request_id='upload')
 <a id="s-40-4-45-117"></a>
 ### `ChunkedResultTests.chunks`
 
-[源码 40–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L40) · FunctionDef
+[源码 40–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L40) · FunctionDef
 
 内部辅助声明 chunks，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -213,7 +213,7 @@ chunks(self, body, start=0)
 <a id="s-47-4-78-106"></a>
 ### `ChunkedResultTests.test_three_megabyte_unicode_upload_reopens_and_reads_in_bounded_hash_bound_pages`
 
-[源码 47–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L47) · FunctionDef
+[源码 47–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L47) · FunctionDef
 
 验证 three megabyte unicode upload reopens and reads in bounded hash bound pages 场景；输入与期望由该测试方法内的断言定义。
 
@@ -234,7 +234,7 @@ test_three_megabyte_unicode_upload_reopens_and_reads_in_bounded_hash_bound_pages
 <a id="s-80-4-98-76"></a>
 ### `ChunkedResultTests.test_chunk_conflicts_corruption_order_and_size_never_commit`
 
-[源码 80–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L80) · FunctionDef
+[源码 80–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L80) · FunctionDef
 
 验证 chunk conflicts corruption order and size never commit 场景；输入与期望由该测试方法内的断言定义。
 
@@ -255,7 +255,7 @@ test_chunk_conflicts_corruption_order_and_size_never_commit(self)
 <a id="s-100-4-113-33"></a>
 ### `ChunkedResultTests.test_incomplete_uploads_are_bounded_scoped_and_request_identity_is_fixed`
 
-[源码 100–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L100) · FunctionDef
+[源码 100–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L100) · FunctionDef
 
 验证 incomplete uploads are bounded scoped and request identity is fixed 场景；输入与期望由该测试方法内的断言定义。
 
@@ -276,7 +276,7 @@ test_incomplete_uploads_are_bounded_scoped_and_request_identity_is_fixed(self)
 <a id="s-115-4-124-52"></a>
 ### `ChunkedResultTests.test_automatic_plan_origin_can_be_explicitly_superseded_by_manual_intent`
 
-[源码 115–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_result_chunks.py#L115) · FunctionDef
+[源码 115–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/test_result_chunks.py#L115) · FunctionDef
 
 验证 automatic plan origin can be explicitly superseded by manual intent 场景；输入与期望由该测试方法内的断言定义。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js)
 
 ## 这个文件解决什么问题
 
@@ -30,7 +30,7 @@
 <a id="s-2-7-29-1"></a>
 ### `createDashboard`
 
-[源码 2–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L2) · FunctionDeclaration
+[源码 2–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L2) · FunctionDeclaration
 
 创建工作台顶层 React 组件工厂。
 
@@ -53,7 +53,7 @@ createDashboard({ React, h, hooks, ui, views, panels, styles, query, time, saveP
 <a id="s-3-9-28-3"></a>
 ### `createDashboard.Dashboard`
 
-[源码 3–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L3) · FunctionExpression
+[源码 3–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L3) · FunctionExpression
 
 渲染工作台当前主入口及其内容。
 
@@ -74,7 +74,7 @@ Dashboard({ sessionId, prefs, initialTab = 'actual' })
 <a id="s-17-229-17-378"></a>
 ### `createDashboard.Dashboard.回调:[['activity', '变化记录'], ['actions', '调度操作'], ['evidence', '来源恢复'], ['memory', '活动.map@17:229`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L17) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createDashboard.Dashboard 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -95,7 +95,7 @@ Dashboard({ sessionId, prefs, initialTab = 'actual' })
 <a id="s-17-344-17-368"></a>
 ### `createDashboard.Dashboard.回调:[['activity', '变化记录'], ['actions', '调度操作'], ['evidence', '来源恢复'], ['memory', '活动.map@17:229.onClick`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L17) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -116,7 +116,7 @@ onClick()
 <a id="s-20-268-20-347"></a>
 ### `createDashboard.Dashboard.回调:[['宿主状态', model.session_bridge], ['调度遥测', model.workbench?.control], ['请求准入', mo.map@20:268`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L20) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createDashboard.Dashboard 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -137,7 +137,7 @@ onClick()
 <a id="s-24-83-25-396"></a>
 ### `createDashboard.Dashboard.回调:groups.map@24:83`
 
-[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L24) · ArrowFunctionExpression
+[源码 24–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L24) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createDashboard.Dashboard 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -159,7 +159,7 @@ onClick()
 <a id="s-25-19-25-39"></a>
 ### `createDashboard.Dashboard.回调:groups.map@24:83.onClick`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L25) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -180,7 +180,7 @@ onClick()
 <a id="s-25-52-25-327"></a>
 ### `createDashboard.Dashboard.回调:groups.map@24:83.onKeyDown`
 
-[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/dashboard.js#L25) · ArrowFunctionExpression
+[源码 25–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/client/dashboard.js#L25) · ArrowFunctionExpression
 
 按当前位置的键盘规则处理导航或关闭。
 

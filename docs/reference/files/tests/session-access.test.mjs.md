@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -151,7 +151,7 @@
 <a id="s-11-13-11-64"></a>
 ### `tick`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L11) · ArrowFunctionExpression
 
 在当前合法边界驱动一次调度处理。
 
@@ -172,7 +172,7 @@ tick()
 <a id="s-11-31-11-63"></a>
 ### `tick.匿名函数@11`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L11) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -193,7 +193,7 @@ tick()
 <a id="s-12-17-12-153"></a>
 ### `deferred`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L12) · ArrowFunctionExpression
 
 内部辅助声明 deferred，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -218,7 +218,7 @@ deferred()
 <a id="s-12-74-12-112"></a>
 ### `deferred.匿名函数@12`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L12) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -238,7 +238,7 @@ deferred()
 <a id="s-13-0-29-1"></a>
 ### `fixture`
 
-[源码 13–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L13) · FunctionDeclaration
+[源码 13–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L13) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -263,7 +263,7 @@ fixture(t)
 <a id="s-19-38-24-3"></a>
 ### `fixture.observeSession`
 
-[源码 19–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L19) · FunctionExpression
+[源码 19–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L19) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -289,7 +289,7 @@ async observeSession(id, { projectionMode })
 <a id="s-23-22-23-40"></a>
 ### `fixture.observeSession.Symbol.dispose`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L23) · FunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L23) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -308,7 +308,7 @@ Symbol.dispose()
 <a id="s-26-65-26-95"></a>
 ### `fixture.record`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L26) · FunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L26) · FunctionExpression
 
 记录当前模块的已观察事件或回执。
 
@@ -329,7 +329,7 @@ record(...args)
 <a id="s-27-10-27-76"></a>
 ### `fixture.回调:t.after@27:10`
 
-[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L27) · ArrowFunctionExpression
+[源码 27–27 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L27) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -350,7 +350,7 @@ async 回调:t.after@27:10()
 <a id="s-28-67-28-90"></a>
 ### `fixture.released`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L28) · FunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L28) · FunctionExpression
 
 内部辅助声明 released，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -369,7 +369,7 @@ released()
 <a id="s-28-101-28-121"></a>
 ### `fixture.reads`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L28) · FunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L28) · FunctionExpression
 
 内部辅助声明 reads，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -388,7 +388,7 @@ reads()
 <a id="s-31-31-41-1"></a>
 ### `回调:test@31:31`
 
-[源码 31–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L31) · ArrowFunctionExpression
+[源码 31–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L31) · ArrowFunctionExpression
 
 验证场景：能力每次读取当前服务，关闭后仍明确标识已释放。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -409,7 +409,7 @@ async 回调:test@31:31(t)
 <a id="s-40-53-40-63"></a>
 ### `回调:test@31:31.回调:f.access.withRead@40:53`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L40) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@31:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -428,7 +428,7 @@ async 回调:test@31:31(t)
 <a id="s-43-39-56-1"></a>
 ### `回调:test@43:39`
 
-[源码 43–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L43) · ArrowFunctionExpression
+[源码 43–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L43) · ArrowFunctionExpression
 
 验证场景：冷读取使用真实SDK恢复历史，门面没有写入口，回调后释放观察。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -449,7 +449,7 @@ async 回调:test@43:39(t)
 <a id="s-45-51-50-3"></a>
 ### `回调:test@43:39.回调:f.access.withRead@45:51`
 
-[源码 45–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L45) · ArrowFunctionExpression
+[源码 45–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L45) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@43:39 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -474,7 +474,7 @@ async 回调:test@43:39(t)
 <a id="s-58-40-62-1"></a>
 ### `回调:test@58:40`
 
-[源码 58–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L58) · ArrowFunctionExpression
+[源码 58–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L58) · ArrowFunctionExpression
 
 验证场景：借用门面在回调结束后失效，避免跨生命周期读取真实Session。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -495,7 +495,7 @@ async 回调:test@58:40(t)
 <a id="s-60-54-60-66"></a>
 ### `回调:test@58:40.回调:f.access.withRead@60:54`
 
-[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L60) · ArrowFunctionExpression
+[源码 60–60 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L60) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@58:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -514,7 +514,7 @@ async 回调:test@58:40(t)
 <a id="s-61-16-61-46"></a>
 ### `回调:test@58:40.回调:assert.throws@61:16`
 
-[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L61) · ArrowFunctionExpression
+[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L61) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@58:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -535,7 +535,7 @@ async 回调:test@58:40(t)
 <a id="s-64-36-76-1"></a>
 ### `回调:test@64:36`
 
-[源码 64–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L64) · ArrowFunctionExpression
+[源码 64–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L64) · ArrowFunctionExpression
 
 验证场景：活跃会话直接读取，投影委托仍使用原始Session身份。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -556,7 +556,7 @@ async 回调:test@64:36(t)
 <a id="s-69-22-69-111"></a>
 ### `回调:test@64:36.匿名函数@69`
 
-[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L69) · ArrowFunctionExpression
+[源码 69–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L69) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -578,7 +578,7 @@ async 回调:test@64:36(t)
 <a id="s-70-51-74-3"></a>
 ### `回调:test@64:36.回调:f.access.withRead@70:51`
 
-[源码 70–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L70) · ArrowFunctionExpression
+[源码 70–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L70) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@64:36 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -599,7 +599,7 @@ async 回调:test@64:36(t)
 <a id="s-78-31-90-1"></a>
 ### `回调:test@78:31`
 
-[源码 78–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L78) · ArrowFunctionExpression
+[源码 78–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L78) · ArrowFunctionExpression
 
 验证场景：排队期间会话变活跃时再次检查，不再观察冷历史。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -620,7 +620,7 @@ async 回调:test@78:31(t)
 <a id="s-81-27-81-114"></a>
 ### `回调:test@78:31.匿名函数@81`
 
-[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L81) · ArrowFunctionExpression
+[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L81) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -641,7 +641,7 @@ async 匿名函数@81(...args)
 <a id="s-82-47-82-60"></a>
 ### `回调:test@78:31.回调:f.access.withRead@82:47`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L82) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@78:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -660,7 +660,7 @@ async 匿名函数@81(...args)
 <a id="s-84-49-84-68"></a>
 ### `回调:test@78:31.回调:f.access.withRead@84:49`
 
-[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L84) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@78:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -679,7 +679,7 @@ async 匿名函数@81(...args)
 <a id="s-92-35-101-1"></a>
 ### `回调:test@92:35`
 
-[源码 92–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L92) · ArrowFunctionExpression
+[源码 92–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L92) · ArrowFunctionExpression
 
 验证场景：观察返回期间会话变活跃时使用新活跃会话，并释放原观察。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -700,7 +700,7 @@ async 回调:test@92:35(t)
 <a id="s-94-27-98-3"></a>
 ### `回调:test@92:35.匿名函数@94`
 
-[源码 94–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L94) · ArrowFunctionExpression
+[源码 94–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L94) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -721,7 +721,7 @@ async 匿名函数@94(...args)
 <a id="s-99-51-99-70"></a>
 ### `回调:test@92:35.回调:f.access.withRead@99:51`
 
-[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L99) · ArrowFunctionExpression
+[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L99) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@92:35 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -740,7 +740,7 @@ async 匿名函数@94(...args)
 <a id="s-103-30-116-1"></a>
 ### `回调:test@103:30`
 
-[源码 103–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L103) · ArrowFunctionExpression
+[源码 103–116 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L103) · ArrowFunctionExpression
 
 验证场景：兼容缺少可选水位的冷观察，有水位时必须校验。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -761,7 +761,7 @@ async 回调:test@103:30(t)
 <a id="s-105-27-109-3"></a>
 ### `回调:test@103:30.匿名函数@105`
 
-[源码 105–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L105) · ArrowFunctionExpression
+[源码 105–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L105) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -782,7 +782,7 @@ async 匿名函数@105(...args)
 <a id="s-110-38-110-48"></a>
 ### `回调:test@103:30.回调:f.access.withRead@110:38`
 
-[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L110) · ArrowFunctionExpression
+[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L110) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@103:30 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -801,7 +801,7 @@ async 匿名函数@105(...args)
 <a id="s-112-29-112-92"></a>
 ### `回调:test@103:30.匿名函数@112`
 
-[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L112) · ArrowFunctionExpression
+[源码 112–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L112) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -822,7 +822,7 @@ async 匿名函数@112(...args)
 <a id="s-113-55-113-65"></a>
 ### `回调:test@103:30.回调:f.access.withRead@113:55`
 
-[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L113) · ArrowFunctionExpression
+[源码 113–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L113) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@103:30 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -841,7 +841,7 @@ async 匿名函数@112(...args)
 <a id="s-118-33-129-1"></a>
 ### `回调:test@118:33`
 
-[源码 118–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L118) · ArrowFunctionExpression
+[源码 118–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L118) · ArrowFunctionExpression
 
 验证场景：回调失败及释放失败均不会泄漏lease或原始诊断。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -862,7 +862,7 @@ async 回调:test@118:33(t)
 <a id="s-120-27-124-3"></a>
 ### `回调:test@118:33.匿名函数@120`
 
-[源码 120–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L120) · ArrowFunctionExpression
+[源码 120–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L120) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -883,7 +883,7 @@ async 匿名函数@120(...args)
 <a id="s-122-34-122-86"></a>
 ### `回调:test@118:33.匿名函数@120.匿名函数@122`
 
-[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L122) · ArrowFunctionExpression
+[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L122) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -908,7 +908,7 @@ async 匿名函数@120(...args)
 <a id="s-125-53-125-94"></a>
 ### `回调:test@118:33.回调:f.access.withRead@125:53`
 
-[源码 125–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L125) · ArrowFunctionExpression
+[源码 125–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L125) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@118:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -933,7 +933,7 @@ async 匿名函数@120(...args)
 <a id="s-131-32-145-1"></a>
 ### `回调:test@131:32`
 
-[源码 131–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L131) · ArrowFunctionExpression
+[源码 131–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L131) · ArrowFunctionExpression
 
 验证场景：同步前缀允许追加，精确切片必须完全匹配当前水位。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -954,7 +954,7 @@ async 回调:test@131:32(t)
 <a id="s-137-27-138-80"></a>
 ### `回调:test@131:32.匿名函数@137`
 
-[源码 137–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L137) · ArrowFunctionExpression
+[源码 137–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L137) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -975,7 +975,7 @@ async 匿名函数@137()
 <a id="s-139-76-139-100"></a>
 ### `回调:test@131:32.回调:f.access.withLiveCut@139:76`
 
-[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L139) · ArrowFunctionExpression
+[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L139) · ArrowFunctionExpression
 
 消费固定日志切面。它属于 回调:test@131:32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -994,7 +994,7 @@ async 匿名函数@137()
 <a id="s-140-77-140-87"></a>
 ### `回调:test@131:32.回调:f.access.withLiveCut@140:77`
 
-[源码 140–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L140) · ArrowFunctionExpression
+[源码 140–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L140) · ArrowFunctionExpression
 
 消费固定日志切面。它属于 回调:test@131:32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1013,7 +1013,7 @@ async 匿名函数@137()
 <a id="s-141-27-142-104"></a>
 ### `回调:test@131:32.匿名函数@141`
 
-[源码 141–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L141) · ArrowFunctionExpression
+[源码 141–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L141) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1034,7 +1034,7 @@ async 匿名函数@141()
 <a id="s-143-75-143-92"></a>
 ### `回调:test@131:32.回调:f.access.withLiveCut@143:75`
 
-[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L143) · ArrowFunctionExpression
+[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L143) · ArrowFunctionExpression
 
 消费固定日志切面。它属于 回调:test@131:32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1053,7 +1053,7 @@ async 匿名函数@141()
 <a id="s-147-44-157-1"></a>
 ### `回调:test@147:44`
 
-[源码 147–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L147) · ArrowFunctionExpression
+[源码 147–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L147) · ArrowFunctionExpression
 
 验证场景：活跃同步拒绝prepared、身份、cursor与继承范围不一致的观察。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1074,7 +1074,7 @@ async 回调:test@147:44(t)
 <a id="s-152-29-153-104"></a>
 ### `回调:test@147:44.匿名函数@152`
 
-[源码 152–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L152) · ArrowFunctionExpression
+[源码 152–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L152) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1095,7 +1095,7 @@ async 匿名函数@152()
 <a id="s-154-57-154-67"></a>
 ### `回调:test@147:44.回调:f.access.withLiveCut@154:57`
 
-[源码 154–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L154) · ArrowFunctionExpression
+[源码 154–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L154) · ArrowFunctionExpression
 
 消费固定日志切面。它属于 回调:test@147:44 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1114,7 +1114,7 @@ async 匿名函数@152()
 <a id="s-159-33-178-1"></a>
 ### `回调:test@159:33`
 
-[源码 159–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L159) · ArrowFunctionExpression
+[源码 159–178 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L159) · ArrowFunctionExpression
 
 验证场景：冷队列串行且最多32项，取消排队项后立即归还名额。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1135,7 +1135,7 @@ async 回调:test@159:33(t)
 <a id="s-161-27-161-152"></a>
 ### `回调:test@159:33.匿名函数@161`
 
-[源码 161–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L161) · ArrowFunctionExpression
+[源码 161–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L161) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1160,7 +1160,7 @@ async 匿名函数@161()
 <a id="s-161-142-161-147"></a>
 ### `回调:test@159:33.匿名函数@161.Symbol.dispose`
 
-[源码 161–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L161) · FunctionExpression
+[源码 161–161 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L161) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1179,7 +1179,7 @@ Symbol.dispose()
 <a id="s-162-47-162-57"></a>
 ### `回调:test@159:33.回调:f.access.withRead@162:47`
 
-[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L162) · ArrowFunctionExpression
+[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L162) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1198,7 +1198,7 @@ Symbol.dispose()
 <a id="s-165-79-165-89"></a>
 ### `回调:test@159:33.回调:f.access.withRead@165:79`
 
-[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L165) · ArrowFunctionExpression
+[源码 165–165 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L165) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1217,7 +1217,7 @@ Symbol.dispose()
 <a id="s-167-44-167-123"></a>
 ### `回调:test@159:33.回调:Array.from@167:44`
 
-[源码 167–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L167) · ArrowFunctionExpression
+[源码 167–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L167) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1239,7 +1239,7 @@ Symbol.dispose()
 <a id="s-167-85-167-95"></a>
 ### `回调:test@159:33.回调:Array.from@167:44.回调:f.access.withRead@167:85`
 
-[源码 167–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L167) · ArrowFunctionExpression
+[源码 167–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L167) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1258,7 +1258,7 @@ Symbol.dispose()
 <a id="s-167-103-167-122"></a>
 ### `回调:test@159:33.回调:Array.from@167:44.回调:f.access.withRead(…).catch@167:103`
 
-[源码 167–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L167) · ArrowFunctionExpression
+[源码 167–167 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L167) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1277,7 +1277,7 @@ Symbol.dispose()
 <a id="s-169-57-169-67"></a>
 ### `回调:test@159:33.回调:f.access.withRead@169:57`
 
-[源码 169–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L169) · ArrowFunctionExpression
+[源码 169–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L169) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1296,7 +1296,7 @@ Symbol.dispose()
 <a id="s-172-56-172-66"></a>
 ### `回调:test@159:33.回调:f.access.withRead@172:56`
 
-[源码 172–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L172) · ArrowFunctionExpression
+[源码 172–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L172) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1315,7 +1315,7 @@ Symbol.dispose()
 <a id="s-172-74-172-93"></a>
 ### `回调:test@159:33.回调:f.access.withRead(…).catch@172:74`
 
-[源码 172–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L172) · ArrowFunctionExpression
+[源码 172–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L172) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 回调:test@159:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1334,7 +1334,7 @@ Symbol.dispose()
 <a id="s-180-41-193-1"></a>
 ### `回调:test@180:41`
 
-[源码 180–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L180) · ArrowFunctionExpression
 
 验证场景：宿主忽略取消时外层及时退出，迟到成功观察恰好释放一次且不执行回调。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1355,7 +1355,7 @@ async 回调:test@180:41(t)
 <a id="s-182-27-182-76"></a>
 ### `回调:test@180:41.匿名函数@182`
 
-[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L182) · ArrowFunctionExpression
+[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L182) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1376,7 +1376,7 @@ async 回调:test@180:41(t)
 <a id="s-185-72-185-98"></a>
 ### `回调:test@180:41.回调:f.access.withRead@185:72`
 
-[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L185) · ArrowFunctionExpression
+[源码 185–185 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L185) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@180:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1395,7 +1395,7 @@ async 回调:test@180:41(t)
 <a id="s-190-69-190-87"></a>
 ### `回调:test@180:41.Symbol.dispose`
 
-[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L190) · FunctionExpression
+[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L190) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1414,7 +1414,7 @@ Symbol.dispose()
 <a id="s-195-32-206-1"></a>
 ### `回调:test@195:32`
 
-[源码 195–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L195) · ArrowFunctionExpression
+[源码 195–206 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L195) · ArrowFunctionExpression
 
 验证场景：宿主迟到拒绝仍被观察，卸载不等待忽略取消的宿主。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1435,7 +1435,7 @@ async 回调:test@195:32(t)
 <a id="s-197-27-197-76"></a>
 ### `回调:test@195:32.匿名函数@197`
 
-[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L197) · ArrowFunctionExpression
+[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L197) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1456,7 +1456,7 @@ async 回调:test@195:32(t)
 <a id="s-198-48-198-58"></a>
 ### `回调:test@195:32.回调:f.access.withRead@198:48`
 
-[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L198) · ArrowFunctionExpression
+[源码 198–198 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L198) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@195:32 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1475,7 +1475,7 @@ async 回调:test@195:32(t)
 <a id="s-208-38-222-1"></a>
 ### `回调:test@208:38`
 
-[源码 208–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L208) · ArrowFunctionExpression
+[源码 208–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L208) · ArrowFunctionExpression
 
 验证场景：回调期间取消立即释放当前lease，后续回调不能再访问门面。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1496,7 +1496,7 @@ async 回调:test@208:38(t)
 <a id="s-211-69-213-3"></a>
 ### `回调:test@208:38.回调:f.access.withRead@211:69`
 
-[源码 211–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L211) · ArrowFunctionExpression
+[源码 211–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L211) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@208:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1517,7 +1517,7 @@ async 回调:f.access.withRead@211:69(view)
 <a id="s-219-16-219-47"></a>
 ### `回调:test@208:38.回调:assert.throws@219:16`
 
-[源码 219–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L219) · ArrowFunctionExpression
+[源码 219–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L219) · ArrowFunctionExpression
 
 执行 assert.throws 在此位置委托的工作。它属于 回调:test@208:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1538,7 +1538,7 @@ async 回调:f.access.withRead@211:69(view)
 <a id="s-224-27-233-1"></a>
 ### `回调:test@224:27`
 
-[源码 224–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L224) · ArrowFunctionExpression
+[源码 224–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L224) · ArrowFunctionExpression
 
 验证场景：服务替换时拒绝旧观察并释放lease。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1559,7 +1559,7 @@ async 回调:test@224:27(t)
 <a id="s-226-27-230-3"></a>
 ### `回调:test@224:27.匿名函数@226`
 
-[源码 226–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L226) · ArrowFunctionExpression
+[源码 226–230 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L226) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1580,7 +1580,7 @@ async 匿名函数@226(...args)
 <a id="s-231-53-231-63"></a>
 ### `回调:test@224:27.回调:f.access.withRead@231:53`
 
-[源码 231–231 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L231) · ArrowFunctionExpression
+[源码 231–231 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L231) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@224:27 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1599,7 +1599,7 @@ async 匿名函数@226(...args)
 <a id="s-235-30-253-1"></a>
 ### `回调:test@235:30`
 
-[源码 235–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L235) · ArrowFunctionExpression
+[源码 235–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L235) · ArrowFunctionExpression
 
 验证场景：宿主能力fiber卸载会取消尚未完成的观察。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1620,7 +1620,7 @@ async 回调:test@235:30(t)
 <a id="s-237-58-240-3"></a>
 ### `回调:test@235:30.apply`
 
-[源码 237–240 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L237) · FunctionExpression
+[源码 237–240 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L237) · FunctionExpression
 
 将已经验证的候选应用到当前模块拥有的投影。
 
@@ -1641,7 +1641,7 @@ apply(scope)
 <a id="s-239-46-239-92"></a>
 ### `回调:test@235:30.apply.observeSession`
 
-[源码 239–239 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L239) · FunctionExpression
+[源码 239–239 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L239) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -1662,7 +1662,7 @@ observeSession()
 <a id="s-243-10-243-76"></a>
 ### `回调:test@235:30.回调:t.after@243:10`
 
-[源码 243–243 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L243) · ArrowFunctionExpression
+[源码 243–243 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L243) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@235:30 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1683,7 +1683,7 @@ async 回调:t.after@243:10()
 <a id="s-244-46-244-56"></a>
 ### `回调:test@235:30.回调:access.withRead@244:46`
 
-[源码 244–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L244) · ArrowFunctionExpression
+[源码 244–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L244) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@235:30 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1702,7 +1702,7 @@ async 回调:t.after@243:10()
 <a id="s-249-69-249-87"></a>
 ### `回调:test@235:30.Symbol.dispose`
 
-[源码 249–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L249) · FunctionExpression
+[源码 249–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L249) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1721,7 +1721,7 @@ Symbol.dispose()
 <a id="s-255-31-269-1"></a>
 ### `回调:test@255:31`
 
-[源码 255–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L255) · ArrowFunctionExpression
+[源码 255–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L255) · ArrowFunctionExpression
 
 验证场景：项目身份保持宿主优先级、真实路径与旧导出一致。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1742,7 +1742,7 @@ async 回调:test@255:31(t)
 <a id="s-257-10-257-63"></a>
 ### `回调:test@255:31.回调:t.after@257:10`
 
-[源码 257–257 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L257) · ArrowFunctionExpression
+[源码 257–257 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L257) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@255:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1763,7 +1763,7 @@ async 回调:test@255:31(t)
 <a id="s-260-23-260-118"></a>
 ### `回调:test@255:31.get`
 
-[源码 260–260 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L260) · FunctionExpression
+[源码 260–260 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L260) · FunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1784,7 +1784,7 @@ get(received)
 <a id="s-262-40-264-3"></a>
 ### `回调:test@255:31.serviceFor`
 
-[源码 262–264 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L262) · FunctionExpression
+[源码 262–264 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L262) · FunctionExpression
 
 内部辅助声明 serviceFor，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -1806,7 +1806,7 @@ serviceFor(received, name)
 <a id="s-271-28-277-1"></a>
 ### `回调:test@271:28`
 
-[源码 271–277 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L271) · ArrowFunctionExpression
+[源码 271–277 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L271) · ArrowFunctionExpression
 
 验证场景：未知宿主读取错误归一化，不向外暴露正文。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1827,7 +1827,7 @@ async 回调:test@271:28(t)
 <a id="s-273-27-273-80"></a>
 ### `回调:test@271:28.匿名函数@273`
 
-[源码 273–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L273) · ArrowFunctionExpression
+[源码 273–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L273) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1852,7 +1852,7 @@ async 匿名函数@273()
 <a id="s-274-53-274-63"></a>
 ### `回调:test@271:28.回调:f.access.withRead@274:53`
 
-[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L274) · ArrowFunctionExpression
+[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L274) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@271:28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1871,7 +1871,7 @@ async 匿名函数@273()
 <a id="s-274-66-274-148"></a>
 ### `回调:test@271:28.回调:assert.rejects@274:66`
 
-[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L274) · ArrowFunctionExpression
+[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L274) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@271:28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1892,7 +1892,7 @@ async 匿名函数@273()
 <a id="s-275-27-275-140"></a>
 ### `回调:test@271:28.匿名函数@275`
 
-[源码 275–275 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L275) · ArrowFunctionExpression
+[源码 275–275 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L275) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1917,7 +1917,7 @@ async 匿名函数@275()
 <a id="s-276-53-276-63"></a>
 ### `回调:test@271:28.回调:f.access.withRead@276:53`
 
-[源码 276–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L276) · ArrowFunctionExpression
+[源码 276–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L276) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@271:28 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1936,7 +1936,7 @@ async 匿名函数@275()
 <a id="s-280-38-302-1"></a>
 ### `回调:test@280:38`
 
-[源码 280–302 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L280) · ArrowFunctionExpression
+[源码 280–302 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L280) · ArrowFunctionExpression
 
 验证场景：运行中的冷观察取消后仍占准入槽，直到忽略取消的宿主真正返回。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1957,7 +1957,7 @@ async 回调:test@280:38(t)
 <a id="s-284-27-288-3"></a>
 ### `回调:test@280:38.匿名函数@284`
 
-[源码 284–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L284) · ArrowFunctionExpression
+[源码 284–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L284) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1979,7 +1979,7 @@ async 回调:test@280:38(t)
 <a id="s-290-71-290-81"></a>
 ### `回调:test@280:38.回调:f.access.withRead@290:71`
 
-[源码 290–290 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L290) · ArrowFunctionExpression
+[源码 290–290 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L290) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@280:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1998,7 +1998,7 @@ async 回调:test@280:38(t)
 <a id="s-295-49-295-63"></a>
 ### `回调:test@280:38.回调:f.access.withRead@295:49`
 
-[源码 295–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L295) · ArrowFunctionExpression
+[源码 295–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L295) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 回调:test@280:38 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2017,7 +2017,7 @@ async 回调:test@280:38(t)
 <a id="s-299-70-299-88"></a>
 ### `回调:test@280:38.Symbol.dispose`
 
-[源码 299–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L299) · FunctionExpression
+[源码 299–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L299) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -2036,7 +2036,7 @@ Symbol.dispose()
 <a id="s-304-31-311-1"></a>
 ### `回调:test@304:31`
 
-[源码 304–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L304) · ArrowFunctionExpression
+[源码 304–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L304) · ArrowFunctionExpression
 
 验证场景：项目解析及活跃观察的宿主异常只暴露稳定错误码。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2057,7 +2057,7 @@ async 回调:test@304:31(t)
 <a id="s-307-50-307-124"></a>
 ### `回调:test@304:31.回调:assert.rejects@307:50`
 
-[源码 307–307 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L307) · ArrowFunctionExpression
+[源码 307–307 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L307) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@304:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2078,7 +2078,7 @@ async 回调:test@304:31(t)
 <a id="s-308-27-308-75"></a>
 ### `回调:test@304:31.匿名函数@308`
 
-[源码 308–308 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L308) · ArrowFunctionExpression
+[源码 308–308 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L308) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -2103,7 +2103,7 @@ async 匿名函数@308()
 <a id="s-309-85-309-95"></a>
 ### `回调:test@304:31.回调:f.access.withLiveCut@309:85`
 
-[源码 309–309 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L309) · ArrowFunctionExpression
+[源码 309–309 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L309) · ArrowFunctionExpression
 
 消费固定日志切面。它属于 回调:test@304:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2122,7 +2122,7 @@ async 匿名函数@308()
 <a id="s-310-4-310-86"></a>
 ### `回调:test@304:31.回调:assert.rejects@310:4`
 
-[源码 310–310 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-access.test.mjs#L310) · ArrowFunctionExpression
+[源码 310–310 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.20.0/tests/session-access.test.mjs#L310) · ArrowFunctionExpression
 
 执行 assert.rejects 在此位置委托的工作。它属于 回调:test@304:31 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

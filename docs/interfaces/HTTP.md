@@ -49,9 +49,12 @@ policy 的字段、枚举与默认值见 [配置](CONFIGURATION.md)。quota 只�
 |---|---|---|
 | `/vctx/page-versions` GET | session，加 page_id 或 path，二选一；拒绝其他字段 | items，最多32个固定 ref 与版本标签 |
 | `/vctx/page-preview` GET | session、page_id、version、offset可选 | result：固定页版本正文片段 |
+| `/vctx/request-page` GET | session、capture（UUID）、page（request-page-N/request-N/request-tools）、offset、limit可选 | result：该会话捕获的完整脱敏原文片段；仅内存保留，默认单段最多32768码点 |
 | 同上 | session、ref、offset可选；不能同时传 page_id/version | result：对应固定来源正文片段 |
 
 page_id 为32位小写十六进制，version 为正安全整数，offset 为非负安全整数。旧式 page_id/version 查询的数字字符串还受位数限制。path 必须非空且不超过1024字符。预览每次最多4096码点，并受各来源自身完整响应限制。
+
+`/vctx/request-page` 只接受本机同源 GET；session、捕获 UUID 与会话必须匹配，重复/未知参数、非法页标识或越界 limit（1–32768）返回400，不存在、已逐出或不属于该会话返回404，不泄露正文。该读取不经过模型工具上下文，也不进入 dashboard；完整原文只保存在插件进程内存闭包，重启后需由新的主请求重新捕获。
 
 ref 入口支持 page、resource、history、result、summary、stage、evidence 的实现分支。未知或不支持引用拒绝读取。历史预览的 offset 属于消息阅读投影；不能拿它继续模型 `history_read` 的原始 JSON 偏移。
 
