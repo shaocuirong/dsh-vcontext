@@ -6,7 +6,9 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { Context } from '@deepseek-ai/cordis';
-import { SessionStore } from '@deepseek-ai/dsh-session';
+import { SessionDataService, ArraySessionData } from '@deepseek-ai/dsh-session-data';
+import { buildSessionHeader, checkSessionLog } from '@deepseek-ai/dsh-session';
+import { SessionStore as RuntimeSessionStore } from '@deepseek-ai/dsh-session-store';
 import { createTransport } from '../adapter/transport.mjs';
 import { createHistoryArchive } from '../adapter/history-archive.mjs';
 import { createLiveContext } from '../adapter/live-context.mjs';
@@ -21,8 +23,36 @@ import { createEvidenceDirectory } from '../adapter/evidence-directory.mjs';
 import { createContextCatalog } from '../adapter/control/catalog.mjs';
 import { markAgentLoopRequest } from '@deepseek-ai/dsh-llm';
 
+// DSH 0.3：SessionStore 迁到 @deepseek-ai/dsh-session-store，新建会话要走 ctx.sessionData ->
+// prepare/enter/announce。预览保持纯内存、零落盘：下面是与 tests/session-fixture.mjs 相同的
+// 0.3 真实生命周期原语（ArraySessionData + 内存 SessionData 服务），不依赖测试目录。
+class PreviewSessionDataService extends SessionDataService {
+  async createData(header, options) {
+    const { seed, inheritedEventCount } = options;
+    return new ArraySessionData(checkSessionLog(header.id, header, seed, inheritedEventCount, 'snapshot'), this);
+  }
+  async open() { throw new Error('dashboard preview is in-memory only'); }
+}
+
+class PreviewSessionStore extends RuntimeSessionStore {
+  constructor(ctx) {
+    const sessionData = new PreviewSessionDataService(ctx);
+    super(ctx);
+    this.sessionData = sessionData;
+  }
+  create(id, { meta } = {}) {
+    const header = buildSessionHeader(id, meta);
+    const data = new ArraySessionData(checkSessionLog(id, header, undefined, undefined, 'snapshot'), this.sessionData);
+    const session = this.prepare(data, { mode: 'create' });
+    void data.flush();
+    this.enter(session);
+    this.announce(session);
+    return session;
+  }
+}
+
 const directory = await mkdtemp(join(tmpdir(), 'vctx-dashboard-preview-'));
-const root = new Context(), sessions = new SessionStore(root);
+const root = new Context(), sessions = new PreviewSessionStore(root);
 const settings = { dbPath: join(directory, 'preview.db'), namespace: 'ui-preview', budget: 65536,
   python: process.env.VCTX_PYTHON ?? 'python', transport: 'service' };
 const transport = createTransport(settings);
@@ -142,3 +172,9 @@ async function close() {
 }
 process.once('SIGINT', () => close().finally(() => process.exit()));
 process.once('SIGTERM', () => close().finally(() => process.exit()));
+// Windows 上 child.kill/SIGTERM 会直接终止进程而不触发信号处理器；自动化回归通过 IPC
+// 请求一次完整的 close()，确保临时数据库被删除且应用可以正常退出。
+if (process.connected) process.on('message', message => {
+  if (message !== 'vctx-preview-shutdown') return;
+  close().then(() => process.exit(0), error => { console.error(error); process.exit(1); });
+});
