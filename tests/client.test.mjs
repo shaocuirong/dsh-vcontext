@@ -114,3 +114,27 @@ test('重复工具标题显示来源序号，大小未知的页仍可从列表�
   assert.ok(row); row.props.onClick(); tree = await r.render(render);
   assert.match(text(tree), /固定来源正文/); assert.match(decodeURIComponent(calls[0]), /history\/aaaaaaaaaaaaaaaa\/11/);
 });
+
+test('虚拟上下文按驻留层显示插件页类别，检查器标签一致，无层历史页保持原逻辑', async () => {
+  const r = renderer(), client = await load(r.React);
+  globalThis.fetch = async () => ({ ok: true, json: async () => ({ ok: true, result: { content: '固定来源正文', has_more: false } }) });
+  const pages = [
+    { id: 'page-core', kind: 'page', source_type: 'plugin', tier: 'core', title: '核心目标', bytes: 10, injection: 'unknown' },
+    { id: 'page-working', kind: 'page', source_type: 'plugin', tier: 'working', title: '当前工作', bytes: 20, injection: 'unknown' },
+    { id: 'page-archive', kind: 'page', source_type: 'plugin', tier: 'archive', title: '旧归档', bytes: 30, injection: 'unknown' },
+    { id: 'page-history', kind: 'page', source_type: 'history', title: '无层历史', bytes: 40, injection: 'unknown' },
+  ];
+  const render = () => client.ContextCanvas({ sessionId: 's', pages, initialMode: 'virtual' });
+  let tree = await r.render(render);
+  for (const [title, label] of [['核心目标', '核心页'], ['当前工作', '工作页'], ['旧归档', '归档页'], ['无层历史', '历史归档']]) {
+    const tile = find(tree, n => n.type === 'button' && n.props.title === title);
+    assert.ok(tile, `缺少页面块 ${title}`);
+    assert.equal(text(find(tile, n => n.props.className === 'cv-tile-subtitle')), label);
+    tile.props.onClick(); tree = await r.render(render);
+    const body = find(find(tree, n => n.type === 'aside'), n => n.props.className === 'cv-inspector-body');
+    assert.ok(body, `缺少检查器 ${title}`);
+    assert.equal(text(find(body, n => n.props.className === 'cv-label')), label);
+    const meta = find(body, n => n.props.className === 'cv-inspector-meta');
+    assert.ok(meta.props.children.map(row => text(row)).includes(`来源 ${label}`), `检查器来源应为 ${label}`);
+  }
+});

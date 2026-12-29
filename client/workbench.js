@@ -4,7 +4,8 @@ import { windowMeter } from './window-meter.js';
 
 const forms = { raw: '原文', reference: '引用', summary: '摘要', absent: '未注入', unknown: '注入未知' };
 const colors = { raw: 'var(--cv-raw)', reference: 'var(--cv-reference)', summary: 'var(--cv-summary)', unknown: 'var(--cv-history)', absent: 'var(--cv-soft)' };
-const sourceName = page => page.type === 'request' ? '捕获请求' : page.type === 'category' ? '窗口分类' : page.kind === 'resource' ? '项目资源' : page.source_type === 'history' ? '历史归档' : page.source_type === 'result' ? '工具结果' : '工作页';
+const tierNames = { core: '核心页', working: '工作页', archive: '归档页' };
+const sourceName = page => page.type === 'request' ? '捕获请求' : page.type === 'category' ? '窗口分类' : page.kind === 'resource' ? '项目资源' : page.source_type === 'history' ? '历史归档' : page.source_type === 'result' ? '工具结果' : page.source_type && page.source_type !== 'plugin' ? '工作页' : Object.hasOwn(tierNames, page.tier) ? tierNames[page.tier] : '工作页';
 const pageTitle = page => {
   const fullTitle = page.title || page.path || sourceName(page);
   const title = Array.from(fullTitle).length > 40 ? Array.from(fullTitle).slice(0, 40).join('') + '…' : fullTitle;
