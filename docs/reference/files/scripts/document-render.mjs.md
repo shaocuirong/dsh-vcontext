@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs)
 
 ## 这个文件解决什么问题
 
@@ -88,7 +88,7 @@
 <a id="s-5-15-5-83"></a>
 ### `escape`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L5) · ArrowFunctionExpression
 
 转义 Markdown 表格分隔符和换行。
 
@@ -109,7 +109,7 @@ escape(text)
 <a id="s-6-15-6-65"></a>
 ### `inline`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L6) · ArrowFunctionExpression
 
 生成可安全嵌入表格的行内代码文本。
 
@@ -130,7 +130,7 @@ inline(text)
 <a id="s-7-14-8-97"></a>
 ### `short`
 
-[源码 7–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L7) · ArrowFunctionExpression
+[源码 7–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L7) · ArrowFunctionExpression
 
 生成有界的短文本表示。
 
@@ -152,7 +152,7 @@ short(text, size = 240)
 <a id="s-9-13-9-74"></a>
 ### `link`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L9) · ArrowFunctionExpression
 
 计算参考页到目标文件的相对链接。
 
@@ -174,7 +174,7 @@ link(from, target)
 <a id="s-10-16-10-57"></a>
 ### `pageFor`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L10) · ArrowFunctionExpression
 
 把仓库文件路径映射成对应生成参考页路径。
 
@@ -193,7 +193,7 @@ pageFor(path)
 <a id="s-11-15-11-94"></a>
 ### `anchor`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L11) · ArrowFunctionExpression
 
 为声明生成包含起止行列的唯一页内锚点，避免同一行嵌套函数重名。
 
@@ -212,7 +212,7 @@ anchor(symbol)
 <a id="s-12-19-12-117"></a>
 ### `symbolLink`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L12) · ArrowFunctionExpression
 
 生成到方法固定行区间锚点的链接。
 
@@ -235,7 +235,7 @@ symbolLink(from, path, symbol)
 <a id="s-14-0-32-1"></a>
 ### `filePurpose`
 
-[源码 14–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L14) · FunctionDeclaration
+[源码 14–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L14) · FunctionDeclaration
 
 选择当前文件的人工中文职责说明，缺少必要说明时失败。
 
@@ -272,7 +272,7 @@ filePurpose(file)
 <a id="s-18-45-18-116"></a>
 ### `filePurpose.回调:Object.entries(…).find@18:45`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L18) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 filePurpose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -293,7 +293,7 @@ filePurpose(file)
 <a id="s-19-36-19-98"></a>
 ### `filePurpose.回调:Object.entries(…).find@19:36`
 
-[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L19) · ArrowFunctionExpression
+[源码 19–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L19) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 filePurpose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -314,7 +314,7 @@ filePurpose(file)
 <a id="s-34-0-59-1"></a>
 ### `purpose`
 
-[源码 34–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L34) · FunctionDeclaration
+[源码 34–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L34) · FunctionDeclaration
 
 组合具体方法说明、测试场景或回调上下文解释。
 
@@ -353,7 +353,7 @@ purpose(file, symbol)
 <a id="s-61-0-74-1"></a>
 ### `papersFor`
 
-[源码 61–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L61) · FunctionDeclaration
+[源码 61–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L61) · FunctionDeclaration
 
 把源文件对应到已核对的设计论文条目，明确只作相关研究导航。
 
@@ -378,7 +378,7 @@ papersFor(path)
 <a id="s-76-0-80-1"></a>
 ### `parameterNames`
 
-[源码 76–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L76) · FunctionDeclaration
+[源码 76–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L76) · FunctionDeclaration
 
 从签名文本中提取需要解释的参数标识符；不推断运行时类型。
 
@@ -399,7 +399,7 @@ parameterNames(param)
 <a id="s-78-12-78-82"></a>
 ### `parameterNames.回调:[...new Set(param.match(/[A-Za-z_$][\w$]*/gu) ?? [])].filter@78:12`
 
-[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L78) · ArrowFunctionExpression
+[源码 78–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L78) · ArrowFunctionExpression
 
 筛选保留项。它属于 parameterNames 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -420,7 +420,7 @@ parameterNames(param)
 <a id="s-79-12-79-38"></a>
 ### `parameterNames.回调:[...new Set(param.match(/[A-Za-z_$][\w$]*/gu) ?? [])].filter(…).filter@79:12`
 
-[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L79) · ArrowFunctionExpression
+[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L79) · ArrowFunctionExpression
 
 筛选保留项。它属于 parameterNames 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -441,7 +441,7 @@ parameterNames(param)
 <a id="s-82-0-89-1"></a>
 ### `returns`
 
-[源码 82–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L82) · FunctionDeclaration
+[源码 82–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L82) · FunctionDeclaration
 
 整理静态返回路径，区分类、回调和普通返回。
 
@@ -468,7 +468,7 @@ returns(symbol)
 <a id="s-85-42-88-3"></a>
 ### `returns.回调:[...new Set(symbol.returns)].map@85:42`
 
-[源码 85–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L85) · ArrowFunctionExpression
+[源码 85–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L85) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 returns 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -494,7 +494,7 @@ returns(symbol)
 <a id="s-91-0-108-1"></a>
 ### `method`
 
-[源码 91–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L91) · FunctionDeclaration
+[源码 91–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L91) · FunctionDeclaration
 
 封装受只读视图检查约束的宿主方法。
 
@@ -518,7 +518,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-92-66-96-3"></a>
 ### `method.回调:symbol.params.map@92:66`
 
-[源码 92–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L92) · ArrowFunctionExpression
+[源码 92–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L92) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 method 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -540,7 +540,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-94-30-94-117"></a>
 ### `method.回调:symbol.params.map@92:66.回调:names.map@94:30`
 
-[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L94) · ArrowFunctionExpression
+[源码 94–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L94) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 method 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -561,7 +561,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-101-86-101-99"></a>
 ### `method.回调:returns(…).map@101:86`
 
-[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L101) · ArrowFunctionExpression
+[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L101) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 method 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -580,7 +580,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-102-101-102-122"></a>
 ### `method.回调:symbol.returnShapes.map@102:101`
 
-[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L102) · ArrowFunctionExpression
+[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L102) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 method 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -601,7 +601,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-105-25-105-58"></a>
 ### `method.回调:symbol.errors.map@105:25`
 
-[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L105) · ArrowFunctionExpression
+[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L105) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 method 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -622,7 +622,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-106-67-106-93"></a>
 ### `method.回调:symbol.calls.map@106:67`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L106) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 method 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -643,7 +643,7 @@ method(file, symbol, page, sourceBase)
 <a id="s-110-7-221-1"></a>
 ### `renderReference`
 
-[源码 110–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L110) · FunctionDeclaration
+[源码 110–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L110) · FunctionDeclaration
 
 将源码清点和人工说明生成完整参考输出。
 
@@ -669,7 +669,7 @@ async renderReference(files, root)
 <a id="s-114-29-114-59"></a>
 ### `renderReference.回调:files.reduce@114:29`
 
-[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L114) · ArrowFunctionExpression
+[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L114) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -689,7 +689,7 @@ async renderReference(files, root)
 <a id="s-122-39-122-125"></a>
 ### `renderReference.回调:file.imports.flatMap@122:39`
 
-[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L122) · ArrowFunctionExpression
+[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L122) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -710,7 +710,7 @@ async renderReference(files, root)
 <a id="s-122-115-122-124"></a>
 ### `renderReference.回调:file.imports.flatMap@122:39.回调:[...value.matchAll(/(?:from\s+&#124;import\s*)['"]([^'"]+)['"]/gu)].map@122:115`
 
-[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L122) · ArrowFunctionExpression
+[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L122) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -729,7 +729,7 @@ async renderReference(files, root)
 <a id="s-123-14-123-44"></a>
 ### `renderReference.回调:file.imports.flatMap(…).filter@123:14`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L123) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -750,7 +750,7 @@ async renderReference(files, root)
 <a id="s-123-50-123-100"></a>
 ### `renderReference.回调:file.imports.flatMap(…).filter(…).map@123:50`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L123) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -771,7 +771,7 @@ async renderReference(files, root)
 <a id="s-128-78-128-153"></a>
 ### `renderReference.回调:papersFor(…).map@128:78`
 
-[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L128) · ArrowFunctionExpression
+[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L128) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -792,7 +792,7 @@ async renderReference(files, root)
 <a id="s-131-45-131-86"></a>
 ### `renderReference.回调:file.imports.map@131:45`
 
-[源码 131–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L131) · ArrowFunctionExpression
+[源码 131–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L131) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -813,7 +813,7 @@ async renderReference(files, root)
 <a id="s-132-59-132-107"></a>
 ### `renderReference.回调:[...new Set(links)].map@132:59`
 
-[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L132) · ArrowFunctionExpression
+[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L132) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -834,7 +834,7 @@ async renderReference(files, root)
 <a id="s-134-70-134-91"></a>
 ### `renderReference.回调:file.headings.map@134:70`
 
-[源码 134–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L134) · ArrowFunctionExpression
+[源码 134–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L134) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -853,7 +853,7 @@ async renderReference(files, root)
 <a id="s-135-72-135-101"></a>
 ### `renderReference.回调:file.tests.map@135:72`
 
-[源码 135–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L135) · ArrowFunctionExpression
+[源码 135–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L135) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -874,7 +874,7 @@ async renderReference(files, root)
 <a id="s-138-26-138-96"></a>
 ### `renderReference.回调:file.symbols.map@138:26`
 
-[源码 138–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L138) · ArrowFunctionExpression
+[源码 138–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L138) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -895,7 +895,7 @@ async renderReference(files, root)
 <a id="s-139-26-139-74"></a>
 ### `renderReference.回调:file.symbols.map@139:26`
 
-[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L139) · ArrowFunctionExpression
+[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L139) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -916,7 +916,7 @@ async renderReference(files, root)
 <a id="s-142-101-142-206"></a>
 ### `renderReference.回调:file.symbols.map@142:101`
 
-[源码 142–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L142) · ArrowFunctionExpression
+[源码 142–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L142) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -935,7 +935,7 @@ async renderReference(files, root)
 <a id="s-157-87-157-129"></a>
 ### `renderReference.回调:Object.entries(…).filter@157:87`
 
-[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L157) · ArrowFunctionExpression
+[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L157) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -956,7 +956,7 @@ async renderReference(files, root)
 <a id="s-157-136-157-170"></a>
 ### `renderReference.回调:Object.entries(…).filter(…).sort@157:136`
 
-[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L157) · ArrowFunctionExpression
+[源码 157–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L157) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -976,7 +976,7 @@ async renderReference(files, root)
 <a id="s-159-21-159-169"></a>
 ### `renderReference.回调:members.map@159:21`
 
-[源码 159–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L159) · ArrowFunctionExpression
+[源码 159–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L159) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -997,7 +997,7 @@ async renderReference(files, root)
 <a id="s-162-37-162-91"></a>
 ### `renderReference.回调:files.flatMap@162:37`
 
-[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L162) · ArrowFunctionExpression
+[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L162) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1018,7 +1018,7 @@ async renderReference(files, root)
 <a id="s-162-62-162-90"></a>
 ### `renderReference.回调:files.flatMap@162:37.回调:file.symbols.map@162:62`
 
-[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L162) · ArrowFunctionExpression
+[源码 162–162 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L162) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1037,7 +1037,7 @@ async renderReference(files, root)
 <a id="s-171-19-171-157"></a>
 ### `renderReference.回调:batch.map@171:19`
 
-[源码 171–171 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L171) · ArrowFunctionExpression
+[源码 171–171 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L171) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1058,7 +1058,7 @@ async renderReference(files, root)
 <a id="s-176-20-176-41"></a>
 ### `renderReference.回调:files.filter@176:20`
 
-[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L176) · ArrowFunctionExpression
+[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L176) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1077,7 +1077,7 @@ async renderReference(files, root)
 <a id="s-176-47-176-156"></a>
 ### `renderReference.回调:files.filter(…).map@176:47`
 
-[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L176) · ArrowFunctionExpression
+[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L176) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1098,7 +1098,7 @@ async renderReference(files, root)
 <a id="s-201-46-201-72"></a>
 ### `renderReference.回调:files.filter@201:46`
 
-[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L201) · ArrowFunctionExpression
+[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L201) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1117,7 +1117,7 @@ async renderReference(files, root)
 <a id="s-201-82-201-153"></a>
 ### `renderReference.回调:files.filter(…).flatMap@201:82`
 
-[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L201) · ArrowFunctionExpression
+[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L201) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1138,7 +1138,7 @@ async renderReference(files, root)
 <a id="s-201-104-201-131"></a>
 ### `renderReference.回调:files.filter(…).flatMap@201:82.回调:f.symbols.filter@201:104`
 
-[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L201) · ArrowFunctionExpression
+[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L201) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1157,7 +1157,7 @@ async renderReference(files, root)
 <a id="s-201-137-201-152"></a>
 ### `renderReference.回调:files.filter(…).flatMap@201:82.回调:f.symbols.filter(…).map@201:137`
 
-[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L201) · ArrowFunctionExpression
+[源码 201–201 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L201) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1176,7 +1176,7 @@ async renderReference(files, root)
 <a id="s-202-21-202-88"></a>
 ### `renderReference.回调:files.filter@202:21`
 
-[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L202) · ArrowFunctionExpression
+[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L202) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1197,7 +1197,7 @@ async renderReference(files, root)
 <a id="s-202-98-202-158"></a>
 ### `renderReference.回调:files.filter(…).flatMap@202:98`
 
-[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L202) · ArrowFunctionExpression
+[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L202) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1218,7 +1218,7 @@ async renderReference(files, root)
 <a id="s-202-120-202-139"></a>
 ### `renderReference.回调:files.filter(…).flatMap@202:98.回调:f.symbols.filter@202:120`
 
-[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L202) · ArrowFunctionExpression
+[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L202) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1237,7 +1237,7 @@ async renderReference(files, root)
 <a id="s-202-145-202-157"></a>
 ### `renderReference.回调:files.filter(…).flatMap@202:98.回调:f.symbols.filter(…).map@202:145`
 
-[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L202) · ArrowFunctionExpression
+[源码 202–202 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L202) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1256,7 +1256,7 @@ async renderReference(files, root)
 <a id="s-203-34-203-108"></a>
 ### `renderReference.回调:files.filter@203:34`
 
-[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L203) · ArrowFunctionExpression
+[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L203) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1275,7 +1275,7 @@ async renderReference(files, root)
 <a id="s-203-118-203-178"></a>
 ### `renderReference.回调:files.filter(…).flatMap@203:118`
 
-[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L203) · ArrowFunctionExpression
+[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L203) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1296,7 +1296,7 @@ async renderReference(files, root)
 <a id="s-203-140-203-159"></a>
 ### `renderReference.回调:files.filter(…).flatMap@203:118.回调:f.symbols.filter@203:140`
 
-[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L203) · ArrowFunctionExpression
+[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L203) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1315,7 +1315,7 @@ async renderReference(files, root)
 <a id="s-203-165-203-177"></a>
 ### `renderReference.回调:files.filter(…).flatMap@203:118.回调:f.symbols.filter(…).map@203:165`
 
-[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L203) · ArrowFunctionExpression
+[源码 203–203 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L203) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1334,7 +1334,7 @@ async renderReference(files, root)
 <a id="s-207-159-207-187"></a>
 ### `renderReference.回调:matched.map@207:159`
 
-[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L207) · ArrowFunctionExpression
+[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L207) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1355,7 +1355,7 @@ async renderReference(files, root)
 <a id="s-207-216-207-254"></a>
 ### `renderReference.回调:matched.map@207:216`
 
-[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L207) · ArrowFunctionExpression
+[源码 207–207 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L207) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1376,7 +1376,7 @@ async renderReference(files, root)
 <a id="s-212-34-212-69"></a>
 ### `renderReference.回调:files.filter@212:34`
 
-[源码 212–212 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L212) · ArrowFunctionExpression
+[源码 212–212 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L212) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1397,7 +1397,7 @@ async renderReference(files, root)
 <a id="s-213-40-213-239"></a>
 ### `renderReference.回调:file.symbols.filter@213:40`
 
-[源码 213–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-render.mjs#L213) · ArrowFunctionExpression
+[源码 213–213 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-render.mjs#L213) · ArrowFunctionExpression
 
 筛选保留项。它属于 renderReference 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

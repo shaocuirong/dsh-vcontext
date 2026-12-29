@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs)
 
 ## 这个文件解决什么问题
 
@@ -40,7 +40,7 @@
 <a id="s-7-20-7-93"></a>
 ### `unavailable`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L7) · ArrowFunctionExpression
 
 生成明确的能力或计量不可用结果，避免用零值冒充已测量。
 
@@ -59,7 +59,7 @@ unavailable(reason)
 <a id="s-10-7-37-1"></a>
 ### `measureAdmission`
 
-[源码 10–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L10) · FunctionDeclaration
+[源码 10–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L10) · FunctionDeclaration
 
 根据宿主计量与候选请求测量可用输入容量。
 
@@ -91,7 +91,7 @@ measureAdmission(ctx, session, options = {}, { enabled = true, integration = tru
 <a id="s-39-7-98-1"></a>
 ### `createRequestAdmission`
 
-[源码 39–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L39) · FunctionDeclaration
+[源码 39–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L39) · FunctionDeclaration
 
 创建请求准入检查及最近一次观察记录。
 
@@ -117,7 +117,7 @@ createRequestAdmission(ctx, { enabled = true, integration = true, diagnostics } 
 <a id="s-42-2-46-3"></a>
 ### `createRequestAdmission.remember`
 
-[源码 42–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L42) · FunctionDeclaration
+[源码 42–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L42) · FunctionDeclaration
 
 保存本模块可重用的观察或缓存，并遵守容量边界。
 
@@ -139,7 +139,7 @@ remember(id, state)
 <a id="s-47-69-68-3"></a>
 ### `createRequestAdmission.回调:ctx.on@47:69`
 
-[源码 47–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L47) · ArrowFunctionExpression
+[源码 47–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L47) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createRequestAdmission 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -165,7 +165,7 @@ remember(id, state)
 <a id="s-55-26-55-61"></a>
 ### `createRequestAdmission.回调:ctx.on@47:69.回调:derived.every@55:26`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L55) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 createRequestAdmission 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -185,7 +185,7 @@ remember(id, state)
 <a id="s-70-10-70-89"></a>
 ### `createRequestAdmission.status`
 
-[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L70) · FunctionExpression
+[源码 70–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L70) · FunctionExpression
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -206,7 +206,7 @@ status(id)
 <a id="s-71-22-94-5"></a>
 ### `createRequestAdmission.previewReplacement`
 
-[源码 71–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L71) · FunctionExpression
+[源码 71–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L71) · FunctionExpression
 
 预估替换候选对实际请求容量的影响。
 
@@ -237,7 +237,7 @@ previewReplacement(agent, cut, surfaceSeq, data, signal)
 <a id="s-95-10-95-37"></a>
 ### `createRequestAdmission.forget`
 
-[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L95) · FunctionExpression
+[源码 95–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L95) · FunctionExpression
 
 移除指定会话的缓存或统计状态。
 
@@ -258,7 +258,7 @@ forget(id)
 <a id="s-96-11-96-94"></a>
 ### `createRequestAdmission.dispose`
 
-[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/admission.mjs#L96) · FunctionExpression
+[源码 96–96 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/admission.mjs#L96) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

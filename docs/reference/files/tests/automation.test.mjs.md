@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -117,7 +117,7 @@
 <a id="s-22-13-22-125"></a>
 ### `text`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L22) · ArrowFunctionExpression
 
 规范化或读取文本值；所处模块决定是校验、展示还是 AST 源码切片。
 
@@ -139,7 +139,7 @@ text(id, role, value, source = { kind: 'user' })
 <a id="s-24-0-91-1"></a>
 ### `fixture`
 
-[源码 24–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L24) · FunctionDeclaration
+[源码 24–91 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L24) · FunctionDeclaration
 
 内部辅助声明 fixture，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -166,7 +166,7 @@ async fixture(t, loop = false, nativePressure = false)
 <a id="s-31-56-31-111"></a>
 ### `fixture.回调:createHistoryArchive@31:56`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L31) · ArrowFunctionExpression
 
 执行 createHistoryArchive 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -188,7 +188,7 @@ async fixture(t, loop = false, nativePressure = false)
 <a id="s-32-27-32-35"></a>
 ### `fixture.回调:root.on@32:27`
 
-[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L32) · ArrowFunctionExpression
+[源码 32–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L32) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -207,7 +207,7 @@ async fixture(t, loop = false, nativePressure = false)
 <a id="s-46-4-54-5"></a>
 ### `fixture.Offline`
 
-[源码 46–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L46) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 46–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L46) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 Offline，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -226,7 +226,7 @@ Offline()
 <a id="s-47-24-47-127"></a>
 ### `fixture.Offline.resolveModel`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L47) · FunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L47) · FunctionExpression
 
 内部辅助声明 resolveModel，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -250,7 +250,7 @@ async resolveModel(provider, model)
 <a id="s-48-19-53-7"></a>
 ### `fixture.Offline.stream`
 
-[源码 48–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L48) · FunctionExpression
+[源码 48–53 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L48) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -269,7 +269,7 @@ async *stream()
 <a id="s-56-26-56-113"></a>
 ### `fixture.回调:root.on@56:26`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L56) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -291,7 +291,7 @@ async *stream()
 <a id="s-76-75-78-5"></a>
 ### `fixture.runMaintenance`
 
-[源码 76–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L76) · FunctionExpression
+[源码 76–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L76) · FunctionExpression
 
 在隔离预览的合成宿主中运行维护动作。
 
@@ -312,7 +312,7 @@ async runMaintenance(work)
 <a id="s-81-29-81-63"></a>
 ### `fixture.sync`
 
-[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L81) · FunctionExpression
+[源码 81–81 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L81) · FunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -335,7 +335,7 @@ async sync()
 <a id="s-83-31-85-8"></a>
 ### `fixture.snapshot`
 
-[源码 83–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L83) · FunctionExpression
+[源码 83–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L83) · FunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 
@@ -360,7 +360,7 @@ snapshot(session)
 <a id="s-87-66-87-80"></a>
 ### `fixture.回调:createAutomation@87:66`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L87) · ArrowFunctionExpression
+[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L87) · ArrowFunctionExpression
 
 执行 createAutomation 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -379,7 +379,7 @@ async 回调:createAutomation@87:66()
 <a id="s-88-10-89-87"></a>
 ### `fixture.回调:t.after@88:10`
 
-[源码 88–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L88) · ArrowFunctionExpression
+[源码 88–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L88) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 fixture 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -400,7 +400,7 @@ async 回调:t.after@88:10()
 <a id="s-93-0-97-1"></a>
 ### `mature`
 
-[源码 93–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L93) · FunctionDeclaration
+[源码 93–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L93) · FunctionDeclaration
 
 内部辅助声明 mature，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -421,7 +421,7 @@ async mature(f)
 <a id="s-99-91-120-1"></a>
 ### `回调:test@99:91`
 
-[源码 99–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L99) · ArrowFunctionExpression
+[源码 99–120 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L99) · ArrowFunctionExpression
 
 验证场景：default L1 organizer changes native Surface, preserves original log and replays V4。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -442,7 +442,7 @@ async 回调:test@99:91(t)
 <a id="s-110-35-110-56"></a>
 ### `回调:test@99:91.回调:result.l1.pages.reduce@110:35`
 
-[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L110) · ArrowFunctionExpression
+[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L110) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 回调:test@99:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -462,7 +462,7 @@ async 回调:test@99:91(t)
 <a id="s-115-78-115-102"></a>
 ### `回调:test@99:91.回调:await f.transport.call(f.agent.id, 'auto_status').accesses.some@115:78`
 
-[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L115) · ArrowFunctionExpression
+[源码 115–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L115) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@99:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -481,7 +481,7 @@ async 回调:test@99:91(t)
 <a id="s-122-112-160-1"></a>
 ### `回调:test@122:112`
 
-[源码 122–160 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L122) · ArrowFunctionExpression
+[源码 122–160 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L122) · ArrowFunctionExpression
 
 验证场景：native dsh-context on a million-token model organizes at the independent working budget via idle events。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -502,7 +502,7 @@ async 回调:test@122:112(t)
 <a id="s-143-66-143-120"></a>
 ### `回调:test@122:112.回调:events.computed.sourceEventSeqs.map@143:66`
 
-[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L143) · ArrowFunctionExpression
+[源码 143–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L143) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@122:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -523,7 +523,7 @@ async 回调:test@122:112(t)
 <a id="s-144-13-144-34"></a>
 ### `回调:test@122:112.回调:events.computed.sourceEventSeqs.map(…).flatMap@144:13`
 
-[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L144) · ArrowFunctionExpression
+[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L144) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 回调:test@122:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -542,7 +542,7 @@ async 回调:test@122:112(t)
 <a id="s-144-43-144-88"></a>
 ### `回调:test@122:112.回调:events.computed.sourceEventSeqs.map(…).flatMap(…).filter@144:43`
 
-[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L144) · ArrowFunctionExpression
+[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L144) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@122:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -561,7 +561,7 @@ async 回调:test@122:112(t)
 <a id="s-144-94-144-105"></a>
 ### `回调:test@122:112.回调:events.computed.sourceEventSeqs.map(…).flatMap(…).filter(…).map@144:94`
 
-[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L144) · ArrowFunctionExpression
+[源码 144–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L144) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@122:112 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -580,7 +580,7 @@ async 回调:test@122:112(t)
 <a id="s-162-98-174-1"></a>
 ### `回调:test@162:98`
 
-[源码 162–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L162) · ArrowFunctionExpression
+[源码 162–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L162) · ArrowFunctionExpression
 
 验证场景：input work budget is bounded by model capacity and zero opts into the entire model window。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -601,7 +601,7 @@ async 回调:test@162:98(t)
 <a id="s-176-91-187-1"></a>
 ### `回调:test@176:91`
 
-[源码 176–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L176) · ArrowFunctionExpression
+[源码 176–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L176) · ArrowFunctionExpression
 
 验证场景：plugin reload observes already existing idle agents without an agent-created event。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -622,7 +622,7 @@ async 回调:test@176:91(t)
 <a id="s-180-20-180-51"></a>
 ### `回调:test@176:91.on`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L180) · ArrowFunctionExpression
 
 登记合成宿主事件监听或返回其清理动作。
 
@@ -643,7 +643,7 @@ on(...args)
 <a id="s-180-58-180-179"></a>
 ### `回调:test@176:91.get`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L180) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -664,7 +664,7 @@ get(key)
 <a id="s-180-92-180-107"></a>
 ### `回调:test@176:91.get.list`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L180) · ArrowFunctionExpression
 
 有界列出当前模块可见对象的元数据。
 
@@ -683,7 +683,7 @@ list()
 <a id="s-180-114-180-159"></a>
 ### `回调:test@176:91.get.get`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L180) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -702,7 +702,7 @@ get(id)
 <a id="s-181-62-181-105"></a>
 ### `回调:test@176:91.sync`
 
-[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L181) · FunctionExpression
+[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L181) · FunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -725,7 +725,7 @@ async sync()
 <a id="s-181-120-181-134"></a>
 ### `回调:test@176:91.回调:createAutomation@181:120`
 
-[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L181) · ArrowFunctionExpression
+[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L181) · ArrowFunctionExpression
 
 执行 createAutomation 在此位置委托的工作。它属于 回调:test@176:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -744,7 +744,7 @@ async 回调:createAutomation@181:120()
 <a id="s-182-10-182-30"></a>
 ### `回调:test@176:91.回调:t.after@182:10`
 
-[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L182) · ArrowFunctionExpression
+[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L182) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@176:91 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -765,7 +765,7 @@ async 回调:createAutomation@181:120()
 <a id="s-183-20-183-52"></a>
 ### `回调:test@176:91.匿名函数@183`
 
-[源码 183–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L183) · ArrowFunctionExpression
+[源码 183–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L183) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -786,7 +786,7 @@ async 回调:createAutomation@181:120()
 <a id="s-189-74-205-1"></a>
 ### `回调:test@189:74`
 
-[源码 189–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L189) · ArrowFunctionExpression
+[源码 189–205 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L189) · ArrowFunctionExpression
 
 验证场景：automatic page-out is absent from the next real AgentLoop request。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -807,7 +807,7 @@ async 回调:test@189:74(t)
 <a id="s-196-46-196-126"></a>
 ### `回调:test@189:74.回调:event.sourceEventSeqs.map@196:46`
 
-[源码 196–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L196) · ArrowFunctionExpression
+[源码 196–196 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L196) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@189:74 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -828,7 +828,7 @@ async 回调:test@189:74(t)
 <a id="s-197-13-197-34"></a>
 ### `回调:test@189:74.回调:event.sourceEventSeqs.map(…).flatMap@197:13`
 
-[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L197) · ArrowFunctionExpression
+[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L197) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 回调:test@189:74 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -847,7 +847,7 @@ async 回调:test@189:74(t)
 <a id="s-197-43-197-88"></a>
 ### `回调:test@189:74.回调:event.sourceEventSeqs.map(…).flatMap(…).filter@197:43`
 
-[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L197) · ArrowFunctionExpression
+[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L197) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@189:74 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -866,7 +866,7 @@ async 回调:test@189:74(t)
 <a id="s-197-94-197-105"></a>
 ### `回调:test@189:74.回调:event.sourceEventSeqs.map(…).flatMap(…).filter(…).map@197:94`
 
-[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L197) · ArrowFunctionExpression
+[源码 197–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L197) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@189:74 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -885,7 +885,7 @@ async 回调:test@189:74(t)
 <a id="s-207-84-219-1"></a>
 ### `回调:test@207:84`
 
-[源码 207–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L207) · ArrowFunctionExpression
+[源码 207–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L207) · ArrowFunctionExpression
 
 验证场景：independent persisted switches and stale pressure prevent history mutations。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -906,7 +906,7 @@ async 回调:test@207:84(t)
 <a id="s-214-26-214-147"></a>
 ### `回调:test@207:84.匿名函数@214`
 
-[源码 214–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L214) · ArrowFunctionExpression
+[源码 214–214 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L214) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -925,7 +925,7 @@ async 回调:test@207:84(t)
 <a id="s-221-67-233-1"></a>
 ### `回调:test@221:67`
 
-[源码 221–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L221) · ArrowFunctionExpression
+[源码 221–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L221) · ArrowFunctionExpression
 
 验证场景：configuration is checked again inside the maintenance lock。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -946,7 +946,7 @@ async 回调:test@221:67(t)
 <a id="s-225-27-229-3"></a>
 ### `回调:test@221:67.匿名函数@225`
 
-[源码 225–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L225) · ArrowFunctionExpression
+[源码 225–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L225) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -967,7 +967,7 @@ async 匿名函数@225(work)
 <a id="s-235-86-244-1"></a>
 ### `回调:test@235:86`
 
-[源码 235–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L235) · ArrowFunctionExpression
+[源码 235–244 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L235) · ArrowFunctionExpression
 
 验证场景：running agents do not enter maintenance and an idle transition schedules work。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -988,7 +988,7 @@ async 回调:test@235:86(t)
 <a id="s-246-89-260-1"></a>
 ### `回调:test@246:89`
 
-[源码 246–260 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L246) · ArrowFunctionExpression
+[源码 246–260 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L246) · ArrowFunctionExpression
 
 验证场景：unfinished task evidence remains visible while unrelated old pages are organized。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1009,7 +1009,7 @@ async 回调:test@246:89(t)
 <a id="s-258-36-258-115"></a>
 ### `回调:test@246:89.回调:result.l1.pages.some@258:36`
 
-[源码 258–258 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L258) · ArrowFunctionExpression
+[源码 258–258 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L258) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 回调:test@246:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1030,7 +1030,7 @@ async 回调:test@246:89(t)
 <a id="s-262-75-279-1"></a>
 ### `回调:test@262:75`
 
-[源码 262–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L262) · ArrowFunctionExpression
+[源码 262–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L262) · ArrowFunctionExpression
 
 验证场景：disposal drains a pending observation and prevents a late mutation。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1051,7 +1051,7 @@ async 回调:test@262:75(t)
 <a id="s-266-30-266-63"></a>
 ### `回调:test@262:75.匿名函数@266`
 
-[源码 266–266 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L266) · ArrowFunctionExpression
+[源码 266–266 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L266) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1070,7 +1070,7 @@ async 回调:test@262:75(t)
 <a id="s-267-27-267-60"></a>
 ### `回调:test@262:75.匿名函数@267`
 
-[源码 267–267 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L267) · ArrowFunctionExpression
+[源码 267–267 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L267) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1089,7 +1089,7 @@ async 回调:test@262:75(t)
 <a id="s-268-18-268-41"></a>
 ### `回调:test@262:75.on`
 
-[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L268) · FunctionExpression
+[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L268) · FunctionExpression
 
 登记合成宿主事件监听或返回其清理动作。
 
@@ -1112,7 +1112,7 @@ on()
 <a id="s-268-30-268-38"></a>
 ### `回调:test@262:75.on.匿名函数@268`
 
-[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L268) · ArrowFunctionExpression
+[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L268) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1131,7 +1131,7 @@ on()
 <a id="s-268-48-268-70"></a>
 ### `回调:test@262:75.get`
 
-[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L268) · ArrowFunctionExpression
+[源码 268–268 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L268) · ArrowFunctionExpression
 
 读取当前存储、宿主服务或偏好对象中的指定值。
 
@@ -1152,7 +1152,7 @@ get(key)
 <a id="s-269-62-269-119"></a>
 ### `回调:test@262:75.sync`
 
-[源码 269–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L269) · FunctionExpression
+[源码 269–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L269) · FunctionExpression
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -1177,7 +1177,7 @@ async sync()
 <a id="s-269-134-269-148"></a>
 ### `回调:test@262:75.回调:createAutomation@269:134`
 
-[源码 269–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L269) · ArrowFunctionExpression
+[源码 269–269 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L269) · ArrowFunctionExpression
 
 执行 createAutomation 在此位置委托的工作。它属于 回调:test@262:75 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1196,7 +1196,7 @@ async 回调:createAutomation@269:134()
 <a id="s-273-39-273-64"></a>
 ### `回调:test@262:75.回调:auto.dispose(…).then@273:39`
 
-[源码 273–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L273) · ArrowFunctionExpression
+[源码 273–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L273) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 回调:test@262:75 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1215,7 +1215,7 @@ async 回调:createAutomation@269:134()
 <a id="s-274-20-274-52"></a>
 ### `回调:test@262:75.匿名函数@274`
 
-[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L274) · ArrowFunctionExpression
+[源码 274–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L274) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1236,7 +1236,7 @@ async 回调:createAutomation@269:134()
 <a id="s-281-92-288-1"></a>
 ### `回调:test@281:92`
 
-[源码 281–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L281) · ArrowFunctionExpression
+[源码 281–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L281) · ArrowFunctionExpression
 
 验证场景：unconfirmed intent without an authoritative marker stops instead of appending again。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1257,7 +1257,7 @@ async 回调:test@281:92(t)
 <a id="s-290-93-309-1"></a>
 ### `回调:test@290:93`
 
-[源码 290–309 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L290) · ArrowFunctionExpression
+[源码 290–309 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L290) · ArrowFunctionExpression
 
 验证场景：uncertain save is reconciled by the same persisted marker without a duplicate append。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1278,7 +1278,7 @@ async 回调:test@290:93(t)
 <a id="s-295-22-299-3"></a>
 ### `回调:test@290:93.匿名函数@295`
 
-[源码 295–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/automation.test.mjs#L295) · ArrowFunctionExpression
+[源码 295–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/automation.test.mjs#L295) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

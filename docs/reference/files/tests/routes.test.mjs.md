@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -171,7 +171,7 @@
 <a id="s-12-27-22-1"></a>
 ### `回调:test@12:27`
 
-[源码 12–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L12) · ArrowFunctionExpression
+[源码 12–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L12) · ArrowFunctionExpression
 
 验证场景：页面预览只接受固定版本和本机只读请求。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -192,7 +192,7 @@ async 回调:test@12:27()
 <a id="s-13-64-13-121"></a>
 ### `回调:test@12:27.call`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L13) · FunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L13) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -217,7 +217,7 @@ async call(...args)
 <a id="s-24-37-36-1"></a>
 ### `回调:test@24:37`
 
-[源码 24–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L24) · ArrowFunctionExpression
 
 验证场景：历史页面预览使用独立阅读投影，固定工具结果仍走原恢复入口。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -238,7 +238,7 @@ async 回调:test@24:37()
 <a id="s-26-30-26-134"></a>
 ### `回调:test@24:37.read`
 
-[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L26) · FunctionExpression
+[源码 26–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L26) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -263,7 +263,7 @@ async read(...args)
 <a id="s-38-38-51-1"></a>
 ### `回调:test@38:38`
 
-[源码 38–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L38) · ArrowFunctionExpression
+[源码 38–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L38) · ArrowFunctionExpression
 
 验证场景：未决操作查询与人工复核只走本机同源入口，复核不执行宿主动作。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -284,7 +284,7 @@ async 回调:test@38:38()
 <a id="s-40-36-40-72"></a>
 ### `回调:test@38:38.status`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L40) · FunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L40) · FunctionExpression
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -307,7 +307,7 @@ async status(id)
 <a id="s-41-16-41-105"></a>
 ### `回调:test@38:38.review`
 
-[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L41) · FunctionExpression
+[源码 41–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L41) · FunctionExpression
 
 记录人工对未知提交的复核结果，不重放原宿主动作。
 
@@ -334,7 +334,7 @@ async review(id, request, input)
 <a id="s-53-96-63-1"></a>
 ### `回调:test@53:96`
 
-[源码 53–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L53) · ArrowFunctionExpression
+[源码 53–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L53) · ArrowFunctionExpression
 
 验证场景：dashboard activity tolerates unavailable supplements without dropping confirmed context。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -355,7 +355,7 @@ async 回调:test@53:96()
 <a id="s-55-27-55-70"></a>
 ### `回调:test@53:96.read`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L55) · FunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L55) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -378,7 +378,7 @@ async read()
 <a id="s-56-36-56-74"></a>
 ### `回调:test@53:96.inspect`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L56) · FunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L56) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -403,7 +403,7 @@ async inspect()
 <a id="s-65-89-95-1"></a>
 ### `回调:test@65:89`
 
-[源码 65–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L65) · ArrowFunctionExpression
+[源码 65–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L65) · ArrowFunctionExpression
 
 验证场景：automatic settings are independently writable only by the local same-origin host。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -424,7 +424,7 @@ async 回调:test@65:89()
 <a id="s-67-36-67-107"></a>
 ### `回调:test@65:89.inspect`
 
-[源码 67–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L67) · FunctionExpression
+[源码 67–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L67) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -449,7 +449,7 @@ async inspect(id)
 <a id="s-68-19-68-127"></a>
 ### `回调:test@65:89.configure`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L68) · FunctionExpression
+[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L68) · FunctionExpression
 
 校验并更新当前模块支持的策略参数。
 
@@ -475,7 +475,7 @@ async configure(id, changes)
 <a id="s-83-97-83-151"></a>
 ### `回调:test@65:89.回调:[-1, true, 0.5, '65536', 9000000000001].map@83:97`
 
-[源码 83–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L83) · ArrowFunctionExpression
+[源码 83–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L83) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@65:89 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -494,7 +494,7 @@ async configure(id, changes)
 <a id="s-97-85-126-1"></a>
 ### `回调:test@97:85`
 
-[源码 97–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L97) · ArrowFunctionExpression
+[源码 97–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L97) · ArrowFunctionExpression
 
 验证场景：task HTTP bodies accept full Unicode field limits while retaining a byte cap。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -515,7 +515,7 @@ async 回调:test@97:85(t)
 <a id="s-99-35-101-3"></a>
 ### `回调:test@97:85.mutate`
 
-[源码 99–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L99) · FunctionExpression
+[源码 99–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L99) · FunctionExpression
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -542,7 +542,7 @@ async mutate(session, action, input)
 <a id="s-106-10-106-96"></a>
 ### `回调:test@97:85.回调:t.after@106:10`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L106) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@97:85 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -563,7 +563,7 @@ async mutate(session, action, input)
 <a id="s-106-28-106-95"></a>
 ### `回调:test@97:85.回调:t.after@106:10.匿名函数@106`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L106) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -584,7 +584,7 @@ async mutate(session, action, input)
 <a id="s-121-89-121-117"></a>
 ### `回调:test@97:85.回调:Object.entries(…).filter@121:89`
 
-[源码 121–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L121) · ArrowFunctionExpression
+[源码 121–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L121) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@97:85 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -603,7 +603,7 @@ async mutate(session, action, input)
 <a id="s-128-0-133-1"></a>
 ### `response`
 
-[源码 128–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L128) · FunctionDeclaration
+[源码 128–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L128) · FunctionDeclaration
 
 构造带固定引用、内容哈希和续读偏移的结果读取响应。
 
@@ -626,7 +626,7 @@ response()
 <a id="s-131-13-131-51"></a>
 ### `response.writeHead`
 
-[源码 131–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L131) · FunctionExpression
+[源码 131–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L131) · FunctionExpression
 
 内部辅助声明 writeHead，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -645,7 +645,7 @@ writeHead(status)
 <a id="s-132-7-132-69"></a>
 ### `response.end`
 
-[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L132) · FunctionExpression
+[源码 132–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L132) · FunctionExpression
 
 内部辅助声明 end，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -666,7 +666,7 @@ end(body)
 <a id="s-135-0-147-1"></a>
 ### `request`
 
-[源码 135–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L135) · FunctionDeclaration
+[源码 135–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L135) · FunctionDeclaration
 
 内部辅助声明 request，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -689,7 +689,7 @@ request(method, url, body)
 <a id="s-139-6-139-106"></a>
 ### `request.on`
 
-[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L139) · FunctionExpression
+[源码 139–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L139) · FunctionExpression
 
 登记合成宿主事件监听或返回其清理动作。
 
@@ -711,7 +711,7 @@ on(event, listener)
 <a id="s-140-11-140-39"></a>
 ### `request.destroy`
 
-[源码 140–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L140) · FunctionExpression
+[源码 140–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L140) · FunctionExpression
 
 内部辅助声明 destroy，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -730,7 +730,7 @@ destroy()
 <a id="s-142-17-145-3"></a>
 ### `request.回调:queueMicrotask@142:17`
 
-[源码 142–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L142) · ArrowFunctionExpression
+[源码 142–145 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L142) · ArrowFunctionExpression
 
 执行 queueMicrotask 在此位置委托的工作。它属于 request 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -751,7 +751,7 @@ destroy()
 <a id="s-149-0-157-1"></a>
 ### `transport`
 
-[源码 149–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L149) · FunctionDeclaration
+[源码 149–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L149) · FunctionDeclaration
 
 内部辅助声明 transport，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -774,7 +774,7 @@ transport(handlers = {})
 <a id="s-151-28-156-3"></a>
 ### `transport.call`
 
-[源码 151–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L151) · FunctionExpression
+[源码 151–156 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L151) · FunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -801,7 +801,7 @@ async call(session, operation, input)
 <a id="s-159-0-163-1"></a>
 ### `invoke`
 
-[源码 159–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L159) · FunctionDeclaration
+[源码 159–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L159) · FunctionDeclaration
 
 内部辅助声明 invoke，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -829,7 +829,7 @@ async invoke(handler, method, url, body)
 <a id="s-165-69-189-1"></a>
 ### `回调:test@165:69`
 
-[源码 165–189 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L165) · ArrowFunctionExpression
+[源码 165–189 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L165) · ArrowFunctionExpression
 
 验证场景：quota route reads status and validates bounded configuration。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -850,7 +850,7 @@ async 回调:test@165:69()
 <a id="s-168-21-172-5"></a>
 ### `回调:test@165:69.quota_configure`
 
-[源码 168–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L168) · ArrowFunctionExpression
+[源码 168–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L168) · ArrowFunctionExpression
 
 修改L2在线容量与水位并驱动对应内核调整。
 
@@ -879,7 +879,7 @@ quota_configure(input)
 <a id="s-191-89-209-1"></a>
 ### `回调:test@191:89`
 
-[源码 191–209 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L191) · ArrowFunctionExpression
+[源码 191–209 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L191) · ArrowFunctionExpression
 
 验证场景：history page host routes enforce local origin, method and bounded request fields。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -900,7 +900,7 @@ async 回调:test@191:89()
 <a id="s-193-31-193-57"></a>
 ### `回调:test@191:89.pages`
 
-[源码 193–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L193) · FunctionExpression
+[源码 193–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L193) · FunctionExpression
 
 只读预览历史分页计划及保护原因。
 
@@ -923,7 +923,7 @@ async pages()
 <a id="s-193-72-193-98"></a>
 ### `回调:test@191:89.pageOut`
 
-[源码 193–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L193) · FunctionExpression
+[源码 193–193 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L193) · FunctionExpression
 
 核对预览版本后换出已封口历史页。
 
@@ -946,7 +946,7 @@ async pageOut()
 <a id="s-211-71-222-1"></a>
 ### `回调:test@211:71`
 
-[源码 211–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L211) · ArrowFunctionExpression
+[源码 211–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L211) · ArrowFunctionExpression
 
 验证场景：state route reports the per-session switch and needs a session。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -967,7 +967,7 @@ async 回调:test@211:71()
 <a id="s-224-83-279-1"></a>
 ### `回调:test@224:83`
 
-[源码 224–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L224) · ArrowFunctionExpression
+[源码 224–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L224) · ArrowFunctionExpression
 
 验证场景：history route previews, lists, archives with CAS and replays by request id。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -988,7 +988,7 @@ async 回调:test@224:83()
 <a id="s-227-17-227-105"></a>
 ### `回调:test@224:83.inspect`
 
-[源码 227–227 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L227) · FunctionExpression
+[源码 227–227 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L227) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1013,7 +1013,7 @@ async inspect(id)
 <a id="s-228-14-229-86"></a>
 ### `回调:test@224:83.list`
 
-[源码 228–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L228) · FunctionExpression
+[源码 228–229 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L228) · FunctionExpression
 
 有界列出当前模块可见对象的元数据。
 
@@ -1039,7 +1039,7 @@ async list(id, limit)
 <a id="s-230-17-233-67"></a>
 ### `回调:test@224:83.outline`
 
-[源码 230–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L230) · FunctionExpression
+[源码 230–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L230) · FunctionExpression
 
 生成有界导航目录，不能替代完整正文。
 
@@ -1064,7 +1064,7 @@ async outline(id)
 <a id="s-234-17-239-5"></a>
 ### `回调:test@224:83.archive`
 
-[源码 234–239 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L234) · FunctionExpression
+[源码 234–239 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L234) · FunctionExpression
 
 保存归档依据后在合法宿主维护边界提交历史替换。
 
@@ -1095,7 +1095,7 @@ async archive(id, keepTurns, options = {})
 <a id="s-237-34-237-63"></a>
 ### `回调:test@224:83.archive.回调:calls.filter@237:34`
 
-[源码 237–237 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L237) · ArrowFunctionExpression
+[源码 237–237 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L237) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@224:83.archive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1114,7 +1114,7 @@ async archive(id, keepTurns, options = {})
 <a id="s-281-86-311-1"></a>
 ### `回调:test@281:86`
 
-[源码 281–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L281) · ArrowFunctionExpression
+[源码 281–311 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L281) · ArrowFunctionExpression
 
 验证场景：history GET mirrors the injected outline rows so excerpts reach the dashboard。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1135,7 +1135,7 @@ async 回调:test@281:86()
 <a id="s-282-14-282-65"></a>
 ### `回调:test@281:86.ref`
 
-[源码 282–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L282) · ArrowFunctionExpression
+[源码 282–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L282) · ArrowFunctionExpression
 
 校验并返回符合当前快照或来源类型的固定引用。
 
@@ -1154,7 +1154,7 @@ ref(index)
 <a id="s-284-17-284-74"></a>
 ### `回调:test@281:86.inspect`
 
-[源码 284–284 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L284) · FunctionExpression
+[源码 284–284 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L284) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1177,7 +1177,7 @@ async inspect()
 <a id="s-285-14-290-5"></a>
 ### `回调:test@281:86.list`
 
-[源码 285–290 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L285) · FunctionExpression
+[源码 285–290 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L285) · FunctionExpression
 
 有界列出当前模块可见对象的元数据。
 
@@ -1202,7 +1202,7 @@ async list()
 <a id="s-286-52-289-8"></a>
 ### `回调:test@281:86.list.回调:Array.from@286:52`
 
-[源码 286–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L286) · ArrowFunctionExpression
+[源码 286–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L286) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@281:86.list 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1224,7 +1224,7 @@ async list()
 <a id="s-291-17-297-5"></a>
 ### `回调:test@281:86.outline`
 
-[源码 291–297 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L291) · FunctionExpression
+[源码 291–297 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L291) · FunctionExpression
 
 生成有界导航目录，不能替代完整正文。
 
@@ -1249,7 +1249,7 @@ async outline()
 <a id="s-293-44-295-10"></a>
 ### `回调:test@281:86.outline.回调:Array.from@293:44`
 
-[源码 293–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L293) · ArrowFunctionExpression
+[源码 293–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L293) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@281:86.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1271,7 +1271,7 @@ async outline()
 <a id="s-303-44-303-62"></a>
 ### `回调:test@281:86.回调:result.body.archives.map@303:44`
 
-[源码 303–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L303) · ArrowFunctionExpression
+[源码 303–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L303) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@281:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1290,7 +1290,7 @@ async outline()
 <a id="s-304-30-304-58"></a>
 ### `回调:test@281:86.回调:Array.from@304:30`
 
-[源码 304–304 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L304) · ArrowFunctionExpression
+[源码 304–304 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L304) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@281:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1312,7 +1312,7 @@ async outline()
 <a id="s-305-44-305-64"></a>
 ### `回调:test@281:86.回调:result.body.archives.map@305:44`
 
-[源码 305–305 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L305) · ArrowFunctionExpression
+[源码 305–305 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L305) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@281:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1331,7 +1331,7 @@ async outline()
 <a id="s-306-30-306-72"></a>
 ### `回调:test@281:86.回调:Array.from@306:30`
 
-[源码 306–306 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L306) · ArrowFunctionExpression
+[源码 306–306 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L306) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@281:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1351,7 +1351,7 @@ async outline()
 <a id="s-313-76-328-1"></a>
 ### `回调:test@313:76`
 
-[源码 313–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L313) · ArrowFunctionExpression
+[源码 313–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L313) · ArrowFunctionExpression
 
 验证场景：history GET falls back to list rows when the outline is unavailable。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1372,7 +1372,7 @@ async 回调:test@313:76()
 <a id="s-314-14-314-65"></a>
 ### `回调:test@313:76.ref`
 
-[源码 314–314 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L314) · ArrowFunctionExpression
+[源码 314–314 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L314) · ArrowFunctionExpression
 
 校验并返回符合当前快照或来源类型的固定引用。
 
@@ -1391,7 +1391,7 @@ ref(index)
 <a id="s-315-46-315-115"></a>
 ### `回调:test@313:76.回调:Array.from@315:46`
 
-[源码 315–315 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L315) · ArrowFunctionExpression
+[源码 315–315 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L315) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@313:76 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1413,7 +1413,7 @@ ref(index)
 <a id="s-317-17-317-72"></a>
 ### `回调:test@313:76.inspect`
 
-[源码 317–317 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L317) · FunctionExpression
+[源码 317–317 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L317) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1436,7 +1436,7 @@ async inspect()
 <a id="s-318-14-318-62"></a>
 ### `回调:test@313:76.list`
 
-[源码 318–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L318) · FunctionExpression
+[源码 318–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L318) · FunctionExpression
 
 有界列出当前模块可见对象的元数据。
 
@@ -1459,7 +1459,7 @@ async list()
 <a id="s-319-17-319-93"></a>
 ### `回调:test@313:76.outline`
 
-[源码 319–319 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L319) · FunctionExpression
+[源码 319–319 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L319) · FunctionExpression
 
 生成有界导航目录，不能替代完整正文。
 
@@ -1482,7 +1482,7 @@ async outline()
 <a id="s-330-68-354-1"></a>
 ### `回调:test@330:68`
 
-[源码 330–354 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L330) · ArrowFunctionExpression
+[源码 330–354 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L330) · ArrowFunctionExpression
 
 验证场景：history search route validates the query, bounds and method。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1503,7 +1503,7 @@ async 回调:test@330:68()
 <a id="s-333-16-337-5"></a>
 ### `回调:test@330:68.search`
 
-[源码 333–337 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L333) · FunctionExpression
+[源码 333–337 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L333) · FunctionExpression
 
 按查询检索候选，返回来源及有界片段。
 
@@ -1530,7 +1530,7 @@ async search(session, query, limit)
 <a id="s-356-71-379-1"></a>
 ### `回调:test@356:71`
 
-[源码 356–379 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L356) · ArrowFunctionExpression
+[源码 356–379 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L356) · ArrowFunctionExpression
 
 验证场景：task routes scope manual reviews and bound evidence pagination。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1551,7 +1551,7 @@ async 回调:test@356:71()
 <a id="s-359-36-359-122"></a>
 ### `回调:test@356:71.inspect`
 
-[源码 359–359 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L359) · FunctionExpression
+[源码 359–359 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L359) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1574,7 +1574,7 @@ async inspect(session)
 <a id="s-360-16-360-108"></a>
 ### `回调:test@356:71.mutate`
 
-[源码 360–360 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L360) · FunctionExpression
+[源码 360–360 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L360) · FunctionExpression
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -1601,7 +1601,7 @@ async mutate(session, action, input)
 <a id="s-381-86-403-1"></a>
 ### `回调:test@381:86`
 
-[源码 381–403 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L381) · ArrowFunctionExpression
+[源码 381–403 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L381) · ArrowFunctionExpression
 
 验证场景：snapshot routes preserve CAS receipts and bounded explicit metadata selection。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1622,7 +1622,7 @@ async 回调:test@381:86()
 <a id="s-385-17-385-127"></a>
 ### `回调:test@381:86.inspect`
 
-[源码 385–385 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L385) · FunctionExpression
+[源码 385–385 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L385) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1647,7 +1647,7 @@ async inspect(session)
 <a id="s-386-18-386-132"></a>
 ### `回调:test@381:86.checkout`
 
-[源码 386–386 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L386) · FunctionExpression
+[源码 386–386 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L386) · FunctionExpression
 
 切换到固定资源清单视图，磁盘文件不变。
 
@@ -1673,7 +1673,7 @@ async checkout(session, input)
 <a id="s-387-16-387-84"></a>
 ### `回调:test@381:86.branch`
 
-[源码 387–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L387) · FunctionExpression
+[源码 387–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L387) · FunctionExpression
 
 从固定资源清单创建独立工作资源集合。
 
@@ -1698,7 +1698,7 @@ async branch()
 <a id="s-405-83-420-1"></a>
 ### `回调:test@405:83`
 
-[源码 405–420 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L405) · ArrowFunctionExpression
+[源码 405–420 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L405) · ArrowFunctionExpression
 
 验证场景：snapshot reads and mutations reject remote carriers before accessing state。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1719,7 +1719,7 @@ async 回调:test@405:83()
 <a id="s-407-89-407-104"></a>
 ### `回调:test@405:83.inspect`
 
-[源码 407–407 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L407) · FunctionExpression
+[源码 407–407 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L407) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1738,7 +1738,7 @@ inspect()
 <a id="s-422-97-434-1"></a>
 ### `回调:test@422:97`
 
-[源码 422–434 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L422) · ArrowFunctionExpression
+[源码 422–434 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L422) · ArrowFunctionExpression
 
 验证场景：conversation replacement accepts a fast job and exposes status without using policy_tick。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1759,7 +1759,7 @@ async 回调:test@422:97()
 <a id="s-424-22-424-97"></a>
 ### `回调:test@422:97.start`
 
-[源码 424–424 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L424) · FunctionExpression
+[源码 424–424 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L424) · FunctionExpression
 
 冻结当前显式意图并启动后台作业，返回作业状态。
 
@@ -1784,7 +1784,7 @@ start(session)
 <a id="s-425-8-425-94"></a>
 ### `回调:test@422:97.read`
 
-[源码 425–425 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L425) · FunctionExpression
+[源码 425–425 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L425) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -1809,7 +1809,7 @@ read(session)
 <a id="s-436-73-448-1"></a>
 ### `回调:test@436:73`
 
-[源码 436–448 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L436) · ArrowFunctionExpression
+[源码 436–448 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L436) · ArrowFunctionExpression
 
 验证场景：health needs a session and rejects cross-origin browser requests。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1830,7 +1830,7 @@ async 回调:test@436:73()
 <a id="s-438-64-438-96"></a>
 ### `回调:test@436:73.snapshot`
 
-[源码 438–438 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L438) · ArrowFunctionExpression
+[源码 438–438 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L438) · ArrowFunctionExpression
 
 获取当前模块的一致观察或投影快照；不表示磁盘回滚。
 
@@ -1849,7 +1849,7 @@ snapshot()
 <a id="s-450-103-470-1"></a>
 ### `回调:test@450:103`
 
-[源码 450–470 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L450) · ArrowFunctionExpression
+[源码 450–470 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L450) · ArrowFunctionExpression
 
 验证场景：result projection routes validate selection and keep host-only mutations behind the controller。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1870,7 +1870,7 @@ async 回调:test@450:103()
 <a id="s-454-17-454-121"></a>
 ### `回调:test@450:103.inspect`
 
-[源码 454–454 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L454) · FunctionExpression
+[源码 454–454 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L454) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1895,7 +1895,7 @@ async inspect(session)
 <a id="s-455-17-455-111"></a>
 ### `回调:test@450:103.project`
 
-[源码 455–455 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L455) · FunctionExpression
+[源码 455–455 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L455) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -1921,7 +1921,7 @@ async project(session, seq)
 <a id="s-456-17-456-121"></a>
 ### `回调:test@450:103.restore`
 
-[源码 456–456 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L456) · FunctionExpression
+[源码 456–456 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L456) · FunctionExpression
 
 发起所在模块的恢复动作；页恢复、结果恢复和快照目标的语义不同。
 
@@ -1947,7 +1947,7 @@ async restore(session, value)
 <a id="s-472-87-478-1"></a>
 ### `回调:test@472:87`
 
-[源码 472–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L472) · ArrowFunctionExpression
+[源码 472–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L472) · ArrowFunctionExpression
 
 验证场景：busy result projection returns a conflict without invoking any worker fallback。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -1968,7 +1968,7 @@ async 回调:test@472:87()
 <a id="s-474-11-474-74"></a>
 ### `回调:test@472:87.project`
 
-[源码 474–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L474) · FunctionExpression
+[源码 474–474 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L474) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -1993,7 +1993,7 @@ project()
 <a id="s-480-79-496-1"></a>
 ### `回调:test@480:79`
 
-[源码 480–496 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L480) · ArrowFunctionExpression
+[源码 480–496 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L480) · ArrowFunctionExpression
 
 验证场景：result mutations require matching scheme, local Host and loopback peer。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2014,7 +2014,7 @@ async 回调:test@480:79()
 <a id="s-482-77-482-104"></a>
 ### `回调:test@480:79.project`
 
-[源码 482–482 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L482) · FunctionExpression
+[源码 482–482 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L482) · FunctionExpression
 
 把已保存工具结果的宿主表示替换为固定引用，仍需合法步骤提交。
 
@@ -2037,7 +2037,7 @@ project()
 <a id="s-498-82-506-1"></a>
 ### `回调:test@498:82`
 
-[源码 498–506 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L498) · ArrowFunctionExpression
+[源码 498–506 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L498) · ArrowFunctionExpression
 
 验证场景：result route accepts observable jobs without waiting for host persistence。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2058,7 +2058,7 @@ async 回调:test@498:82()
 <a id="s-500-22-500-127"></a>
 ### `回调:test@498:82.start`
 
-[源码 500–500 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L500) · FunctionExpression
+[源码 500–500 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L500) · FunctionExpression
 
 冻结当前显式意图并启动后台作业，返回作业状态。
 
@@ -2081,7 +2081,7 @@ start(session, action, value)
 <a id="s-501-8-501-61"></a>
 ### `回调:test@498:82.read`
 
-[源码 501–501 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L501) · FunctionExpression
+[源码 501–501 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L501) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -2102,7 +2102,7 @@ read(session)
 <a id="s-508-78-521-1"></a>
 ### `回调:test@508:78`
 
-[源码 508–521 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L508) · ArrowFunctionExpression
+[源码 508–521 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L508) · ArrowFunctionExpression
 
 验证场景：session route accepts exactly one boolean and rejects everything else。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2123,7 +2123,7 @@ async 回调:test@508:78()
 <a id="s-509-48-509-115"></a>
 ### `回调:test@508:78.set_session_enabled`
 
-[源码 509–509 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L509) · ArrowFunctionExpression
+[源码 509–509 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L509) · ArrowFunctionExpression
 
 保存会话显示开关与允许的参数。
 
@@ -2142,7 +2142,7 @@ set_session_enabled(input)
 <a id="s-523-73-541-1"></a>
 ### `回调:test@523:73`
 
-[源码 523–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L523) · ArrowFunctionExpression
+[源码 523–541 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L523) · ArrowFunctionExpression
 
 验证场景：dashboard route is read only and passes the event window through。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2163,7 +2163,7 @@ async 回调:test@523:73()
 <a id="s-524-38-524-87"></a>
 ### `回调:test@523:73.dashboard`
 
-[源码 524–524 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L524) · ArrowFunctionExpression
+[源码 524–524 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L524) · ArrowFunctionExpression
 
 组合页面、渲染、驻留、用量和策略数据供工作台查看。
 
@@ -2182,7 +2182,7 @@ dashboard(input)
 <a id="s-527-33-527-105"></a>
 ### `回调:test@523:73.summary`
 
-[源码 527–527 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L527) · FunctionExpression
+[源码 527–527 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L527) · FunctionExpression
 
 组合供工作台使用的模块摘要与活动元数据。
 
@@ -2203,7 +2203,7 @@ async summary(session)
 <a id="s-528-58-528-131"></a>
 ### `回调:test@523:73.read`
 
-[源码 528–528 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L528) · FunctionExpression
+[源码 528–528 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L528) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -2228,7 +2228,7 @@ async read(session)
 <a id="s-543-74-552-1"></a>
 ### `回调:test@543:74`
 
-[源码 543–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L543) · ArrowFunctionExpression
+[源码 543–552 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L543) · ArrowFunctionExpression
 
 验证场景：dashboard keeps reporting when the history summary is unavailable。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2249,7 +2249,7 @@ async 回调:test@543:74()
 <a id="s-544-38-544-62"></a>
 ### `回调:test@543:74.dashboard`
 
-[源码 544–544 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L544) · ArrowFunctionExpression
+[源码 544–544 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L544) · ArrowFunctionExpression
 
 组合页面、渲染、驻留、用量和策略数据供工作台查看。
 
@@ -2268,7 +2268,7 @@ dashboard()
 <a id="s-545-33-545-80"></a>
 ### `回调:test@543:74.summary`
 
-[源码 545–545 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L545) · FunctionExpression
+[源码 545–545 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L545) · FunctionExpression
 
 组合供工作台使用的模块摘要与活动元数据。
 
@@ -2293,7 +2293,7 @@ async summary()
 <a id="s-554-76-562-1"></a>
 ### `回调:test@554:76`
 
-[源码 554–562 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L554) · ArrowFunctionExpression
+[源码 554–562 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L554) · ArrowFunctionExpression
 
 验证场景：unknown routes 404 and an unreachable ledger is not a route failure。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2314,7 +2314,7 @@ async 回调:test@554:76()
 <a id="s-555-63-555-105"></a>
 ### `回调:test@554:76.dashboard`
 
-[源码 555–555 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L555) · ArrowFunctionExpression
+[源码 555–555 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L555) · ArrowFunctionExpression
 
 组合页面、渲染、驻留、用量和策略数据供工作台查看。
 
@@ -2339,7 +2339,7 @@ dashboard()
 <a id="s-564-103-582-1"></a>
 ### `回调:test@564:103`
 
-[源码 564–582 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L564) · ArrowFunctionExpression
+[源码 564–582 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L564) · ArrowFunctionExpression
 
 验证场景：evidence routes enforce local same-origin access, preserve versions and assign the human actor。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2360,7 +2360,7 @@ async 回调:test@564:103()
 <a id="s-566-67-566-159"></a>
 ### `回调:test@564:103.回调:['list', 'read', 'note'].map@566:67`
 
-[源码 566–566 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L566) · ArrowFunctionExpression
+[源码 566–566 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L566) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@564:103 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2379,7 +2379,7 @@ async 回调:test@564:103()
 <a id="s-566-78-566-158"></a>
 ### `回调:test@564:103.回调:['list', 'read', 'note'].map@566:67.匿名函数@566`
 
-[源码 566–566 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L566) · ArrowFunctionExpression
+[源码 566–566 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L566) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -2404,7 +2404,7 @@ async 匿名函数@566(...args)
 <a id="s-584-77-603-1"></a>
 ### `回调:test@584:77`
 
-[源码 584–603 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L584) · ArrowFunctionExpression
+[源码 584–603 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L584) · ArrowFunctionExpression
 
 验证场景：the /virtual-context command toggles this session and reports status。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2425,7 +2425,7 @@ async 回调:test@584:77()
 <a id="s-586-19-586-76"></a>
 ### `回调:test@584:77.session_state`
 
-[源码 586–586 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L586) · ArrowFunctionExpression
+[源码 586–586 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L586) · ArrowFunctionExpression
 
 读取会话工作台显示开关及参数。
 
@@ -2444,7 +2444,7 @@ session_state()
 <a id="s-587-25-587-92"></a>
 ### `回调:test@584:77.set_session_enabled`
 
-[源码 587–587 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L587) · ArrowFunctionExpression
+[源码 587–587 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L587) · ArrowFunctionExpression
 
 保存会话显示开关与允许的参数。
 
@@ -2463,7 +2463,7 @@ set_session_enabled(input)
 <a id="s-605-62-610-1"></a>
 ### `回调:test@605:62`
 
-[源码 605–610 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L605) · ArrowFunctionExpression
+[源码 605–610 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L605) · ArrowFunctionExpression
 
 验证场景：the command reports a dead ledger instead of throwing。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2484,7 +2484,7 @@ async 回调:test@605:62()
 <a id="s-612-94-622-1"></a>
 ### `回调:test@612:94`
 
-[源码 612–622 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L612) · ArrowFunctionExpression
+[源码 612–622 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L612) · ArrowFunctionExpression
 
 验证场景：replacement configuration uses a fixed namespace scope and rejects malformed requests。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -2505,7 +2505,7 @@ async 回调:test@612:94()
 <a id="s-613-79-613-93"></a>
 ### `回调:test@612:94.set_policy`
 
-[源码 613–613 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L613) · ArrowFunctionExpression
+[源码 613–613 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L613) · ArrowFunctionExpression
 
 验证并保存替换策略参数。
 
@@ -2524,7 +2524,7 @@ set_policy(input)
 <a id="s-624-102-633-1"></a>
 ### `回调:test@624:102`
 
-[源码 624–633 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/routes.test.mjs#L624) · ArrowFunctionExpression
+[源码 624–633 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/routes.test.mjs#L624) · ArrowFunctionExpression
 
 验证场景：manual replacement accepts only an explicit session and never model-supplied force parameters。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 

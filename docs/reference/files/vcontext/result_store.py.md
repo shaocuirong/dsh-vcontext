@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py)
 
 ## 这个文件解决什么问题
 
@@ -45,7 +45,7 @@
 <a id="s-22-0-64-28"></a>
 ### `install_result_schema`
 
-[源码 22–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L22) · FunctionDef
+[源码 22–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L22) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -70,7 +70,7 @@ install_result_schema(db)
 <a id="s-67-0-70-32"></a>
 ### `_result_id`
 
-[源码 67–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L67) · FunctionDef
+[源码 67–70 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L67) · FunctionDef
 
 验证工具结果引用并提取身份。
 
@@ -95,7 +95,7 @@ _result_id(ref)
 <a id="s-73-0-289-65"></a>
 ### `ResultStore`
 
-[源码 73–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L73) · ClassDef · 继承 `ChunkedResults`、`StructuredState`
+[源码 73–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L73) · ClassDef · 继承 `ChunkedResults`、`StructuredState`
 
 管理固定工具结果、投影标记和恢复计划。
 
@@ -114,7 +114,7 @@ ResultStore()
 <a id="s-74-4-82-77"></a>
 ### `ResultStore.dispatch`
 
-[源码 74–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L74) · FunctionDef
+[源码 74–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L74) · FunctionDef
 
 将操作名映射到允许的方法，拒绝未知操作和无效参数。
 
@@ -143,7 +143,7 @@ dispatch(self, operation, arguments)
 <a id="s-84-4-90-18"></a>
 ### `ResultStore._row`
 
-[源码 84–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L84) · FunctionDef
+[源码 84–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L84) · FunctionDef
 
 查询结果元数据与正文对象大小。
 
@@ -169,7 +169,7 @@ _row(self, result_id)
 <a id="s-92-4-102-53"></a>
 ### `ResultStore._metadata`
 
-[源码 92–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L92) · FunctionDef
+[源码 92–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L92) · FunctionDef
 
 整理结果或当前模块对象的对外元数据。
 
@@ -195,7 +195,7 @@ _metadata(self, row)
 <a id="s-104-4-114-81"></a>
 ### `ResultStore._plan`
 
-[源码 104–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L104) · FunctionDef
+[源码 104–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L104) · FunctionDef
 
 读取一个工具结果的最新计划。
 
@@ -223,7 +223,7 @@ _plan(self, result_id)
 <a id="s-117-4-140-36"></a>
 ### `ResultStore.result_plan`
 
-[源码 117–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L117) · FunctionDef
+[源码 117–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L117) · FunctionDef
 
 创建或更新结果外置/恢复意图。
 
@@ -256,7 +256,7 @@ result_plan(self, ref, desired, origin='manual')
 <a id="s-142-4-146-72"></a>
 ### `ResultStore.result_plan_list`
 
-[源码 142–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L142) · FunctionDef
+[源码 142–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L142) · FunctionDef
 
 列出待处理或已有的工具结果计划。
 
@@ -282,7 +282,7 @@ result_plan_list(self, limit=100)
 <a id="s-149-4-174-36"></a>
 ### `ResultStore.result_plan_finish`
 
-[源码 149–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L149) · FunctionDef
+[源码 149–174 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L149) · FunctionDef
 
 核对计划修订后确认执行结果。
 
@@ -318,7 +318,7 @@ result_plan_finish(self, ref, revision, status, error_code=None)
 <a id="s-177-4-228-51"></a>
 ### `ResultStore.result_store`
 
-[源码 177–228 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L177) · FunctionDef
+[源码 177–228 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L177) · FunctionDef
 
 保存与宿主事件关联的不可变工具结果。
 
@@ -358,7 +358,7 @@ result_store(self, request_id, source_seq, tool_call_id, tool_name, content)
 <a id="s-190-54-190-116"></a>
 ### `ResultStore.result_store.lambda@190`
 
-[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L190) · Lambda
+[源码 190–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L190) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -379,7 +379,7 @@ lambda@190(_)
 <a id="s-231-4-249-34"></a>
 ### `ResultStore.result_mark`
 
-[源码 231–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L231) · FunctionDef
+[源码 231–249 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L231) · FunctionDef
 
 追加宿主 Surface 已观察到的结果表示状态。
 
@@ -411,7 +411,7 @@ result_mark(self, ref, status, surface_seq)
 <a id="s-251-4-255-89"></a>
 ### `ResultStore.result_get`
 
-[源码 251–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L251) · FunctionDef
+[源码 251–255 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L251) · FunctionDef
 
 读取完整结果证据供宿主校验，模型不能绕过分页调用。
 
@@ -441,7 +441,7 @@ result_get(self, ref)
 <a id="s-257-4-260-75"></a>
 ### `ResultStore.result_find`
 
-[源码 257–260 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L257) · FunctionDef
+[源码 257–260 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L257) · FunctionDef
 
 按来源定位已保存工具结果，供宿主对账。
 
@@ -463,7 +463,7 @@ result_find(self, source_seq)
 <a id="s-262-4-282-28"></a>
 ### `ResultStore.result_read`
 
-[源码 262–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L262) · FunctionDef
+[源码 262–282 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L262) · FunctionDef
 
 按固定引用有界读取结果 JSON 文本。
 
@@ -492,7 +492,7 @@ result_read(self, ref, offset=0, limit=65536, expected_content_hash=None)
 <a id="s-272-8-274-98"></a>
 ### `ResultStore.result_read.response`
 
-[源码 272–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L272) · FunctionDef
+[源码 272–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L272) · FunctionDef
 
 构造带固定引用、内容哈希和续读偏移的结果读取响应。
 
@@ -515,7 +515,7 @@ response(count)
 <a id="s-284-4-289-65"></a>
 ### `ResultStore.result_list`
 
-[源码 284–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_store.py#L284) · FunctionDef
+[源码 284–289 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_store.py#L284) · FunctionDef
 
 分页列出外置结果元数据。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py)
 
 ## 这个文件解决什么问题
 
@@ -31,7 +31,7 @@
 <a id="s-8-0-71-78"></a>
 ### `extract`
 
-[源码 8–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py#L8) · FunctionDef
+[源码 8–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py#L8) · FunctionDef
 
 用 Python AST 提取一个文件的声明及直接语法事实。
 
@@ -56,7 +56,7 @@ extract(path)
 <a id="s-13-4-14-72"></a>
 ### `extract.expression`
 
-[源码 13–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py#L13) · FunctionDef
+[源码 13–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py#L13) · FunctionDef
 
 取得 AST 节点对应的源码表达式。
 
@@ -77,7 +77,7 @@ expression(node)
 <a id="s-16-4-21-35"></a>
 ### `extract.owned`
 
-[源码 16–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py#L16) · FunctionDef
+[源码 16–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py#L16) · FunctionDef
 
 遍历当前声明的内容，同时跳过嵌套声明。
 
@@ -98,7 +98,7 @@ owned(node)
 <a id="s-23-4-32-19"></a>
 ### `extract.shape`
 
-[源码 23–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py#L23) · FunctionDef
+[源码 23–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py#L23) · FunctionDef
 
 从Python直接返回节点提取对象字段、列表或字面量形状，不导入文件或推断被调用方法类型。
 
@@ -128,7 +128,7 @@ shape(node)
 <a id="s-34-4-67-36"></a>
 ### `extract.visit`
 
-[源码 34–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py#L34) · FunctionDef
+[源码 34–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py#L34) · FunctionDef
 
 按当前模块规则遍历 AST 或可公开的证据内容。
 
@@ -150,7 +150,7 @@ visit(node, parent='')
 <a id="s-74-0-76-85"></a>
 ### `main`
 
-[源码 74–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/scripts/document-python.py#L74) · FunctionDef
+[源码 74–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/scripts/document-python.py#L74) · FunctionDef
 
 命令或脚本入口：解析选项，执行所在文件的主流程并报告结果。
 

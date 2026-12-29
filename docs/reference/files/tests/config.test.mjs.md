@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/config.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/config.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -34,7 +34,7 @@
 <a id="s-8-92-38-1"></a>
 ### `回调:test@8:92`
 
-[源码 8–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/config.test.mjs#L8) · ArrowFunctionExpression
+[源码 8–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/config.test.mjs#L8) · ArrowFunctionExpression
 
 验证场景：portable defaults use DSH_HOME, find bundled Python and preserve explicit overrides。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 

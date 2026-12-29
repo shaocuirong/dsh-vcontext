@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/workbench.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/workbench.mjs)
 
 ## 这个文件解决什么问题
 
@@ -25,7 +25,7 @@
 <a id="s-2-7-23-1"></a>
 ### `workbenchModel`
 
-[源码 2–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/workbench.mjs#L2) · FunctionDeclaration
+[源码 2–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/workbench.mjs#L2) · FunctionDeclaration
 
 合成实际/虚拟上下文的统一工作台数据模型。
 
@@ -55,7 +55,7 @@ async workbenchModel(session, dashboard, catalog)
 <a id="s-3-44-4-108"></a>
 ### `workbenchModel.回调:dashboard.pages ?? [].map@3:44`
 
-[源码 3–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/workbench.mjs#L3) · ArrowFunctionExpression
+[源码 3–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/workbench.mjs#L3) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 workbenchModel 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -74,7 +74,7 @@ async workbenchModel(session, dashboard, catalog)
 <a id="s-15-40-15-151"></a>
 ### `workbenchModel.回调:entry.representations.some@15:40`
 
-[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/workbench.mjs#L15) · ArrowFunctionExpression
+[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/workbench.mjs#L15) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 workbenchModel 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

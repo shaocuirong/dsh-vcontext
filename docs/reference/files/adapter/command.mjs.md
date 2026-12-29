@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/command.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/command.mjs)
 
 ## 这个文件解决什么问题
 
@@ -26,7 +26,7 @@
 <a id="s-12-7-41-1"></a>
 ### `createCommand`
 
-[源码 12–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/command.mjs#L12) · FunctionDeclaration
+[源码 12–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/command.mjs#L12) · FunctionDeclaration
 
 创建切换会话工作台显示状态的命令处理器。
 
@@ -49,7 +49,7 @@ createCommand(transport)
 <a id="s-17-17-39-5"></a>
 ### `createCommand.handler`
 
-[源码 17–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/command.mjs#L17) · FunctionExpression
+[源码 17–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/command.mjs#L17) · FunctionExpression
 
 执行已经登记的宿主命令。
 
@@ -78,7 +78,7 @@ async handler(invocation)
 <a id="s-43-7-47-1"></a>
 ### `mountCommand`
 
-[源码 43–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/command.mjs#L43) · FunctionDeclaration
+[源码 43–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/command.mjs#L43) · FunctionDeclaration
 
 向宿主命令服务登记命令并提供撤销入口。
 
@@ -106,7 +106,7 @@ mountCommand(ctx, config, transport)
 <a id="s-45-67-45-75"></a>
 ### `mountCommand.匿名函数@45`
 
-[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/command.mjs#L45) · ArrowFunctionExpression
+[源码 45–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/command.mjs#L45) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

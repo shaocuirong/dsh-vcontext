@@ -1,5 +1,28 @@
 # 更新日志
 
+## [0.19.1] - 2026-12-29
+
+### 修复
+
+- **达量自动换页不再被 L2 近期保护完全拦截**：`policy_tick`（含既有 `manual/turns/threshold/either` 模式）现在忽略 L2 的 `RECENT` 原因，改由策略自身的 `keep_recent` 保留近期工作页；`TASK_DEPENDENCY`、core/`PINNED`、outline、`MIN_RESIDENT`、`COLD_RESTORE`、`MIGRATION_BACKOFF` 仍生效，L2 `auto_tick` 自身仍保护 `RECENT`。默认开启 L2 时，武装后的真实用户轮次可实际将工作页降为可恢复归档，直到达到目标或只剩受保护页。
+- 修正策略结果的保护审计：`protected_pages` 统计实际被排除的 working 页总数，新增 `recent_pages`、`policy_protected_pages`、`eligible_pages`、`protection_summary`（含按原因计数与重叠数），不再把仅 `keep_recent` 的数量误报为全部受保护页。
+- **`fold` 里程碑摘要不再截断丢失折叠项**：在 240 UTF-8 字节内公平压缩，优先保留每个折叠项可见标题并尽量保留各项摘要；仅连接完整项，无悬空分隔符，不拆多字节字符，原文与 `links` 保持完整。
+- **更新页时省略可选的元数据会继承旧修订**：`title/summary/importance/tags/links/source` 未传入时保留，显式空串、`[]` 或 `0` 才清空/覆盖；新建页默认值不变，tier/outline 沿用原规则。依赖旧版“省略即重置”的调用方应显式传入空值。
+- `recall` 的 `admitted` 逐项增加 `previous_tier/tier/already_resident/newly_admitted/status`，顶层增加 `newly_admitted` 与 `reaffirmed`，明确区分新晋升与已驻留确认；hits 仍对返回命中递增并写入文档。
+- `history` 每项补充有界的 `title/summary/source`、`tags/links/importance`、`content_bytes/content_hash` 与截断标记；`read(version=N)` 附带当前 `tier` 与当前读取形状一致；`ingest` 合并或均衡重分过小尾块，避免几字节碎片页且保持字符顺序与页上限。
+- **开发预览恢复可用**：`examples/dashboard-preview.mjs` 从已删除的 `SessionStore/@deepseek-ai/dsh-session` 迁移到 DSH 0.3 的 `SessionStore`、`SessionDataService/ArraySessionData` 与 `checkSessionLog` 真实内存生命周期；新增 `tests/examples.test.mjs` 实际启动预览、校验页面与 `/vctx` 接口并验证正常关闭。
+- **工作台按驻留层标注插件页**：虚拟上下文目录中的块与内容检查器将 core 显示为“核心页”、working 显示为“工作页”、archive 显示为“归档页”，避免把可检索但未驻留的归档页误认为正在注入；历史归档与项目资源标签不变。
+
+### 验证
+
+- 宿主内嵌 Node 24.22.3：Node/SDK 回归 **356 通过**（新增工作台层标签与预览集成回归），0 失败、0 跳过。
+- Python 3.12：**301 通过**（新增默认开启 L2 的武装→守护→重试归档、fold 多字节公平摘要、元数据继承、recall/history/ingest 回归），0 失败、0 跳过。
+- 客户端重建/产物检查、文档生成/覆盖检查、发布元数据检查与宿主 Node 下的 doctor 均通过；详见 [验证记录](docs/VALIDATION.md)。
+
+### 升级说明
+
+- 本版为 DSH 0.3 兼容线补丁，不新增数据库迁移、不修改已保存策略或本机配置。更新后需完整退出并重新打开 Harness，使 Node 适配层/客户端产物重新加载；已有数据库在备份后沿用。
+
 ## [0.19.0] - 2026-12-28
 
 ### 功能

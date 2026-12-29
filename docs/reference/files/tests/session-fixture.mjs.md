@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs)
 
 ## 这个文件解决什么问题
 
@@ -38,7 +38,7 @@
 <a id="s-16-7-26-1"></a>
 ### `InMemorySessionDataService`
 
-[源码 16–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L16) · ClassDeclaration · 继承 `SessionDataService`
+[源码 16–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L16) · ClassDeclaration · 继承 `SessionDataService`
 
 内部辅助声明 InMemorySessionDataService，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -57,7 +57,7 @@ InMemorySessionDataService()
 <a id="s-17-18-21-3"></a>
 ### `InMemorySessionDataService.createData`
 
-[源码 17–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L17) · FunctionExpression
+[源码 17–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L17) · FunctionExpression
 
 内部辅助声明 createData，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -79,7 +79,7 @@ async createData(header, options)
 <a id="s-23-12-25-3"></a>
 ### `InMemorySessionDataService.open`
 
-[源码 23–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L23) · FunctionExpression
+[源码 23–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L23) · FunctionExpression
 
 初始化新会话的统计观察状态。
 
@@ -104,7 +104,7 @@ async open()
 <a id="s-31-7-88-1"></a>
 ### `SessionStore`
 
-[源码 31–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L31) · ClassDeclaration · 继承 `RuntimeSessionStore`
+[源码 31–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L31) · ClassDeclaration · 继承 `RuntimeSessionStore`
 
 内部辅助声明 SessionStore，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -123,7 +123,7 @@ SessionStore()
 <a id="s-32-13-37-3"></a>
 ### `SessionStore.constructor`
 
-[源码 32–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L32) · FunctionExpression
+[源码 32–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L32) · FunctionExpression
 
 初始化实例配置、依赖和生命周期状态。
 
@@ -144,7 +144,7 @@ constructor(ctx)
 <a id="s-39-7-47-3"></a>
 ### `SessionStore.#live`
 
-[源码 39–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L39) · FunctionExpression
+[源码 39–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L39) · FunctionExpression
 
 内部辅助声明 #live，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -166,7 +166,7 @@ constructor(ctx)
 <a id="s-54-8-57-3"></a>
 ### `SessionStore.create`
 
-[源码 54–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L54) · FunctionExpression
+[源码 54–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L54) · FunctionExpression
 
 执行本模块的显式创建动作。
 
@@ -188,7 +188,7 @@ create(id, options = {})
 <a id="s-60-6-65-3"></a>
 ### `SessionStore.fork`
 
-[源码 60–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L60) · FunctionExpression
+[源码 60–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L60) · FunctionExpression
 
 内部辅助声明 fork，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -215,7 +215,7 @@ fork(session, at, childId)
 <a id="s-73-9-87-3"></a>
 ### `SessionStore.prepare`
 
-[源码 73–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L73) · FunctionExpression
+[源码 73–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L73) · FunctionExpression
 
 冻结本次操作依据或准备候选输入。
 
@@ -238,7 +238,7 @@ prepare(input, options)
 <a id="s-91-7-93-1"></a>
 ### `createStandaloneSession`
 
-[源码 91–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L91) · FunctionDeclaration
+[源码 91–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L91) · FunctionDeclaration
 
 内部辅助声明 createStandaloneSession，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -260,7 +260,7 @@ createStandaloneSession(id, options = {})
 <a id="s-100-7-105-1"></a>
 ### `replaySession`
 
-[源码 100–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L100) · FunctionDeclaration
+[源码 100–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L100) · FunctionDeclaration
 
 内部辅助声明 replaySession，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -284,7 +284,7 @@ replaySession(id, events, header, inheritedEventCount = 0)
 <a id="s-109-7-111-1"></a>
 ### `useNativeTools`
 
-[源码 109–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/session-fixture.mjs#L109) · FunctionDeclaration
+[源码 109–111 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/session-fixture.mjs#L109) · FunctionDeclaration
 
 内部辅助声明 useNativeTools，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 

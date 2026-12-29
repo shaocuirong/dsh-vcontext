@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py)
 
 ## 这个文件解决什么问题
 
@@ -61,7 +61,7 @@
 <a id="s-23-0-64-79"></a>
 ### `install_snapshot_schema`
 
-[源码 23–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L23) · FunctionDef
+[源码 23–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L23) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -86,7 +86,7 @@ install_snapshot_schema(db)
 <a id="s-67-0-71-32"></a>
 ### `_snapshot_id`
 
-[源码 67–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L67) · FunctionDef
+[源码 67–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L67) · FunctionDef
 
 验证资源快照引用并提取身份。
 
@@ -111,7 +111,7 @@ _snapshot_id(ref)
 <a id="s-74-0-78-114"></a>
 ### `_entry`
 
-[源码 74–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L74) · FunctionDef
+[源码 74–78 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L74) · FunctionDef
 
 把资源记录转换成快照清单项。
 
@@ -134,7 +134,7 @@ _entry(row)
 <a id="s-81-0-83-82"></a>
 ### `_manifest_hash`
 
-[源码 81–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L81) · FunctionDef
+[源码 81–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L81) · FunctionDef
 
 计算整个规范化资源清单的哈希。
 
@@ -156,7 +156,7 @@ _manifest_hash(project_id, entries)
 <a id="s-86-0-392-62"></a>
 ### `SnapshotState`
 
-[源码 86–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L86) · ClassDef · 继承 `StructuredState`
+[源码 86–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L86) · ClassDef · 继承 `StructuredState`
 
 在结构化状态上增加资源快照与工作视图。
 
@@ -175,7 +175,7 @@ SnapshotState()
 <a id="s-87-4-95-77"></a>
 ### `SnapshotState.dispatch`
 
-[源码 87–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L87) · FunctionDef
+[源码 87–95 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L87) · FunctionDef
 
 将操作名映射到允许的方法，拒绝未知操作和无效参数。
 
@@ -204,7 +204,7 @@ dispatch(self, operation, arguments)
 <a id="s-97-4-105-113"></a>
 ### `SnapshotState._target`
 
-[源码 97–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L97) · FunctionDef
+[源码 97–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L97) · FunctionDef
 
 读取当前会话选中的资源工作视图或固定快照。
 
@@ -235,7 +235,7 @@ _target(self, binding=None)
 <a id="s-107-4-112-88"></a>
 ### `SnapshotState._set_target`
 
-[源码 107–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L107) · FunctionDef
+[源码 107–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L107) · FunctionDef
 
 在事务内更新资源目标并推进修订。
 
@@ -260,7 +260,7 @@ _set_target(self, mode, selected_id, base_id, revision)
 <a id="s-114-4-119-21"></a>
 ### `SnapshotState._cas`
 
-[源码 114–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L114) · FunctionDef
+[源码 114–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L114) · FunctionDef
 
 比较预期修订与当前修订，防止并发覆盖。
 
@@ -286,7 +286,7 @@ _cas(self, expected_revision)
 <a id="s-121-4-129-44"></a>
 ### `SnapshotState._working_entries`
 
-[源码 121–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L121) · FunctionDef
+[源码 121–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L121) · FunctionDef
 
 列出当前会话工作集中的资源映射。
 
@@ -315,7 +315,7 @@ _working_entries(self)
 <a id="s-131-4-133-77"></a>
 ### `SnapshotState._working_count`
 
-[源码 131–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L131) · FunctionDef
+[源码 131–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L131) · FunctionDef
 
 计算当前工作资源数量。
 
@@ -336,7 +336,7 @@ _working_count(self)
 <a id="s-135-4-163-27"></a>
 ### `SnapshotState._snapshot`
 
-[源码 135–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L135) · FunctionDef
+[源码 135–163 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L135) · FunctionDef
 
 在当前会话作用域内查找资源快照。
 
@@ -365,7 +365,7 @@ _snapshot(self, ref)
 <a id="s-165-4-169-33"></a>
 ### `SnapshotState._snapshot_metadata`
 
-[源码 165–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L165) · FunctionDef
+[源码 165–169 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L165) · FunctionDef
 
 返回快照引用、标签、大小和清单身份。
 
@@ -385,7 +385,7 @@ _snapshot_metadata(self, row)
 <a id="s-171-4-172-115"></a>
 ### `SnapshotState._effective_entries`
 
-[源码 171–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L171) · FunctionDef
+[源码 171–172 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L171) · FunctionDef
 
 按当前目标取得真正生效的资源清单。
 
@@ -407,7 +407,7 @@ _effective_entries(self, target)
 <a id="s-174-4-187-83"></a>
 ### `SnapshotState._save_manifest`
 
-[源码 174–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L174) · FunctionDef
+[源码 174–187 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L174) · FunctionDef
 
 保存不可变资源快照清单。
 
@@ -432,7 +432,7 @@ _save_manifest(self, entries, label, parent_ref, source_revision)
 <a id="s-189-4-200-32"></a>
 ### `SnapshotState._request_start`
 
-[源码 189–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L189) · FunctionDef
+[源码 189–200 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L189) · FunctionDef
 
 校验快照写请求并识别相同载荷重试。
 
@@ -461,7 +461,7 @@ _request_start(self, operation, request_id, payload)
 <a id="s-202-4-204-70"></a>
 ### `SnapshotState._finish`
 
-[源码 202–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L202) · FunctionDef
+[源码 202–204 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L202) · FunctionDef
 
 持久化写入结果并返回当前修订。
 
@@ -490,7 +490,7 @@ _finish(self, operation, request_id, fingerprint, result)
 <a id="s-207-4-226-66"></a>
 ### `SnapshotState.snapshot_status`
 
-[源码 207–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L207) · FunctionDef
+[源码 207–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L207) · FunctionDef
 
 返回当前资源目标、修订及可用快照摘要。
 
@@ -519,7 +519,7 @@ snapshot_status(self)
 <a id="s-229-4-233-65"></a>
 ### `SnapshotState.state_status`
 
-[源码 229–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L229) · FunctionDef
+[源码 229–233 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L229) · FunctionDef
 
 返回会话绑定、同步游标和结构化状态摘要。
 
@@ -546,7 +546,7 @@ state_status(self)
 <a id="s-236-4-250-95"></a>
 ### `SnapshotState.snapshot_create`
 
-[源码 236–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L236) · FunctionDef
+[源码 236–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L236) · FunctionDef
 
 冻结全部已登记资源映射，创建不可变快照。
 
@@ -573,7 +573,7 @@ snapshot_create(self, request_id, expected_revision, label='')
 <a id="s-253-4-258-76"></a>
 ### `SnapshotState.snapshot_list`
 
-[源码 253–258 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L253) · FunctionDef
+[源码 253–258 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L253) · FunctionDef
 
 有界列出本会话资源快照。
 
@@ -601,7 +601,7 @@ snapshot_list(self, limit=20)
 <a id="s-261-4-267-97"></a>
 ### `SnapshotState.snapshot_read`
 
-[源码 261–267 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L261) · FunctionDef
+[源码 261–267 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L261) · FunctionDef
 
 分页读取指定快照清单。
 
@@ -631,7 +631,7 @@ snapshot_read(self, ref, offset=0, limit=100)
 <a id="s-270-4-295-97"></a>
 ### `SnapshotState.snapshot_diff`
 
-[源码 270–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L270) · FunctionDef
+[源码 270–295 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L270) · FunctionDef
 
 分页比较两个固定快照的资源映射差异。
 
@@ -662,7 +662,7 @@ snapshot_diff(self, left_ref, right_ref, offset=0, limit=100)
 <a id="s-298-4-308-96"></a>
 ### `SnapshotState.snapshot_checkout`
 
-[源码 298–308 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L298) · FunctionDef
+[源码 298–308 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L298) · FunctionDef
 
 将资源读取目标切换到固定快照，不操作磁盘。
 
@@ -689,7 +689,7 @@ snapshot_checkout(self, ref, expected_revision, request_id)
 <a id="s-311-4-318-75"></a>
 ### `SnapshotState.snapshot_detach`
 
-[源码 311–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L311) · FunctionDef
+[源码 311–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L311) · FunctionDef
 
 离开固定快照并恢复保存的工作资源集合。
 
@@ -715,7 +715,7 @@ snapshot_detach(self, expected_revision, request_id)
 <a id="s-321-4-341-88"></a>
 ### `SnapshotState.snapshot_branch`
 
-[源码 321–341 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L321) · FunctionDef
+[源码 321–341 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L321) · FunctionDef
 
 从快照建立本会话独立资源工作集，不创建 Git 或宿主聊天分支。
 
@@ -742,7 +742,7 @@ snapshot_branch(self, ref, expected_revision, request_id)
 <a id="s-344-4-353-21"></a>
 ### `SnapshotState.resource_store`
 
-[源码 344–353 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L344) · FunctionDef
+[源码 344–353 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L344) · FunctionDef
 
 保存调用方提供的资源正文，追加固定版本而不写磁盘。
 
@@ -775,7 +775,7 @@ resource_store(self, path, content, request_id, operation_id=None, expected_ref=
 <a id="s-355-4-357-108"></a>
 ### `SnapshotState._check_resource_capacity`
 
-[源码 355–357 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L355) · FunctionDef
+[源码 355–357 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L355) · FunctionDef
 
 在保存新资源前检查登记数量和存储边界。
 
@@ -801,7 +801,7 @@ _check_resource_capacity(self, current)
 <a id="s-359-4-360-53"></a>
 ### `SnapshotState._resource_metadata`
 
-[源码 359–360 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L359) · FunctionDef
+[源码 359–360 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L359) · FunctionDef
 
 整理资源身份、内容哈希和大小等元数据。
 
@@ -823,7 +823,7 @@ _resource_metadata(self, row)
 <a id="s-362-4-374-21"></a>
 ### `SnapshotState._resource_metadata_many`
 
-[源码 362–374 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L362) · FunctionDef
+[源码 362–374 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L362) · FunctionDef
 
 批量生成资源元数据，减少重复查询。
 
@@ -845,7 +845,7 @@ _resource_metadata_many(self, rows)
 <a id="s-377-4-380-52"></a>
 ### `SnapshotState.resource_history`
 
-[源码 377–380 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L377) · FunctionDef
+[源码 377–380 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L377) · FunctionDef
 
 列出指定路径已登记的资源版本。
 
@@ -870,7 +870,7 @@ resource_history(self, path, limit=20)
 <a id="s-383-4-392-62"></a>
 ### `SnapshotState.resource_read`
 
-[源码 383–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/session_snapshots.py#L383) · FunctionDef
+[源码 383–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/session_snapshots.py#L383) · FunctionDef
 
 按固定引用或当前资源目标中的路径读取已保存正文。
 

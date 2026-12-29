@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -71,7 +71,7 @@
 <a id="s-19-40-33-1"></a>
 ### `回调:test@19:40`
 
-[源码 19–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L19) · ArrowFunctionExpression
+[源码 19–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L19) · ArrowFunctionExpression
 
 验证场景：当前阶段独立于目录叶项裁剪，投影撤销改变版本并保留历史恢复入口。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -92,7 +92,7 @@
 <a id="s-35-70-199-1"></a>
 ### `回调:test@35:70`
 
-[源码 35–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L35) · ArrowFunctionExpression
+[源码 35–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L35) · ArrowFunctionExpression
 
 验证场景：真实工具与 AgentLoop 请求：候选评审激活、跨会话隔离、版本失效与原文恢复。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -113,7 +113,7 @@ async 回调:test@35:70(t)
 <a id="s-38-2-47-3"></a>
 ### `回调:test@35:70.OfflineAdapter`
 
-[源码 38–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L38) · ClassDeclaration · 继承 `LlmAdapter`
+[源码 38–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L38) · ClassDeclaration · 继承 `LlmAdapter`
 
 内部辅助声明 OfflineAdapter，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -132,7 +132,7 @@ OfflineAdapter()
 <a id="s-39-17-46-5"></a>
 ### `回调:test@35:70.OfflineAdapter.stream`
 
-[源码 39–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L39) · FunctionExpression
+[源码 39–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L39) · FunctionExpression
 
 内部辅助声明 stream，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -153,7 +153,7 @@ async *stream(options)
 <a id="s-55-24-55-110"></a>
 ### `回调:test@35:70.回调:root.on@55:24`
 
-[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L55) · ArrowFunctionExpression
+[源码 55–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L55) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -175,7 +175,7 @@ async *stream(options)
 <a id="s-56-25-56-62"></a>
 ### `回调:test@35:70.回调:root.on@56:25`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L56) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -196,7 +196,7 @@ async *stream(options)
 <a id="s-57-27-57-35"></a>
 ### `回调:test@35:70.回调:root.on@57:27`
 
-[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L57) · ArrowFunctionExpression
+[源码 57–57 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L57) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -215,7 +215,7 @@ async *stream(options)
 <a id="s-59-49-64-3"></a>
 ### `回调:test@35:70.observeSession`
 
-[源码 59–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L59) · FunctionExpression
+[源码 59–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L59) · FunctionExpression
 
 为隔离预览返回合成会话观察切面。
 
@@ -241,7 +241,7 @@ async observeSession(id, { signal })
 <a id="s-63-72-63-77"></a>
 ### `回调:test@35:70.observeSession.Symbol.dispose`
 
-[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L63) · FunctionExpression
+[源码 63–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L63) · FunctionExpression
 
 内部辅助声明 Symbol.dispose，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -260,7 +260,7 @@ Symbol.dispose()
 <a id="s-67-10-71-3"></a>
 ### `回调:test@35:70.回调:t.after@67:10`
 
-[源码 67–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L67) · ArrowFunctionExpression
+[源码 67–71 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L67) · ArrowFunctionExpression
 
 执行 t.after 在此位置委托的工作。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -281,7 +281,7 @@ async 回调:t.after@67:10()
 <a id="s-73-20-77-3"></a>
 ### `回调:test@35:70.makeAgent`
 
-[源码 73–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L73) · ArrowFunctionExpression
+[源码 73–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L73) · ArrowFunctionExpression
 
 内部辅助声明 makeAgent，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -302,7 +302,7 @@ async makeAgent(id)
 <a id="s-80-14-83-3"></a>
 ### `回调:test@35:70.raw`
 
-[源码 80–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L80) · ArrowFunctionExpression
+[源码 80–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L80) · ArrowFunctionExpression
 
 内部辅助声明 raw，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -325,7 +325,7 @@ async raw(agent, operation, input = {})
 <a id="s-84-18-87-3"></a>
 ### `回调:test@35:70.execute`
 
-[源码 84–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L84) · ArrowFunctionExpression
+[源码 84–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L84) · ArrowFunctionExpression
 
 执行已验证操作或消费者回调，传播当前模块生命周期约束。
 
@@ -347,7 +347,7 @@ async execute(operation, input = {})
 <a id="s-88-17-89-75"></a>
 ### `回调:test@35:70.mutate`
 
-[源码 88–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L88) · ArrowFunctionExpression
+[源码 88–89 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L88) · ArrowFunctionExpression
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -369,7 +369,7 @@ async mutate(operation, input)
 <a id="s-108-105-108-119"></a>
 ### `回调:test@35:70.回调:['goals', 'decisions', 'constraints', 'unresolved', 'contradictions'].map@108:105`
 
-[源码 108–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L108) · ArrowFunctionExpression
+[源码 108–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L108) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -388,7 +388,7 @@ async mutate(operation, input)
 <a id="s-122-15-125-3"></a>
 ### `回调:test@35:70.send`
 
-[源码 122–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L122) · ArrowFunctionExpression
+[源码 122–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L122) · ArrowFunctionExpression
 
 序列化 JSON 并写入状态码、长度和禁止缓存的响应头。
 
@@ -409,7 +409,7 @@ async send(id)
 <a id="s-126-22-130-3"></a>
 ### `回调:test@35:70.directoryIn`
 
-[源码 126–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L126) · ArrowFunctionExpression
+[源码 126–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L126) · ArrowFunctionExpression
 
 内部辅助声明 directoryIn，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -430,7 +430,7 @@ directoryIn(messages)
 <a id="s-127-34-127-48"></a>
 ### `回调:test@35:70.directoryIn.回调:messages.flatMap@127:34`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L127) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 回调:test@35:70.directoryIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -449,7 +449,7 @@ directoryIn(messages)
 <a id="s-127-57-127-79"></a>
 ### `回调:test@35:70.directoryIn.回调:messages.flatMap(…).filter@127:57`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L127) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:test@35:70.directoryIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -468,7 +468,7 @@ directoryIn(messages)
 <a id="s-127-89-127-116"></a>
 ### `回调:test@35:70.directoryIn.回调:messages.flatMap(…).filter(…).flatMap@127:89`
 
-[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L127) · ArrowFunctionExpression
+[源码 127–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L127) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 回调:test@35:70.directoryIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -489,7 +489,7 @@ directoryIn(messages)
 <a id="s-128-16-128-74"></a>
 ### `回调:test@35:70.directoryIn.回调:messages.flatMap(…).filter(…).flatMap(…).findLast@128:16`
 
-[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L128) · ArrowFunctionExpression
+[源码 128–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L128) · ArrowFunctionExpression
 
 找到最后一项匹配项。它属于 回调:test@35:70.directoryIn 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -510,7 +510,7 @@ directoryIn(messages)
 <a id="s-168-50-168-84"></a>
 ### `回调:test@35:70.回调:prepared.basis.sources.find@168:50`
 
-[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L168) · ArrowFunctionExpression
+[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L168) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -529,7 +529,7 @@ directoryIn(messages)
 <a id="s-181-105-181-119"></a>
 ### `回调:test@35:70.回调:['goals', 'decisions', 'constraints', 'unresolved', 'contradictions'].map@181:105`
 
-[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L181) · ArrowFunctionExpression
+[源码 181–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L181) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -548,7 +548,7 @@ directoryIn(messages)
 <a id="s-186-30-186-50"></a>
 ### `回调:test@35:70.回调:graph.edges.every@186:30`
 
-[源码 186–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/context-stages.test.mjs#L186) · ArrowFunctionExpression
+[源码 186–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/context-stages.test.mjs#L186) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 回调:test@35:70 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

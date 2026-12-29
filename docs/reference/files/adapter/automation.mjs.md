@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs)
 
 ## 这个文件解决什么问题
 
@@ -51,7 +51,7 @@
 <a id="s-8-13-8-72"></a>
 ### `fail`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L8) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -76,7 +76,7 @@ fail(code)
 <a id="s-9-16-9-81"></a>
 ### `validId`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L9) · ArrowFunctionExpression
 
 校验非空、有界且不含禁止字符的身份字符串。
 
@@ -95,7 +95,7 @@ validId(id)
 <a id="s-12-7-149-1"></a>
 ### `createAutomation`
 
-[源码 12–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L12) · FunctionDeclaration
+[源码 12–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L12) · FunctionDeclaration
 
 创建步骤/空闲自动调度编排器。
 
@@ -127,7 +127,7 @@ createAutomation(ctx, transport, sessionBridge, historyArchive, refresh, config 
 <a id="s-17-15-17-85"></a>
 ### `createAutomation.call`
 
-[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L17) · ArrowFunctionExpression
+[源码 17–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L17) · ArrowFunctionExpression
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -150,7 +150,7 @@ call(id, op, input = {})
 <a id="s-18-16-18-91"></a>
 ### `createAutomation.check`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L18) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -171,7 +171,7 @@ check()
 <a id="s-19-2-21-3"></a>
 ### `createAutomation.pressure`
 
-[源码 19–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L19) · FunctionDeclaration
+[源码 19–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L19) · FunctionDeclaration
 
 读取当前请求与在线集合的压力依据。
 
@@ -194,7 +194,7 @@ pressure(agent, quota, policy)
 <a id="s-22-2-37-3"></a>
 ### `createAutomation.preview`
 
-[源码 22–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L22) · FunctionDeclaration
+[源码 22–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L22) · FunctionDeclaration
 
 只计算候选与影响，不直接提交宿主修改。
 
@@ -220,7 +220,7 @@ async preview(agent, { observe = false } = {})
 <a id="s-28-78-28-105"></a>
 ### `createAutomation.preview.回调:plan.pages.map@28:78`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L28) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createAutomation.preview 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -239,7 +239,7 @@ async preview(agent, { observe = false } = {})
 <a id="s-38-2-42-3"></a>
 ### `createAutomation.sync`
 
-[源码 38–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L38) · FunctionDeclaration
+[源码 38–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L38) · FunctionDeclaration
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -260,7 +260,7 @@ async sync(agent)
 <a id="s-43-18-47-3"></a>
 ### `createAutomation.readSet`
 
-[源码 43–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L43) · ArrowFunctionExpression
+[源码 43–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L43) · ArrowFunctionExpression
 
 收集计划依据的版本读集，用于执行前再核对。
 
@@ -280,7 +280,7 @@ readSet(agent, state)
 <a id="s-48-2-121-3"></a>
 ### `createAutomation.run`
 
-[源码 48–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L48) · FunctionDeclaration
+[源码 48–121 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L48) · FunctionDeclaration
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -310,7 +310,7 @@ async run(e)
 <a id="s-61-48-61-71"></a>
 ### `createAutomation.run.回调:persisted.pending.filter@61:48`
 
-[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L61) · ArrowFunctionExpression
+[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L61) · ArrowFunctionExpression
 
 筛选保留项。它属于 createAutomation.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -329,7 +329,7 @@ async run(e)
 <a id="s-95-13-103-11"></a>
 ### `createAutomation.run.回调:historyArchive.pageOut@95:13`
 
-[源码 95–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L95) · ArrowFunctionExpression
+[源码 95–103 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L95) · ArrowFunctionExpression
 
 执行 historyArchive.pageOut 在此位置委托的工作。它属于 createAutomation.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -350,7 +350,7 @@ async 回调:historyArchive.pageOut@95:13({ signal })
 <a id="s-100-52-100-83"></a>
 ### `createAutomation.run.回调:historyArchive.pageOut@95:13.回调:current.l1.pages.find@100:52`
 
-[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L100) · ArrowFunctionExpression
+[源码 100–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L100) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createAutomation.run 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -369,7 +369,7 @@ async 回调:historyArchive.pageOut@95:13({ signal })
 <a id="s-122-19-122-55"></a>
 ### `createAutomation.schedule`
 
-[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L122) · ArrowFunctionExpression
+[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L122) · ArrowFunctionExpression
 
 安排后续合法时机的工作，不直接证明提交成功。
 
@@ -390,7 +390,7 @@ schedule(agent)
 <a id="s-123-46-127-3"></a>
 ### `createAutomation.回调:coordinator.registerIdle@123:46`
 
-[源码 123–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L123) · ArrowFunctionExpression
+[源码 123–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L123) · ArrowFunctionExpression
 
 执行 coordinator.registerIdle 在此位置委托的工作。它属于 createAutomation 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -411,7 +411,7 @@ schedule(agent)
 <a id="s-125-17-125-43"></a>
 ### `createAutomation.回调:coordinator.registerIdle@123:46.done`
 
-[源码 125–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L125) · ArrowFunctionExpression
+[源码 125–125 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L125) · ArrowFunctionExpression
 
 处理工作完成状态并安排后续刷新。
 
@@ -432,7 +432,7 @@ done()
 <a id="s-130-17-135-5"></a>
 ### `createAutomation.inspect`
 
-[源码 130–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L130) · FunctionExpression
+[源码 130–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L130) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -459,7 +459,7 @@ async inspect(id)
 <a id="s-136-19-142-5"></a>
 ### `createAutomation.configure`
 
-[源码 136–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L136) · FunctionExpression
+[源码 136–142 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L136) · FunctionExpression
 
 校验并更新当前模块支持的策略参数。
 
@@ -481,7 +481,7 @@ async configure(id, changes)
 <a id="s-143-17-147-5"></a>
 ### `createAutomation.dispose`
 
-[源码 143–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/automation.mjs#L143) · FunctionExpression
+[源码 143–147 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/automation.mjs#L143) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

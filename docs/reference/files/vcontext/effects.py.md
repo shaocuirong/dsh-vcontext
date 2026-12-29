@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py)
 
 ## 这个文件解决什么问题
 
@@ -38,7 +38,7 @@
 <a id="s-11-0-42-60"></a>
 ### `install_effect_schema`
 
-[源码 11–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L11) · FunctionDef
+[源码 11–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L11) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -63,7 +63,7 @@ install_effect_schema(db)
 <a id="s-45-0-270-31"></a>
 ### `EffectsState`
 
-[源码 45–270 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L45) · ClassDef · 继承 `StructuredState`
+[源码 45–270 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L45) · ClassDef · 继承 `StructuredState`
 
 保存工具影响和来源依赖的状态类。
 
@@ -82,7 +82,7 @@ EffectsState()
 <a id="s-46-4-51-71"></a>
 ### `EffectsState.effects_status`
 
-[源码 46–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L46) · FunctionDef
+[源码 46–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L46) · FunctionDef
 
 返回工具影响同步水位和依赖状态。
 
@@ -107,7 +107,7 @@ effects_status(self)
 <a id="s-53-4-83-21"></a>
 ### `EffectsState._record`
 
-[源码 53–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L53) · FunctionDef
+[源码 53–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L53) · FunctionDef
 
 把数据库记录规范化为当前模块的公开状态。
 
@@ -141,7 +141,7 @@ _record(self, item)
 <a id="s-86-4-150-36"></a>
 ### `EffectsState.effects_sync`
 
-[源码 86–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L86) · FunctionDef
+[源码 86–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L86) · FunctionDef
 
 同步一个已确认日志切面的工具影响。
 
@@ -178,7 +178,7 @@ effects_sync(self, events, through_seq)
 <a id="s-152-4-159-23"></a>
 ### `EffectsState._resource_ref`
 
-[源码 152–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L152) · FunctionDef
+[源码 152–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L152) · FunctionDef
 
 解析并验证资源引用。
 
@@ -205,7 +205,7 @@ _resource_ref(self, ref)
 <a id="s-162-4-190-21"></a>
 ### `EffectsState.effects_observe`
 
-[源码 162–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L162) · FunctionDef
+[源码 162–190 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L162) · FunctionDef
 
 记录宿主确认的工作区资源版本观察。
 
@@ -241,7 +241,7 @@ effects_observe(self, ref, observed_hash, expected_revision, expected_seq, descr
 <a id="s-192-4-199-78"></a>
 ### `EffectsState._source_state`
 
-[源码 192–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L192) · FunctionDef
+[源码 192–199 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L192) · FunctionDef
 
 取得一个依赖来源的当前版本状态。
 
@@ -269,7 +269,7 @@ _source_state(self, ref)
 <a id="s-201-4-226-79"></a>
 ### `EffectsState.writes_since`
 
-[源码 201–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L201) · FunctionDef
+[源码 201–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L201) · FunctionDef
 
 查找指定水位之后可能影响路径的写操作。
 
@@ -301,7 +301,7 @@ writes_since(self, paths, basis_seq, unknown_dependencies=False)
 <a id="s-228-4-253-46"></a>
 ### `EffectsState.effects_freshness`
 
-[源码 228–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L228) · FunctionDef
+[源码 228–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L228) · FunctionDef
 
 沿依赖判断当前表示是否新鲜、过期或未知。
 
@@ -330,7 +330,7 @@ effects_freshness(self, ref, required_seq=-1)
 <a id="s-256-4-270-31"></a>
 ### `EffectsState.effects_bind`
 
-[源码 256–270 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/effects.py#L256) · FunctionDef
+[源码 256–270 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/effects.py#L256) · FunctionDef
 
 为派生对象登记固定来源依赖。
 

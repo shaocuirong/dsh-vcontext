@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs)
 
 ## 这个文件解决什么问题
 
@@ -46,7 +46,7 @@
 <a id="s-9-0-11-1"></a>
 ### `fail`
 
-[源码 9–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L9) · FunctionDeclaration
+[源码 9–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L9) · FunctionDeclaration
 
 立即抛出当前模块定义的受控异常。
 
@@ -72,7 +72,7 @@ fail(code, message)
 <a id="s-13-12-13-69"></a>
 ### `sha`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L13) · ArrowFunctionExpression
 
 计算稳定 SHA 哈希。
 
@@ -93,7 +93,7 @@ sha(value)
 <a id="s-14-16-14-65"></a>
 ### `stepKey`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L14) · ArrowFunctionExpression
 
 构造步骤分组键。
 
@@ -115,7 +115,7 @@ stepKey(turn, step)
 <a id="s-15-18-15-116"></a>
 ### `pageIdFor`
 
-[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L15) · ArrowFunctionExpression
+[源码 15–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L15) · ArrowFunctionExpression
 
 根据来源身份计算稳定历史页标识。
 
@@ -138,7 +138,7 @@ pageIdFor(sessionId, kind, seqs)
 <a id="s-17-0-20-1"></a>
 ### `messageOf`
 
-[源码 17–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L17) · FunctionDeclaration
+[源码 17–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L17) · FunctionDeclaration
 
 取得事件对应的公开消息。
 
@@ -165,7 +165,7 @@ messageOf(session, event)
 <a id="s-22-0-30-1"></a>
 ### `toolCallIds`
 
-[源码 22–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L22) · FunctionDeclaration
+[源码 22–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L22) · FunctionDeclaration
 
 提取消息中的工具调用身份，供配对验证。
 
@@ -191,7 +191,7 @@ toolCallIds(message)
 <a id="s-34-0-68-1"></a>
 ### `validatedPageOut`
 
-[源码 34–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L34) · FunctionDeclaration
+[源码 34–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L34) · FunctionDeclaration
 
 验证历史换出标记及其原始来源范围。
 
@@ -220,7 +220,7 @@ validatedPageOut(event, session, events, ownerBySeq)
 <a id="s-38-40-38-71"></a>
 ### `validatedPageOut.回调:event.data.content.find@38:40`
 
-[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L38) · ArrowFunctionExpression
+[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L38) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 validatedPageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -239,7 +239,7 @@ validatedPageOut(event, session, events, ownerBySeq)
 <a id="s-43-49-43-82"></a>
 ### `validatedPageOut.回调:value.split(…).find@43:49`
 
-[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L43) · ArrowFunctionExpression
+[源码 43–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L43) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 validatedPageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -260,7 +260,7 @@ validatedPageOut(event, session, events, ownerBySeq)
 <a id="s-74-7-328-1"></a>
 ### `segmentHistoryPages`
 
-[源码 74–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L74) · FunctionDeclaration
+[源码 74–328 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L74) · FunctionDeclaration
 
 按会话回合、步骤和工具组切分历史，并标出受保护页。
 
@@ -282,7 +282,7 @@ segmentHistoryPages(session, options = {})
 <a id="s-130-11-136-9"></a>
 ### `segmentHistoryPages.回调:IIFE@130:11`
 
-[源码 130–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L130) · ArrowFunctionExpression
+[源码 130–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L130) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 segmentHistoryPages 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -309,7 +309,7 @@ segmentHistoryPages(session, options = {})
 <a id="s-167-2-197-3"></a>
 ### `segmentHistoryPages.makeGroup`
 
-[源码 167–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L167) · FunctionDeclaration
+[源码 167–197 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L167) · FunctionDeclaration
 
 把一组完整来源事件整理成历史分段组。
 
@@ -337,7 +337,7 @@ makeGroup(seqs, kind, balanced, opaque)
 <a id="s-268-2-299-3"></a>
 ### `segmentHistoryPages.flushBuffer`
 
-[源码 268–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L268) · FunctionDeclaration
+[源码 268–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L268) · FunctionDeclaration
 
 封口当前分段缓冲并输出页。
 
@@ -358,7 +358,7 @@ flushBuffer()
 <a id="s-273-35-273-56"></a>
 ### `segmentHistoryPages.flushBuffer.回调:pageGroups.some@273:35`
 
-[源码 273–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L273) · ArrowFunctionExpression
+[源码 273–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L273) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 segmentHistoryPages.flushBuffer 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -377,7 +377,7 @@ flushBuffer()
 <a id="s-275-38-275-61"></a>
 ### `segmentHistoryPages.flushBuffer.回调:pageGroups.every@275:38`
 
-[源码 275–275 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L275) · ArrowFunctionExpression
+[源码 275–275 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L275) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 segmentHistoryPages.flushBuffer 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -396,7 +396,7 @@ flushBuffer()
 <a id="s-276-42-276-68"></a>
 ### `segmentHistoryPages.flushBuffer.回调:pageGroups.flatMap@276:42`
 
-[源码 276–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L276) · ArrowFunctionExpression
+[源码 276–276 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L276) · ArrowFunctionExpression
 
 逐项转换并展开结果。它属于 segmentHistoryPages.flushBuffer 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -415,7 +415,7 @@ flushBuffer()
 <a id="s-277-36-277-69"></a>
 ### `segmentHistoryPages.flushBuffer.回调:pageGroups.reduce@277:36`
 
-[源码 277–277 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L277) · ArrowFunctionExpression
+[源码 277–277 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L277) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 segmentHistoryPages.flushBuffer 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -435,7 +435,7 @@ flushBuffer()
 <a id="s-278-38-278-72"></a>
 ### `segmentHistoryPages.flushBuffer.回调:pageGroups.some@278:38`
 
-[源码 278–278 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L278) · ArrowFunctionExpression
+[源码 278–278 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L278) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 segmentHistoryPages.flushBuffer 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -454,7 +454,7 @@ flushBuffer()
 <a id="s-301-42-301-76"></a>
 ### `segmentHistoryPages.回调:nodes.map@301:42`
 
-[源码 301–301 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L301) · ArrowFunctionExpression
+[源码 301–301 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L301) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 segmentHistoryPages 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -474,7 +474,7 @@ flushBuffer()
 <a id="s-310-45-310-76"></a>
 ### `segmentHistoryPages.回调:buffer.groups.reduce@310:45`
 
-[源码 310–310 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L310) · ArrowFunctionExpression
+[源码 310–310 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L310) · ArrowFunctionExpression
 
 累积生成汇总值。它属于 segmentHistoryPages 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -494,7 +494,7 @@ flushBuffer()
 <a id="s-312-28-312-47"></a>
 ### `segmentHistoryPages.回调:buffer.groups.some@312:28`
 
-[源码 312–312 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L312) · ArrowFunctionExpression
+[源码 312–312 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L312) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 segmentHistoryPages 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -513,7 +513,7 @@ flushBuffer()
 <a id="s-322-31-322-65"></a>
 ### `segmentHistoryPages.回调:pages.filter@322:31`
 
-[源码 322–322 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-segmenter.mjs#L322) · ArrowFunctionExpression
+[源码 322–322 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-segmenter.mjs#L322) · ArrowFunctionExpression
 
 筛选保留项。它属于 segmentHistoryPages 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

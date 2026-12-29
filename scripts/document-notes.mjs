@@ -217,6 +217,14 @@ export const parameters = {
 
 export const methodPurposes = {
   'vcontext/core.py': {
+    _bounded_history_text: '将有界审计文本截断到指定 UTF-8 字节上限，保持码点完整并用省略号标记截断。',
+    _char_boundaries: '列出正文字符累计 UTF-8 字节边界，供公平摘要与分块按码点安全切分。',
+    _fold_summary: '在里程碑索引摘要字节上限内，为全部被折目录项公平分配标题与要点空间。',
+    _history_entry: '把单个不可变修订转换为带截断标记、标签、重要度与正文哈希的有界审计元数据。',
+    inherit: '更新时对省略字段继承旧修订值，对新建页或显式传值使用调用方选择。',
+    flush: '在 ingest 分块时结束当前块并开始下一块，保持字符顺序。',
+    plan_titles: '按给定每项字节上限尝试压缩全部标题，保留码点边界并统计可分配摘要空间。',
+    summary_plan: '按给定每项摘要字节上限构造标题加要点的候选并计算总占用。',
     read: '在当前作用域读取指定页修订，并记录页访问；version省略时读取当前头。模型入口会额外经过有界恢复。',
     write: '校验正文和预期版本，追加不可变页修订，更新页头，并在同一事务内处理驻留预算与配额。',
     snapshot: '返回当前插件页渲染文本与代次；since匹配且内容没变时可省略重复正文。',
@@ -257,4 +265,11 @@ export const methodPurposes = {
   'adapter/service.mjs': { call: '给常驻Python进程发送带唯一编号的一行JSON，登记响应、超时与取消，按编号结算Promise。' },
   'adapter/bridge.mjs': { call: '验证会话与操作，启动独立Python CLI，通过stdin发送JSON并解析stdout；不拼接shell命令。' },
   'scripts/document-python.py': { shape: '从Python直接返回节点提取对象字段、列表或字面量形状，不导入文件或推断被调用方法类型。' },
+  'examples/dashboard-preview.mjs': {
+    PreviewSessionDataService: '预览专用的纯内存会话数据服务，把合成事件保存在独立数组里，不连接持久化存储。',
+    PreviewSessionStore: '预览专用的真实 SessionStore 子类，沿用 DSH 0.3 生命周期但只创建内存会话。',
+    createData: '为隔离预览创建纯内存会话数据，不打开或写入持久化会话库。',
+    open: '拒绝预览会话的持久化打开请求，确保示例只使用临时内存状态。',
+    create: '通过 DSH 0.3 的校验、准备、进入和宣布原语创建预览会话。',
+  },
 };

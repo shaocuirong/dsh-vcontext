@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py)
 
 ## 这个文件解决什么问题
 
@@ -50,7 +50,7 @@
 <a id="s-16-0-34-42"></a>
 ### `install_automation_schema`
 
-[源码 16–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L16) · FunctionDef
+[源码 16–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L16) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -75,7 +75,7 @@ install_automation_schema(db)
 <a id="s-37-0-303-31"></a>
 ### `Automation`
 
-[源码 37–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L37) · ClassDef
+[源码 37–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L37) · ClassDef
 
 在页内核上维护自动驻留策略和回执。
 
@@ -94,7 +94,7 @@ Automation()
 <a id="s-38-4-45-76"></a>
 ### `Automation.__init__`
 
-[源码 38–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L38) · FunctionDef
+[源码 38–45 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L38) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -116,7 +116,7 @@ __init__(self, store)
 <a id="s-47-4-50-87"></a>
 ### `Automation.state`
 
-[源码 47–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L47) · FunctionDef
+[源码 47–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L47) · FunctionDef
 
 取得或初始化当前会话的模块状态。
 
@@ -141,7 +141,7 @@ state(self)
 <a id="s-52-4-62-20"></a>
 ### `Automation.auto_status`
 
-[源码 52–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L52) · FunctionDef
+[源码 52–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L52) · FunctionDef
 
 返回持久自动调度开关、步骤及最近回执。
 
@@ -162,7 +162,7 @@ auto_status(self)
 <a id="s-64-4-74-33"></a>
 ### `Automation.auto_configure`
 
-[源码 64–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L64) · FunctionDef
+[源码 64–74 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L64) · FunctionDef
 
 验证并更新自动调度参数。
 
@@ -188,7 +188,7 @@ auto_configure(self, **changes)
 <a id="s-76-4-80-27"></a>
 ### `Automation.auto_latch`
 
-[源码 76–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L76) · FunctionDef
+[源码 76–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L76) · FunctionDef
 
 保存某层当前是否进入压力整理状态，防止阈值附近抖动。
 
@@ -215,7 +215,7 @@ auto_latch(self, layer, active)
 <a id="s-82-4-86-27"></a>
 ### `Automation.auto_step`
 
-[源码 82–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L82) · FunctionDef
+[源码 82–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L82) · FunctionDef
 
 推进宿主观察到的真实步骤水位。
 
@@ -237,7 +237,7 @@ auto_step(self, seq)
 <a id="s-88-4-92-116"></a>
 ### `Automation.unit`
 
-[源码 88–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L88) · FunctionDef
+[源码 88–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L88) · FunctionDef
 
 读取一个在线单元的自动调度元数据。
 
@@ -263,7 +263,7 @@ unit(self, key)
 <a id="s-94-4-108-48"></a>
 ### `Automation.auto_observe`
 
-[源码 94–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L94) · FunctionDef
+[源码 94–108 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L94) · FunctionDef
 
 观察在线单元并更新允许记录的访问信息。
 
@@ -295,7 +295,7 @@ auto_observe(self, keys, readonly=False)
 <a id="s-110-4-126-34"></a>
 ### `Automation.auto_access`
 
-[源码 110–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L110) · FunctionDef
+[源码 110–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L110) · FunctionDef
 
 记录一次有界读取的来源、大小和耗时。
 
@@ -330,7 +330,7 @@ auto_access(self, key, kind='original', source='online', bytes=0, duration_ms=0)
 <a id="s-128-4-151-110"></a>
 ### `Automation.dependencies`
 
-[源码 128–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L128) · FunctionDef
+[源码 128–151 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L128) · FunctionDef
 
 从活动任务路径重建当前来源依赖。
 
@@ -355,7 +355,7 @@ dependencies(self)
 <a id="s-153-4-154-58"></a>
 ### `Automation.auto_guard`
 
-[源码 153–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L153) · FunctionDef
+[源码 153–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L153) · FunctionDef
 
 返回当前任务依赖与保护摘要。
 
@@ -380,7 +380,7 @@ auto_guard(self)
 <a id="s-156-4-215-21"></a>
 ### `Automation.page_reasons`
 
-[源码 156–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L156) · FunctionDef
+[源码 156–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L156) · FunctionDef
 
 为候选页逐个解释固定、近期、任务等保护依据。
 
@@ -404,7 +404,7 @@ page_reasons(self, rows, extra_protect=(), observe=True)
 <a id="s-168-34-168-79"></a>
 ### `Automation.page_reasons.lambda@168`
 
-[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L168) · Lambda
+[源码 168–168 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L168) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -423,7 +423,7 @@ lambda@168(r)
 <a id="s-217-4-219-91"></a>
 ### `Automation.auto_preview`
 
-[源码 217–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L217) · FunctionDef
+[源码 217–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L217) · FunctionDef
 
 只读生成自动驻留候选与压力预览。
 
@@ -448,7 +448,7 @@ auto_preview(self)
 <a id="s-221-4-273-21"></a>
 ### `Automation.auto_tick`
 
-[源码 221–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L221) · FunctionDef
+[源码 221–273 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L221) · FunctionDef
 
 在事务中执行一批合法驻留调整并记录停止原因。
 
@@ -475,7 +475,7 @@ auto_tick(self, incoming=None, protect=None)
 <a id="s-250-28-250-104"></a>
 ### `Automation.auto_tick.lambda@250`
 
-[源码 250–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L250) · Lambda
+[源码 250–250 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L250) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -494,7 +494,7 @@ lambda@250(p)
 <a id="s-251-8-253-92"></a>
 ### `Automation.auto_tick.reached`
 
-[源码 251–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L251) · FunctionDef
+[源码 251–253 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L251) · FunctionDef
 
 判断容量是否已经达到本轮整理目标。
 
@@ -515,7 +515,7 @@ reached(status)
 <a id="s-275-4-279-70"></a>
 ### `Automation.mark_move`
 
-[源码 275–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L275) · FunctionDef
+[源码 275–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L275) · FunctionDef
 
 记录一个单元最近移动/恢复步骤，供最短驻留和冷却保护使用。
 
@@ -538,7 +538,7 @@ mark_move(self, key, restored=False)
 <a id="s-281-4-303-31"></a>
 ### `Automation.auto_receipt`
 
-[源码 281–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/automation.py#L281) · FunctionDef
+[源码 281–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/automation.py#L281) · FunctionDef
 
 按请求身份追加自动调度回执。
 

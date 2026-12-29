@@ -2,11 +2,11 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/docs/VALIDATION.md)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/docs/VALIDATION.md)
 
 ## 这个文件解决什么问题
 
-说明文档：v0.19.0 验证记录。没有运行方法；章节结构见下方。
+说明文档：v0.19.1 验证记录。没有运行方法；章节结构见下方。
 
 这里的私有辅助方法和回调同样纳入清点；出现在本页不等于模型或 HTTP 调用者拥有调用权限。
 
@@ -16,7 +16,8 @@
 
 ## 正文章节
 
-- v0.19.0 验证记录
+- v0.19.1 验证记录
+- 历史发布验证记录（v0.19.0）
 - 历史发布验证记录（v0.18.2）
 - 上一版界面验证记录
 

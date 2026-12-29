@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs)
 
 ## 这个文件解决什么问题
 
@@ -42,7 +42,7 @@
 <a id="s-1-12-1-114"></a>
 ### `p95`
 
-[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L1) · ArrowFunctionExpression
+[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L1) · ArrowFunctionExpression
 
 从样本计算第 95 百分位，反映较慢的一端。
 
@@ -63,7 +63,7 @@ p95(values)
 <a id="s-1-55-1-70"></a>
 ### `p95.回调:[...values].sort@1:55`
 
-[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L1) · ArrowFunctionExpression
+[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L1) · ArrowFunctionExpression
 
 比较两项以确定顺序。它属于 p95 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -83,7 +83,7 @@ p95(values)
 <a id="s-2-12-2-66"></a>
 ### `add`
 
-[源码 2–2 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L2) · ArrowFunctionExpression
+[源码 2–2 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L2) · ArrowFunctionExpression
 
 将当前值加入本模块的有界集合或证据字段。
 
@@ -105,7 +105,7 @@ add(a, b = 1)
 <a id="s-3-15-3-73"></a>
 ### `finite`
 
-[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L3) · ArrowFunctionExpression
+[源码 3–3 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L3) · ArrowFunctionExpression
 
 判断或保留有限数值。
 
@@ -126,7 +126,7 @@ finite(n)
 <a id="s-6-7-100-1"></a>
 ### `createControlSignals`
 
-[源码 6–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L6) · FunctionDeclaration
+[源码 6–100 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L6) · FunctionDeclaration
 
 创建有界统计信号收集器，记录目录、恢复和步骤反馈。
 
@@ -151,7 +151,7 @@ createControlSignals()
 <a id="s-8-2-18-3"></a>
 ### `createControlSignals.state`
 
-[源码 8–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L8) · FunctionDeclaration
+[源码 8–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L8) · FunctionDeclaration
 
 取得或初始化当前会话的模块状态。
 
@@ -177,7 +177,7 @@ state(id)
 <a id="s-19-17-24-3"></a>
 ### `createControlSignals.sample`
 
-[源码 19–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L19) · ArrowFunctionExpression
+[源码 19–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L19) · ArrowFunctionExpression
 
 把一个数值样本加入有界统计窗口。
 
@@ -200,7 +200,7 @@ sample(s, kind, duration)
 <a id="s-26-12-30-5"></a>
 ### `createControlSignals.prepared`
 
-[源码 26–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L26) · FunctionExpression
+[源码 26–30 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L26) · FunctionExpression
 
 记录计划已具备执行条件或输入已准备的状态。
 
@@ -222,7 +222,7 @@ prepared(id, { bytes, stage_bytes = 0, latch_hit = false })
 <a id="s-31-13-31-107"></a>
 ### `createControlSignals.injection`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L31) · FunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L31) · FunctionExpression
 
 记录本次注入的大小及覆盖信息。
 
@@ -244,7 +244,7 @@ injection(id, bytes)
 <a id="s-32-13-48-5"></a>
 ### `createControlSignals.delivered`
 
-[源码 32–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L32) · FunctionExpression
+[源码 32–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L32) · FunctionExpression
 
 仅在对应主请求成功后确认已交付目录基线。
 
@@ -266,7 +266,7 @@ delivered(id, refs)
 <a id="s-35-36-35-81"></a>
 ### `createControlSignals.delivered.回调:refs.filter@35:36`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L35) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L35) · ArrowFunctionExpression
 
 筛选保留项。它属于 createControlSignals.delivered 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -285,7 +285,7 @@ delivered(id, refs)
 <a id="s-49-10-52-5"></a>
 ### `createControlSignals.follow`
 
-[源码 49–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L49) · FunctionExpression
+[源码 49–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L49) · FunctionExpression
 
 记录后续读取或来源使用反馈。
 
@@ -308,7 +308,7 @@ follow(id, from, to)
 <a id="s-53-8-66-5"></a>
 ### `createControlSignals.read`
 
-[源码 53–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L53) · FunctionExpression
+[源码 53–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L53) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -330,7 +330,7 @@ read(id, { ref, bytes = 0, body_bytes = 0, duration_ms, outcome, origin })
 <a id="s-67-12-72-5"></a>
 ### `createControlSignals.duration`
 
-[源码 67–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L67) · FunctionExpression
+[源码 67–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L67) · FunctionExpression
 
 记录有界耗时观测。
 
@@ -354,7 +354,7 @@ duration(id, kind, ms, successful = true)
 <a id="s-73-10-79-5"></a>
 ### `createControlSignals.policy`
 
-[源码 73–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L73) · FunctionExpression
+[源码 73–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L73) · FunctionExpression
 
 返回当前有限调优策略及其依据。
 
@@ -380,7 +380,7 @@ policy(id, enabled = true)
 <a id="s-80-10-92-5"></a>
 ### `createControlSignals.status`
 
-[源码 80–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L80) · FunctionExpression
+[源码 80–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L80) · FunctionExpression
 
 返回当前模块可确认的状态和覆盖范围。
 
@@ -407,7 +407,7 @@ status(id)
 <a id="s-90-68-90-122"></a>
 ### `createControlSignals.status.回调:Object.entries(…).map@90:68`
 
-[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L90) · ArrowFunctionExpression
+[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L90) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createControlSignals.status 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -428,7 +428,7 @@ status(id)
 <a id="s-93-8-93-56"></a>
 ### `createControlSignals.open`
 
-[源码 93–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L93) · FunctionExpression
+[源码 93–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L93) · FunctionExpression
 
 初始化新会话的统计观察状态。
 
@@ -449,7 +449,7 @@ open(id)
 <a id="s-94-10-97-5"></a>
 ### `createControlSignals.forget`
 
-[源码 94–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L94) · FunctionExpression
+[源码 94–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L94) · FunctionExpression
 
 移除指定会话的缓存或统计状态。
 
@@ -470,7 +470,7 @@ forget(id)
 <a id="s-98-11-98-68"></a>
 ### `createControlSignals.dispose`
 
-[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/signals.mjs#L98) · FunctionExpression
+[源码 98–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/signals.mjs#L98) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

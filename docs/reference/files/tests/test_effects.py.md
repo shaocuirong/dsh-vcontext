@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py)
 
 ## 这个文件解决什么问题
 
@@ -50,7 +50,7 @@
 <a id="s-12-0-181-92"></a>
 ### `EffectsTests`
 
-[源码 12–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L12) · ClassDef · 继承 `unittest.TestCase`
+[源码 12–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L12) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 EffectsTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -69,7 +69,7 @@ EffectsTests()
 <a id="s-13-4-19-21"></a>
 ### `EffectsTests.setUp`
 
-[源码 13–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L13) · FunctionDef
+[源码 13–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L13) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -90,7 +90,7 @@ setUp(self)
 <a id="s-21-4-23-26"></a>
 ### `EffectsTests.tearDown`
 
-[源码 21–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L21) · FunctionDef
+[源码 21–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L21) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -111,7 +111,7 @@ tearDown(self)
 <a id="s-25-4-28-94"></a>
 ### `EffectsTests.call`
 
-[源码 25–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L25) · FunctionDef
+[源码 25–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L25) · FunctionDef
 
 向当前模块依赖的存储或服务发送操作，传播取消与错误。
 
@@ -140,7 +140,7 @@ call(self, coverage='paths', paths=None, call_id='c', kind='native')
 <a id="s-30-4-32-92"></a>
 ### `EffectsTests.end`
 
-[源码 30–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L30) · FunctionDef
+[源码 30–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L30) · FunctionDef
 
 内部辅助声明 end，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -168,7 +168,7 @@ end(self, status='succeeded', call_id='c', kind='native')
 <a id="s-34-4-35-102"></a>
 ### `EffectsTests.sync`
 
-[源码 34–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L34) · FunctionDef
+[源码 34–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L34) · FunctionDef
 
 把当前宿主或内核状态同步到该模块所需的确认水位。
 
@@ -190,7 +190,7 @@ sync(self, events)
 <a id="s-37-4-39-134"></a>
 ### `EffectsTests.resource`
 
-[源码 37–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L37) · FunctionDef
+[源码 37–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L37) · FunctionDef
 
 内部辅助声明 resource，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -214,7 +214,7 @@ resource(self, path='a.py', content='old', request_id='resource')
 <a id="s-41-4-49-109"></a>
 ### `EffectsTests.observe`
 
-[源码 41–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L41) · FunctionDef
+[源码 41–49 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L41) · FunctionDef
 
 通过宿主只读观察接口取得当前切面或记录来源观测。
 
@@ -237,7 +237,7 @@ observe(self, resource, content='old')
 <a id="s-51-4-52-79"></a>
 ### `EffectsTests.freshness`
 
-[源码 51–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L51) · FunctionDef
+[源码 51–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L51) · FunctionDef
 
 内部辅助声明 freshness，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -260,7 +260,7 @@ freshness(self, ref, **extra)
 <a id="s-54-4-64-70"></a>
 ### `EffectsTests.test_pending_failed_write_and_original_remain_independent`
 
-[源码 54–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L54) · FunctionDef
+[源码 54–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L54) · FunctionDef
 
 验证 pending failed write and original remain independent 场景；输入与期望由该测试方法内的断言定义。
 
@@ -281,7 +281,7 @@ test_pending_failed_write_and_original_remain_independent(self)
 <a id="s-66-4-76-55"></a>
 ### `EffectsTests.test_unrelated_read_does_not_advance_effect_revision`
 
-[源码 66–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L66) · FunctionDef
+[源码 66–76 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L66) · FunctionDef
 
 验证 unrelated read does not advance effect revision 场景；输入与期望由该测试方法内的断言定义。
 
@@ -302,7 +302,7 @@ test_unrelated_read_does_not_advance_effect_revision(self)
 <a id="s-78-4-87-28"></a>
 ### `EffectsTests.test_unknown_scope_and_partial_paths_are_not_silently_complete`
 
-[源码 78–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L78) · FunctionDef
+[源码 78–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L78) · FunctionDef
 
 验证 unknown scope and partial paths are not silently complete 场景；输入与期望由该测试方法内的断言定义。
 
@@ -323,7 +323,7 @@ test_unknown_scope_and_partial_paths_are_not_silently_complete(self)
 <a id="s-89-4-98-74"></a>
 ### `EffectsTests.test_replay_ack_loss_restart_and_boundary_conflicts`
 
-[源码 89–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L89) · FunctionDef
+[源码 89–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L89) · FunctionDef
 
 验证 replay ack loss restart and boundary conflicts 场景；输入与期望由该测试方法内的断言定义。
 
@@ -344,7 +344,7 @@ test_replay_ack_loss_restart_and_boundary_conflicts(self)
 <a id="s-100-4-109-99"></a>
 ### `EffectsTests.test_gap_and_mid_batch_failure_roll_back`
 
-[源码 100–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L100) · FunctionDef
+[源码 100–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L100) · FunctionDef
 
 验证 gap and mid batch failure roll back 场景；输入与期望由该测试方法内的断言定义。
 
@@ -365,7 +365,7 @@ test_gap_and_mid_batch_failure_roll_back(self)
 <a id="s-111-4-118-85"></a>
 ### `EffectsTests.test_existing_metadata_hash_is_not_rewritten_by_effect_replay`
 
-[源码 111–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L111) · FunctionDef
+[源码 111–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L111) · FunctionDef
 
 验证 existing metadata hash is not rewritten by effect replay 场景；输入与期望由该测试方法内的断言定义。
 
@@ -386,7 +386,7 @@ test_existing_metadata_hash_is_not_rewritten_by_effect_replay(self)
 <a id="s-120-4-131-94"></a>
 ### `EffectsTests.test_summary_dependencies_invalidate_without_deleting_summary`
 
-[源码 120–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L120) · FunctionDef
+[源码 120–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L120) · FunctionDef
 
 验证 summary dependencies invalidate without deleting summary 场景；输入与期望由该测试方法内的断言定义。
 
@@ -407,7 +407,7 @@ test_summary_dependencies_invalidate_without_deleting_summary(self)
 <a id="s-133-4-139-107"></a>
 ### `EffectsTests.test_actual_hash_change_is_visible_even_without_tool_events`
 
-[源码 133–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L133) · FunctionDef
+[源码 133–139 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L133) · FunctionDef
 
 验证 actual hash change is visible even without tool events 场景；输入与期望由该测试方法内的断言定义。
 
@@ -428,7 +428,7 @@ test_actual_hash_change_is_visible_even_without_tool_events(self)
 <a id="s-141-4-153-77"></a>
 ### `EffectsTests.test_observation_cas_and_scope_cannot_be_forged`
 
-[源码 141–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L141) · FunctionDef
+[源码 141–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L141) · FunctionDef
 
 验证 observation cas and scope cannot be forged 场景；输入与期望由该测试方法内的断言定义。
 
@@ -449,7 +449,7 @@ test_observation_cas_and_scope_cannot_be_forged(self)
 <a id="s-155-4-181-92"></a>
 ### `EffectsTests.test_schema9_extension_is_backed_up_once_and_future_schema_rejected`
 
-[源码 155–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_effects.py#L155) · FunctionDef
+[源码 155–181 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_effects.py#L155) · FunctionDef
 
 验证 schema9 extension is backed up once and future schema rejected 场景；输入与期望由该测试方法内的断言定义。
 

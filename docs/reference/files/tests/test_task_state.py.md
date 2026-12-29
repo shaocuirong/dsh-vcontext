@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py)
 
 ## 这个文件解决什么问题
 
@@ -75,7 +75,7 @@
 <a id="s-14-0-811-77"></a>
 ### `TaskTests`
 
-[源码 14–811 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L14) · ClassDef · 继承 `unittest.TestCase`
+[源码 14–811 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L14) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 TaskTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -94,7 +94,7 @@ TaskTests()
 <a id="s-15-4-21-23"></a>
 ### `TaskTests.setUp`
 
-[源码 15–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L15) · FunctionDef
+[源码 15–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L15) · FunctionDef
 
 内部辅助声明 setUp，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -115,7 +115,7 @@ setUp(self)
 <a id="s-23-4-25-26"></a>
 ### `TaskTests.tearDown`
 
-[源码 23–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L23) · FunctionDef
+[源码 23–25 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L23) · FunctionDef
 
 内部辅助声明 tearDown，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -136,7 +136,7 @@ tearDown(self)
 <a id="s-27-4-37-9"></a>
 ### `TaskTests.mutate`
 
-[源码 27–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L27) · FunctionDef
+[源码 27–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L27) · FunctionDef
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -159,7 +159,7 @@ mutate(self, method, **args)
 <a id="s-39-4-42-9"></a>
 ### `TaskTests.create`
 
-[源码 39–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L39) · FunctionDef
+[源码 39–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L39) · FunctionDef
 
 执行本模块的显式创建动作。
 
@@ -181,7 +181,7 @@ create(self, **args)
 <a id="s-44-4-47-17"></a>
 ### `TaskTests.update`
 
-[源码 44–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L44) · FunctionDef
+[源码 44–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L44) · FunctionDef
 
 在所在内核流程中追加一个经过校验的页面链接或版本变化。
 
@@ -204,7 +204,7 @@ update(self, task, **args)
 <a id="s-49-4-50-76"></a>
 ### `TaskTests.select`
 
-[源码 49–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L49) · FunctionDef
+[源码 49–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L49) · FunctionDef
 
 选择当前对象或路径，并清理相关旧交互状态。
 
@@ -226,7 +226,7 @@ select(self, task)
 <a id="s-52-4-88-9"></a>
 ### `TaskTests.operation`
 
-[源码 52–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L52) · FunctionDef
+[源码 52–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L52) · FunctionDef
 
 内部辅助声明 operation，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -252,7 +252,7 @@ operation(self, call='run', kind='native', status='succeeded', inherited=False, 
 <a id="s-90-4-109-76"></a>
 ### `TaskTests.test_unbound_dispatch_and_shapes`
 
-[源码 90–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L90) · FunctionDef
+[源码 90–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L90) · FunctionDef
 
 验证 unbound dispatch and shapes 场景；输入与期望由该测试方法内的断言定义。
 
@@ -273,7 +273,7 @@ test_unbound_dispatch_and_shapes(self)
 <a id="s-111-4-132-53"></a>
 ### `TaskTests.test_tree_terminal_focus_and_completion_rules`
 
-[源码 111–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L111) · FunctionDef
+[源码 111–132 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L111) · FunctionDef
 
 验证 tree terminal focus and completion rules 场景；输入与期望由该测试方法内的断言定义。
 
@@ -294,7 +294,7 @@ test_tree_terminal_focus_and_completion_rules(self)
 <a id="s-134-4-146-60"></a>
 ### `TaskTests.test_completed_report_is_not_verification_and_fork_clears_evidence`
 
-[源码 134–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L134) · FunctionDef
+[源码 134–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L134) · FunctionDef
 
 验证 completed report is not verification and fork clears evidence 场景；输入与期望由该测试方法内的断言定义。
 
@@ -315,7 +315,7 @@ test_completed_report_is_not_verification_and_fork_clears_evidence(self)
 <a id="s-148-4-166-13"></a>
 ### `TaskTests.test_cas_idempotency_and_old_retry_preserves_later_focus`
 
-[源码 148–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L148) · FunctionDef
+[源码 148–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L148) · FunctionDef
 
 验证 cas idempotency and old retry preserves later focus 场景；输入与期望由该测试方法内的断言定义。
 
@@ -336,7 +336,7 @@ test_cas_idempotency_and_old_retry_preserves_later_focus(self)
 <a id="s-168-4-186-13"></a>
 ### `TaskTests.test_cross_session_namespace_and_project_scopes`
 
-[源码 168–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L168) · FunctionDef
+[源码 168–186 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L168) · FunctionDef
 
 验证 cross session namespace and project scopes 场景；输入与期望由该测试方法内的断言定义。
 
@@ -357,7 +357,7 @@ test_cross_session_namespace_and_project_scopes(self)
 <a id="s-188-4-227-74"></a>
 ### `TaskTests.test_call_cut_late_result_native_ptc_and_old_history`
 
-[源码 188–227 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L188) · FunctionDef
+[源码 188–227 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L188) · FunctionDef
 
 验证 call cut late result native ptc and old history 场景；输入与期望由该测试方法内的断言定义。
 
@@ -378,7 +378,7 @@ test_call_cut_late_result_native_ptc_and_old_history(self)
 <a id="s-229-4-266-9"></a>
 ### `TaskTests.test_legacy_operation_prefix_is_not_rescanned_or_reassigned`
 
-[源码 229–266 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L229) · FunctionDef
+[源码 229–266 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L229) · FunctionDef
 
 验证 legacy operation prefix is not rescanned or reassigned 场景；输入与期望由该测试方法内的断言定义。
 
@@ -399,7 +399,7 @@ test_legacy_operation_prefix_is_not_rescanned_or_reassigned(self)
 <a id="s-268-4-292-78"></a>
 ### `TaskTests.test_manual_attach_resource_and_history_pagination`
 
-[源码 268–292 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L268) · FunctionDef
+[源码 268–292 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L268) · FunctionDef
 
 验证 manual attach resource and history pagination 场景；输入与期望由该测试方法内的断言定义。
 
@@ -420,7 +420,7 @@ test_manual_attach_resource_and_history_pagination(self)
 <a id="s-294-4-326-55"></a>
 ### `TaskTests.test_human_review_stale_after_version_or_manifest_change`
 
-[源码 294–326 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L294) · FunctionDef
+[源码 294–326 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L294) · FunctionDef
 
 验证 human review stale after version or manifest change 场景；输入与期望由该测试方法内的断言定义。
 
@@ -441,7 +441,7 @@ test_human_review_stale_after_version_or_manifest_change(self)
 <a id="s-328-4-366-26"></a>
 ### `TaskTests.test_review_rejects_unlinked_pending_inherited_failed_and_self_attestation`
 
-[源码 328–366 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L328) · FunctionDef
+[源码 328–366 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L328) · FunctionDef
 
 验证 review rejects unlinked pending inherited failed and self attestation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -462,7 +462,7 @@ test_review_rejects_unlinked_pending_inherited_failed_and_self_attestation(self)
 <a id="s-334-8-342-13"></a>
 ### `TaskTests.test_review_rejects_unlinked_pending_inherited_failed_and_self_attestation.review`
 
-[源码 334–342 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L334) · FunctionDef
+[源码 334–342 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L334) · FunctionDef
 
 记录人工对未知提交的复核结果，不重放原宿主动作。
 
@@ -483,7 +483,7 @@ review(op)
 <a id="s-368-4-420-21"></a>
 ### `TaskTests.test_review_commit_order_survives_clock_rollback_and_uuid_ties`
 
-[源码 368–420 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L368) · FunctionDef
+[源码 368–420 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L368) · FunctionDef
 
 验证 review commit order survives clock rollback and uuid ties 场景；输入与期望由该测试方法内的断言定义。
 
@@ -504,7 +504,7 @@ test_review_commit_order_survives_clock_rollback_and_uuid_ties(self)
 <a id="s-422-4-436-41"></a>
 ### `TaskTests.test_restart_multiple_connection_cas_and_history_integrity`
 
-[源码 422–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L422) · FunctionDef
+[源码 422–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L422) · FunctionDef
 
 验证 restart multiple connection cas and history integrity 场景；输入与期望由该测试方法内的断言定义。
 
@@ -525,7 +525,7 @@ test_restart_multiple_connection_cas_and_history_integrity(self)
 <a id="s-438-4-454-87"></a>
 ### `TaskTests.test_bounded_context_keeps_full_original_and_depth_limit`
 
-[源码 438–454 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L438) · FunctionDef
+[源码 438–454 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L438) · FunctionDef
 
 验证 bounded context keeps full original and depth limit 场景；输入与期望由该测试方法内的断言定义。
 
@@ -546,7 +546,7 @@ test_bounded_context_keeps_full_original_and_depth_limit(self)
 <a id="s-456-4-491-17"></a>
 ### `TaskTests.test_deep_path_projection_preserves_nonblank_title_after_whitespace_trim`
 
-[源码 456–491 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L456) · FunctionDef
+[源码 456–491 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L456) · FunctionDef
 
 验证 deep path projection preserves nonblank title after whitespace trim 场景；输入与期望由该测试方法内的断言定义。
 
@@ -567,7 +567,7 @@ test_deep_path_projection_preserves_nonblank_title_after_whitespace_trim(self)
 <a id="s-493-4-503-50"></a>
 ### `TaskTests.test_focused_goal_survives_restart_without_summary`
 
-[源码 493–503 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L493) · FunctionDef
+[源码 493–503 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L493) · FunctionDef
 
 验证 focused goal survives restart without summary 场景；输入与期望由该测试方法内的断言定义。
 
@@ -588,7 +588,7 @@ test_focused_goal_survives_restart_without_summary(self)
 <a id="s-505-4-523-87"></a>
 ### `TaskTests.test_long_unicode_goal_is_bounded_without_truncating_stored_version`
 
-[源码 505–523 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L505) · FunctionDef
+[源码 505–523 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L505) · FunctionDef
 
 验证 long unicode goal is bounded without truncating stored version 场景；输入与期望由该测试方法内的断言定义。
 
@@ -609,7 +609,7 @@ test_long_unicode_goal_is_bounded_without_truncating_stored_version(self)
 <a id="s-525-4-534-80"></a>
 ### `TaskTests.test_failed_mutation_rollback_and_request_can_retry`
 
-[源码 525–534 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L525) · FunctionDef
+[源码 525–534 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L525) · FunctionDef
 
 验证 failed mutation rollback and request can retry 场景；输入与期望由该测试方法内的断言定义。
 
@@ -630,7 +630,7 @@ test_failed_mutation_rollback_and_request_can_retry(self)
 <a id="s-536-4-561-68"></a>
 ### `TaskTests.test_model_tool_call_sync_does_not_invalidate_its_own_cas`
 
-[源码 536–561 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L536) · FunctionDef
+[源码 536–561 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L536) · FunctionDef
 
 验证 model tool call sync does not invalidate its own cas 场景；输入与期望由该测试方法内的断言定义。
 
@@ -651,7 +651,7 @@ test_model_tool_call_sync_does_not_invalidate_its_own_cas(self)
 <a id="s-563-4-582-77"></a>
 ### `TaskTests.test_new_actual_execution_invalidates_review_but_management_does_not`
 
-[源码 563–582 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L563) · FunctionDef
+[源码 563–582 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L563) · FunctionDef
 
 验证 new actual execution invalidates review but management does not 场景；输入与期望由该测试方法内的断言定义。
 
@@ -672,7 +672,7 @@ test_new_actual_execution_invalidates_review_but_management_does_not(self)
 <a id="s-584-4-614-70"></a>
 ### `TaskTests.test_review_rejects_changed_resources_or_actual_activity_after_preview`
 
-[源码 584–614 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L584) · FunctionDef
+[源码 584–614 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L584) · FunctionDef
 
 验证 review rejects changed resources or actual activity after preview 场景；输入与期望由该测试方法内的断言定义。
 
@@ -693,7 +693,7 @@ test_review_rejects_changed_resources_or_actual_activity_after_preview(self)
 <a id="s-616-4-625-87"></a>
 ### `TaskTests.test_over_limit_legacy_resources_leave_task_evidence_readable`
 
-[源码 616–625 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L616) · FunctionDef
+[源码 616–625 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L616) · FunctionDef
 
 验证 over limit legacy resources leave task evidence readable 场景；输入与期望由该测试方法内的断言定义。
 
@@ -714,7 +714,7 @@ test_over_limit_legacy_resources_leave_task_evidence_readable(self)
 <a id="s-627-4-660-63"></a>
 ### `TaskTests.test_late_result_association_survives_reopen`
 
-[源码 627–660 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L627) · FunctionDef
+[源码 627–660 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L627) · FunctionDef
 
 验证 late result association survives reopen 场景；输入与期望由该测试方法内的断言定义。
 
@@ -735,7 +735,7 @@ test_late_result_association_survives_reopen(self)
 <a id="s-662-4-687-48"></a>
 ### `TaskTests.test_manifest_computed_once_per_list_and_reset_next_api`
 
-[源码 662–687 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L662) · FunctionDef
+[源码 662–687 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L662) · FunctionDef
 
 验证 manifest computed once per list and reset next api 场景；输入与期望由该测试方法内的断言定义。
 
@@ -756,7 +756,7 @@ test_manifest_computed_once_per_list_and_reset_next_api(self)
 <a id="s-689-4-706-41"></a>
 ### `TaskTests.test_review_index_corruption_rejected_and_review_log_immutable`
 
-[源码 689–706 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L689) · FunctionDef
+[源码 689–706 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L689) · FunctionDef
 
 验证 review index corruption rejected and review log immutable 场景；输入与期望由该测试方法内的断言定义。
 
@@ -777,7 +777,7 @@ test_review_index_corruption_rejected_and_review_log_immutable(self)
 <a id="s-708-4-718-44"></a>
 ### `TaskTests.test_version_index_corruption_detected_even_with_valid_body_hash`
 
-[源码 708–718 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L708) · FunctionDef
+[源码 708–718 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L708) · FunctionDef
 
 验证 version index corruption detected even with valid body hash 场景；输入与期望由该测试方法内的断言定义。
 
@@ -798,7 +798,7 @@ test_version_index_corruption_detected_even_with_valid_body_hash(self)
 <a id="s-720-4-735-45"></a>
 ### `TaskTests.test_terminal_ancestor_must_be_reopened_before_child_activation`
 
-[源码 720–735 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L720) · FunctionDef
+[源码 720–735 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L720) · FunctionDef
 
 验证 terminal ancestor must be reopened before child activation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -819,7 +819,7 @@ test_terminal_ancestor_must_be_reopened_before_child_activation(self)
 <a id="s-737-4-761-76"></a>
 ### `TaskTests.test_resource_evidence_page_uses_one_metadata_manifest_scan`
 
-[源码 737–761 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L737) · FunctionDef
+[源码 737–761 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L737) · FunctionDef
 
 验证 resource evidence page uses one metadata manifest scan 场景；输入与期望由该测试方法内的断言定义。
 
@@ -840,7 +840,7 @@ test_resource_evidence_page_uses_one_metadata_manifest_scan(self)
 <a id="s-763-4-777-61"></a>
 ### `TaskTests.test_invalid_model_text_cannot_pollute_task_metadata`
 
-[源码 763–777 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L763) · FunctionDef
+[源码 763–777 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L763) · FunctionDef
 
 验证 invalid model text cannot pollute task metadata 场景；输入与期望由该测试方法内的断言定义。
 
@@ -861,7 +861,7 @@ test_invalid_model_text_cannot_pollute_task_metadata(self)
 <a id="s-779-4-797-58"></a>
 ### `TaskTests.test_empty_changes_node_limit_and_invalid_source_validation`
 
-[源码 779–797 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L779) · FunctionDef
+[源码 779–797 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L779) · FunctionDef
 
 验证 empty changes node limit and invalid source validation 场景；输入与期望由该测试方法内的断言定义。
 
@@ -882,7 +882,7 @@ test_empty_changes_node_limit_and_invalid_source_validation(self)
 <a id="s-799-4-811-77"></a>
 ### `TaskTests.test_projection_does_not_manufacture_execution_and_replay_is_deduplicated`
 
-[源码 799–811 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L799) · FunctionDef
+[源码 799–811 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L799) · FunctionDef
 
 验证 projection does not manufacture execution and replay is deduplicated 场景；输入与期望由该测试方法内的断言定义。
 
@@ -903,7 +903,7 @@ test_projection_does_not_manufacture_execution_and_replay_is_deduplicated(self)
 <a id="s-814-0-874-44"></a>
 ### `TaskMigrationTests`
 
-[源码 814–874 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L814) · ClassDef · 继承 `unittest.TestCase`
+[源码 814–874 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L814) · ClassDef · 继承 `unittest.TestCase`
 
 内部辅助声明 TaskMigrationTests，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 
@@ -922,7 +922,7 @@ TaskMigrationTests()
 <a id="s-815-4-874-44"></a>
 ### `TaskMigrationTests.test_schema8_backup_rollback_upgrade_and_unknown_versions`
 
-[源码 815–874 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L815) · FunctionDef
+[源码 815–874 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L815) · FunctionDef
 
 验证 schema8 backup rollback upgrade and unknown versions 场景；输入与期望由该测试方法内的断言定义。
 
@@ -943,7 +943,7 @@ test_schema8_backup_rollback_upgrade_and_unknown_versions(self)
 <a id="s-829-12-831-52"></a>
 ### `TaskMigrationTests.test_schema8_backup_rollback_upgrade_and_unknown_versions.broken`
 
-[源码 829–831 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/test_task_state.py#L829) · FunctionDef
+[源码 829–831 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/test_task_state.py#L829) · FunctionDef
 
 内部辅助声明 broken，服务于本文件上方列出的测试场景。输入、返回和直接调用见下方；没有独立对外权限。
 

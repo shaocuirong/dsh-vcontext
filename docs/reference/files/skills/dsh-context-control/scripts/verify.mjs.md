@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../../README.md) · [方法总索引](../../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs)
+[全部目录](../../../../README.md) · [方法总索引](../../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs)
 
 ## 这个文件解决什么问题
 
@@ -37,7 +37,7 @@
 <a id="s-29-13-29-82"></a>
 ### `fail`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L29) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -58,7 +58,7 @@ fail(message)
 <a id="s-56-34-56-70"></a>
 ### `回调:required.filter@56:34`
 
-[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L56) · ArrowFunctionExpression
+[源码 56–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L56) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:required.filter@56:34 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -79,7 +79,7 @@ fail(message)
 <a id="s-59-2-66-3"></a>
 ### `walk`
 
-[源码 59–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L59) · FunctionDeclaration
+[源码 59–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L59) · FunctionDeclaration
 
 递归清点维护契约要求的文件或源代码结构。
 
@@ -100,7 +100,7 @@ walk(directory)
 <a id="s-68-34-68-56"></a>
 ### `回调:files.filter@68:34`
 
-[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L68) · ArrowFunctionExpression
+[源码 68–68 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L68) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:files.filter@68:34 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -121,7 +121,7 @@ walk(directory)
 <a id="s-86-41-86-68"></a>
 ### `回调:pythonTests.map@86:41`
 
-[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L86) · ArrowFunctionExpression
+[源码 86–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L86) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:pythonTests.map@86:41 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -142,7 +142,7 @@ walk(directory)
 <a id="s-87-33-87-74"></a>
 ### `回调:profiles.computed.map@87:33`
 
-[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L87) · ArrowFunctionExpression
+[源码 87–87 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L87) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:profiles.computed.map@87:33 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -163,7 +163,7 @@ walk(directory)
 <a id="s-88-29-88-48"></a>
 ### `回调:paths.filter@88:29`
 
-[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L88) · ArrowFunctionExpression
+[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L88) · ArrowFunctionExpression
 
 筛选保留项。它属于 回调:paths.filter@88:29 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -184,7 +184,7 @@ walk(directory)
 <a id="s-91-20-92-79"></a>
 ### `回调:pythonTests.map@91:20`
 
-[源码 91–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L91) · ArrowFunctionExpression
+[源码 91–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L91) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:pythonTests.map@91:20 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -203,7 +203,7 @@ walk(directory)
 <a id="s-97-40-97-62"></a>
 ### `回调:missing.map@97:40`
 
-[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L97) · ArrowFunctionExpression
+[源码 97–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L97) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:missing.map@97:40 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -224,7 +224,7 @@ walk(directory)
 <a id="s-101-65-101-87"></a>
 ### `回调:missing.map@101:65`
 
-[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/skills/dsh-context-control/scripts/verify.mjs#L101) · ArrowFunctionExpression
+[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/skills/dsh-context-control/scripts/verify.mjs#L101) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 回调:missing.map@101:65 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

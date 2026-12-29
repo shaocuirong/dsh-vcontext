@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js)
 
 ## 这个文件解决什么问题
 
@@ -33,7 +33,7 @@
 <a id="s-1-20-1-201"></a>
 ### `size`
 
-[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L1) · ArrowFunctionExpression
+[源码 1–1 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L1) · ArrowFunctionExpression
 
 将字节数格式化为 B、KB、MB；缺少有效值时显示未知，门对象同名 getter 则返回占用数。
 
@@ -54,7 +54,7 @@ size(value)
 <a id="s-2-20-2-124"></a>
 ### `time`
 
-[源码 2–2 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L2) · ArrowFunctionExpression
+[源码 2–2 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L2) · ArrowFunctionExpression
 
 把有效时间格式化为本地可读字符串，缺失时保留未记录。
 
@@ -75,7 +75,7 @@ time(value)
 <a id="s-3-7-13-1"></a>
 ### `createPrimitives`
 
-[源码 3–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L3) · FunctionDeclaration
+[源码 3–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L3) · FunctionDeclaration
 
 创建基础 React 展示控件。
 
@@ -98,7 +98,7 @@ createPrimitives(h)
 <a id="s-4-17-4-117"></a>
 ### `createPrimitives.Button`
 
-[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L4) · ArrowFunctionExpression
+[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L4) · ArrowFunctionExpression
 
 渲染具有当前可用状态和点击行为的按钮。
 
@@ -119,7 +119,7 @@ Button({ children, ...props })
 <a id="s-5-15-5-165"></a>
 ### `createPrimitives.Card`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L5) · ArrowFunctionExpression
 
 渲染可复用内容容器。
 
@@ -140,7 +140,7 @@ Card({ title, hint, children })
 <a id="s-6-17-7-97"></a>
 ### `createPrimitives.Notice`
 
-[源码 6–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L6) · ArrowFunctionExpression
+[源码 6–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L6) · ArrowFunctionExpression
 
 显示提示、错误或等待状态。
 
@@ -161,7 +161,7 @@ Notice({ state })
 <a id="s-8-16-9-164"></a>
 ### `createPrimitives.Field`
 
-[源码 8–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L8) · ArrowFunctionExpression
+[源码 8–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L8) · ArrowFunctionExpression
 
 渲染带标签的输入字段并转发修改。
 
@@ -182,7 +182,7 @@ Field({ label, value, change, type = 'text', ...props })
 <a id="s-9-115-9-150"></a>
 ### `createPrimitives.Field.onChange`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L9) · ArrowFunctionExpression
 
 响应此位置的输入变化，更新组件绑定的字段。
 
@@ -203,7 +203,7 @@ onChange(event)
 <a id="s-10-17-10-198"></a>
 ### `createPrimitives.Toggle`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L10) · ArrowFunctionExpression
 
 渲染布尔开关并转发修改。
 
@@ -224,7 +224,7 @@ Toggle({ label, checked, change, disabled })
 <a id="s-10-158-10-187"></a>
 ### `createPrimitives.Toggle.onChange`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L10) · ArrowFunctionExpression
 
 响应此位置的输入变化，更新组件绑定的字段。
 
@@ -245,7 +245,7 @@ onChange(e)
 <a id="s-11-18-11-144"></a>
 ### `createPrimitives.Details`
 
-[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/primitives.js#L11) · ArrowFunctionExpression
+[源码 11–11 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/primitives.js#L11) · ArrowFunctionExpression
 
 渲染可展开的详细内容。
 

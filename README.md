@@ -2,12 +2,13 @@
 
 **DeepSeek Harness 的虚拟上下文管理插件。** 保留可恢复原文，维护来源、版本和活动状态，按预算选择原文、引用或摘要，并通过圆角空间画布查看上下文。
 
-当前版本：**[v0.19.0](https://github.com/shaocuirong/dsh-vcontext/releases/tag/v0.19.0)** · [安装与升级](docs/INSTALL.md) · [使用说明](docs/guides/USAGE.zh-CN.md) · [API](docs/guides/API.md) · [更新日志](CHANGELOG.md)
+当前版本：**[v0.19.1](https://github.com/shaocuirong/dsh-vcontext/releases/tag/v0.19.1)** · [安装与升级](docs/INSTALL.md) · [使用说明](docs/guides/USAGE.zh-CN.md) · [API](docs/guides/API.md) · [更新日志](CHANGELOG.md)
 
 ![上下文工作台](docs/images/workbench-virtual.png)
 
 ## 这一版包含什么
 
+- **v0.19.1 修复**：达量换页忽略 L2 `RECENT` 并保留其余保护，默认开启 L2 也能按轮次实际归档；修正保护计数与 `fold` 关键索引摘要；更新页省略元数据时继承旧值；`recall`/`history` 审计更清晰；`npm run preview:dashboard` 恢复可用；工作台明确区分核心页、工作页与归档页。
 - **DSH 0.3 兼容修复**：迁移 detached 会话预览、冷会话读取与投影接口到 DSH 0.3.0-rc.3；隔离开发/验证依赖升级到 0.3.0-rc.3、Cordis 4.2.1，修复旧 `Session` 值导入与 `Session.fromRestore` 被删除导致的加载失败。 CI 与 `doctor` 同步采用 Node 24.22.3，并校验 DSH 0.3 运行时依赖版本。
 - **阈值后按轮次自动换页**：尚无保存策略的命名空间默认采用 `threshold_then_turns`：工作页快照占用达到 **63%** 时只进入待替换（armed），此后每 **1** 个新的真实用户轮次按 value 策略归档到 **50%** 或受保护边界，保留最近 **3** 页、core、受保护页与原文；已有保存策略保持不变。
 - **完整中文开发文档**：从零设计说明、每个目录/文件/方法参考、接口与数据定义，以及10篇论文的采纳点和差异；提供自动覆盖检查。
@@ -25,10 +26,10 @@
 
 要求 Node.js 24.22.3+、Python 3.10+ 与 DSH 0.3 系列宿主；本版以 DSH 0.3.0-rc.3 随附 SDK 和内嵌 Node 24.22.3 回归。运行代码使用 DSH 0.3 的 `dsh-session-store`、`dsh-session-data` 会话接口，不再支持 0.2 系列。
 
-推荐从 [Release](https://github.com/shaocuirong/dsh-vcontext/releases/tag/v0.19.0) 下载安装包；也可使用固定版本源码：
+推荐从 [Release](https://github.com/shaocuirong/dsh-vcontext/releases/tag/v0.19.1) 下载安装包；也可使用固定版本源码：
 
 ```powershell
-git clone --branch v0.19.0 https://github.com/shaocuirong/dsh-vcontext.git
+git clone --branch v0.19.1 https://github.com/shaocuirong/dsh-vcontext.git
 cd dsh-vcontext
 dsh plugin --profile desktop add "link:$((Get-Location).Path)"
 ```
@@ -66,7 +67,7 @@ npm run preview:dashboard
 
 ## 范围与兼容性
 
-- **0.19.0 是 DSH 0.3 兼容线**：需要 `^0.3.0-rc.3` 与 Node 24.22.3+，不能加载到旧 0.2 宿主；正式 profile 部署和重启验收不在本次代码仓库验证范围内。
+- **0.19.x 是 DSH 0.3 兼容线**：需要 `^0.3.0-rc.3` 与 Node 24.22.3+，不能加载到旧 0.2 宿主；正式 profile 部署和重启验收不在本次代码仓库验证范围内。
 - 单用户本地插件；目录只覆盖已登记来源及有界扫描范围，不自动索引整个工作区。
 - 宿主估算 tokens、请求 JSON 字节、来源字节与供应商用量分别计量。
 - 固定来源仍可恢复；来源过期影响当前适用性，不删除历史原文。

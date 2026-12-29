@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/examples/demo.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/demo.py)
 
 ## 这个文件解决什么问题
 
@@ -27,7 +27,7 @@
 <a id="s-9-0-28-41"></a>
 ### `main`
 
-[源码 9–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/examples/demo.py#L9) · FunctionDef
+[源码 9–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/examples/demo.py#L9) · FunctionDef
 
 命令或脚本入口：解析选项，执行所在文件的主流程并报告结果。
 

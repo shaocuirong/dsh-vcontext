@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resource-source.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resource-source.mjs)
 
 ## 这个文件解决什么问题
 
@@ -25,7 +25,7 @@
 <a id="s-5-7-36-1"></a>
 ### `readWorkspaceSource`
 
-[源码 5–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resource-source.mjs#L5) · FunctionDeclaration
+[源码 5–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resource-source.mjs#L5) · FunctionDeclaration
 
 通过宿主 fs 有界读取绑定项目内的单个资源。
 
@@ -64,7 +64,7 @@ async readWorkspaceSource(ctx, agent, binding, resourcePath, signal)
 <a id="s-9-10-9-52"></a>
 ### `readWorkspaceSource.回调:['resolve', 'contains', 'stat', 'readBytes', 'processPath', 'processPathFromHost.some@9:10`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resource-source.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resource-source.mjs#L9) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 readWorkspaceSource 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -83,7 +83,7 @@ async readWorkspaceSource(ctx, agent, binding, resourcePath, signal)
 <a id="s-32-20-33-95"></a>
 ### `readWorkspaceSource.canonical`
 
-[源码 32–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resource-source.mjs#L32) · ArrowFunctionExpression
+[源码 32–33 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resource-source.mjs#L32) · ArrowFunctionExpression
 
 将对象或资源内容规范化为稳定表示。
 

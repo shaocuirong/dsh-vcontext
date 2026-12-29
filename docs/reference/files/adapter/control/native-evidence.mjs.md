@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs)
 
 ## 这个文件解决什么问题
 
@@ -53,7 +53,7 @@
 <a id="s-7-13-7-72"></a>
 ### `fail`
 
-[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L7) · ArrowFunctionExpression
+[源码 7–7 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L7) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -78,7 +78,7 @@ fail(code)
 <a id="s-8-13-8-68"></a>
 ### `hash`
 
-[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L8) · ArrowFunctionExpression
+[源码 8–8 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L8) · ArrowFunctionExpression
 
 计算内容哈希。
 
@@ -99,7 +99,7 @@ hash(text)
 <a id="s-9-15-9-123"></a>
 ### `fields`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L9) · ArrowFunctionExpression
 
 取得允许公开的原生事件字段。
 
@@ -121,7 +121,7 @@ fields(value, keys)
 <a id="s-9-63-9-97"></a>
 ### `fields.回调:keys.filter@9:63`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L9) · ArrowFunctionExpression
 
 筛选保留项。它属于 fields 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -142,7 +142,7 @@ fields(value, keys)
 <a id="s-9-103-9-121"></a>
 ### `fields.回调:keys.filter(…).map@9:103`
 
-[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L9) · ArrowFunctionExpression
+[源码 9–9 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L9) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 fields 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -161,7 +161,7 @@ fields(value, keys)
 <a id="s-10-0-39-1"></a>
 ### `checkSize`
 
-[源码 10–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L10) · FunctionDeclaration
+[源码 10–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L10) · FunctionDeclaration
 
 验证证据对象序列化后不超过大小限制。
 
@@ -183,7 +183,7 @@ checkSize(value, budget)
 <a id="s-13-14-13-82"></a>
 ### `checkSize.add`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L13) · ArrowFunctionExpression
 
 将当前值加入本模块的有界集合或证据字段。
 
@@ -204,7 +204,7 @@ add(n)
 <a id="s-14-17-21-3"></a>
 ### `checkSize.string`
 
-[源码 14–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L14) · ArrowFunctionExpression
+[源码 14–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L14) · ArrowFunctionExpression
 
 检查证据字段是否为有界字符串。
 
@@ -225,7 +225,7 @@ string(text)
 <a id="s-22-16-37-3"></a>
 ### `checkSize.visit`
 
-[源码 22–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L22) · ArrowFunctionExpression
+[源码 22–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L22) · ArrowFunctionExpression
 
 按当前模块规则遍历 AST 或可公开的证据内容。
 
@@ -248,7 +248,7 @@ visit(item, depth)
 <a id="s-40-0-51-1"></a>
 ### `publicData`
 
-[源码 40–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L40) · FunctionDeclaration
+[源码 40–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L40) · FunctionDeclaration
 
 只保留允许公开且可序列化的宿主事件字段。
 
@@ -275,7 +275,7 @@ publicData(event)
 <a id="s-52-24-52-83"></a>
 ### `eventRef`
 
-[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L52) · ArrowFunctionExpression
+[源码 52–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L52) · ArrowFunctionExpression
 
 为原生事件生成带所有者的固定引用。
 
@@ -297,7 +297,7 @@ eventRef(id, seq)
 <a id="s-53-14-58-1"></a>
 ### `seqOf`
 
-[源码 53–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L53) · ArrowFunctionExpression
+[源码 53–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L53) · ArrowFunctionExpression
 
 提取并验证宿主事件序号。
 
@@ -319,7 +319,7 @@ seqOf(id, ref)
 <a id="s-59-14-59-73"></a>
 ### `count`
 
-[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L59) · ArrowFunctionExpression
+[源码 59–59 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L59) · ArrowFunctionExpression
 
 计算文本或集合的有界数量。
 
@@ -338,7 +338,7 @@ count(text)
 <a id="s-60-14-64-1"></a>
 ### `slice`
 
-[源码 60–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L60) · ArrowFunctionExpression
+[源码 60–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L60) · ArrowFunctionExpression
 
 截取当前来源的有界文本范围。
 
@@ -361,7 +361,7 @@ slice(text, offset, limit)
 <a id="s-67-7-129-1"></a>
 ### `createNativeEvidence`
 
-[源码 67–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L67) · FunctionDeclaration
+[源码 67–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L67) · FunctionDeclaration
 
 创建宿主原生事件解析、读取与来源证明服务。
 
@@ -385,7 +385,7 @@ createNativeEvidence(access, { enabled = true } = {})
 <a id="s-68-2-80-3"></a>
 ### `createNativeEvidence.record`
 
-[源码 68–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L68) · FunctionDeclaration
+[源码 68–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L68) · FunctionDeclaration
 
 记录当前模块的已观察事件或回执。
 
@@ -413,7 +413,7 @@ record(cut, id, ref, budget = MAX_SCAN)
 <a id="s-81-18-86-3"></a>
 ### `createNativeEvidence.withCut`
 
-[源码 81–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L81) · ArrowFunctionExpression
+[源码 81–86 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L81) · ArrowFunctionExpression
 
 在已验证日志切面中执行来源访问。
 
@@ -437,7 +437,7 @@ withCut(agent, signal, use)
 <a id="s-83-49-85-5"></a>
 ### `createNativeEvidence.withCut.回调:access.withLiveCut@83:49`
 
-[源码 83–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L83) · ArrowFunctionExpression
+[源码 83–85 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L83) · ArrowFunctionExpression
 
 消费固定日志切面。它属于 createNativeEvidence.withCut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -458,7 +458,7 @@ withCut(agent, signal, use)
 <a id="s-88-11-88-109"></a>
 ### `createNativeEvidence.resolve`
 
-[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L88) · FunctionExpression
+[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L88) · FunctionExpression
 
 定位当前模块所需的固定来源或合法会话入口。
 
@@ -481,7 +481,7 @@ resolve(agent, ref, signal)
 <a id="s-88-64-88-105"></a>
 ### `createNativeEvidence.resolve.回调:withCut@88:64`
 
-[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L88) · ArrowFunctionExpression
+[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L88) · ArrowFunctionExpression
 
 执行 withCut 在此位置委托的工作。它属于 createNativeEvidence.resolve 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -502,7 +502,7 @@ resolve(agent, ref, signal)
 <a id="s-89-9-107-5"></a>
 ### `createNativeEvidence.prove`
 
-[源码 89–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L89) · FunctionExpression
+[源码 89–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L89) · FunctionExpression
 
 从宿主读取的原始内容生成来源覆盖证明。
 
@@ -525,7 +525,7 @@ prove(agent, requirements, signal)
 <a id="s-91-36-106-7"></a>
 ### `createNativeEvidence.prove.回调:withCut@91:36`
 
-[源码 91–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L91) · ArrowFunctionExpression
+[源码 91–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L91) · ArrowFunctionExpression
 
 执行 withCut 在此位置委托的工作。它属于 createNativeEvidence.prove 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -546,7 +546,7 @@ prove(agent, requirements, signal)
 <a id="s-93-32-105-9"></a>
 ### `createNativeEvidence.prove.回调:withCut@91:36.回调:requirements.map@93:32`
 
-[源码 93–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L93) · ArrowFunctionExpression
+[源码 93–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L93) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createNativeEvidence.prove 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -567,7 +567,7 @@ prove(agent, requirements, signal)
 <a id="s-108-8-127-5"></a>
 ### `createNativeEvidence.read`
 
-[源码 108–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L108) · FunctionExpression
+[源码 108–127 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L108) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -591,7 +591,7 @@ read(agent, input, maxBytes, signal)
 <a id="s-111-36-126-7"></a>
 ### `createNativeEvidence.read.回调:withCut@111:36`
 
-[源码 111–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L111) · ArrowFunctionExpression
+[源码 111–126 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L111) · ArrowFunctionExpression
 
 执行 withCut 在此位置委托的工作。它属于 createNativeEvidence.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -612,7 +612,7 @@ read(agent, input, maxBytes, signal)
 <a id="s-116-21-117-126"></a>
 ### `createNativeEvidence.read.回调:withCut@111:36.make`
 
-[源码 116–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/native-evidence.mjs#L116) · ArrowFunctionExpression
+[源码 116–117 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/native-evidence.mjs#L116) · ArrowFunctionExpression
 
 组装当前模块的有界响应或固定证据对象。
 

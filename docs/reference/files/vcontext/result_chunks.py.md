@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py)
 
 ## 这个文件解决什么问题
 
@@ -39,7 +39,7 @@
 <a id="s-17-0-35-56"></a>
 ### `install_chunk_schema`
 
-[源码 17–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L17) · FunctionDef
+[源码 17–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L17) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -64,7 +64,7 @@ install_chunk_schema(db)
 <a id="s-38-0-188-33"></a>
 ### `ChunkedResults`
 
-[源码 38–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L38) · ClassDef
+[源码 38–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L38) · ClassDef
 
 为工具结果增加分块上传与校验能力。
 
@@ -83,7 +83,7 @@ ChunkedResults()
 <a id="s-39-4-51-87"></a>
 ### `ChunkedResults._verify_object`
 
-[源码 39–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L39) · FunctionDef
+[源码 39–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L39) · FunctionDef
 
 校验正文对象的完整性、字节数和哈希。
 
@@ -110,7 +110,7 @@ _verify_object(self, row)
 <a id="s-53-4-58-34"></a>
 ### `ChunkedResults.result_verify`
 
-[源码 53–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L53) · FunctionDef
+[源码 53–58 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L53) · FunctionDef
 
 核验保存结果与来源及内容一致。
 
@@ -132,7 +132,7 @@ result_verify(self, ref)
 <a id="s-60-4-66-18"></a>
 ### `ChunkedResults._upload`
 
-[源码 60–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L60) · FunctionDef
+[源码 60–66 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L60) · FunctionDef
 
 定位尚未完成的上传状态。
 
@@ -158,7 +158,7 @@ _upload(self, request_id)
 <a id="s-68-4-83-77"></a>
 ### `ChunkedResults._upload_source`
 
-[源码 68–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L68) · FunctionDef
+[源码 68–83 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L68) · FunctionDef
 
 验证分块上传所绑定的原始工具结果。
 
@@ -187,7 +187,7 @@ _upload_source(self, source_seq, tool_call_id, tool_name)
 <a id="s-86-4-114-82"></a>
 ### `ChunkedResults.result_upload_begin`
 
-[源码 86–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L86) · FunctionDef
+[源码 86–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L86) · FunctionDef
 
 创建分块上传身份与预期内容描述。
 
@@ -229,7 +229,7 @@ result_upload_begin(self, request_id, source_seq, tool_call_id, tool_name, conte
 <a id="s-117-4-136-58"></a>
 ### `ChunkedResults.result_upload_chunk`
 
-[源码 117–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L117) · FunctionDef
+[源码 117–136 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L117) · FunctionDef
 
 按序追加并校验上传块。
 
@@ -267,7 +267,7 @@ result_upload_chunk(self, request_id, part, content, chunk_hash)
 <a id="s-139-4-182-51"></a>
 ### `ChunkedResults.result_upload_finish`
 
-[源码 139–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L139) · FunctionDef
+[源码 139–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L139) · FunctionDef
 
 核对完整内容后完成固定结果保存。
 
@@ -300,7 +300,7 @@ result_upload_finish(self, request_id)
 <a id="s-158-54-158-116"></a>
 ### `ChunkedResults.result_upload_finish.lambda@158`
 
-[源码 158–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L158) · Lambda
+[源码 158–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L158) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -321,7 +321,7 @@ lambda@158(_)
 <a id="s-185-4-188-33"></a>
 ### `ChunkedResults.result_upload_abort`
 
-[源码 185–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/result_chunks.py#L185) · FunctionDef
+[源码 185–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/result_chunks.py#L185) · FunctionDef
 
 放弃未完成上传并释放临时状态。
 

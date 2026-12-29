@@ -22,7 +22,7 @@
     {
       "path": "CHANGELOG.md",
       "page": "docs/reference/files/CHANGELOG.md.md",
-      "sha256": "c3850a66263e1551fce84a30a964591f281e15cc24387c0b9f2bef1ceb002095",
+      "sha256": "67e8ba2f5af1f6d041f48635cee1c0d282130f171ee5d65a20d61358cc908ca5",
       "declarations": []
     },
     {
@@ -40,7 +40,7 @@
     {
       "path": "README.md",
       "page": "docs/reference/files/README.md.md",
-      "sha256": "1378d9c2f35cfe5b2c8abaa8c8884728c13b685fe60891c0c6eb9e1fdfbdce61",
+      "sha256": "650db146a659f16e5c11021cffc9103f0ecf4da0483016198b393561d0b141ff",
       "declarations": []
     },
     {
@@ -9120,302 +9120,302 @@
     {
       "path": "client/workbench.js",
       "page": "docs/reference/files/client/workbench.js.md",
-      "sha256": "de02abcd84d5f29caeaf5de7052e090210698f5f5d8241cb6afea1b30e9f18bf",
+      "sha256": "a31a80e1f4b6f27f3aaf2e69b4e67a848857d29c08f0c22da6b1867e4c7847d2",
       "declarations": [
         {
           "name": "sourceName",
           "kind": "ArrowFunctionExpression",
-          "line": 7,
+          "line": 8,
           "column": 19,
-          "end": 7,
-          "endColumn": 222
+          "end": 8,
+          "endColumn": 343
         },
         {
           "name": "pageTitle",
           "kind": "ArrowFunctionExpression",
-          "line": 8,
+          "line": 9,
           "column": 18,
-          "end": 13,
+          "end": 14,
           "endColumn": 1
         },
         {
           "name": "createWorkbench",
           "kind": "FunctionDeclaration",
-          "line": 16,
+          "line": 17,
           "column": 7,
-          "end": 107,
+          "end": 108,
           "endColumn": 1
         },
         {
           "name": "createWorkbench.ContextCanvas",
           "kind": "FunctionDeclaration",
-          "line": 17,
+          "line": 18,
           "column": 2,
-          "end": 104,
+          "end": 105,
           "endColumn": 3
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@27:20",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@28:20",
           "kind": "ArrowFunctionExpression",
-          "line": 27,
+          "line": 28,
           "column": 20,
-          "end": 34,
+          "end": 35,
           "endColumn": 5
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@27:20.匿名函数@29",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@28:20.匿名函数@30",
           "kind": "ArrowFunctionExpression",
-          "line": 29,
+          "line": 30,
           "column": 42,
-          "end": 32,
+          "end": 33,
           "endColumn": 7
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@27:20.匿名函数@33",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@28:20.匿名函数@34",
           "kind": "ArrowFunctionExpression",
-          "line": 33,
+          "line": 34,
           "column": 47,
-          "end": 33,
+          "end": 34,
           "endColumn": 74
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@35:20",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@36:20",
           "kind": "ArrowFunctionExpression",
-          "line": 35,
+          "line": 36,
           "column": 20,
-          "end": 39,
+          "end": 40,
           "endColumn": 5
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:all.filter@42:35",
+          "name": "createWorkbench.ContextCanvas.回调:all.filter@43:35",
           "kind": "ArrowFunctionExpression",
-          "line": 42,
+          "line": 43,
           "column": 35,
-          "end": 44,
+          "end": 45,
           "endColumn": 101
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@49:10",
+          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@50:10",
           "kind": "ArrowFunctionExpression",
-          "line": 49,
+          "line": 50,
           "column": 10,
-          "end": 49,
+          "end": 50,
           "endColumn": 260
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@49:10.回调:actualPages.filter@49:183",
+          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@50:10.回调:actualPages.filter@50:183",
           "kind": "ArrowFunctionExpression",
-          "line": 49,
+          "line": 50,
           "column": 183,
-          "end": 49,
+          "end": 50,
           "endColumn": 201
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@49:10.回调:actualPages.filter(…).reduce@49:210",
+          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map@50:10.回调:actualPages.filter(…).reduce@50:210",
           "kind": "ArrowFunctionExpression",
-          "line": 49,
+          "line": 50,
           "column": 210,
-          "end": 49,
+          "end": 50,
           "endColumn": 235
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map(…).filter@49:269",
+          "name": "createWorkbench.ContextCanvas.回调:[ ['contract', '宿主指令', 'var(--cv-reference)'], ['history', '历史与工具结果', 'var(--cv-.map(…).filter@50:269",
           "kind": "ArrowFunctionExpression",
-          "line": 49,
+          "line": 50,
           "column": 269,
-          "end": 49,
+          "end": 50,
           "endColumn": 285
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:meter.items.map@51:46",
+          "name": "createWorkbench.ContextCanvas.回调:meter.items.map@52:46",
           "kind": "ArrowFunctionExpression",
-          "line": 51,
+          "line": 52,
           "column": 46,
-          "end": 51,
+          "end": 52,
           "endColumn": 79
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:actualPages.filter@52:76",
+          "name": "createWorkbench.ContextCanvas.回调:actualPages.filter@53:76",
           "kind": "ArrowFunctionExpression",
-          "line": 52,
+          "line": 53,
           "column": 76,
-          "end": 52,
+          "end": 53,
           "endColumn": 100
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:actualPages.filter(…).map@52:106",
+          "name": "createWorkbench.ContextCanvas.回调:actualPages.filter(…).map@53:106",
           "kind": "ArrowFunctionExpression",
-          "line": 52,
+          "line": 53,
           "column": 106,
-          "end": 52,
+          "end": 53,
           "endColumn": 156
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:virtualRows.slice(…).map@52:201",
+          "name": "createWorkbench.ContextCanvas.回调:virtualRows.slice(…).map@53:201",
           "kind": "ArrowFunctionExpression",
-          "line": 52,
+          "line": 53,
           "column": 201,
-          "end": 52,
+          "end": 53,
           "endColumn": 261
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:mode === 'actual' ? actualPages : all.find@54:53",
+          "name": "createWorkbench.ContextCanvas.回调:mode === 'actual' ? actualPages : all.find@55:53",
           "kind": "ArrowFunctionExpression",
-          "line": 54,
+          "line": 55,
           "column": 53,
-          "end": 54,
+          "end": 55,
           "endColumn": 76
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:mode === 'actual' ? actualPages : all.find@54:131",
+          "name": "createWorkbench.ContextCanvas.回调:mode === 'actual' ? actualPages : all.find@55:131",
           "kind": "ArrowFunctionExpression",
-          "line": 54,
+          "line": 55,
           "column": 131,
-          "end": 54,
+          "end": 55,
           "endColumn": 154
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:all.find@54:224",
+          "name": "createWorkbench.ContextCanvas.回调:all.find@55:224",
           "kind": "ArrowFunctionExpression",
-          "line": 54,
+          "line": 55,
           "column": 224,
-          "end": 54,
+          "end": 55,
           "endColumn": 247
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:baselineRequest?.window?.pages ?? [].map@56:75",
+          "name": "createWorkbench.ContextCanvas.回调:baselineRequest?.window?.pages ?? [].map@57:75",
           "kind": "ArrowFunctionExpression",
-          "line": 56,
+          "line": 57,
           "column": 75,
-          "end": 56,
+          "end": 57,
           "endColumn": 102
         },
         {
           "name": "createWorkbench.ContextCanvas.normalizeHash",
           "kind": "ArrowFunctionExpression",
-          "line": 59,
+          "line": 60,
           "column": 26,
-          "end": 59,
+          "end": 60,
           "endColumn": 66
         },
         {
           "name": "createWorkbench.ContextCanvas.change",
           "kind": "FunctionDeclaration",
-          "line": 60,
+          "line": 61,
           "column": 4,
-          "end": 67,
+          "end": 68,
           "endColumn": 5
         },
         {
           "name": "createWorkbench.ContextCanvas.resetRead",
           "kind": "ArrowFunctionExpression",
-          "line": 68,
+          "line": 69,
           "column": 22,
-          "end": 68,
+          "end": 69,
           "endColumn": 127
         },
         {
           "name": "createWorkbench.ContextCanvas.select",
           "kind": "FunctionDeclaration",
-          "line": 69,
+          "line": 70,
           "column": 4,
-          "end": 76,
+          "end": 77,
           "endColumn": 5
         },
         {
-          "name": "createWorkbench.ContextCanvas.select.回调:actualPages.some@72:42",
+          "name": "createWorkbench.ContextCanvas.select.回调:actualPages.some@73:42",
           "kind": "ArrowFunctionExpression",
-          "line": 72,
+          "line": 73,
           "column": 42,
-          "end": 72,
+          "end": 73,
           "endColumn": 71
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@78:20",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@79:20",
           "kind": "ArrowFunctionExpression",
-          "line": 78,
+          "line": 79,
           "column": 20,
-          "end": 87,
+          "end": 88,
           "endColumn": 5
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@78:20.回调:request(…).then@84:50",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@79:20.回调:request(…).then@85:50",
           "kind": "ArrowFunctionExpression",
-          "line": 84,
+          "line": 85,
           "column": 50,
-          "end": 84,
+          "end": 85,
           "endColumn": 127
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@78:20.回调:request(…).then@85:8",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@79:20.回调:request(…).then@86:8",
           "kind": "ArrowFunctionExpression",
-          "line": 85,
+          "line": 86,
           "column": 8,
-          "end": 85,
+          "end": 86,
           "endColumn": 83
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@78:20.匿名函数@86",
+          "name": "createWorkbench.ContextCanvas.回调:React.useEffect@79:20.匿名函数@87",
           "kind": "ArrowFunctionExpression",
-          "line": 86,
+          "line": 87,
           "column": 13,
-          "end": 86,
+          "end": 87,
           "endColumn": 37
         },
         {
           "name": "createWorkbench.ContextCanvas.loadVersions",
           "kind": "ArrowFunctionExpression",
-          "line": 89,
+          "line": 90,
           "column": 25,
-          "end": 95,
+          "end": 96,
           "endColumn": 5
         },
         {
           "name": "createWorkbench.ContextCanvas.measure",
           "kind": "ArrowFunctionExpression",
-          "line": 96,
+          "line": 97,
           "column": 20,
-          "end": 96,
+          "end": 97,
           "endColumn": 144
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:all.reduce@97:36",
+          "name": "createWorkbench.ContextCanvas.回调:all.reduce@98:36",
           "kind": "ArrowFunctionExpression",
-          "line": 97,
+          "line": 98,
           "column": 36,
-          "end": 97,
+          "end": 98,
           "endColumn": 103
         },
         {
           "name": "createWorkbench.ContextCanvas.button",
           "kind": "ArrowFunctionExpression",
-          "line": 98,
+          "line": 99,
           "column": 19,
-          "end": 98,
+          "end": 99,
           "endColumn": 134
         },
         {
           "name": "createWorkbench.ContextCanvas.tileLabel",
           "kind": "ArrowFunctionExpression",
-          "line": 99,
+          "line": 100,
           "column": 22,
-          "end": 99,
+          "end": 100,
           "endColumn": 109
         },
         {
-          "name": "createWorkbench.ContextCanvas.回调:items.reduce@101:194",
+          "name": "createWorkbench.ContextCanvas.回调:items.reduce@102:194",
           "kind": "ArrowFunctionExpression",
-          "line": 101,
+          "line": 102,
           "column": 194,
-          "end": 101,
+          "end": 102,
           "endColumn": 215
         },
         {
           "name": "createWorkbench.ContextCanvas.layoutTiles",
           "kind": "ArrowFunctionExpression",
-          "line": 103,
+          "line": 104,
           "column": 50,
-          "end": 103,
+          "end": 104,
           "endColumn": 132
         }
       ]
@@ -9441,7 +9441,7 @@
     {
       "path": "docs/INSTALL.md",
       "page": "docs/reference/files/docs/INSTALL.md.md",
-      "sha256": "6a4770db763f382b884f6e5c7a6be457e3c3325bdaa2d5a355659ace1f8074fe",
+      "sha256": "4f6f6815f1c02d7d5c27bbb29f10a9cb2a5ddfdf38a5849a5c9e974a377f7246",
       "declarations": []
     },
     {
@@ -9465,13 +9465,13 @@
     {
       "path": "docs/VALIDATION.md",
       "page": "docs/reference/files/docs/VALIDATION.md.md",
-      "sha256": "afb094a81c5eb29d8d248a25938448d7b4cbf0a55d5bbc8370fa0bfa621d8fda",
+      "sha256": "7447ba41ea0fbfcda37feea369399de9a154d904a18da0a67dec9972befb7364",
       "declarations": []
     },
     {
       "path": "docs/guides/API.md",
       "page": "docs/reference/files/docs/guides/API.md.md",
-      "sha256": "bf65bc39327b80e61da936a09a58994bcc363fb42301f8ec351d3e4aa7dbcaea",
+      "sha256": "ef353da5459172df89df399fab9c0b2fa761227e98188cf42f59e85d8aa52446",
       "declarations": []
     },
     {
@@ -9513,7 +9513,7 @@
     {
       "path": "docs/interfaces/CONFIGURATION.md",
       "page": "docs/reference/files/docs/interfaces/CONFIGURATION.md.md",
-      "sha256": "adf83f073b3bfdf671e9b37f7ff12114ce5714e8f3549a3dd97bc10b93d324f2",
+      "sha256": "1bf4de692d970c8b77d8102dcdf6177ecf9bda8cbec890c9fe179208b95afa8e",
       "declarations": []
     },
     {
@@ -9798,151 +9798,223 @@
     {
       "path": "examples/dashboard-preview.mjs",
       "page": "docs/reference/files/examples/dashboard-preview.mjs.md",
-      "sha256": "29c045ef2490ff7c056feeb214a761d914f60ba23a5d460e92e0cd7480ecc4fc",
+      "sha256": "6d79ecf4bea1b996efdd1f021f47a40dd1ea9cc233d7451f33c9c30dfd742fc9",
       "declarations": [
+        {
+          "name": "PreviewSessionDataService",
+          "kind": "ClassDeclaration",
+          "line": 29,
+          "column": 0,
+          "end": 35,
+          "endColumn": 1
+        },
+        {
+          "name": "PreviewSessionDataService.createData",
+          "kind": "FunctionExpression",
+          "line": 30,
+          "column": 18,
+          "end": 33,
+          "endColumn": 3
+        },
+        {
+          "name": "PreviewSessionDataService.open",
+          "kind": "FunctionExpression",
+          "line": 34,
+          "column": 12,
+          "end": 34,
+          "endColumn": 74
+        },
+        {
+          "name": "PreviewSessionStore",
+          "kind": "ClassDeclaration",
+          "line": 37,
+          "column": 0,
+          "end": 52,
+          "endColumn": 1
+        },
+        {
+          "name": "PreviewSessionStore.constructor",
+          "kind": "FunctionExpression",
+          "line": 38,
+          "column": 13,
+          "end": 42,
+          "endColumn": 3
+        },
+        {
+          "name": "PreviewSessionStore.create",
+          "kind": "FunctionExpression",
+          "line": 43,
+          "column": 8,
+          "end": 51,
+          "endColumn": 3
+        },
         {
           "name": "runMaintenance",
           "kind": "FunctionExpression",
-          "line": 30,
+          "line": 60,
           "column": 77,
-          "end": 30,
+          "end": 60,
           "endColumn": 130
         },
         {
           "name": "observeSession",
           "kind": "FunctionExpression",
-          "line": 32,
+          "line": 62,
           "column": 77,
-          "end": 35,
+          "end": 65,
           "endColumn": 1
         },
         {
           "name": "snapshot",
           "kind": "FunctionExpression",
-          "line": 36,
+          "line": 66,
           "column": 77,
-          "end": 39,
+          "end": 69,
           "endColumn": 6
         },
         {
-          "name": "回调:root.on@40:25",
+          "name": "回调:root.on@70:25",
           "kind": "ArrowFunctionExpression",
-          "line": 40,
+          "line": 70,
           "column": 25,
-          "end": 40,
+          "end": 70,
           "endColumn": 33
         },
         {
           "name": "appendTurn",
           "kind": "FunctionDeclaration",
-          "line": 44,
+          "line": 74,
           "column": 0,
-          "end": 62,
+          "end": 92,
           "endColumn": 1
         },
         {
-          "name": "回调:root.waterfall@64:103",
+          "name": "回调:root.waterfall@94:103",
           "kind": "ArrowFunctionExpression",
-          "line": 64,
+          "line": 94,
           "column": 103,
-          "end": 64,
+          "end": 94,
           "endColumn": 113
         },
         {
-          "name": "回调:firstPlan.pages.find@67:39",
+          "name": "回调:firstPlan.pages.find@97:39",
           "kind": "ArrowFunctionExpression",
-          "line": 67,
+          "line": 97,
           "column": 39,
-          "end": 67,
+          "end": 97,
           "endColumn": 92
         },
         {
-          "name": "回调:createAutomation@87:70",
+          "name": "回调:createAutomation@117:70",
           "kind": "ArrowFunctionExpression",
-          "line": 87,
+          "line": 117,
           "column": 70,
-          "end": 87,
+          "end": 117,
           "endColumn": 84
         },
         {
-          "name": "回调:root.waterfall@96:2",
+          "name": "回调:root.waterfall@126:2",
           "kind": "ArrowFunctionExpression",
-          "line": 96,
+          "line": 126,
           "column": 2,
-          "end": 96,
+          "end": 126,
           "endColumn": 86
         },
         {
-          "name": "回调:root.waterfall@96:2.回调:IIFE@96:9",
+          "name": "回调:root.waterfall@126:2.回调:IIFE@126:9",
           "kind": "FunctionExpression",
-          "line": 96,
+          "line": 126,
           "column": 9,
-          "end": 96,
+          "end": 126,
           "endColumn": 83
         },
         {
-          "name": "回调:createServer@115:28",
+          "name": "回调:createServer@145:28",
           "kind": "ArrowFunctionExpression",
-          "line": 115,
+          "line": 145,
           "column": 28,
-          "end": 137,
+          "end": 167,
           "endColumn": 1
         },
         {
-          "name": "回调:createServer@115:28.回调:plan.pages.find@126:39",
+          "name": "回调:createServer@145:28.回调:plan.pages.find@156:39",
           "kind": "ArrowFunctionExpression",
-          "line": 126,
+          "line": 156,
           "column": 39,
-          "end": 126,
+          "end": 156,
           "endColumn": 128
         },
         {
-          "name": "回调:server.listen@138:58",
+          "name": "回调:server.listen@168:58",
           "kind": "ArrowFunctionExpression",
-          "line": 138,
+          "line": 168,
           "column": 58,
-          "end": 138,
+          "end": 168,
           "endColumn": 139
         },
         {
           "name": "close",
           "kind": "FunctionDeclaration",
-          "line": 139,
+          "line": 169,
           "column": 0,
-          "end": 142,
+          "end": 172,
           "endColumn": 1
         },
         {
-          "name": "回调:process.once@143:23",
+          "name": "回调:process.once@173:23",
           "kind": "ArrowFunctionExpression",
-          "line": 143,
+          "line": 173,
           "column": 23,
-          "end": 143,
+          "end": 173,
           "endColumn": 66
         },
         {
-          "name": "回调:process.once@143:23.回调:close(…).finally@143:45",
+          "name": "回调:process.once@173:23.回调:close(…).finally@173:45",
           "kind": "ArrowFunctionExpression",
-          "line": 143,
+          "line": 173,
           "column": 45,
-          "end": 143,
+          "end": 173,
           "endColumn": 65
         },
         {
-          "name": "回调:process.once@144:24",
+          "name": "回调:process.once@174:24",
           "kind": "ArrowFunctionExpression",
-          "line": 144,
+          "line": 174,
           "column": 24,
-          "end": 144,
+          "end": 174,
           "endColumn": 67
         },
         {
-          "name": "回调:process.once@144:24.回调:close(…).finally@144:46",
+          "name": "回调:process.once@174:24.回调:close(…).finally@174:46",
           "kind": "ArrowFunctionExpression",
-          "line": 144,
+          "line": 174,
           "column": 46,
-          "end": 144,
+          "end": 174,
           "endColumn": 66
+        },
+        {
+          "name": "回调:process.on@177:45",
+          "kind": "ArrowFunctionExpression",
+          "line": 177,
+          "column": 45,
+          "end": 180,
+          "endColumn": 1
+        },
+        {
+          "name": "回调:process.on@177:45.回调:close(…).then@179:15",
+          "kind": "ArrowFunctionExpression",
+          "line": 179,
+          "column": 15,
+          "end": 179,
+          "endColumn": 36
+        },
+        {
+          "name": "回调:process.on@177:45.回调:close(…).then@179:38",
+          "kind": "ArrowFunctionExpression",
+          "line": 179,
+          "column": 38,
+          "end": 179,
+          "endColumn": 89
         }
       ]
     },
@@ -10122,14 +10194,14 @@
     {
       "path": "lib/client.js",
       "page": "docs/reference/files/lib/client.js.md",
-      "sha256": "45aea68d69faff172ce749ff073ff2e4f4b239be8db9f73eb846ace0ccb9df8c",
+      "sha256": "056b50ff4e5dc29996ade8a14630e5f862f49e4d199ce0924b7e140a3eda4d33",
       "declarations": [
         {
           "name": "回调:IIFE@2:1",
           "kind": "ArrowFunctionExpression",
           "line": 2,
           "column": 1,
-          "end": 971,
+          "end": 972,
           "endColumn": 1
         },
         {
@@ -10551,666 +10623,658 @@
         {
           "name": "回调:IIFE@2:1.sourceName",
           "kind": "ArrowFunctionExpression",
-          "line": 278,
+          "line": 279,
           "column": 19,
-          "end": 278,
-          "endColumn": 224
+          "end": 279,
+          "endColumn": 345
         },
         {
           "name": "回调:IIFE@2:1.pageTitle",
           "kind": "ArrowFunctionExpression",
-          "line": 279,
+          "line": 280,
           "column": 18,
-          "end": 284,
+          "end": 285,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench",
           "kind": "FunctionDeclaration",
-          "line": 285,
+          "line": 286,
           "column": 2,
-          "end": 401,
+          "end": 402,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas",
           "kind": "FunctionDeclaration",
-          "line": 286,
+          "line": 287,
           "column": 4,
-          "end": 399,
+          "end": 400,
           "endColumn": 5
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@296:22",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@297:22",
           "kind": "ArrowFunctionExpression",
-          "line": 296,
+          "line": 297,
           "column": 22,
-          "end": 304,
+          "end": 305,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@296:22.匿名函数@298",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@297:22.匿名函数@299",
           "kind": "ArrowFunctionExpression",
-          "line": 298,
+          "line": 299,
           "column": 44,
-          "end": 301,
+          "end": 302,
           "endColumn": 9
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@296:22.匿名函数@303",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@297:22.匿名函数@304",
           "kind": "ArrowFunctionExpression",
-          "line": 303,
+          "line": 304,
           "column": 15,
-          "end": 303,
+          "end": 304,
           "endColumn": 42
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@305:22",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@306:22",
           "kind": "ArrowFunctionExpression",
-          "line": 305,
+          "line": 306,
           "column": 22,
-          "end": 309,
+          "end": 310,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:all.filter@312:37",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:all.filter@313:37",
           "kind": "ArrowFunctionExpression",
-          "line": 312,
+          "line": 313,
           "column": 37,
-          "end": 312,
+          "end": 313,
           "endColumn": 279
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map@319:12",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map@320:12",
           "kind": "ArrowFunctionExpression",
-          "line": 319,
+          "line": 320,
           "column": 12,
-          "end": 319,
+          "end": 320,
           "endColumn": 275
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map@319:12.回调:actualPages.filter@319:196",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map@320:12.回调:actualPages.filter@320:196",
           "kind": "ArrowFunctionExpression",
-          "line": 319,
+          "line": 320,
           "column": 196,
-          "end": 319,
+          "end": 320,
           "endColumn": 216
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map@319:12.回调:actualPages.filter(…).reduce@319:225",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map@320:12.回调:actualPages.filter(…).reduce@320:225",
           "kind": "ArrowFunctionExpression",
-          "line": 319,
+          "line": 320,
           "column": 225,
-          "end": 319,
+          "end": 320,
           "endColumn": 250
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map(…).filter@319:284",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:[ [\"contract\", \"宿主指令\", \"var(--cv-reference)\"], [\"history\", \"历史与工具结果\", \"var(--cv-.map(…).filter@320:284",
           "kind": "ArrowFunctionExpression",
-          "line": 319,
+          "line": 320,
           "column": 284,
-          "end": 319,
+          "end": 320,
           "endColumn": 302
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:meter.items.map@321:48",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:meter.items.map@322:48",
           "kind": "ArrowFunctionExpression",
-          "line": 321,
+          "line": 322,
           "column": 48,
-          "end": 321,
+          "end": 322,
           "endColumn": 83
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:actualPages.filter@322:78",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:actualPages.filter@323:78",
           "kind": "ArrowFunctionExpression",
-          "line": 322,
+          "line": 323,
           "column": 78,
-          "end": 322,
+          "end": 323,
           "endColumn": 104
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:actualPages.filter(…).map@322:110",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:actualPages.filter(…).map@323:110",
           "kind": "ArrowFunctionExpression",
-          "line": 322,
+          "line": 323,
           "column": 110,
-          "end": 322,
+          "end": 323,
           "endColumn": 162
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:virtualRows.slice(…).map@322:207",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:virtualRows.slice(…).map@323:207",
           "kind": "ArrowFunctionExpression",
-          "line": 322,
+          "line": 323,
           "column": 207,
-          "end": 322,
+          "end": 323,
           "endColumn": 269
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:mode === \"actual\" ? actualPages : all.find@323:130",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:mode === \"actual\" ? actualPages : all.find@324:130",
           "kind": "ArrowFunctionExpression",
-          "line": 323,
+          "line": 324,
           "column": 130,
-          "end": 323,
+          "end": 324,
           "endColumn": 155
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:mode === \"actual\" ? actualPages : all.find@323:210",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:mode === \"actual\" ? actualPages : all.find@324:210",
           "kind": "ArrowFunctionExpression",
-          "line": 323,
+          "line": 324,
           "column": 210,
-          "end": 323,
+          "end": 324,
           "endColumn": 235
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:all.find@323:305",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:all.find@324:305",
           "kind": "ArrowFunctionExpression",
-          "line": 323,
+          "line": 324,
           "column": 305,
-          "end": 323,
+          "end": 324,
           "endColumn": 330
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:baselineRequest?.window?.pages ?? [].map@325:77",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:baselineRequest?.window?.pages ?? [].map@326:77",
           "kind": "ArrowFunctionExpression",
-          "line": 325,
+          "line": 326,
           "column": 77,
-          "end": 325,
+          "end": 326,
           "endColumn": 106
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.normalizeHash",
           "kind": "ArrowFunctionExpression",
-          "line": 328,
+          "line": 329,
           "column": 28,
-          "end": 328,
+          "end": 329,
           "endColumn": 70
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.change",
           "kind": "FunctionDeclaration",
-          "line": 329,
+          "line": 330,
           "column": 6,
-          "end": 336,
+          "end": 337,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.resetRead",
           "kind": "ArrowFunctionExpression",
-          "line": 337,
+          "line": 338,
           "column": 24,
-          "end": 343,
+          "end": 344,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.select",
           "kind": "FunctionDeclaration",
-          "line": 344,
+          "line": 345,
           "column": 6,
-          "end": 357,
+          "end": 358,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.select.回调:actualPages.some@348:44",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.select.回调:actualPages.some@349:44",
           "kind": "ArrowFunctionExpression",
-          "line": 348,
+          "line": 349,
           "column": 44,
-          "end": 348,
+          "end": 349,
           "endColumn": 75
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@359:22",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@360:22",
           "kind": "ArrowFunctionExpression",
-          "line": 359,
+          "line": 360,
           "column": 22,
-          "end": 379,
+          "end": 380,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@359:22.回调:request(…).then@369:10",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@360:22.回调:request(…).then@370:10",
           "kind": "ArrowFunctionExpression",
-          "line": 369,
+          "line": 370,
           "column": 10,
-          "end": 371,
+          "end": 372,
           "endColumn": 11
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@359:22.回调:request(…).then@372:10",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@360:22.回调:request(…).then@373:10",
           "kind": "ArrowFunctionExpression",
-          "line": 372,
+          "line": 373,
           "column": 10,
-          "end": 374,
+          "end": 375,
           "endColumn": 11
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@359:22.匿名函数@376",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:React.useEffect@360:22.匿名函数@377",
           "kind": "ArrowFunctionExpression",
-          "line": 376,
+          "line": 377,
           "column": 15,
-          "end": 378,
+          "end": 379,
           "endColumn": 9
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.loadVersions",
           "kind": "ArrowFunctionExpression",
-          "line": 381,
+          "line": 382,
           "column": 27,
-          "end": 390,
+          "end": 391,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.measure",
           "kind": "ArrowFunctionExpression",
-          "line": 391,
+          "line": 392,
           "column": 22,
-          "end": 391,
+          "end": 392,
           "endColumn": 148
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:all.reduce@392:38",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:all.reduce@393:38",
           "kind": "ArrowFunctionExpression",
-          "line": 392,
+          "line": 393,
           "column": 38,
-          "end": 392,
+          "end": 393,
           "endColumn": 105
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.button",
           "kind": "ArrowFunctionExpression",
-          "line": 393,
+          "line": 394,
           "column": 21,
-          "end": 393,
+          "end": 394,
           "endColumn": 138
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.tileLabel",
           "kind": "ArrowFunctionExpression",
-          "line": 394,
+          "line": 395,
           "column": 24,
-          "end": 394,
+          "end": 395,
           "endColumn": 113
         },
         {
-          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:items.reduce@396:196",
+          "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.回调:items.reduce@397:196",
           "kind": "ArrowFunctionExpression",
-          "line": 396,
+          "line": 397,
           "column": 196,
-          "end": 396,
+          "end": 397,
           "endColumn": 217
         },
         {
           "name": "回调:IIFE@2:1.createWorkbench.ContextCanvas.layoutTiles",
           "kind": "ArrowFunctionExpression",
-          "line": 398,
+          "line": 399,
           "column": 52,
-          "end": 398,
+          "end": 399,
           "endColumn": 136
         },
         {
           "name": "回调:IIFE@2:1.http",
           "kind": "FunctionDeclaration",
-          "line": 404,
+          "line": 405,
           "column": 2,
-          "end": 416,
+          "end": 417,
           "endColumn": 3
         },
         {
-          "name": "回调:IIFE@2:1.http.回调:setTimeout@406:31",
+          "name": "回调:IIFE@2:1.http.回调:setTimeout@407:31",
           "kind": "ArrowFunctionExpression",
-          "line": 406,
+          "line": 407,
           "column": 31,
-          "end": 406,
+          "end": 407,
           "endColumn": 55
         },
         {
           "name": "回调:IIFE@2:1.post",
           "kind": "ArrowFunctionExpression",
-          "line": 417,
+          "line": 418,
           "column": 13,
-          "end": 417,
+          "end": 418,
           "endColumn": 152
         },
         {
           "name": "回调:IIFE@2:1.query",
           "kind": "ArrowFunctionExpression",
-          "line": 418,
+          "line": 419,
           "column": 14,
-          "end": 418,
+          "end": 419,
           "endColumn": 146
         },
         {
-          "name": "回调:IIFE@2:1.query.回调:Object.entries(…).filter@418:95",
+          "name": "回调:IIFE@2:1.query.回调:Object.entries(…).filter@419:95",
           "kind": "ArrowFunctionExpression",
-          "line": 418,
+          "line": 419,
           "column": 95,
-          "end": 418,
+          "end": 419,
           "endColumn": 144
         },
         {
           "name": "回调:IIFE@2:1.requestId",
           "kind": "ArrowFunctionExpression",
-          "line": 419,
+          "line": 420,
           "column": 18,
-          "end": 419,
+          "end": 420,
           "endColumn": 114
         },
         {
           "name": "回调:IIFE@2:1.normalizePrefs",
           "kind": "FunctionDeclaration",
-          "line": 421,
+          "line": 422,
           "column": 2,
-          "end": 429,
+          "end": 430,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createPreferences",
           "kind": "FunctionDeclaration",
-          "line": 430,
+          "line": 431,
           "column": 2,
-          "end": 458,
+          "end": 459,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createPreferences.get",
           "kind": "ArrowFunctionExpression",
-          "line": 439,
+          "line": 440,
           "column": 11,
-          "end": 439,
+          "end": 440,
           "endColumn": 22
         },
         {
           "name": "回调:IIFE@2:1.createPreferences.subscribe",
           "kind": "FunctionExpression",
-          "line": 440,
+          "line": 441,
           "column": 15,
-          "end": 443,
+          "end": 444,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createPreferences.subscribe.匿名函数@442",
+          "name": "回调:IIFE@2:1.createPreferences.subscribe.匿名函数@443",
           "kind": "ArrowFunctionExpression",
-          "line": 442,
+          "line": 443,
           "column": 15,
-          "end": 442,
+          "end": 443,
           "endColumn": 47
         },
         {
           "name": "回调:IIFE@2:1.createPreferences.save",
           "kind": "FunctionExpression",
-          "line": 444,
+          "line": 445,
           "column": 10,
-          "end": 456,
+          "end": 457,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createHooks",
           "kind": "FunctionDeclaration",
-          "line": 459,
+          "line": 460,
           "column": 2,
-          "end": 520,
+          "end": 521,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createHooks.useQuery",
           "kind": "FunctionDeclaration",
-          "line": 460,
+          "line": 461,
           "column": 4,
-          "end": 485,
+          "end": 486,
           "endColumn": 5
         },
         {
-          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@463:22",
+          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@464:22",
           "kind": "ArrowFunctionExpression",
-          "line": 463,
+          "line": 464,
           "column": 22,
-          "end": 483,
+          "end": 484,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@463:22.load",
+          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@464:22.load",
           "kind": "ArrowFunctionExpression",
-          "line": 465,
+          "line": 466,
           "column": 21,
-          "end": 476,
+          "end": 477,
           "endColumn": 9
         },
         {
-          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@463:22.load.回调:setState@472:33",
+          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@464:22.load.回调:setState@473:33",
           "kind": "ArrowFunctionExpression",
-          "line": 472,
+          "line": 473,
           "column": 33,
-          "end": 472,
+          "end": 473,
           "endColumn": 120
         },
         {
-          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@463:22.匿名函数@479",
+          "name": "回调:IIFE@2:1.createHooks.useQuery.回调:React.useEffect@464:22.匿名函数@480",
           "kind": "ArrowFunctionExpression",
-          "line": 479,
+          "line": 480,
           "column": 15,
-          "end": 482,
+          "end": 483,
           "endColumn": 9
         },
         {
           "name": "回调:IIFE@2:1.createHooks.useQuery.refresh",
           "kind": "ArrowFunctionExpression",
-          "line": 484,
+          "line": 485,
           "column": 74,
-          "end": 484,
+          "end": 485,
           "endColumn": 102
         },
         {
-          "name": "回调:IIFE@2:1.createHooks.useQuery.refresh.回调:setEpoch@484:89",
+          "name": "回调:IIFE@2:1.createHooks.useQuery.refresh.回调:setEpoch@485:89",
           "kind": "ArrowFunctionExpression",
-          "line": 484,
+          "line": 485,
           "column": 89,
-          "end": 484,
+          "end": 485,
           "endColumn": 101
         },
         {
           "name": "回调:IIFE@2:1.createHooks.useCommand",
           "kind": "FunctionDeclaration",
-          "line": 486,
+          "line": 487,
           "column": 4,
-          "end": 518,
+          "end": 519,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createHooks.useCommand.execute",
           "kind": "FunctionDeclaration",
-          "line": 489,
+          "line": 490,
           "column": 6,
-          "end": 512,
+          "end": 513,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createHooks.useCommand.execute.回调:Object.entries(…).filter@491:94",
+          "name": "回调:IIFE@2:1.createHooks.useCommand.execute.回调:Object.entries(…).filter@492:94",
           "kind": "ArrowFunctionExpression",
-          "line": 491,
+          "line": 492,
           "column": 94,
-          "end": 491,
+          "end": 492,
           "endColumn": 125
         },
         {
           "name": "回调:IIFE@2:1.createHooks.useCommand.acknowledge",
           "kind": "FunctionExpression",
-          "line": 513,
+          "line": 514,
           "column": 46,
-          "end": 517,
+          "end": 518,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.size",
           "kind": "ArrowFunctionExpression",
-          "line": 523,
+          "line": 524,
           "column": 13,
-          "end": 523,
+          "end": 524,
           "endColumn": 196
         },
         {
           "name": "回调:IIFE@2:1.time",
           "kind": "ArrowFunctionExpression",
-          "line": 524,
+          "line": 525,
           "column": 13,
-          "end": 524,
+          "end": 525,
           "endColumn": 119
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives",
           "kind": "FunctionDeclaration",
-          "line": 525,
+          "line": 526,
           "column": 2,
-          "end": 543,
+          "end": 544,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Button",
           "kind": "ArrowFunctionExpression",
-          "line": 526,
+          "line": 527,
           "column": 19,
-          "end": 526,
+          "end": 527,
           "endColumn": 119
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Card",
           "kind": "ArrowFunctionExpression",
-          "line": 527,
+          "line": 528,
           "column": 17,
-          "end": 527,
+          "end": 528,
           "endColumn": 167
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Notice",
           "kind": "ArrowFunctionExpression",
-          "line": 528,
+          "line": 529,
           "column": 19,
-          "end": 533,
+          "end": 534,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Field",
           "kind": "ArrowFunctionExpression",
-          "line": 534,
+          "line": 535,
           "column": 18,
-          "end": 539,
+          "end": 540,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Field.onChange",
           "kind": "ArrowFunctionExpression",
-          "line": 538,
+          "line": 539,
           "column": 114,
-          "end": 538,
+          "end": 539,
           "endColumn": 151
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Toggle",
           "kind": "ArrowFunctionExpression",
-          "line": 540,
+          "line": 541,
           "column": 19,
-          "end": 540,
+          "end": 541,
           "endColumn": 202
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Toggle.onChange",
           "kind": "ArrowFunctionExpression",
-          "line": 540,
+          "line": 541,
           "column": 160,
-          "end": 540,
+          "end": 541,
           "endColumn": 191
         },
         {
           "name": "回调:IIFE@2:1.createPrimitives.Details",
           "kind": "ArrowFunctionExpression",
-          "line": 541,
+          "line": 542,
           "column": 20,
-          "end": 541,
+          "end": 542,
           "endColumn": 146
         },
         {
           "name": "回调:IIFE@2:1.createPanels",
           "kind": "FunctionDeclaration",
-          "line": 546,
+          "line": 547,
           "column": 2,
-          "end": 831,
+          "end": 832,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Activity",
           "kind": "FunctionDeclaration",
-          "line": 549,
+          "line": 550,
           "column": 4,
-          "end": 561,
+          "end": 562,
           "endColumn": 5
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Activity.回调:events.find@552:30",
+          "name": "回调:IIFE@2:1.createPanels.Activity.回调:events.find@553:30",
           "kind": "ArrowFunctionExpression",
-          "line": 552,
+          "line": 553,
           "column": 30,
-          "end": 552,
+          "end": 553,
           "endColumn": 54
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Activity.回调:[[\"已确认缩减\", size2(model.activity?.confirmed_reduction_bytes)], [\"待执行\", model.acti.map@556:191",
+          "name": "回调:IIFE@2:1.createPanels.Activity.回调:[[\"已确认缩减\", size2(model.activity?.confirmed_reduction_bytes)], [\"待执行\", model.acti.map@557:191",
           "kind": "ArrowFunctionExpression",
-          "line": 556,
+          "line": 557,
           "column": 191,
-          "end": 556,
+          "end": 557,
           "endColumn": 306
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Activity.回调:events.slice(…).map@557:79",
+          "name": "回调:IIFE@2:1.createPanels.Activity.回调:events.slice(…).map@558:79",
           "kind": "ArrowFunctionExpression",
-          "line": 557,
+          "line": 558,
           "column": 79,
-          "end": 557,
+          "end": 558,
           "endColumn": 229
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Activity.回调:events.slice(…).map@557:79.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Activity.回调:events.slice(…).map@558:79.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 557,
+          "line": 558,
           "column": 126,
-          "end": 557,
+          "end": 558,
           "endColumn": 148
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Preferences",
           "kind": "FunctionDeclaration",
-          "line": 562,
+          "line": 563,
           "column": 4,
-          "end": 574,
+          "end": 575,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Preferences.change",
           "kind": "ArrowFunctionExpression",
-          "line": 564,
+          "line": 565,
           "column": 21,
-          "end": 564,
+          "end": 565,
           "endColumn": 92
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Preferences.回调:[[\"enabled\", \"启用工作台\"], [\"showTab\", \"会话标签页\"], [\"showPanel\", \"右侧面板\"], [\"compact\", .map@568:104",
+          "name": "回调:IIFE@2:1.createPanels.Preferences.回调:[[\"enabled\", \"启用工作台\"], [\"showTab\", \"会话标签页\"], [\"showPanel\", \"右侧面板\"], [\"compact\", .map@569:104",
           "kind": "ArrowFunctionExpression",
-          "line": 568,
+          "line": 569,
           "column": 104,
-          "end": 568,
+          "end": 569,
           "endColumn": 217
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Preferences.回调:[[\"enabled\", \"启用工作台\"], [\"showTab\", \"会话标签页\"], [\"showPanel\", \"右侧面板\"], [\"compact\", .map@568:104.change",
-          "kind": "ArrowFunctionExpression",
-          "line": 568,
-          "column": 175,
-          "end": 568,
-          "endColumn": 214
-        },
-        {
-          "name": "回调:IIFE@2:1.createPanels.Preferences.change",
+          "name": "回调:IIFE@2:1.createPanels.Preferences.回调:[[\"enabled\", \"启用工作台\"], [\"showTab\", \"会话标签页\"], [\"showPanel\", \"右侧面板\"], [\"compact\", .map@569:104.change",
           "kind": "ArrowFunctionExpression",
           "line": 569,
-          "column": 109,
+          "column": 175,
           "end": 569,
-          "endColumn": 157
+          "endColumn": 214
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Preferences.change",
@@ -11218,654 +11282,662 @@
           "line": 570,
           "column": 109,
           "end": 570,
+          "endColumn": 157
+        },
+        {
+          "name": "回调:IIFE@2:1.createPanels.Preferences.change",
+          "kind": "ArrowFunctionExpression",
+          "line": 571,
+          "column": 109,
+          "end": 571,
           "endColumn": 160
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Preferences.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 571,
+          "line": 572,
           "column": 29,
-          "end": 571,
+          "end": 572,
           "endColumn": 51
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Parameters",
           "kind": "FunctionDeclaration",
-          "line": 575,
+          "line": 576,
           "column": 4,
-          "end": 617,
+          "end": 618,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Parameters.write",
           "kind": "ArrowFunctionExpression",
-          "line": 578,
+          "line": 579,
           "column": 20,
-          "end": 580,
+          "end": 581,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Parameters.configure",
           "kind": "ArrowFunctionExpression",
-          "line": 581,
+          "line": 582,
           "column": 24,
-          "end": 581,
+          "end": 582,
           "endColumn": 83
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"l1_enabled\", \"自动归档聊天与工具历史\"], [\"l2_enabled\", \"自动整理插件在线页\"], [\"l1_open_results_e.map@591:212",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"l1_enabled\", \"自动归档聊天与工具历史\"], [\"l2_enabled\", \"自动整理插件在线页\"], [\"l1_open_results_e.map@592:212",
           "kind": "ArrowFunctionExpression",
-          "line": 591,
+          "line": 592,
           "column": 212,
-          "end": 591,
+          "end": 592,
           "endColumn": 384
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"l1_enabled\", \"自动归档聊天与工具历史\"], [\"l2_enabled\", \"自动整理插件在线页\"], [\"l1_open_results_e.map@591:212.change",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"l1_enabled\", \"自动归档聊天与工具历史\"], [\"l2_enabled\", \"自动整理插件在线页\"], [\"l1_open_results_e.map@592:212.change",
           "kind": "ArrowFunctionExpression",
-          "line": 591,
+          "line": 592,
           "column": 357,
-          "end": 591,
+          "end": 592,
           "endColumn": 381
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[65536, 131072, 262144, 0].map@593:81",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[65536, 131072, 262144, 0].map@594:81",
           "kind": "ArrowFunctionExpression",
-          "line": 593,
+          "line": 594,
           "column": 81,
-          "end": 593,
+          "end": 594,
           "endColumn": 245
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[65536, 131072, 262144, 0].map@593:81.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[65536, 131072, 262144, 0].map@594:81.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 593,
+          "line": 594,
           "column": 160,
-          "end": 593,
+          "end": 594,
           "endColumn": 201
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"session_max_tokens\", \"会话容量\"], [\"project_max_tokens\", \"项目容量\"], [\"high_watermar.map@600:143",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"session_max_tokens\", \"会话容量\"], [\"project_max_tokens\", \"项目容量\"], [\"high_watermar.map@601:143",
           "kind": "ArrowFunctionExpression",
-          "line": 600,
+          "line": 601,
           "column": 143,
-          "end": 606,
+          "end": 607,
           "endColumn": 12
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"session_max_tokens\", \"会话容量\"], [\"project_max_tokens\", \"项目容量\"], [\"high_watermar.map@600:143.change",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"session_max_tokens\", \"会话容量\"], [\"project_max_tokens\", \"项目容量\"], [\"high_watermar.map@601:143.change",
           "kind": "ArrowFunctionExpression",
-          "line": 605,
+          "line": 606,
           "column": 20,
-          "end": 605,
+          "end": 606,
           "endColumn": 112
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Parameters.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 607,
+          "line": 608,
           "column": 65,
-          "end": 607,
+          "end": 608,
           "endColumn": 195
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.onClick.回调:Object.entries(…).filter@607:141",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.onClick.回调:Object.entries(…).filter@608:141",
           "kind": "ArrowFunctionExpression",
-          "line": 607,
+          "line": 608,
           "column": 141,
-          "end": 607,
+          "end": 608,
           "endColumn": 160
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.onClick.回调:Object.entries(…).filter(…).map@607:166",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.onClick.回调:Object.entries(…).filter(…).map@608:166",
           "kind": "ArrowFunctionExpression",
-          "line": 607,
+          "line": 608,
           "column": 166,
-          "end": 607,
+          "end": 608,
           "endColumn": 192
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"contextIntegration\", \"窗口计量\"], [\"requestAdmission\", \"请求准入\"], [\"nativeEvidence\".map@613:136",
+          "name": "回调:IIFE@2:1.createPanels.Parameters.回调:[[\"contextIntegration\", \"窗口计量\"], [\"requestAdmission\", \"请求准入\"], [\"nativeEvidence\".map@614:136",
           "kind": "ArrowFunctionExpression",
-          "line": 613,
+          "line": 614,
           "column": 136,
-          "end": 613,
+          "end": 614,
           "endColumn": 274
         },
         {
           "name": "回调:IIFE@2:1.createPanels.HistoryActions",
           "kind": "FunctionDeclaration",
-          "line": 618,
+          "line": 619,
           "column": 4,
-          "end": 637,
+          "end": 638,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.HistoryActions.run",
           "kind": "ArrowFunctionExpression",
-          "line": 621,
+          "line": 622,
           "column": 18,
-          "end": 629,
+          "end": 630,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createPanels.TaskPanel",
           "kind": "FunctionDeclaration",
-          "line": 638,
+          "line": 639,
           "column": 4,
-          "end": 673,
+          "end": 674,
           "endColumn": 5
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.TaskPanel.回调:React.useEffect@642:22",
+          "name": "回调:IIFE@2:1.createPanels.TaskPanel.回调:React.useEffect@643:22",
           "kind": "ArrowFunctionExpression",
-          "line": 642,
+          "line": 643,
           "column": 22,
-          "end": 645,
+          "end": 646,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createPanels.TaskPanel.mutate",
           "kind": "ArrowFunctionExpression",
-          "line": 646,
+          "line": 647,
           "column": 21,
-          "end": 648,
+          "end": 649,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.TaskPanel.回调:state.context.path.map@652:55",
+          "name": "回调:IIFE@2:1.createPanels.TaskPanel.回调:state.context.path.map@653:55",
           "kind": "ArrowFunctionExpression",
-          "line": 652,
+          "line": 653,
           "column": 55,
-          "end": 652,
+          "end": 653,
           "endColumn": 69
         },
         {
           "name": "回调:IIFE@2:1.createPanels.TaskPanel.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 660,
+          "line": 661,
           "column": 55,
-          "end": 660,
+          "end": 661,
           "endColumn": 168
         },
         {
           "name": "回调:IIFE@2:1.createPanels.TaskPanel.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 668,
+          "line": 669,
           "column": 99,
-          "end": 668,
+          "end": 669,
           "endColumn": 138
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Sources",
           "kind": "FunctionDeclaration",
-          "line": 674,
+          "line": 675,
           "column": 4,
-          "end": 736,
+          "end": 737,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Sources.save",
           "kind": "ArrowFunctionExpression",
-          "line": 686,
+          "line": 687,
           "column": 19,
-          "end": 698,
+          "end": 699,
           "endColumn": 7
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Sources.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 703,
+          "line": 704,
           "column": 29,
-          "end": 707,
+          "end": 708,
           "endColumn": 9
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Sources.回调:list.data?.result?.items ?? [].map@709:85",
+          "name": "回调:IIFE@2:1.createPanels.Sources.回调:list.data?.result?.items ?? [].map@710:85",
           "kind": "ArrowFunctionExpression",
-          "line": 709,
+          "line": 710,
           "column": 85,
-          "end": 712,
+          "end": 713,
           "endColumn": 89
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Sources.回调:list.data?.result?.items ?? [].map@709:85.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Sources.回调:list.data?.result?.items ?? [].map@710:85.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 709,
+          "line": 710,
           "column": 131,
-          "end": 712,
+          "end": 713,
           "endColumn": 9
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Sources.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 713,
+          "line": 714,
           "column": 60,
-          "end": 713,
+          "end": 714,
           "endColumn": 105
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Sources.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 720,
+          "line": 721,
           "column": 74,
-          "end": 720,
+          "end": 721,
           "endColumn": 113
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Sources.回调:result?.sources ?? [].map@721:41",
+          "name": "回调:IIFE@2:1.createPanels.Sources.回调:result?.sources ?? [].map@722:41",
           "kind": "ArrowFunctionExpression",
-          "line": 721,
+          "line": 722,
           "column": 41,
-          "end": 724,
+          "end": 725,
           "endColumn": 36
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Sources.回调:result?.sources ?? [].map@721:41.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Sources.回调:result?.sources ?? [].map@722:41.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 721,
+          "line": 722,
           "column": 91,
-          "end": 724,
+          "end": 725,
           "endColumn": 11
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Operations",
           "kind": "FunctionDeclaration",
-          "line": 737,
+          "line": 738,
           "column": 4,
-          "end": 771,
+          "end": 772,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Operations.run",
           "kind": "ArrowFunctionExpression",
-          "line": 740,
+          "line": 741,
           "column": 18,
-          "end": 746,
+          "end": 747,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.candidates ?? [].map@755:99",
+          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.candidates ?? [].map@756:99",
           "kind": "ArrowFunctionExpression",
-          "line": 755,
+          "line": 756,
           "column": 99,
-          "end": 755,
+          "end": 756,
           "endColumn": 338
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.candidates ?? [].map@755:99.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.candidates ?? [].map@756:99.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 755,
+          "line": 756,
           "column": 213,
-          "end": 755,
+          "end": 756,
           "endColumn": 279
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.results ?? [].filter@756:99",
+          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.results ?? [].filter@757:99",
           "kind": "ArrowFunctionExpression",
-          "line": 756,
+          "line": 757,
           "column": 99,
-          "end": 756,
+          "end": 757,
           "endColumn": 123
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.results ?? [].filter(…).map@756:129",
+          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.results ?? [].filter(…).map@757:129",
           "kind": "ArrowFunctionExpression",
-          "line": 756,
+          "line": 757,
           "column": 129,
-          "end": 756,
+          "end": 757,
           "endColumn": 269
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.results ?? [].filter(…).map@756:129.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Operations.回调:results.data?.projection?.results ?? [].filter(…).map@757:129.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 756,
+          "line": 757,
           "column": 197,
-          "end": 756,
+          "end": 757,
           "endColumn": 249
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Operations.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 765,
+          "line": 766,
           "column": 108,
-          "end": 765,
+          "end": 766,
           "endColumn": 134
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Operations.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 766,
+          "line": 767,
           "column": 57,
-          "end": 766,
+          "end": 767,
           "endColumn": 83
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Snapshots",
           "kind": "FunctionDeclaration",
-          "line": 772,
+          "line": 773,
           "column": 4,
-          "end": 802,
+          "end": 803,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Snapshots.act",
           "kind": "ArrowFunctionExpression",
-          "line": 776,
+          "line": 777,
           "column": 18,
-          "end": 784,
+          "end": 785,
           "endColumn": 7
-        },
-        {
-          "name": "回调:IIFE@2:1.createPanels.Snapshots.onClick",
-          "kind": "ArrowFunctionExpression",
-          "line": 790,
-          "column": 64,
-          "end": 790,
-          "endColumn": 83
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Snapshots.onClick",
           "kind": "ArrowFunctionExpression",
           "line": 791,
-          "column": 92,
+          "column": 64,
           "end": 791,
+          "endColumn": 83
+        },
+        {
+          "name": "回调:IIFE@2:1.createPanels.Snapshots.onClick",
+          "kind": "ArrowFunctionExpression",
+          "line": 792,
+          "column": 92,
+          "end": 792,
           "endColumn": 111
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@792:55",
+          "name": "回调:IIFE@2:1.createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@793:55",
           "kind": "ArrowFunctionExpression",
-          "line": 792,
+          "line": 793,
           "column": 55,
-          "end": 798,
+          "end": 799,
           "endColumn": 9
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@792:55.onClick",
-          "kind": "ArrowFunctionExpression",
-          "line": 796,
-          "column": 66,
-          "end": 796,
-          "endColumn": 96
-        },
-        {
-          "name": "回调:IIFE@2:1.createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@792:55.onClick",
+          "name": "回调:IIFE@2:1.createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@793:55.onClick",
           "kind": "ArrowFunctionExpression",
           "line": 797,
           "column": 66,
           "end": 797,
+          "endColumn": 96
+        },
+        {
+          "name": "回调:IIFE@2:1.createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@793:55.onClick",
+          "kind": "ArrowFunctionExpression",
+          "line": 798,
+          "column": 66,
+          "end": 798,
           "endColumn": 94
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Policy",
           "kind": "FunctionDeclaration",
-          "line": 803,
+          "line": 804,
           "column": 4,
-          "end": 829,
+          "end": 830,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Policy.onChange",
           "kind": "ArrowFunctionExpression",
-          "line": 814,
+          "line": 815,
           "column": 43,
-          "end": 814,
+          "end": 815,
           "endColumn": 94
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Policy.回调:[[\"threshold_then_turns\", \"阈值后按轮次\"], [\"manual\", \"手动\"], [\"turns\", \"按轮次\"], [\"thres.map@815:135",
+          "name": "回调:IIFE@2:1.createPanels.Policy.回调:[[\"threshold_then_turns\", \"阈值后按轮次\"], [\"manual\", \"手动\"], [\"turns\", \"按轮次\"], [\"thres.map@816:135",
           "kind": "ArrowFunctionExpression",
-          "line": 815,
+          "line": 816,
           "column": 135,
-          "end": 815,
+          "end": 816,
           "endColumn": 192
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Policy.回调:[[\"every_n\", \"间隔轮次\"], [\"threshold_pct\", \"触发占用（%）\"], [\"target_pct\", \"目标占用（%）\"], [.map@818:123",
+          "name": "回调:IIFE@2:1.createPanels.Policy.回调:[[\"every_n\", \"间隔轮次\"], [\"threshold_pct\", \"触发占用（%）\"], [\"target_pct\", \"目标占用（%）\"], [.map@819:123",
           "kind": "ArrowFunctionExpression",
-          "line": 818,
+          "line": 819,
           "column": 123,
-          "end": 818,
+          "end": 819,
           "endColumn": 257
         },
         {
-          "name": "回调:IIFE@2:1.createPanels.Policy.回调:[[\"every_n\", \"间隔轮次\"], [\"threshold_pct\", \"触发占用（%）\"], [\"target_pct\", \"目标占用（%）\"], [.map@818:123.change",
+          "name": "回调:IIFE@2:1.createPanels.Policy.回调:[[\"every_n\", \"间隔轮次\"], [\"threshold_pct\", \"触发占用（%）\"], [\"target_pct\", \"目标占用（%）\"], [.map@819:123.change",
           "kind": "ArrowFunctionExpression",
-          "line": 818,
+          "line": 819,
           "column": 207,
-          "end": 818,
+          "end": 819,
           "endColumn": 254
         },
         {
           "name": "回调:IIFE@2:1.createPanels.Policy.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 819,
+          "line": 820,
           "column": 100,
-          "end": 825,
+          "end": 826,
           "endColumn": 11
         },
         {
           "name": "回调:IIFE@2:1.createClient",
           "kind": "FunctionDeclaration",
-          "line": 864,
+          "line": 865,
           "column": 2,
-          "end": 967,
+          "end": 968,
           "endColumn": 3
         },
         {
           "name": "回调:IIFE@2:1.createClient.notify",
           "kind": "ArrowFunctionExpression",
-          "line": 876,
+          "line": 877,
           "column": 19,
-          "end": 878,
+          "end": 879,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createClient.usePreferences",
           "kind": "FunctionDeclaration",
-          "line": 879,
+          "line": 880,
           "column": 4,
-          "end": 883,
+          "end": 884,
           "endColumn": 5
         },
         {
-          "name": "回调:IIFE@2:1.createClient.usePreferences.回调:React.useEffect@881:22",
+          "name": "回调:IIFE@2:1.createClient.usePreferences.回调:React.useEffect@882:22",
           "kind": "ArrowFunctionExpression",
-          "line": 881,
+          "line": 882,
           "column": 22,
-          "end": 881,
+          "end": 882,
           "endColumn": 57
         },
         {
           "name": "回调:IIFE@2:1.createClient.useSession",
           "kind": "FunctionDeclaration",
-          "line": 884,
+          "line": 885,
           "column": 4,
-          "end": 917,
+          "end": 918,
           "endColumn": 5
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@886:22",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@887:22",
           "kind": "ArrowFunctionExpression",
-          "line": 886,
+          "line": 887,
           "column": 22,
-          "end": 890,
+          "end": 891,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@886:22.listener",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@887:22.listener",
           "kind": "ArrowFunctionExpression",
-          "line": 887,
+          "line": 888,
           "column": 25,
-          "end": 887,
+          "end": 888,
           "endColumn": 51
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@886:22.listener.回调:update@887:38",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@887:22.listener.回调:update@888:38",
           "kind": "ArrowFunctionExpression",
-          "line": 887,
+          "line": 888,
           "column": 38,
-          "end": 887,
+          "end": 888,
           "endColumn": 50
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@886:22.匿名函数@889",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@887:22.匿名函数@890",
           "kind": "ArrowFunctionExpression",
-          "line": 889,
+          "line": 890,
           "column": 15,
-          "end": 889,
+          "end": 890,
           "endColumn": 54
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@893:22",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@894:22",
           "kind": "ArrowFunctionExpression",
-          "line": 893,
+          "line": 894,
           "column": 22,
-          "end": 901,
+          "end": 902,
           "endColumn": 7
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@893:22.回调:post(…).then@897:75",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@894:22.回调:post(…).then@898:75",
           "kind": "ArrowFunctionExpression",
-          "line": 897,
+          "line": 898,
           "column": 75,
-          "end": 900,
+          "end": 901,
           "endColumn": 9
         },
         {
-          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@893:22.回调:post(…).then@900:11",
+          "name": "回调:IIFE@2:1.createClient.useSession.回调:React.useEffect@894:22.回调:post(…).then@901:11",
           "kind": "ArrowFunctionExpression",
-          "line": 900,
+          "line": 901,
           "column": 11,
-          "end": 900,
+          "end": 901,
           "endColumn": 32
         },
         {
           "name": "回调:IIFE@2:1.createClient.useSession.toggle",
           "kind": "FunctionExpression",
-          "line": 906,
+          "line": 907,
           "column": 20,
-          "end": 915,
+          "end": 916,
           "endColumn": 9
         },
         {
           "name": "回调:IIFE@2:1.createClient.SessionToggle",
           "kind": "FunctionDeclaration",
-          "line": 918,
+          "line": 919,
           "column": 4,
-          "end": 940,
+          "end": 941,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createClient.SessionToggle.onClick",
           "kind": "ArrowFunctionExpression",
-          "line": 926,
+          "line": 927,
           "column": 19,
-          "end": 936,
+          "end": 937,
           "endColumn": 11
         },
         {
           "name": "回调:IIFE@2:1.createClient.savePreferences",
           "kind": "ArrowFunctionExpression",
-          "line": 941,
+          "line": 942,
           "column": 114,
-          "end": 941,
+          "end": 942,
           "endColumn": 148
         },
         {
           "name": "回调:IIFE@2:1.createClient.Surface",
           "kind": "FunctionDeclaration",
-          "line": 942,
+          "line": 943,
           "column": 4,
-          "end": 951,
+          "end": 952,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createClient.Settings",
           "kind": "FunctionDeclaration",
-          "line": 952,
+          "line": 953,
           "column": 4,
-          "end": 955,
+          "end": 956,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createClient.Settings.save",
           "kind": "ArrowFunctionExpression",
-          "line": 954,
+          "line": 955,
           "column": 116,
-          "end": 954,
+          "end": 955,
           "endColumn": 150
         },
         {
           "name": "回调:IIFE@2:1.createClient.apply",
           "kind": "FunctionDeclaration",
-          "line": 956,
+          "line": 957,
           "column": 4,
-          "end": 965,
+          "end": 966,
           "endColumn": 5
         },
         {
           "name": "回调:IIFE@2:1.createClient.apply.register",
           "kind": "ArrowFunctionExpression",
-          "line": 959,
+          "line": 960,
           "column": 23,
-          "end": 959,
+          "end": 960,
           "endColumn": 162
         },
         {
-          "name": "回调:IIFE@2:1.createClient.apply.register.回调:ctx.effect@959:64",
+          "name": "回调:IIFE@2:1.createClient.apply.register.回调:ctx.effect@960:64",
           "kind": "ArrowFunctionExpression",
-          "line": 959,
+          "line": 960,
           "column": 64,
-          "end": 959,
+          "end": 960,
           "endColumn": 143
         },
         {
-          "name": "回调:IIFE@2:1.createClient.apply.register.回调:ctx.effect@959:64.回调:slots.inject@959:89",
+          "name": "回调:IIFE@2:1.createClient.apply.register.回调:ctx.effect@960:64.回调:slots.inject@960:89",
           "kind": "ArrowFunctionExpression",
-          "line": 959,
+          "line": 960,
           "column": 89,
-          "end": 959,
+          "end": 960,
           "endColumn": 142
         },
         {
           "name": "回调:IIFE@2:1.createClient.apply.label",
           "kind": "ArrowFunctionExpression",
-          "line": 960,
+          "line": 961,
           "column": 72,
-          "end": 960,
+          "end": 961,
           "endColumn": 86
         },
         {
-          "name": "回调:IIFE@2:1.createClient.apply.回调:register@960:90",
+          "name": "回调:IIFE@2:1.createClient.apply.回调:register@961:90",
           "kind": "ArrowFunctionExpression",
-          "line": 960,
+          "line": 961,
           "column": 90,
-          "end": 960,
+          "end": 961,
           "endColumn": 118
         },
         {
-          "name": "回调:IIFE@2:1.createClient.apply.回调:register@961:62",
+          "name": "回调:IIFE@2:1.createClient.apply.回调:register@962:62",
           "kind": "ArrowFunctionExpression",
-          "line": 961,
+          "line": 962,
           "column": 62,
-          "end": 961,
+          "end": 962,
           "endColumn": 112
         },
         {
-          "name": "回调:IIFE@2:1.createClient.apply.回调:register@962:68",
+          "name": "回调:IIFE@2:1.createClient.apply.回调:register@963:68",
           "kind": "ArrowFunctionExpression",
-          "line": 962,
+          "line": 963,
           "column": 68,
-          "end": 962,
+          "end": 963,
           "endColumn": 82
         },
         {
           "name": "回调:IIFE@2:1.createClient.apply.label",
           "kind": "ArrowFunctionExpression",
-          "line": 964,
+          "line": 965,
           "column": 71,
-          "end": 964,
+          "end": 965,
           "endColumn": 84
         }
       ]
@@ -11873,19 +11945,19 @@
     {
       "path": "package-lock.json",
       "page": "docs/reference/files/package-lock.json.md",
-      "sha256": "f6ff30fe9d3b82d0d8671cb521e3c1fdb8367421b43d848a5288ecd580f7e6b2",
+      "sha256": "b6c00d4a31654176e401f109c97c54d4efefbbee4aff5b8c56ad43877a465ec8",
       "declarations": []
     },
     {
       "path": "package.json",
       "page": "docs/reference/files/package.json.md",
-      "sha256": "68db7bec0b879e4635b448a8d6f8952f7e73ec479c7808dbb850b62e91428948",
+      "sha256": "67739c7c6ba9948cac7a1ffe96c1768d089be2743d02c39c1fca47a1350a75b0",
       "declarations": []
     },
     {
       "path": "pyproject.toml",
       "page": "docs/reference/files/pyproject.toml.md",
-      "sha256": "e4c27d98cbef7ccffb825c78103417f5c573fb7879c2e93d47fc681e3a1541ea",
+      "sha256": "815abb65ee0005d7894f35c740ab4836b4fb4b5cd9e462c493f983843e7488bd",
       "declarations": []
     },
     {
@@ -11983,7 +12055,7 @@
     {
       "path": "scripts/document-notes.mjs",
       "page": "docs/reference/files/scripts/document-notes.mjs.md",
-      "sha256": "86982d62e81c0c7bb61fc590789e5301e3c9df5b1d7da6a25b3066276bf88bc4",
+      "sha256": "cddd97fcffb9dfa8cf040519bc0b5429bff530ba2e2b8a6f597773a34235b122",
       "declarations": []
     },
     {
@@ -13814,7 +13886,7 @@
     {
       "path": "tests/client.test.mjs",
       "page": "docs/reference/files/tests/client.test.mjs.md",
-      "sha256": "0a5927e485e479653752680d69c5afe1fcd15763fe9a43d05be2ffa49a8b375e",
+      "sha256": "73beb07d68e90a633571cd06f8c7347149caa3f360a066d1233d3775a2de453d",
       "declarations": [
         {
           "name": "renderer",
@@ -14407,6 +14479,94 @@
           "column": 29,
           "end": 113,
           "endColumn": 98
+        },
+        {
+          "name": "回调:test@118:44",
+          "kind": "ArrowFunctionExpression",
+          "line": 118,
+          "column": 44,
+          "end": 140,
+          "endColumn": 1
+        },
+        {
+          "name": "回调:test@118:44.匿名函数@120",
+          "kind": "ArrowFunctionExpression",
+          "line": 120,
+          "column": 21,
+          "end": 120,
+          "endColumn": 129
+        },
+        {
+          "name": "回调:test@118:44.匿名函数@120.json",
+          "kind": "ArrowFunctionExpression",
+          "line": 120,
+          "column": 52,
+          "end": 120,
+          "endColumn": 126
+        },
+        {
+          "name": "回调:test@118:44.render",
+          "kind": "ArrowFunctionExpression",
+          "line": 127,
+          "column": 17,
+          "end": 127,
+          "endColumn": 94
+        },
+        {
+          "name": "回调:test@118:44.回调:find@130:28",
+          "kind": "ArrowFunctionExpression",
+          "line": 130,
+          "column": 28,
+          "end": 130,
+          "endColumn": 79
+        },
+        {
+          "name": "回调:test@118:44.回调:find@132:33",
+          "kind": "ArrowFunctionExpression",
+          "line": 132,
+          "column": 33,
+          "end": 132,
+          "endColumn": 78
+        },
+        {
+          "name": "回调:test@118:44.回调:find@134:33",
+          "kind": "ArrowFunctionExpression",
+          "line": 134,
+          "column": 33,
+          "end": 134,
+          "endColumn": 56
+        },
+        {
+          "name": "回调:test@118:44.回调:find@134:59",
+          "kind": "ArrowFunctionExpression",
+          "line": 134,
+          "column": 59,
+          "end": 134,
+          "endColumn": 105
+        },
+        {
+          "name": "回调:test@118:44.回调:find@136:33",
+          "kind": "ArrowFunctionExpression",
+          "line": 136,
+          "column": 33,
+          "end": 136,
+          "endColumn": 70
+        },
+        {
+          "name": "回调:test@118:44.回调:find@137:28",
+          "kind": "ArrowFunctionExpression",
+          "line": 137,
+          "column": 28,
+          "end": 137,
+          "endColumn": 74
+        },
+        {
+          "name": "回调:test@118:44.回调:meta.props.children.map@138:38",
+          "kind": "ArrowFunctionExpression",
+          "line": 138,
+          "column": 38,
+          "end": 138,
+          "endColumn": 54
         }
       ]
     },
@@ -17165,6 +17325,133 @@
           "column": 19,
           "end": 156,
           "endColumn": 52
+        }
+      ]
+    },
+    {
+      "path": "tests/examples.test.mjs",
+      "page": "docs/reference/files/tests/examples.test.mjs.md",
+      "sha256": "9fc734ba13cc17e353eacae75605635df29024007813d0d65388bcb28c00ea4b",
+      "declarations": [
+        {
+          "name": "startPreview",
+          "kind": "FunctionDeclaration",
+          "line": 12,
+          "column": 0,
+          "end": 62,
+          "endColumn": 1
+        },
+        {
+          "name": "startPreview.回调:child.stdout.on@22:26",
+          "kind": "ArrowFunctionExpression",
+          "line": 22,
+          "column": 26,
+          "end": 22,
+          "endColumn": 55
+        },
+        {
+          "name": "startPreview.回调:child.stderr.on@23:26",
+          "kind": "ArrowFunctionExpression",
+          "line": 23,
+          "column": 26,
+          "end": 23,
+          "endColumn": 55
+        },
+        {
+          "name": "startPreview.匿名函数@24",
+          "kind": "ArrowFunctionExpression",
+          "line": 24,
+          "column": 29,
+          "end": 27,
+          "endColumn": 4
+        },
+        {
+          "name": "startPreview.匿名函数@24.回调:child.once@24:59",
+          "kind": "ArrowFunctionExpression",
+          "line": 24,
+          "column": 59,
+          "end": 27,
+          "endColumn": 3
+        },
+        {
+          "name": "startPreview.匿名函数@28",
+          "kind": "ArrowFunctionExpression",
+          "line": 28,
+          "column": 28,
+          "end": 38,
+          "endColumn": 3
+        },
+        {
+          "name": "startPreview.匿名函数@28.回调:setTimeout@29:29",
+          "kind": "ArrowFunctionExpression",
+          "line": 29,
+          "column": 29,
+          "end": 29,
+          "endColumn": 114
+        },
+        {
+          "name": "startPreview.匿名函数@28.回调:child.stdout.on@30:28",
+          "kind": "ArrowFunctionExpression",
+          "line": 30,
+          "column": 28,
+          "end": 33,
+          "endColumn": 5
+        },
+        {
+          "name": "startPreview.匿名函数@28.回调:exited.then@34:16",
+          "kind": "ArrowFunctionExpression",
+          "line": 34,
+          "column": 16,
+          "end": 37,
+          "endColumn": 5
+        },
+        {
+          "name": "startPreview.stop",
+          "kind": "FunctionDeclaration",
+          "line": 41,
+          "column": 2,
+          "end": 59,
+          "endColumn": 3
+        },
+        {
+          "name": "startPreview.stop.匿名函数@49",
+          "kind": "ArrowFunctionExpression",
+          "line": 49,
+          "column": 20,
+          "end": 49,
+          "endColumn": 83
+        },
+        {
+          "name": "startPreview.stop.匿名函数@49.回调:setTimeout@49:52",
+          "kind": "ArrowFunctionExpression",
+          "line": 49,
+          "column": 52,
+          "end": 49,
+          "endColumn": 71
+        },
+        {
+          "name": "startPreview.log",
+          "kind": "ArrowFunctionExpression",
+          "line": 60,
+          "column": 14,
+          "end": 60,
+          "endColumn": 67
+        },
+        {
+          "name": "getJson",
+          "kind": "FunctionDeclaration",
+          "line": 64,
+          "column": 0,
+          "end": 70,
+          "endColumn": 1
+        },
+        {
+          "name": "回调:test@72:116",
+          "kind": "ArrowFunctionExpression",
+          "line": 72,
+          "column": 116,
+          "end": 152,
+          "endColumn": 1
         }
       ]
     },
@@ -26094,127 +26381,111 @@
     {
       "path": "tests/test_core.py",
       "page": "docs/reference/files/tests/test_core.py.md",
-      "sha256": "fc5953fab1a755b2eb584696ef460357db607efe25400538b6f2e220e8faebe6",
+      "sha256": "dfea0c797d12adca2aca74c3c6b7100dcf42f816e854f51a46a421cc404609ec",
       "declarations": [
         {
           "name": "SemanticFixture",
           "kind": "ClassDef",
-          "line": 17,
+          "line": 18,
           "column": 0,
-          "end": 21,
+          "end": 22,
           "endColumn": 100
         },
         {
           "name": "SemanticFixture.encode",
           "kind": "FunctionDef",
-          "line": 20,
+          "line": 21,
           "column": 4,
-          "end": 21,
+          "end": 22,
           "endColumn": 100
         },
         {
           "name": "CoreTests",
           "kind": "ClassDef",
-          "line": 24,
+          "line": 25,
           "column": 0,
-          "end": 206,
+          "end": 207,
           "endColumn": 61
         },
         {
           "name": "CoreTests.setUp",
           "kind": "FunctionDef",
-          "line": 25,
+          "line": 26,
           "column": 4,
-          "end": 28,
+          "end": 29,
           "endColumn": 60
         },
         {
           "name": "CoreTests.tearDown",
           "kind": "FunctionDef",
-          "line": 30,
+          "line": 31,
           "column": 4,
-          "end": 32,
+          "end": 33,
           "endColumn": 27
         },
         {
           "name": "CoreTests.write",
           "kind": "FunctionDef",
-          "line": 34,
+          "line": 35,
           "column": 4,
-          "end": 35,
+          "end": 36,
           "endColumn": 57
         },
         {
           "name": "CoreTests.test_eviction_preserves_full_content_and_recall",
           "kind": "FunctionDef",
-          "line": 37,
+          "line": 38,
           "column": 4,
-          "end": 45,
+          "end": 46,
           "endColumn": 63
         },
         {
           "name": "CoreTests.test_pinned_pages_survive_pressure",
           "kind": "FunctionDef",
-          "line": 47,
+          "line": 48,
           "column": 4,
-          "end": 56,
+          "end": 57,
           "endColumn": 63
         },
         {
           "name": "CoreTests.test_impossible_admission_is_atomic",
           "kind": "FunctionDef",
-          "line": 58,
+          "line": 59,
           "column": 4,
-          "end": 67,
+          "end": 68,
           "endColumn": 82
         },
         {
           "name": "CoreTests.test_failed_write_creates_no_orphans",
           "kind": "FunctionDef",
-          "line": 69,
+          "line": 70,
           "column": 4,
-          "end": 73,
+          "end": 74,
           "endColumn": 93
         },
         {
           "name": "CoreTests.test_scope_isolation_in_all_read_paths",
           "kind": "FunctionDef",
-          "line": 75,
+          "line": 76,
           "column": 4,
-          "end": 84,
+          "end": 85,
           "endColumn": 62
         },
         {
-          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@81",
+          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@82",
           "kind": "Lambda",
-          "line": 81,
+          "line": 82,
           "column": 27,
-          "end": 81,
+          "end": 82,
           "endColumn": 51
         },
         {
-          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@81",
+          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@82",
           "kind": "Lambda",
-          "line": 81,
+          "line": 82,
           "column": 52,
-          "end": 81,
+          "end": 82,
           "endColumn": 79
-        },
-        {
-          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@82",
-          "kind": "Lambda",
-          "line": 82,
-          "column": 27,
-          "end": 82,
-          "endColumn": 54
-        },
-        {
-          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@82",
-          "kind": "Lambda",
-          "line": 82,
-          "column": 55,
-          "end": 82,
-          "endColumn": 88
         },
         {
           "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@83",
@@ -26222,551 +26493,703 @@
           "line": 83,
           "column": 27,
           "end": 83,
+          "endColumn": 54
+        },
+        {
+          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@83",
+          "kind": "Lambda",
+          "line": 83,
+          "column": 55,
+          "end": 83,
+          "endColumn": 88
+        },
+        {
+          "name": "CoreTests.test_scope_isolation_in_all_read_paths.lambda@84",
+          "kind": "Lambda",
+          "line": 84,
+          "column": 27,
+          "end": 84,
           "endColumn": 67
         },
         {
           "name": "CoreTests.test_optimistic_revisions_and_compaction",
           "kind": "FunctionDef",
-          "line": 86,
+          "line": 87,
           "column": 4,
-          "end": 93,
+          "end": 94,
           "endColumn": 53
         },
         {
           "name": "CoreTests.test_restart_and_checkpoint_restore",
           "kind": "FunctionDef",
-          "line": 95,
+          "line": 96,
           "column": 4,
-          "end": 108,
+          "end": 109,
           "endColumn": 80
         },
         {
           "name": "CoreTests.test_restore_over_budget_rolls_back",
           "kind": "FunctionDef",
-          "line": 110,
+          "line": 111,
           "column": 4,
-          "end": 118,
+          "end": 119,
           "endColumn": 56
         },
         {
           "name": "CoreTests.test_ingest_is_lossless_and_bounded",
           "kind": "FunctionDef",
-          "line": 120,
+          "line": 121,
           "column": 4,
-          "end": 125,
+          "end": 126,
           "endColumn": 65
         },
         {
           "name": "CoreTests.test_semantic_provider_and_model_fence",
           "kind": "FunctionDef",
-          "line": 127,
+          "line": 128,
           "column": 4,
-          "end": 134,
+          "end": 135,
           "endColumn": 45
         },
         {
           "name": "CoreTests.test_graph_organization_is_versioned",
           "kind": "FunctionDef",
-          "line": 136,
+          "line": 137,
           "column": 4,
-          "end": 143,
+          "end": 144,
           "endColumn": 54
         },
         {
           "name": "CoreTests.test_stable_render_and_injection_as_data",
           "kind": "FunctionDef",
-          "line": 145,
+          "line": 146,
           "column": 4,
-          "end": 153,
+          "end": 154,
           "endColumn": 74
         },
         {
           "name": "CoreTests.test_concurrent_writers_detect_stale_version",
           "kind": "FunctionDef",
-          "line": 155,
+          "line": 156,
           "column": 4,
-          "end": 166,
+          "end": 167,
           "endColumn": 53
         },
         {
           "name": "CoreTests.test_concurrent_writers_detect_stale_version.update",
           "kind": "FunctionDef",
-          "line": 157,
+          "line": 158,
           "column": 8,
-          "end": 162,
+          "end": 163,
           "endColumn": 49
         },
         {
           "name": "CoreTests.test_schema_version_fence",
           "kind": "FunctionDef",
-          "line": 168,
+          "line": 169,
           "column": 4,
-          "end": 170,
+          "end": 171,
           "endColumn": 75
         },
         {
           "name": "CoreTests.test_invalid_inputs",
           "kind": "FunctionDef",
-          "line": 172,
+          "line": 173,
           "column": 4,
-          "end": 177,
+          "end": 178,
           "endColumn": 84
         },
         {
           "name": "CoreTests.test_actual_custom_tokenizer_budget",
           "kind": "FunctionDef",
-          "line": 179,
+          "line": 180,
           "column": 4,
-          "end": 185,
+          "end": 186,
           "endColumn": 65
         },
         {
-          "name": "CoreTests.test_actual_custom_tokenizer_budget.lambda@181",
+          "name": "CoreTests.test_actual_custom_tokenizer_budget.lambda@182",
           "kind": "Lambda",
-          "line": 181,
+          "line": 182,
           "column": 59,
-          "end": 181,
+          "end": 182,
           "endColumn": 75
         },
         {
           "name": "CoreTests.test_task_preparation_uses_selected_page_locality",
           "kind": "FunctionDef",
-          "line": 187,
+          "line": 188,
           "column": 4,
-          "end": 194,
+          "end": 195,
           "endColumn": 58
         },
         {
           "name": "CoreTests.test_page_updates_invalidate_executor_cache_keys",
           "kind": "FunctionDef",
-          "line": 196,
+          "line": 197,
           "column": 4,
-          "end": 201,
+          "end": 202,
           "endColumn": 83
         },
         {
           "name": "CoreTests.test_bad_placement_rolls_back_task_admission",
           "kind": "FunctionDef",
-          "line": 203,
+          "line": 204,
           "column": 4,
-          "end": 206,
+          "end": 207,
           "endColumn": 61
         },
         {
           "name": "SchedulerTests",
           "kind": "ClassDef",
-          "line": 209,
+          "line": 210,
           "column": 0,
-          "end": 222,
+          "end": 223,
           "endColumn": 76
         },
         {
           "name": "SchedulerTests.nodes",
           "kind": "FunctionDef",
-          "line": 210,
+          "line": 211,
           "column": 4,
-          "end": 212,
+          "end": 213,
           "endColumn": 75
         },
         {
           "name": "SchedulerTests.test_idle_capacity_and_congestion_tradeoff",
           "kind": "FunctionDef",
-          "line": 214,
+          "line": 215,
           "column": 4,
-          "end": 216,
+          "end": 217,
           "endColumn": 92
         },
         {
           "name": "SchedulerTests.test_invalid_metrics",
           "kind": "FunctionDef",
-          "line": 218,
+          "line": 219,
           "column": 4,
-          "end": 222,
+          "end": 223,
           "endColumn": 76
         },
         {
           "name": "CliTests",
           "kind": "ClassDef",
-          "line": 225,
+          "line": 226,
           "column": 0,
-          "end": 236,
+          "end": 237,
           "endColumn": 61
         },
         {
           "name": "CliTests.test_cli_roundtrip_and_invalid_json",
           "kind": "FunctionDef",
-          "line": 226,
+          "line": 227,
           "column": 4,
-          "end": 236,
+          "end": 237,
           "endColumn": 61
         },
         {
           "name": "PrefixTests",
           "kind": "ClassDef",
-          "line": 239,
+          "line": 240,
           "column": 0,
-          "end": 325,
+          "end": 326,
           "endColumn": 28
         },
         {
           "name": "PrefixTests.setUp",
           "kind": "FunctionDef",
-          "line": 242,
+          "line": 243,
           "column": 4,
-          "end": 247,
+          "end": 248,
           "endColumn": 67
         },
         {
           "name": "PrefixTests.tearDown",
           "kind": "FunctionDef",
-          "line": 249,
+          "line": 250,
           "column": 4,
-          "end": 251,
+          "end": 252,
           "endColumn": 27
         },
         {
           "name": "PrefixTests.test_prefix_is_byte_stable_while_working_pages_churn",
           "kind": "FunctionDef",
-          "line": 253,
+          "line": 254,
           "column": 4,
-          "end": 260,
+          "end": 261,
           "endColumn": 64
         },
         {
           "name": "PrefixTests.test_working_change_invalidates_only_the_tail",
           "kind": "FunctionDef",
-          "line": 262,
+          "line": 263,
           "column": 4,
-          "end": 269,
+          "end": 270,
           "endColumn": 102
         },
         {
           "name": "PrefixTests.test_core_edit_breaks_the_prefix",
           "kind": "FunctionDef",
-          "line": 271,
+          "line": 272,
           "column": 4,
-          "end": 276,
+          "end": 277,
           "endColumn": 72
         },
         {
           "name": "PrefixTests.test_snapshot_reuses_an_unchanged_generation",
           "kind": "FunctionDef",
-          "line": 278,
+          "line": 279,
           "column": 4,
-          "end": 294,
+          "end": 295,
           "endColumn": 37
         },
         {
           "name": "PrefixTests.test_resident_cost_never_exceeds_the_budget",
           "kind": "FunctionDef",
-          "line": 296,
+          "line": 297,
           "column": 4,
-          "end": 299,
+          "end": 300,
           "endColumn": 72
         },
         {
           "name": "PrefixTests.test_schema_1_database_migrates_in_place",
           "kind": "FunctionDef",
-          "line": 301,
+          "line": 302,
           "column": 4,
-          "end": 325,
+          "end": 326,
           "endColumn": 28
         },
         {
           "name": "ServiceTests",
           "kind": "ClassDef",
-          "line": 328,
+          "line": 329,
           "column": 0,
-          "end": 375,
+          "end": 376,
           "endColumn": 52
         },
         {
           "name": "ServiceTests.setUp",
           "kind": "FunctionDef",
-          "line": 331,
+          "line": 332,
           "column": 4,
-          "end": 338,
+          "end": 339,
           "endColumn": 25
         },
         {
           "name": "ServiceTests.tearDown",
           "kind": "FunctionDef",
-          "line": 340,
+          "line": 341,
           "column": 4,
-          "end": 343,
+          "end": 344,
           "endColumn": 27
         },
         {
           "name": "ServiceTests.request",
           "kind": "FunctionDef",
-          "line": 345,
+          "line": 346,
           "column": 4,
-          "end": 352,
+          "end": 353,
           "endColumn": 57
         },
         {
           "name": "ServiceTests.test_multiplexes_scopes_and_survives_bad_requests",
           "kind": "FunctionDef",
-          "line": 354,
+          "line": 355,
           "column": 4,
-          "end": 365,
+          "end": 366,
           "endColumn": 71
         },
         {
           "name": "ServiceTests.test_cached_render_is_invalidated_by_another_writer",
           "kind": "FunctionDef",
-          "line": 367,
+          "line": 368,
           "column": 4,
-          "end": 375,
+          "end": 376,
           "endColumn": 52
         },
         {
           "name": "DashboardTests",
           "kind": "ClassDef",
-          "line": 378,
+          "line": 379,
           "column": 0,
-          "end": 440,
+          "end": 441,
           "endColumn": 63
         },
         {
           "name": "DashboardTests.setUp",
           "kind": "FunctionDef",
-          "line": 381,
+          "line": 382,
           "column": 4,
-          "end": 390,
+          "end": 391,
           "endColumn": 25
         },
         {
           "name": "DashboardTests.tearDown",
           "kind": "FunctionDef",
-          "line": 392,
+          "line": 393,
           "column": 4,
-          "end": 394,
+          "end": 395,
           "endColumn": 27
         },
         {
           "name": "DashboardTests.test_dashboard_reports_composition_and_residency",
           "kind": "FunctionDef",
-          "line": 396,
+          "line": 397,
           "column": 4,
-          "end": 419,
+          "end": 420,
           "endColumn": 38
         },
         {
           "name": "DashboardTests.test_ledger_pairs_each_move_with_its_rewrite",
           "kind": "FunctionDef",
-          "line": 421,
+          "line": 422,
           "column": 4,
-          "end": 427,
+          "end": 428,
           "endColumn": 34
         },
         {
           "name": "DashboardTests.test_restore_records_a_content_rewrite_without_a_tier_change",
           "kind": "FunctionDef",
-          "line": 429,
+          "line": 430,
           "column": 4,
-          "end": 440,
+          "end": 441,
           "endColumn": 63
         },
         {
           "name": "OutlineTests",
           "kind": "ClassDef",
-          "line": 443,
+          "line": 444,
           "column": 0,
-          "end": 552,
+          "end": 553,
           "endColumn": 60
         },
         {
           "name": "OutlineTests.setUp",
           "kind": "FunctionDef",
-          "line": 446,
+          "line": 447,
           "column": 4,
-          "end": 449,
+          "end": 450,
           "endColumn": 64
         },
         {
           "name": "OutlineTests.tearDown",
           "kind": "FunctionDef",
-          "line": 451,
+          "line": 452,
           "column": 4,
-          "end": 453,
+          "end": 454,
           "endColumn": 27
         },
         {
           "name": "OutlineTests.add",
           "kind": "FunctionDef",
-          "line": 455,
+          "line": 456,
           "column": 4,
-          "end": 458,
+          "end": 459,
           "endColumn": 55
         },
         {
           "name": "OutlineTests.test_outline_row_carries_the_index_not_the_body",
           "kind": "FunctionDef",
-          "line": 460,
+          "line": 461,
           "column": 4,
-          "end": 468,
+          "end": 469,
           "endColumn": 92
         },
         {
           "name": "OutlineTests.test_appending_an_outline_entry_never_moves_the_prefix",
           "kind": "FunctionDef",
-          "line": 470,
+          "line": 471,
           "column": 4,
-          "end": 480,
+          "end": 481,
           "endColumn": 75
         },
         {
           "name": "OutlineTests.test_outline_survives_budget_pressure",
           "kind": "FunctionDef",
-          "line": 482,
+          "line": 483,
           "column": 4,
-          "end": 490,
+          "end": 491,
           "endColumn": 87
         },
         {
           "name": "OutlineTests.test_outline_limit_requires_folding",
           "kind": "FunctionDef",
-          "line": 492,
+          "line": 493,
           "column": 4,
-          "end": 500,
+          "end": 501,
           "endColumn": 87
         },
         {
           "name": "OutlineTests.test_fold_compresses_the_oldest_and_keeps_their_bodies",
           "kind": "FunctionDef",
-          "line": 502,
+          "line": 503,
           "column": 4,
-          "end": 518,
+          "end": 519,
           "endColumn": 65
         },
         {
           "name": "OutlineTests.test_outline_entries_are_pinned_and_reversible",
           "kind": "FunctionDef",
-          "line": 520,
+          "line": 521,
           "column": 4,
-          "end": 529,
+          "end": 530,
           "endColumn": 62
         },
         {
           "name": "OutlineTests.test_outline_rejects_a_body_only_index_line",
           "kind": "FunctionDef",
-          "line": 531,
+          "line": 532,
           "column": 4,
-          "end": 539,
+          "end": 540,
           "endColumn": 104
         },
         {
           "name": "OutlineTests.test_new_pages_append_in_creation_order",
           "kind": "FunctionDef",
-          "line": 541,
+          "line": 542,
           "column": 4,
-          "end": 545,
+          "end": 546,
           "endColumn": 58
         },
         {
           "name": "OutlineTests.test_dashboard_shows_the_outline_segment",
           "kind": "FunctionDef",
-          "line": 547,
+          "line": 548,
           "column": 4,
-          "end": 552,
+          "end": 553,
           "endColumn": 60
         },
         {
           "name": "UsageTests",
           "kind": "ClassDef",
-          "line": 555,
+          "line": 556,
           "column": 0,
-          "end": 591,
+          "end": 592,
           "endColumn": 33
         },
         {
           "name": "UsageTests.setUp",
           "kind": "FunctionDef",
-          "line": 558,
+          "line": 559,
           "column": 4,
-          "end": 562,
+          "end": 563,
           "endColumn": 65
         },
         {
           "name": "UsageTests.tearDown",
           "kind": "FunctionDef",
-          "line": 564,
+          "line": 565,
           "column": 4,
-          "end": 566,
+          "end": 567,
           "endColumn": 27
         },
         {
           "name": "UsageTests.test_disjoint_counts_and_the_hit_ratio",
           "kind": "FunctionDef",
-          "line": 568,
+          "line": 569,
           "column": 4,
-          "end": 575,
+          "end": 576,
           "endColumn": 62
         },
         {
           "name": "UsageTests.test_accounting_never_invalidates_the_prefix",
           "kind": "FunctionDef",
-          "line": 577,
+          "line": 578,
           "column": 4,
-          "end": 583,
+          "end": 584,
           "endColumn": 75
         },
         {
           "name": "UsageTests.test_usage_validation",
           "kind": "FunctionDef",
-          "line": 585,
+          "line": 586,
           "column": 4,
-          "end": 591,
+          "end": 592,
           "endColumn": 33
         },
         {
           "name": "SessionSwitchTests",
           "kind": "ClassDef",
-          "line": 594,
+          "line": 595,
           "column": 0,
-          "end": 633,
+          "end": 634,
           "endColumn": 55
         },
         {
           "name": "SessionSwitchTests.setUp",
           "kind": "FunctionDef",
-          "line": 597,
+          "line": 598,
           "column": 4,
-          "end": 601,
+          "end": 602,
           "endColumn": 65
         },
         {
           "name": "SessionSwitchTests.tearDown",
           "kind": "FunctionDef",
-          "line": 603,
+          "line": 604,
           "column": 4,
-          "end": 605,
+          "end": 606,
           "endColumn": 27
         },
         {
           "name": "SessionSwitchTests.test_default_is_off_and_unconfigured",
           "kind": "FunctionDef",
-          "line": 607,
+          "line": 608,
           "column": 4,
-          "end": 610,
+          "end": 611,
           "endColumn": 45
         },
         {
           "name": "SessionSwitchTests.test_switch_is_per_session_and_not_content",
           "kind": "FunctionDef",
-          "line": 612,
+          "line": 613,
           "column": 4,
-          "end": 624,
+          "end": 625,
           "endColumn": 58
         },
         {
           "name": "SessionSwitchTests.test_params_persist_and_inputs_are_validated",
           "kind": "FunctionDef",
-          "line": 626,
+          "line": 627,
           "column": 4,
-          "end": 633,
+          "end": 634,
           "endColumn": 55
+        },
+        {
+          "name": "FoldSummaryRegressionTests",
+          "kind": "ClassDef",
+          "line": 638,
+          "column": 0,
+          "end": 701,
+          "endColumn": 54
+        },
+        {
+          "name": "FoldSummaryRegressionTests.test_milestone_summary_is_bounded_fair_and_keeps_originals_and_links",
+          "kind": "FunctionDef",
+          "line": 641,
+          "column": 4,
+          "end": 675,
+          "endColumn": 29
+        },
+        {
+          "name": "FoldSummaryRegressionTests.test_fold_summary_keeps_every_title_visible_at_multibyte_boundaries",
+          "kind": "FunctionDef",
+          "line": 677,
+          "column": 4,
+          "end": 701,
+          "endColumn": 54
+        },
+        {
+          "name": "WriteMetadataInheritanceTests",
+          "kind": "ClassDef",
+          "line": 704,
+          "column": 0,
+          "end": 802,
+          "endColumn": 59
+        },
+        {
+          "name": "WriteMetadataInheritanceTests.setUp",
+          "kind": "FunctionDef",
+          "line": 707,
+          "column": 4,
+          "end": 710,
+          "endColumn": 65
+        },
+        {
+          "name": "WriteMetadataInheritanceTests.tearDown",
+          "kind": "FunctionDef",
+          "line": 712,
+          "column": 4,
+          "end": 714,
+          "endColumn": 27
+        },
+        {
+          "name": "WriteMetadataInheritanceTests.test_update_inherits_omitted_metadata_and_explicit_empty_values_clear",
+          "kind": "FunctionDef",
+          "line": 716,
+          "column": 4,
+          "end": 777,
+          "endColumn": 62
+        },
+        {
+          "name": "WriteMetadataInheritanceTests.test_outline_update_inherits_metadata_and_keeps_validation_and_tier_rules",
+          "kind": "FunctionDef",
+          "line": 779,
+          "column": 4,
+          "end": 802,
+          "endColumn": 59
+        },
+        {
+          "name": "RecallSemanticsTests",
+          "kind": "ClassDef",
+          "line": 805,
+          "column": 0,
+          "end": 851,
+          "endColumn": 57
+        },
+        {
+          "name": "RecallSemanticsTests.setUp",
+          "kind": "FunctionDef",
+          "line": 808,
+          "column": 4,
+          "end": 811,
+          "endColumn": 67
+        },
+        {
+          "name": "RecallSemanticsTests.tearDown",
+          "kind": "FunctionDef",
+          "line": 813,
+          "column": 4,
+          "end": 815,
+          "endColumn": 27
+        },
+        {
+          "name": "RecallSemanticsTests.test_recall_distinguishes_reaffirmed_residents_from_new_admissions",
+          "kind": "FunctionDef",
+          "line": 817,
+          "column": 4,
+          "end": 851,
+          "endColumn": 57
+        },
+        {
+          "name": "RevisionAuditAndIngestTests",
+          "kind": "ClassDef",
+          "line": 854,
+          "column": 0,
+          "end": 954,
+          "endColumn": 91
+        },
+        {
+          "name": "RevisionAuditAndIngestTests.setUp",
+          "kind": "FunctionDef",
+          "line": 857,
+          "column": 4,
+          "end": 860,
+          "endColumn": 66
+        },
+        {
+          "name": "RevisionAuditAndIngestTests.tearDown",
+          "kind": "FunctionDef",
+          "line": 862,
+          "column": 4,
+          "end": 864,
+          "endColumn": 27
+        },
+        {
+          "name": "RevisionAuditAndIngestTests.test_history_exposes_bounded_metadata_and_read_version_includes_current_tier",
+          "kind": "FunctionDef",
+          "line": 866,
+          "column": 4,
+          "end": 930,
+          "endColumn": 83
+        },
+        {
+          "name": "RevisionAuditAndIngestTests.test_ingest_merges_or_rebalances_tiny_tail_losslessly_within_page_bytes",
+          "kind": "FunctionDef",
+          "line": 932,
+          "column": 4,
+          "end": 954,
+          "endColumn": 91
         }
       ]
     },
@@ -27399,7 +27822,7 @@
     {
       "path": "tests/test_replacement.py",
       "page": "docs/reference/files/tests/test_replacement.py.md",
-      "sha256": "91eaf9947f7e202ab822528c708be37e6be36024998a45f8690c09bb9f7d9f71",
+      "sha256": "54cba6b778808ea846f302cc4a17813880cf379d548f806d1b22ce879270b4ee",
       "declarations": [
         {
           "name": "ReplacementTests",
@@ -27640,6 +28063,86 @@
           "column": 4,
           "end": 410,
           "endColumn": 64
+        },
+        {
+          "name": "DefaultL2PolicyTickTests",
+          "kind": "ClassDef",
+          "line": 414,
+          "column": 0,
+          "end": 544,
+          "endColumn": 65
+        },
+        {
+          "name": "DefaultL2PolicyTickTests.setUp",
+          "kind": "FunctionDef",
+          "line": 417,
+          "column": 4,
+          "end": 424,
+          "endColumn": 75
+        },
+        {
+          "name": "DefaultL2PolicyTickTests.tearDown",
+          "kind": "FunctionDef",
+          "line": 426,
+          "column": 4,
+          "end": 428,
+          "endColumn": 26
+        },
+        {
+          "name": "DefaultL2PolicyTickTests.attach_task",
+          "kind": "FunctionDef",
+          "line": 430,
+          "column": 4,
+          "end": 437,
+          "endColumn": 61
+        },
+        {
+          "name": "DefaultL2PolicyTickTests.test_saved_60_50_lru_keep_two_archives_after_min_resident_with_default_l2",
+          "kind": "FunctionDef",
+          "line": 439,
+          "column": 4,
+          "end": 499,
+          "endColumn": 69
+        },
+        {
+          "name": "DefaultL2PolicyTickTests.test_new_page_blocked_by_min_resident_keeps_armed_and_retries",
+          "kind": "FunctionDef",
+          "line": 501,
+          "column": 4,
+          "end": 544,
+          "endColumn": 65
+        },
+        {
+          "name": "LegacyL2ProtectionTests",
+          "kind": "ClassDef",
+          "line": 547,
+          "column": 0,
+          "end": 599,
+          "endColumn": 71
+        },
+        {
+          "name": "LegacyL2ProtectionTests.setUp",
+          "kind": "FunctionDef",
+          "line": 550,
+          "column": 4,
+          "end": 556,
+          "endColumn": 60
+        },
+        {
+          "name": "LegacyL2ProtectionTests.tearDown",
+          "kind": "FunctionDef",
+          "line": 558,
+          "column": 4,
+          "end": 560,
+          "endColumn": 26
+        },
+        {
+          "name": "LegacyL2ProtectionTests.test_legacy_threshold_ignores_recent_but_respects_min_resident_and_keep_recent",
+          "kind": "FunctionDef",
+          "line": 562,
+          "column": 4,
+          "end": 599,
+          "endColumn": 71
         }
       ]
     },
@@ -29787,614 +30290,678 @@
     {
       "path": "vcontext/core.py",
       "page": "docs/reference/files/vcontext/core.py.md",
-      "sha256": "5eff1cbbe3e712fdfe61abc3327b78e4c6aefdfa7dd70436bd1f6c1dc18a0166",
+      "sha256": "4ab097f90d6fe245fb3a4429c50c7d4d6702619a52ee0b9272f82e384b15206f",
       "declarations": [
         {
           "name": "ContextError",
           "kind": "ClassDef",
-          "line": 31,
+          "line": 33,
           "column": 0,
-          "end": 32,
+          "end": 34,
           "endColumn": 8
         },
         {
           "name": "pack",
           "kind": "FunctionDef",
-          "line": 35,
+          "line": 37,
           "column": 0,
-          "end": 36,
+          "end": 38,
           "endColumn": 88
         },
         {
           "name": "pack_sorted",
           "kind": "FunctionDef",
-          "line": 39,
+          "line": 41,
           "column": 0,
-          "end": 46,
+          "end": 48,
           "endColumn": 104
         },
         {
           "name": "common_prefix_length",
           "kind": "FunctionDef",
-          "line": 57,
+          "line": 59,
           "column": 0,
-          "end": 71,
+          "end": 73,
           "endColumn": 14
         },
         {
           "name": "byte_cost",
           "kind": "FunctionDef",
-          "line": 74,
+          "line": 76,
           "column": 0,
-          "end": 76,
+          "end": 78,
           "endColumn": 36
+        },
+        {
+          "name": "_bounded_history_text",
+          "kind": "FunctionDef",
+          "line": 97,
+          "column": 0,
+          "end": 105,
+          "endColumn": 32
+        },
+        {
+          "name": "_char_boundaries",
+          "kind": "FunctionDef",
+          "line": 108,
+          "column": 0,
+          "end": 114,
+          "endColumn": 21
+        },
+        {
+          "name": "_fold_summary",
+          "kind": "FunctionDef",
+          "line": 117,
+          "column": 0,
+          "end": 268,
+          "endColumn": 61
+        },
+        {
+          "name": "_fold_summary.plan_titles",
+          "kind": "FunctionDef",
+          "line": 137,
+          "column": 4,
+          "end": 156,
+          "endColumn": 91
+        },
+        {
+          "name": "_fold_summary.summary_plan",
+          "kind": "FunctionDef",
+          "line": 227,
+          "column": 8,
+          "end": 248,
+          "endColumn": 41
         },
         {
           "name": "atomic",
           "kind": "FunctionDef",
-          "line": 109,
+          "line": 294,
           "column": 0,
-          "end": 126,
+          "end": 311,
           "endColumn": 14
         },
         {
           "name": "atomic.run",
           "kind": "FunctionDef",
-          "line": 111,
+          "line": 296,
           "column": 4,
-          "end": 125,
+          "end": 310,
           "endColumn": 17
         },
         {
           "name": "mutation",
           "kind": "FunctionDef",
-          "line": 129,
+          "line": 314,
           "column": 0,
-          "end": 139,
+          "end": 324,
           "endColumn": 22
         },
         {
           "name": "mutation.run",
           "kind": "FunctionDef",
-          "line": 136,
+          "line": 321,
           "column": 4,
-          "end": 138,
+          "end": 323,
           "endColumn": 44
         },
         {
           "name": "ContextStore",
           "kind": "ClassDef",
-          "line": 142,
+          "line": 327,
           "column": 0,
-          "end": 1343,
+          "end": 1618,
           "endColumn": 34
         },
         {
           "name": "ContextStore.__init__",
           "kind": "FunctionDef",
-          "line": 143,
+          "line": 328,
           "column": 4,
-          "end": 169,
+          "end": 354,
           "endColumn": 17
         },
         {
           "name": "ContextStore._initialize",
           "kind": "FunctionDef",
-          "line": 172,
+          "line": 357,
           "column": 4,
-          "end": 261,
+          "end": 446,
           "endColumn": 79
         },
         {
           "name": "ContextStore.close",
           "kind": "FunctionDef",
-          "line": 263,
+          "line": 448,
           "column": 4,
-          "end": 264,
+          "end": 449,
           "endColumn": 23
         },
         {
           "name": "ContextStore.__enter__",
           "kind": "FunctionDef",
-          "line": 266,
+          "line": 451,
           "column": 4,
-          "end": 267,
+          "end": 452,
           "endColumn": 19
         },
         {
           "name": "ContextStore.__exit__",
           "kind": "FunctionDef",
-          "line": 269,
+          "line": 454,
           "column": 4,
-          "end": 270,
+          "end": 455,
           "endColumn": 20
         },
         {
           "name": "ContextStore._head",
           "kind": "FunctionDef",
-          "line": 272,
+          "line": 457,
           "column": 4,
-          "end": 278,
+          "end": 463,
           "endColumn": 24
         },
         {
           "name": "ContextStore._all",
           "kind": "FunctionDef",
-          "line": 280,
+          "line": 465,
           "column": 4,
-          "end": 284,
+          "end": 469,
           "endColumn": 27
         },
         {
           "name": "ContextStore._view",
           "kind": "FunctionDef",
-          "line": 286,
+          "line": 471,
           "column": 4,
-          "end": 287,
+          "end": 472,
           "endColumn": 102
         },
         {
           "name": "ContextStore._ref",
           "kind": "FunctionDef",
-          "line": 289,
+          "line": 474,
           "column": 4,
-          "end": 291,
+          "end": 476,
           "endColumn": 96
         },
         {
           "name": "ContextStore._render_parts",
           "kind": "FunctionDef",
-          "line": 293,
+          "line": 478,
           "column": 4,
-          "end": 305,
+          "end": 490,
           "endColumn": 56
         },
         {
           "name": "ContextStore._text",
           "kind": "FunctionDef",
-          "line": 307,
+          "line": 492,
           "column": 4,
-          "end": 310,
+          "end": 495,
           "endColumn": 42
         },
         {
           "name": "ContextStore._bump_epoch",
           "kind": "FunctionDef",
-          "line": 312,
+          "line": 497,
           "column": 4,
-          "end": 317,
+          "end": 502,
           "endColumn": 93
         },
         {
           "name": "ContextStore._ensure_column",
           "kind": "FunctionDef",
-          "line": 319,
+          "line": 504,
           "column": 4,
-          "end": 322,
+          "end": 507,
           "endColumn": 75
         },
         {
           "name": "ContextStore._outline_row",
           "kind": "FunctionDef",
-          "line": 324,
+          "line": 509,
           "column": 4,
-          "end": 328,
+          "end": 513,
           "endColumn": 94
         },
         {
           "name": "ContextStore._row_text",
           "kind": "FunctionDef",
-          "line": 330,
+          "line": 515,
           "column": 4,
-          "end": 344,
+          "end": 529,
           "endColumn": 19
         },
         {
           "name": "ContextStore._page_bytes",
           "kind": "FunctionDef",
-          "line": 346,
+          "line": 531,
           "column": 4,
-          "end": 347,
+          "end": 532,
           "endColumn": 55
         },
         {
           "name": "ContextStore._resident_units",
           "kind": "FunctionDef",
-          "line": 349,
+          "line": 534,
           "column": 4,
-          "end": 352,
+          "end": 537,
           "endColumn": 52
         },
         {
           "name": "ContextStore._ordered",
           "kind": "FunctionDef",
-          "line": 354,
+          "line": 539,
           "column": 4,
-          "end": 356,
+          "end": 541,
           "endColumn": 56
         },
         {
-          "name": "ContextStore._ordered.lambda@356",
+          "name": "ContextStore._ordered.lambda@541",
           "kind": "Lambda",
-          "line": 356,
+          "line": 541,
           "column": 26,
-          "end": 356,
+          "end": 541,
           "endColumn": 55
         },
         {
           "name": "ContextStore._epoch_now",
           "kind": "FunctionDef",
-          "line": 358,
+          "line": 543,
           "column": 4,
-          "end": 360,
+          "end": 545,
           "endColumn": 59
         },
         {
           "name": "ContextStore._record_residency",
           "kind": "FunctionDef",
-          "line": 362,
+          "line": 547,
           "column": 4,
-          "end": 380,
+          "end": 565,
           "endColumn": 47
         },
         {
           "name": "ContextStore._current_render",
           "kind": "FunctionDef",
-          "line": 383,
+          "line": 568,
           "column": 4,
-          "end": 426,
+          "end": 611,
           "endColumn": 95
         },
         {
           "name": "ContextStore._fit",
           "kind": "FunctionDef",
-          "line": 428,
+          "line": 613,
           "column": 4,
-          "end": 470,
+          "end": 655,
           "endColumn": 22
         },
         {
           "name": "ContextStore._fit.utility",
           "kind": "FunctionDef",
-          "line": 434,
+          "line": 619,
           "column": 8,
-          "end": 439,
+          "end": 624,
           "endColumn": 66
         },
         {
-          "name": "ContextStore._fit.lambda@441",
+          "name": "ContextStore._fit.lambda@626",
           "kind": "Lambda",
-          "line": 441,
+          "line": 626,
           "column": 38,
-          "end": 441,
+          "end": 626,
           "endColumn": 83
         },
         {
           "name": "ContextStore.write",
           "kind": "FunctionDef",
-          "line": 473,
+          "line": 658,
           "column": 4,
-          "end": 561,
+          "end": 760,
           "endColumn": 73
+        },
+        {
+          "name": "ContextStore.write.inherit",
+          "kind": "FunctionDef",
+          "line": 670,
+          "column": 8,
+          "end": 673,
+          "endColumn": 24
         },
         {
           "name": "ContextStore.ingest",
           "kind": "FunctionDef",
-          "line": 564,
+          "line": 763,
           "column": 4,
-          "end": 586,
+          "end": 806,
           "endColumn": 95
+        },
+        {
+          "name": "ContextStore.ingest.flush",
+          "kind": "FunctionDef",
+          "line": 771,
+          "column": 8,
+          "end": 774,
+          "endColumn": 33
         },
         {
           "name": "ContextStore.read",
           "kind": "FunctionDef",
-          "line": 589,
+          "line": 809,
           "column": 4,
-          "end": 598,
-          "endColumn": 70
+          "end": 818,
+          "endColumn": 89
+        },
+        {
+          "name": "ContextStore._history_entry",
+          "kind": "FunctionDef",
+          "line": 820,
+          "column": 4,
+          "end": 834,
+          "endColumn": 54
         },
         {
           "name": "ContextStore.history",
           "kind": "FunctionDef",
-          "line": 601,
+          "line": 837,
           "column": 4,
-          "end": 609,
-          "endColumn": 93
+          "end": 848,
+          "endColumn": 109
         },
         {
           "name": "ContextStore.search",
           "kind": "FunctionDef",
-          "line": 612,
+          "line": 851,
           "column": 4,
-          "end": 647,
+          "end": 886,
           "endColumn": 23
         },
         {
-          "name": "ContextStore.search.lambda@629",
+          "name": "ContextStore.search.lambda@868",
           "kind": "Lambda",
-          "line": 629,
+          "line": 868,
           "column": 24,
-          "end": 629,
+          "end": 868,
           "endColumn": 56
         },
         {
-          "name": "ContextStore.search.lambda@641",
+          "name": "ContextStore.search.lambda@880",
           "kind": "Lambda",
-          "line": 641,
+          "line": 880,
           "column": 28,
-          "end": 641,
+          "end": 880,
           "endColumn": 60
         },
         {
           "name": "ContextStore.page_in",
           "kind": "FunctionDef",
-          "line": 650,
+          "line": 889,
           "column": 4,
-          "end": 663,
+          "end": 902,
           "endColumn": 73
         },
         {
           "name": "ContextStore.page_out",
           "kind": "FunctionDef",
-          "line": 666,
+          "line": 905,
           "column": 4,
-          "end": 677,
+          "end": 916,
           "endColumn": 45
         },
         {
           "name": "ContextStore.unpin",
           "kind": "FunctionDef",
-          "line": 680,
+          "line": 919,
           "column": 4,
-          "end": 687,
+          "end": 926,
           "endColumn": 45
         },
         {
           "name": "ContextStore.recall",
           "kind": "FunctionDef",
-          "line": 690,
+          "line": 929,
           "column": 4,
-          "end": 720,
-          "endColumn": 78
+          "end": 966,
+          "endColumn": 93
         },
         {
           "name": "ContextStore.render",
           "kind": "FunctionDef",
-          "line": 723,
+          "line": 969,
           "column": 4,
-          "end": 730,
+          "end": 976,
           "endColumn": 98
         },
         {
           "name": "ContextStore.record_usage",
           "kind": "FunctionDef",
-          "line": 733,
+          "line": 979,
           "column": 4,
-          "end": 755,
+          "end": 1001,
           "endColumn": 36
         },
         {
           "name": "ContextStore._usage_summary",
           "kind": "FunctionDef",
-          "line": 757,
+          "line": 1003,
           "column": 4,
-          "end": 785,
+          "end": 1031,
           "endColumn": 58
         },
         {
           "name": "ContextStore.usage",
           "kind": "FunctionDef",
-          "line": 788,
+          "line": 1034,
           "column": 4,
-          "end": 792,
+          "end": 1038,
           "endColumn": 21
         },
         {
           "name": "ContextStore.snapshot",
           "kind": "FunctionDef",
-          "line": 795,
+          "line": 1041,
           "column": 4,
-          "end": 812,
+          "end": 1058,
           "endColumn": 21
         },
         {
           "name": "ContextStore.prefix",
           "kind": "FunctionDef",
-          "line": 815,
+          "line": 1061,
           "column": 4,
-          "end": 821,
+          "end": 1067,
           "endColumn": 103
         },
         {
           "name": "ContextStore.metrics",
           "kind": "FunctionDef",
-          "line": 824,
+          "line": 1070,
           "column": 4,
-          "end": 837,
+          "end": 1083,
           "endColumn": 76
         },
         {
           "name": "ContextStore._policy_namespace",
           "kind": "FunctionDef",
-          "line": 839,
+          "line": 1085,
           "column": 4,
-          "end": 846,
+          "end": 1092,
           "endColumn": 25
         },
         {
           "name": "ContextStore.replacement_policy",
           "kind": "FunctionDef",
-          "line": 849,
+          "line": 1095,
           "column": 4,
-          "end": 857,
+          "end": 1103,
           "endColumn": 23
         },
         {
           "name": "ContextStore.set_policy",
           "kind": "FunctionDef",
-          "line": 860,
+          "line": 1106,
           "column": 4,
-          "end": 877,
+          "end": 1123,
           "endColumn": 22
         },
         {
           "name": "ContextStore.replacement_state",
           "kind": "FunctionDef",
-          "line": 880,
+          "line": 1126,
           "column": 4,
-          "end": 883,
+          "end": 1129,
           "endColumn": 112
         },
         {
           "name": "ContextStore._store_replacement_state",
           "kind": "FunctionDef",
-          "line": 885,
+          "line": 1131,
           "column": 4,
-          "end": 888,
+          "end": 1134,
           "endColumn": 94
         },
         {
           "name": "ContextStore.policy_tick",
           "kind": "FunctionDef",
-          "line": 891,
+          "line": 1137,
           "column": 4,
-          "end": 1011,
+          "end": 1287,
           "endColumn": 21
         },
         {
-          "name": "ContextStore.policy_tick.lambda@971",
+          "name": "ContextStore.policy_tick.lambda@1217",
           "kind": "Lambda",
-          "line": 971,
-          "column": 58,
-          "end": 971,
-          "endColumn": 94
+          "line": 1217,
+          "column": 60,
+          "end": 1217,
+          "endColumn": 96
         },
         {
-          "name": "ContextStore.policy_tick.lambda@976",
+          "name": "ContextStore.policy_tick.lambda@1252",
           "kind": "Lambda",
-          "line": 976,
+          "line": 1252,
           "column": 32,
-          "end": 976,
+          "end": 1252,
           "endColumn": 66
         },
         {
-          "name": "ContextStore.policy_tick.lambda@978",
+          "name": "ContextStore.policy_tick.lambda@1254",
           "kind": "Lambda",
-          "line": 978,
+          "line": 1254,
           "column": 32,
-          "end": 979,
+          "end": 1255,
           "endColumn": 109
         },
         {
           "name": "ContextStore.session_state",
           "kind": "FunctionDef",
-          "line": 1014,
+          "line": 1290,
           "column": 4,
-          "end": 1024,
+          "end": 1300,
           "endColumn": 105
         },
         {
           "name": "ContextStore.set_session_enabled",
           "kind": "FunctionDef",
-          "line": 1027,
+          "line": 1303,
           "column": 4,
-          "end": 1046,
+          "end": 1322,
           "endColumn": 35
         },
         {
           "name": "ContextStore.dashboard",
           "kind": "FunctionDef",
-          "line": 1049,
+          "line": 1325,
           "column": 4,
-          "end": 1119,
+          "end": 1395,
           "endColumn": 84
         },
         {
-          "name": "ContextStore.dashboard.lambda@1108",
+          "name": "ContextStore.dashboard.lambda@1384",
           "kind": "Lambda",
-          "line": 1108,
+          "line": 1384,
           "column": 36,
-          "end": 1108,
+          "end": 1384,
           "endColumn": 109
         },
         {
           "name": "ContextStore.status",
           "kind": "FunctionDef",
-          "line": 1122,
+          "line": 1398,
           "column": 4,
-          "end": 1125,
+          "end": 1401,
           "endColumn": 46
         },
         {
           "name": "ContextStore.checkpoint",
           "kind": "FunctionDef",
-          "line": 1128,
+          "line": 1404,
           "column": 4,
-          "end": 1136,
+          "end": 1412,
           "endColumn": 60
         },
         {
           "name": "ContextStore.checkpoints",
           "kind": "FunctionDef",
-          "line": 1139,
+          "line": 1415,
           "column": 4,
-          "end": 1140,
+          "end": 1416,
           "endColumn": 140
         },
         {
           "name": "ContextStore.restore",
           "kind": "FunctionDef",
-          "line": 1143,
+          "line": 1419,
           "column": 4,
-          "end": 1165,
+          "end": 1441,
           "endColumn": 28
         },
         {
           "name": "ContextStore.fold",
           "kind": "FunctionDef",
-          "line": 1168,
+          "line": 1444,
           "column": 4,
-          "end": 1202,
+          "end": 1477,
           "endColumn": 112
         },
         {
           "name": "ContextStore.compact",
           "kind": "FunctionDef",
-          "line": 1205,
+          "line": 1480,
           "column": 4,
-          "end": 1211,
+          "end": 1486,
           "endColumn": 100
         },
         {
           "name": "ContextStore.organize",
           "kind": "FunctionDef",
-          "line": 1214,
+          "line": 1489,
           "column": 4,
-          "end": 1234,
+          "end": 1509,
           "endColumn": 101
         },
         {
           "name": "ContextStore.organize.update",
           "kind": "FunctionDef",
-          "line": 1224,
+          "line": 1499,
           "column": 8,
-          "end": 1230,
+          "end": 1505,
           "endColumn": 42
         },
         {
           "name": "ContextStore.prepare_task",
           "kind": "FunctionDef",
-          "line": 1237,
+          "line": 1512,
           "column": 4,
-          "end": 1244,
+          "end": 1519,
           "endColumn": 89
         },
         {
           "name": "ContextStore.dispatch",
           "kind": "FunctionDef",
-          "line": 1247,
+          "line": 1522,
           "column": 4,
-          "end": 1341,
+          "end": 1616,
           "endColumn": 51
         }
       ]
@@ -32506,9 +33073,9 @@
     }
   ],
   "totals": {
-    "files": 217,
-    "declarations": 3880,
-    "generated_files": 237
+    "files": 218,
+    "declarations": 3950,
+    "generated_files": 238
   },
   "outputs": [
     "docs/reference/files/.github/workflows/test.yml.md",
@@ -32659,6 +33226,7 @@
     "docs/reference/files/tests/diagnostics.test.mjs.md",
     "docs/reference/files/tests/documentation.test.mjs.md",
     "docs/reference/files/tests/evidence-directory.test.mjs.md",
+    "docs/reference/files/tests/examples.test.mjs.md",
     "docs/reference/files/tests/existing-session.test.mjs.md",
     "docs/reference/files/tests/history-archive.test.mjs.md",
     "docs/reference/files/tests/history-segmenter.test.mjs.md",

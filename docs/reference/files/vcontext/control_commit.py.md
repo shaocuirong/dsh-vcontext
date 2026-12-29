@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py)
 
 ## 这个文件解决什么问题
 
@@ -31,7 +31,7 @@
 <a id="s-18-0-28-57"></a>
 ### `install_control_schema`
 
-[源码 18–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py#L18) · FunctionDef
+[源码 18–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py#L18) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -56,7 +56,7 @@ install_control_schema(db)
 <a id="s-31-0-92-150"></a>
 ### `ControlCommit`
 
-[源码 31–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py#L31) · ClassDef · 继承 `StructuredState`
+[源码 31–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py#L31) · ClassDef · 继承 `StructuredState`
 
 保存控制动作状态和请求重放结果的账本。
 
@@ -75,7 +75,7 @@ ControlCommit()
 <a id="s-32-4-34-128"></a>
 ### `ControlCommit._record`
 
-[源码 32–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py#L32) · FunctionDef
+[源码 32–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py#L32) · FunctionDef
 
 把数据库记录规范化为当前模块的公开状态。
 
@@ -101,7 +101,7 @@ _record(self, row)
 <a id="s-37-4-40-49"></a>
 ### `ControlCommit.control_read`
 
-[源码 37–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py#L37) · FunctionDef
+[源码 37–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py#L37) · FunctionDef
 
 按请求身份读取控制提交账本。
 
@@ -125,7 +125,7 @@ control_read(self, request_id)
 <a id="s-43-4-56-21"></a>
 ### `ControlCommit.control_status`
 
-[源码 43–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py#L43) · FunctionDef
+[源码 43–56 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py#L43) · FunctionDef
 
 列出当前会话未决或最近控制提交。
 
@@ -148,7 +148,7 @@ control_status(self)
 <a id="s-59-4-92-150"></a>
 ### `ControlCommit.control_record`
 
-[源码 59–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/control_commit.py#L59) · FunctionDef
+[源码 59–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/control_commit.py#L59) · FunctionDef
 
 验证合法状态转换并写入控制动作记录。
 

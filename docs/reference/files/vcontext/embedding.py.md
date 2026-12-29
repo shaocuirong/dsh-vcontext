@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py)
 
 ## 这个文件解决什么问题
 
@@ -36,7 +36,7 @@
 <a id="s-8-0-19-17"></a>
 ### `terms`
 
-[源码 8–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L8) · FunctionDef
+[源码 8–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L8) · FunctionDef
 
 将文本切分为词法特征，供离线检索。
 
@@ -57,7 +57,7 @@ terms(text)
 <a id="s-22-0-26-59"></a>
 ### `normalize`
 
-[源码 22–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L22) · FunctionDef
+[源码 22–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L22) · FunctionDef
 
 把向量规范化为便于相似度比较的长度。
 
@@ -86,7 +86,7 @@ normalize(vector)
 <a id="s-29-0-32-62"></a>
 ### `cosine`
 
-[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L29) · FunctionDef
+[源码 29–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L29) · FunctionDef
 
 计算两个向量的余弦相似度。
 
@@ -112,7 +112,7 @@ cosine(a, b)
 <a id="s-35-0-44-32"></a>
 ### `LexicalEmbedder`
 
-[源码 35–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L35) · ClassDef
+[源码 35–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L35) · ClassDef
 
 离线词法向量实现，不依赖外部模型。
 
@@ -131,7 +131,7 @@ LexicalEmbedder()
 <a id="s-39-4-44-32"></a>
 ### `LexicalEmbedder.encode`
 
-[源码 39–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L39) · FunctionDef
+[源码 39–44 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L39) · FunctionDef
 
 将文本编码为检索向量或将响应编码为 UTF-8；以所在文件输入输出为准。
 
@@ -153,7 +153,7 @@ encode(self, text)
 <a id="s-47-0-54-85"></a>
 ### `SentenceEmbedder`
 
-[源码 47–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L47) · ClassDef
+[源码 47–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L47) · ClassDef
 
 按需加载 sentence-transformers 的可选语义向量实现。
 
@@ -172,7 +172,7 @@ SentenceEmbedder()
 <a id="s-48-4-51-47"></a>
 ### `SentenceEmbedder.__init__`
 
-[源码 48–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L48) · FunctionDef
+[源码 48–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L48) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -194,7 +194,7 @@ __init__(self, model)
 <a id="s-53-4-54-85"></a>
 ### `SentenceEmbedder.encode`
 
-[源码 53–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/embedding.py#L53) · FunctionDef
+[源码 53–54 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/embedding.py#L53) · FunctionDef
 
 将文本编码为检索向量或将响应编码为 UTF-8；以所在文件输入输出为准。
 

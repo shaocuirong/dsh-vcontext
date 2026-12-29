@@ -12,16 +12,16 @@
 | [第004页](symbols/004.md) | `adapter/session-snapshots.mjs` | `client/panels.js` | 250 |
 | [第005页](symbols/005.md) | `client/panels.js` | `lib/client.js` | 250 |
 | [第006页](symbols/006.md) | `lib/client.js` | `scripts/document-source.mjs` | 250 |
-| [第007页](symbols/007.md) | `scripts/document-source.mjs` | `tests/context-control-commit.test.mjs` | 250 |
-| [第008页](symbols/008.md) | `tests/context-control-commit.test.mjs` | `tests/evidence-directory.test.mjs` | 250 |
-| [第009页](symbols/009.md) | `tests/evidence-directory.test.mjs` | `tests/live-context.test.mjs` | 250 |
-| [第010页](symbols/010.md) | `tests/live-context.test.mjs` | `tests/result-request.test.mjs` | 250 |
-| [第011页](symbols/011.md) | `tests/result-request.test.mjs` | `tests/session-bridge.test.mjs` | 250 |
-| [第012页](symbols/012.md) | `tests/session-bridge.test.mjs` | `tests/task-controller.test.mjs` | 250 |
-| [第013页](symbols/013.md) | `tests/task-controller.test.mjs` | `tests/test_migrations.py` | 250 |
-| [第014页](symbols/014.md) | `tests/test_migrations.py` | `tests/test_task_state.py` | 250 |
-| [第015页](symbols/015.md) | `tests/test_task_state.py` | `vcontext/session_snapshots.py` | 250 |
-| [第016页](symbols/016.md) | `vcontext/session_snapshots.py` | `vcontext/task_state.py` | 130 |
+| [第007页](symbols/007.md) | `scripts/document-source.mjs` | `tests/context-catalog.test.mjs` | 250 |
+| [第008页](symbols/008.md) | `tests/context-catalog.test.mjs` | `tests/diagnostics.test.mjs` | 250 |
+| [第009页](symbols/009.md) | `tests/diagnostics.test.mjs` | `tests/history-segmenter.test.mjs` | 250 |
+| [第010页](symbols/010.md) | `tests/history-segmenter.test.mjs` | `tests/result-projection.test.mjs` | 250 |
+| [第011页](symbols/011.md) | `tests/result-projection.test.mjs` | `tests/session-access.test.mjs` | 250 |
+| [第012页](symbols/012.md) | `tests/session-access.test.mjs` | `tests/task-controller.test.mjs` | 250 |
+| [第013页](symbols/013.md) | `tests/task-controller.test.mjs` | `tests/test_core_quota.py` | 250 |
+| [第014页](symbols/014.md) | `tests/test_core_quota.py` | `tests/test_state.py` | 250 |
+| [第015页](symbols/015.md) | `tests/test_state.py` | `vcontext/quota.py` | 250 |
+| [第016页](symbols/016.md) | `vcontext/quota.py` | `vcontext/task_state.py` | 200 |
 
 ## 按文件直接找方法
 
@@ -89,7 +89,7 @@
 | [`examples/bench-automation.mjs`](files/examples/bench-automation.mjs.md#声明与方法) | 3 |
 | [`examples/bench-control.mjs`](files/examples/bench-control.mjs.md#声明与方法) | 19 |
 | [`examples/bench-service.mjs`](files/examples/bench-service.mjs.md#声明与方法) | 8 |
-| [`examples/dashboard-preview.mjs`](files/examples/dashboard-preview.mjs.md#声明与方法) | 18 |
+| [`examples/dashboard-preview.mjs`](files/examples/dashboard-preview.mjs.md#声明与方法) | 27 |
 | [`examples/demo.py`](files/examples/demo.py.md#声明与方法) | 1 |
 | [`examples/make_patch.py`](files/examples/make_patch.py.md#声明与方法) | 1 |
 | [`index.mjs`](files/index.mjs.md#声明与方法) | 17 |
@@ -103,7 +103,7 @@
 | [`skills/dsh-session-access/scripts/verify.mjs`](files/skills/dsh-session-access/scripts/verify.mjs.md#声明与方法) | 2 |
 | [`tests/adapter.test.mjs`](files/tests/adapter.test.mjs.md#声明与方法) | 35 |
 | [`tests/automation.test.mjs`](files/tests/automation.test.mjs.md#声明与方法) | 57 |
-| [`tests/client.test.mjs`](files/tests/client.test.mjs.md#声明与方法) | 74 |
+| [`tests/client.test.mjs`](files/tests/client.test.mjs.md#声明与方法) | 85 |
 | [`tests/config.test.mjs`](files/tests/config.test.mjs.md#声明与方法) | 1 |
 | [`tests/context-admission.test.mjs`](files/tests/context-admission.test.mjs.md#声明与方法) | 22 |
 | [`tests/context-catalog.test.mjs`](files/tests/context-catalog.test.mjs.md#声明与方法) | 18 |
@@ -122,6 +122,7 @@
 | [`tests/diagnostics.test.mjs`](files/tests/diagnostics.test.mjs.md#声明与方法) | 9 |
 | [`tests/documentation.test.mjs`](files/tests/documentation.test.mjs.md#声明与方法) | 13 |
 | [`tests/evidence-directory.test.mjs`](files/tests/evidence-directory.test.mjs.md#声明与方法) | 26 |
+| [`tests/examples.test.mjs`](files/tests/examples.test.mjs.md#声明与方法) | 15 |
 | [`tests/existing-session.test.mjs`](files/tests/existing-session.test.mjs.md#声明与方法) | 26 |
 | [`tests/history-archive.test.mjs`](files/tests/history-archive.test.mjs.md#声明与方法) | 108 |
 | [`tests/history-segmenter.test.mjs`](files/tests/history-segmenter.test.mjs.md#声明与方法) | 75 |
@@ -151,14 +152,14 @@
 | [`tests/test_control_commit.py`](files/tests/test_control_commit.py.md#声明与方法) | 13 |
 | [`tests/test_control_policy.py`](files/tests/test_control_policy.py.md#声明与方法) | 3 |
 | [`tests/test_control_tuning.py`](files/tests/test_control_tuning.py.md#声明与方法) | 5 |
-| [`tests/test_core.py`](files/tests/test_core.py.md#声明与方法) | 84 |
+| [`tests/test_core.py`](files/tests/test_core.py.md#声明与方法) | 101 |
 | [`tests/test_core_quota.py`](files/tests/test_core_quota.py.md#声明与方法) | 12 |
 | [`tests/test_effects.py`](files/tests/test_effects.py.md#声明与方法) | 19 |
 | [`tests/test_evidence.py`](files/tests/test_evidence.py.md#声明与方法) | 9 |
 | [`tests/test_kernel.py`](files/tests/test_kernel.py.md#声明与方法) | 10 |
 | [`tests/test_migrations.py`](files/tests/test_migrations.py.md#声明与方法) | 5 |
 | [`tests/test_quota.py`](files/tests/test_quota.py.md#声明与方法) | 18 |
-| [`tests/test_replacement.py`](files/tests/test_replacement.py.md#声明与方法) | 30 |
+| [`tests/test_replacement.py`](files/tests/test_replacement.py.md#声明与方法) | 40 |
 | [`tests/test_result_chunks.py`](files/tests/test_result_chunks.py.md#声明与方法) | 12 |
 | [`tests/test_result_store.py`](files/tests/test_result_store.py.md#声明与方法) | 28 |
 | [`tests/test_retrieval.py`](files/tests/test_retrieval.py.md#声明与方法) | 14 |
@@ -172,7 +173,7 @@
 | [`vcontext/cli.py`](files/vcontext/cli.py.md#声明与方法) | 1 |
 | [`vcontext/control_commit.py`](files/vcontext/control_commit.py.md#声明与方法) | 6 |
 | [`vcontext/control_policy.py`](files/vcontext/control_policy.py.md#声明与方法) | 1 |
-| [`vcontext/core.py`](files/vcontext/core.py.md#声明与方法) | 76 |
+| [`vcontext/core.py`](files/vcontext/core.py.md#声明与方法) | 84 |
 | [`vcontext/effects.py`](files/vcontext/effects.py.md#声明与方法) | 11 |
 | [`vcontext/embedding.py`](files/vcontext/embedding.py.md#声明与方法) | 8 |
 | [`vcontext/evidence.py`](files/vcontext/evidence.py.md#声明与方法) | 6 |

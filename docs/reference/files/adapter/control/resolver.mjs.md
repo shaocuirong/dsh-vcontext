@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs)
 
 ## 这个文件解决什么问题
 
@@ -65,7 +65,7 @@
 <a id="s-5-13-5-72"></a>
 ### `fail`
 
-[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L5) · ArrowFunctionExpression
+[源码 5–5 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L5) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -90,7 +90,7 @@ fail(code)
 <a id="s-6-13-6-125"></a>
 ### `idOK`
 
-[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L6) · ArrowFunctionExpression
+[源码 6–6 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L6) · ArrowFunctionExpression
 
 校验固定来源或作用域身份。
 
@@ -111,7 +111,7 @@ idOK(value)
 <a id="s-7-16-15-1"></a>
 ### `refKind`
 
-[源码 7–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L7) · ArrowFunctionExpression
+[源码 7–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L7) · ArrowFunctionExpression
 
 识别固定引用所属的来源种类。
 
@@ -139,7 +139,7 @@ refKind(ref)
 <a id="s-16-14-16-71"></a>
 ### `bytes`
 
-[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L16) · ArrowFunctionExpression
+[源码 16–16 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L16) · ArrowFunctionExpression
 
 计算序列化内容的 UTF-8 字节数。
 
@@ -160,7 +160,7 @@ bytes(value)
 <a id="s-19-7-228-1"></a>
 ### `createContextResolver`
 
-[源码 19–228 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L19) · FunctionDeclaration
+[源码 19–228 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L19) · FunctionDeclaration
 
 创建固定来源定位缓存和每步恢复额度管理器。
 
@@ -190,7 +190,7 @@ createContextResolver(ctx, getTransport, history, evidence, native, signals)
 <a id="s-23-19-28-3"></a>
 ### `createContextResolver.identity`
 
-[源码 23–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L23) · ArrowFunctionExpression
+[源码 23–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L23) · ArrowFunctionExpression
 
 取得当前模块所需的会话、来源或传输身份。
 
@@ -212,7 +212,7 @@ identity(value)
 <a id="s-29-2-39-3"></a>
 ### `createContextResolver.scope`
 
-[源码 29–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L29) · FunctionDeclaration
+[源码 29–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L29) · FunctionDeclaration
 
 构造并核对当前会话、工作树和服务代次组成的缓存作用域。
 
@@ -233,7 +233,7 @@ scope(agent)
 <a id="s-40-2-43-3"></a>
 ### `createContextResolver.remove`
 
-[源码 40–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L40) · FunctionDeclaration
+[源码 40–43 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L40) · FunctionDeclaration
 
 从缓存或生命周期登记中移除已失效对象。
 
@@ -255,7 +255,7 @@ remove(key, reason)
 <a id="s-44-2-50-3"></a>
 ### `createContextResolver.remember`
 
-[源码 44–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L44) · FunctionDeclaration
+[源码 44–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L44) · FunctionDeclaration
 
 保存本模块可重用的观察或缓存，并遵守容量边界。
 
@@ -277,7 +277,7 @@ remember(key, locator)
 <a id="s-51-2-67-3"></a>
 ### `createContextResolver.authority`
 
-[源码 51–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L51) · FunctionDeclaration
+[源码 51–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L51) · FunctionDeclaration
 
 为引用选择具有权威数据的读取入口。
 
@@ -307,7 +307,7 @@ async authority(agent, ref, signal)
 <a id="s-68-2-88-3"></a>
 ### `createContextResolver.resolve`
 
-[源码 68–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L68) · FunctionDeclaration
+[源码 68–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L68) · FunctionDeclaration
 
 以精确ref定位权威来源，复用隔离缓存；宿主服务或工作树身份变化时使旧定位失效。
 
@@ -331,7 +331,7 @@ async resolve(agent, ref, signal)
 <a id="s-79-16-79-45"></a>
 ### `createContextResolver.resolve.回调:['ref', 'kind', 'source_type', 'form', 'source_version', 'bytes', 'chars', 'read.filter@79:16`
 
-[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L79) · ArrowFunctionExpression
+[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L79) · ArrowFunctionExpression
 
 筛选保留项。它属于 createContextResolver.resolve 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -350,7 +350,7 @@ async resolve(agent, ref, signal)
 <a id="s-79-51-79-73"></a>
 ### `createContextResolver.resolve.回调:['ref', 'kind', 'source_type', 'form', 'source_version', 'bytes', 'chars', 'read.filter(…).map@79:51`
 
-[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L79) · ArrowFunctionExpression
+[源码 79–79 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L79) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createContextResolver.resolve 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -369,7 +369,7 @@ async resolve(agent, ref, signal)
 <a id="s-89-2-94-3"></a>
 ### `createContextResolver.step`
 
-[源码 89–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L89) · FunctionDeclaration
+[源码 89–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L89) · FunctionDeclaration
 
 读取当前真实Agent步骤身份，用来隔离每步恢复额度。
 
@@ -390,7 +390,7 @@ step(agent)
 <a id="s-92-58-92-86"></a>
 ### `createContextResolver.step.回调:events.findLast@92:58`
 
-[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L92) · ArrowFunctionExpression
+[源码 92–92 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L92) · ArrowFunctionExpression
 
 找到最后一项匹配项。它属于 createContextResolver.step 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -409,7 +409,7 @@ step(agent)
 <a id="s-95-2-104-3"></a>
 ### `createContextResolver.budgetFor`
 
-[源码 95–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L95) · FunctionDeclaration
+[源码 95–104 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L95) · FunctionDeclaration
 
 计算本步骤还可使用的读取额度。
 
@@ -430,7 +430,7 @@ budgetFor(agent)
 <a id="s-105-21-113-3"></a>
 ### `createContextResolver.incomplete`
 
-[源码 105–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L105) · ArrowFunctionExpression
+[源码 105–113 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L105) · ArrowFunctionExpression
 
 返回明确不完整的读取或展开状态。
 
@@ -457,7 +457,7 @@ incomplete(operation, input, reason = 'retrieval_budget')
 <a id="s-108-69-109-90"></a>
 ### `createContextResolver.incomplete.回调:Object.entries(…).filter@108:69`
 
-[源码 108–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L108) · ArrowFunctionExpression
+[源码 108–109 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L108) · ArrowFunctionExpression
 
 筛选保留项。它属于 createContextResolver.incomplete 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -478,7 +478,7 @@ incomplete(operation, input, reason = 'retrieval_budget')
 <a id="s-110-98-110-114"></a>
 ### `createContextResolver.incomplete.回调:['ref', 'page_id', 'summary_id', 'path'].some@110:98`
 
-[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L110) · ArrowFunctionExpression
+[源码 110–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L110) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createContextResolver.incomplete 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -497,7 +497,7 @@ incomplete(operation, input, reason = 'retrieval_budget')
 <a id="s-114-2-154-3"></a>
 ### `createContextResolver.bounded`
 
-[源码 114–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L114) · FunctionDeclaration
+[源码 114–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L114) · FunctionDeclaration
 
 收缩输出直到满足完整响应大小限制。
 
@@ -528,7 +528,7 @@ async bounded(exec, operation, input, read)
 <a id="s-116-21-123-5"></a>
 ### `createContextResolver.bounded.observed`
 
-[源码 116–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L116) · ArrowFunctionExpression
+[源码 116–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L116) · ArrowFunctionExpression
 
 记录本次确实完成的读取观测。
 
@@ -550,7 +550,7 @@ observed(result, outcome)
 <a id="s-129-19-131-5"></a>
 ### `createContextResolver.bounded.notice`
 
-[源码 129–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L129) · ArrowFunctionExpression
+[源码 129–131 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L129) · ArrowFunctionExpression
 
 整理当前恢复或准入状态的可见提示。
 
@@ -571,7 +571,7 @@ notice(reason)
 <a id="s-155-2-176-3"></a>
 ### `createContextResolver.readFixed`
 
-[源码 155–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L155) · FunctionDeclaration
+[源码 155–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L155) · FunctionDeclaration
 
 按精确引用和来源版本读取有界正文。
 
@@ -602,7 +602,7 @@ async readFixed(exec, input, maxBytes)
 <a id="s-179-8-183-5"></a>
 ### `createContextResolver.read`
 
-[源码 179–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L179) · FunctionExpression
+[源码 179–183 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L179) · FunctionExpression
 
 只接受受支持的固定读取字段，再通过bounded执行单次及每步恢复预算。
 
@@ -624,7 +624,7 @@ read(exec, input)
 <a id="s-180-44-180-147"></a>
 ### `createContextResolver.read.回调:Object.keys(…).some@180:44`
 
-[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L180) · ArrowFunctionExpression
+[源码 180–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L180) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createContextResolver.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -645,7 +645,7 @@ read(exec, input)
 <a id="s-182-50-182-91"></a>
 ### `createContextResolver.read.回调:bounded@182:50`
 
-[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L182) · ArrowFunctionExpression
+[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L182) · ArrowFunctionExpression
 
 执行 bounded 在此位置委托的工作。它属于 createContextResolver.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -667,7 +667,7 @@ read(exec, input)
 <a id="s-184-10-184-90"></a>
 ### `createContextResolver.legacy`
 
-[源码 184–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L184) · FunctionExpression
+[源码 184–184 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L184) · FunctionExpression
 
 把旧式读接口接入统一读取额度及分页约束。
 
@@ -691,7 +691,7 @@ legacy(exec, operation, input, read)
 <a id="s-185-14-188-5"></a>
 ### `createContextResolver.find`
 
-[源码 185–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L185) · FunctionExpression
+[源码 185–188 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L185) · FunctionExpression
 
 查找未知来源的候选，不把候选当成精确固定引用。
 
@@ -714,7 +714,7 @@ async find(agent, input, signal)
 <a id="s-189-16-222-5"></a>
 ### `createContextResolver.expand`
 
-[源码 189–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L189) · FunctionExpression
+[源码 189–222 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L189) · FunctionExpression
 
 有界展开来源边并返回继续定位信息，不读取所有正文。
 
@@ -736,7 +736,7 @@ async expand(exec, input = {})
 <a id="s-191-34-191-95"></a>
 ### `createContextResolver.expand.回调:Object.keys(…).some@191:34`
 
-[源码 191–191 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L191) · ArrowFunctionExpression
+[源码 191–191 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L191) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createContextResolver.expand 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -757,7 +757,7 @@ async expand(exec, input = {})
 <a id="s-194-52-221-7"></a>
 ### `createContextResolver.expand.回调:bounded@194:52`
 
-[源码 194–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L194) · ArrowFunctionExpression
+[源码 194–221 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L194) · ArrowFunctionExpression
 
 执行 bounded 在此位置委托的工作。它属于 createContextResolver.expand 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -783,7 +783,7 @@ async 回调:bounded@194:52(_safe, available)
 <a id="s-215-41-215-71"></a>
 ### `createContextResolver.expand.回调:bounded@194:52.回调:nodes.map@215:41`
 
-[源码 215–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L215) · ArrowFunctionExpression
+[源码 215–215 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L215) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createContextResolver.expand 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -802,7 +802,7 @@ async 回调:bounded@194:52(_safe, available)
 <a id="s-219-93-219-122"></a>
 ### `createContextResolver.expand.回调:bounded@194:52.回调:edges.some@219:93`
 
-[源码 219–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L219) · ArrowFunctionExpression
+[源码 219–219 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L219) · ArrowFunctionExpression
 
 判断是否至少一项满足条件。它属于 createContextResolver.expand 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -821,7 +821,7 @@ async 回调:bounded@194:52(_safe, available)
 <a id="s-223-9-224-143"></a>
 ### `createContextResolver.stats`
 
-[源码 223–224 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L223) · FunctionExpression
+[源码 223–224 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L223) · FunctionExpression
 
 返回缓存命中/失效计数，以及指定会话的已用、预留和总恢复字节额度。
 
@@ -846,7 +846,7 @@ stats(id)
 <a id="s-223-137-224-137"></a>
 ### `createContextResolver.stats.回调:id ? [budgets.get(id)].filter(Boolean) : [...budgets.values()].map@223:137`
 
-[源码 223–224 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L223) · ArrowFunctionExpression
+[源码 223–224 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L223) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createContextResolver.stats 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -865,7 +865,7 @@ stats(id)
 <a id="s-225-10-225-38"></a>
 ### `createContextResolver.forget`
 
-[源码 225–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L225) · FunctionExpression
+[源码 225–225 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L225) · FunctionExpression
 
 移除指定会话的缓存或统计状态。
 
@@ -886,7 +886,7 @@ forget(id)
 <a id="s-226-11-226-86"></a>
 ### `createContextResolver.dispose`
 
-[源码 226–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/control/resolver.mjs#L226) · FunctionExpression
+[源码 226–226 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/control/resolver.mjs#L226) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 

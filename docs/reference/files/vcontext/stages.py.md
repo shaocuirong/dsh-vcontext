@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py)
 
 ## 这个文件解决什么问题
 
@@ -58,7 +58,7 @@
 <a id="s-16-0-17-72"></a>
 ### `digest`
 
-[源码 16–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L16) · FunctionDef
+[源码 16–17 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L16) · FunctionDef
 
 为规范化内容计算稳定哈希，供身份比较或完整性验证。
 
@@ -79,7 +79,7 @@ digest(value)
 <a id="s-20-0-42-60"></a>
 ### `install_stage_schema`
 
-[源码 20–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L20) · FunctionDef
+[源码 20–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L20) · FunctionDef
 
 在外层事务内安装本模块的增量表、索引和完整性约束，检查独立 schema 版本，拒绝不支持的版本。
 
@@ -104,7 +104,7 @@ install_stage_schema(db)
 <a id="s-45-0-392-21"></a>
 ### `StageState`
 
-[源码 45–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L45) · ClassDef · 继承 `TaskState`
+[源码 45–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L45) · ClassDef · 继承 `TaskState`
 
 管理阶段摘要依据、候选、评审和激活状态。
 
@@ -123,7 +123,7 @@ StageState()
 <a id="s-46-4-48-26"></a>
 ### `StageState.__init__`
 
-[源码 46–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L46) · FunctionDef
+[源码 46–48 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L46) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -145,7 +145,7 @@ __init__(self, store)
 <a id="s-50-4-63-20"></a>
 ### `StageState._document`
 
-[源码 50–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L50) · FunctionDef
+[源码 50–63 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L50) · FunctionDef
 
 读取阶段文档并核验固定身份和哈希。
 
@@ -173,7 +173,7 @@ _document(self, table, ref)
 <a id="s-65-4-69-122"></a>
 ### `StageState._links`
 
-[源码 65–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L65) · FunctionDef
+[源码 65–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L65) · FunctionDef
 
 取得任务来源边，排除管理工具自身冒充工作证据。
 
@@ -195,7 +195,7 @@ _links(self, task_ref)
 <a id="s-71-4-106-54"></a>
 ### `StageState._sources`
 
-[源码 71–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L71) · FunctionDef
+[源码 71–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L71) · FunctionDef
 
 收集固定来源，并显式返回覆盖空缺。
 
@@ -217,7 +217,7 @@ _sources(self, task_ref)
 <a id="s-108-4-135-20"></a>
 ### `StageState.capture`
 
-[源码 108–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L108) · FunctionDef
+[源码 108–135 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L108) · FunctionDef
 
 冻结任务完成边界或显式准备时的阶段依据。
 
@@ -246,7 +246,7 @@ capture(self, task_ref, capture_kind='explicit_current_snapshot')
 <a id="s-137-4-140-47"></a>
 ### `StageState.stage_prepare`
 
-[源码 137–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L137) · FunctionDef
+[源码 137–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L137) · FunctionDef
 
 为当前任务返回固定阶段依据及覆盖空缺。
 
@@ -272,7 +272,7 @@ stage_prepare(self, task_ref)
 <a id="s-142-4-212-21"></a>
 ### `StageState._currentness`
 
-[源码 142–212 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L142) · FunctionDef
+[源码 142–212 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L142) · FunctionDef
 
 核对阶段所依赖任务与来源是否仍有效。
 
@@ -295,7 +295,7 @@ _currentness(self, basis, require_focus=False)
 <a id="s-214-4-220-43"></a>
 ### `StageState._mutation`
 
-[源码 214–220 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L214) · FunctionDef
+[源码 214–220 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L214) · FunctionDef
 
 统一处理阶段写入的请求重放和事务。
 
@@ -325,7 +325,7 @@ _mutation(self, kind, request_id, payload, use)
 <a id="s-222-4-265-65"></a>
 ### `StageState._capsule`
 
-[源码 222–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L222) · FunctionDef
+[源码 222–265 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L222) · FunctionDef
 
 验证摘要胶囊的字段、来源锚点和矛盾记录。
 
@@ -362,7 +362,7 @@ _capsule(self, capsule, basis, anchor_proofs=None)
 <a id="s-267-4-283-66"></a>
 ### `StageState.stage_propose`
 
-[源码 267–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L267) · FunctionDef
+[源码 267–283 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L267) · FunctionDef
 
 在固定依据上保存不可变模型摘要候选。
 
@@ -387,7 +387,7 @@ stage_propose(self, request_id, basis_ref, capsule, anchor_proofs=None)
 <a id="s-268-8-279-82"></a>
 ### `StageState.stage_propose.use`
 
-[源码 268–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L268) · FunctionDef
+[源码 268–279 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L268) · FunctionDef
 
 执行已通过阶段写请求检查的实际事务内容。
 
@@ -416,7 +416,7 @@ use()
 <a id="s-285-4-286-119"></a>
 ### `StageState._candidate_basis`
 
-[源码 285–286 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L285) · FunctionDef
+[源码 285–286 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L285) · FunctionDef
 
 定位候选及其固定依据。
 
@@ -438,7 +438,7 @@ _candidate_basis(self, candidate)
 <a id="s-288-4-303-128"></a>
 ### `StageState.stage_review`
 
-[源码 288–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L288) · FunctionDef
+[源码 288–303 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L288) · FunctionDef
 
 保存独立语义评审，检查目标、决策、约束、未决和矛盾。
 
@@ -464,7 +464,7 @@ stage_review(self, request_id, ref, outcome, checks, explanation)
 <a id="s-289-8-302-103"></a>
 ### `StageState.stage_review.use`
 
-[源码 289–302 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L289) · FunctionDef
+[源码 289–302 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L289) · FunctionDef
 
 执行已通过阶段写请求检查的实际事务内容。
 
@@ -495,7 +495,7 @@ use()
 <a id="s-305-4-306-189"></a>
 ### `StageState._active`
 
-[源码 305–306 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L305) · FunctionDef
+[源码 305–306 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L305) · FunctionDef
 
 读取当前阶段激活指针和修订。
 
@@ -516,7 +516,7 @@ _active(self)
 <a id="s-308-4-319-21"></a>
 ### `StageState._projection`
 
-[源码 308–319 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L308) · FunctionDef
+[源码 308–319 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L308) · FunctionDef
 
 在依据仍有效时生成当前阶段摘要投影。
 
@@ -543,7 +543,7 @@ _projection(self, candidate, basis)
 <a id="s-321-4-344-110"></a>
 ### `StageState.stage_activate`
 
-[源码 321–344 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L321) · FunctionDef
+[源码 321–344 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L321) · FunctionDef
 
 比较预期修订与评审依据后，激活指定阶段候选。
 
@@ -568,7 +568,7 @@ stage_activate(self, request_id, ref, expected_revision, native_check=None)
 <a id="s-322-8-343-108"></a>
 ### `StageState.stage_activate.use`
 
-[源码 322–343 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L322) · FunctionDef
+[源码 322–343 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L322) · FunctionDef
 
 执行已通过阶段写请求检查的实际事务内容。
 
@@ -601,7 +601,7 @@ use()
 <a id="s-346-4-352-77"></a>
 ### `StageState.stage_read`
 
-[源码 346–352 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L346) · FunctionDef
+[源码 346–352 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L346) · FunctionDef
 
 读取固定阶段依据、候选或评审文档。
 
@@ -627,7 +627,7 @@ stage_read(self, ref)
 <a id="s-354-4-360-111"></a>
 ### `StageState.stage_list`
 
-[源码 354–360 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L354) · FunctionDef
+[源码 354–360 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L354) · FunctionDef
 
 分页列出本会话阶段记录。
 
@@ -654,7 +654,7 @@ stage_list(self, offset=0, limit=8)
 <a id="s-362-4-379-36"></a>
 ### `StageState.representations`
 
-[源码 362–379 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L362) · FunctionDef
+[源码 362–379 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L362) · FunctionDef
 
 为目录生成有界的阶段摘要表示。
 
@@ -675,7 +675,7 @@ representations(self)
 <a id="s-381-4-392-21"></a>
 ### `StageState.stage_context`
 
-[源码 381–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/stages.py#L381) · FunctionDef
+[源码 381–392 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/stages.py#L381) · FunctionDef
 
 返回当前可用阶段投影及其修订。
 

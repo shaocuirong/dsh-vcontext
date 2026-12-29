@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/host-faces.mjs)
 
 ## 这个文件解决什么问题
 
@@ -26,7 +26,7 @@
 <a id="s-4-31-4-71"></a>
 ### `serviceIdentity`
 
-[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L4) · ArrowFunctionExpression
+[源码 4–4 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/host-faces.mjs#L4) · ArrowFunctionExpression
 
 取得宿主服务身份，用于检测异步期间服务是否替换。
 
@@ -45,7 +45,7 @@ serviceIdentity(face)
 <a id="s-7-7-26-1"></a>
 ### `hostFaces`
 
-[源码 7–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L7) · FunctionDeclaration
+[源码 7–26 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/host-faces.mjs#L7) · FunctionDeclaration
 
 发现宿主可用的公开服务和方法。
 
@@ -70,7 +70,7 @@ hostFaces(ctx)
 <a id="s-28-27-28-75"></a>
 ### `accessError`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/host-faces.mjs#L28) · ArrowFunctionExpression
 
 创建只有稳定错误码的访问异常。
 
@@ -91,7 +91,7 @@ accessError(code)
 <a id="s-29-7-31-1"></a>
 ### `validId`
 
-[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/host-faces.mjs#L29) · FunctionDeclaration
+[源码 29–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/host-faces.mjs#L29) · FunctionDeclaration
 
 校验非空、有界且不含禁止字符的身份字符串。
 

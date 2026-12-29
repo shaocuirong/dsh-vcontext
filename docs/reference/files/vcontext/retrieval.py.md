@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py)
 
 ## 这个文件解决什么问题
 
@@ -46,7 +46,7 @@
 <a id="s-16-0-40-17"></a>
 ### `bounded_text`
 
-[源码 16–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L16) · FunctionDef
+[源码 16–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L16) · FunctionDef
 
 在字符与完整响应字节限制内生成可继续读取的文本片段。
 
@@ -76,7 +76,7 @@ bounded_text(text, offset, limit, wrap, max_bytes=MAX_BYTES)
 <a id="s-21-4-24-66"></a>
 ### `bounded_text.make`
 
-[源码 21–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L21) · FunctionDef
+[源码 21–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L21) · FunctionDef
 
 组装当前模块的有界响应或固定证据对象。
 
@@ -97,7 +97,7 @@ make(count)
 <a id="s-26-4-28-104"></a>
 ### `bounded_text.fits`
 
-[源码 26–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L26) · FunctionDef
+[源码 26–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L26) · FunctionDef
 
 序列化试算候选响应是否满足大小上限。
 
@@ -118,7 +118,7 @@ fits(value)
 <a id="s-43-0-180-117"></a>
 ### `RetrievalSources`
 
-[源码 43–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L43) · ClassDef
+[源码 43–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L43) · ClassDef
 
 统一解析固定来源并生成有界读取结果。
 
@@ -137,7 +137,7 @@ RetrievalSources()
 <a id="s-44-4-46-53"></a>
 ### `RetrievalSources.__init__`
 
-[源码 44–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L44) · FunctionDef
+[源码 44–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L44) · FunctionDef
 
 初始化 Python 对象依赖及作用域；数据库初始化以实际调用为准。
 
@@ -159,7 +159,7 @@ __init__(self, store)
 <a id="s-48-4-55-28"></a>
 ### `RetrievalSources._page`
 
-[源码 48–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L48) · FunctionDef
+[源码 48–55 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L48) · FunctionDef
 
 按页身份与固定版本读取不可变页来源。
 
@@ -186,7 +186,7 @@ _page(self, page_id, version=None)
 <a id="s-57-4-67-90"></a>
 ### `RetrievalSources.page_preview`
 
-[源码 57–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L57) · FunctionDef
+[源码 57–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L57) · FunctionDef
 
 生成只供 UI 使用的有界页正文预览。
 
@@ -215,7 +215,7 @@ page_preview(self, page_id, version, offset=0, limit=4096)
 <a id="s-66-52-67-89"></a>
 ### `RetrievalSources.page_preview.lambda@66`
 
-[源码 66–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L66) · Lambda
+[源码 66–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L66) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -237,7 +237,7 @@ lambda@66(part, page)
 <a id="s-69-4-107-62"></a>
 ### `RetrievalSources.source_resolve`
 
-[源码 69–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L69) · FunctionDef
+[源码 69–107 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L69) · FunctionDef
 
 把固定来源定位成带版本与读取方式的元数据。
 
@@ -277,7 +277,7 @@ source_resolve(self, ref=None, page_id=None, version=None)
 <a id="s-109-4-158-21"></a>
 ### `RetrievalSources.source_read`
 
-[源码 109–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L109) · FunctionDef
+[源码 109–158 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L109) · FunctionDef
 
 读取统一来源正文，并限制完整响应大小。
 
@@ -314,7 +314,7 @@ source_read(self, ref=None, page_id=None, version=None, offset=0, limit=16384, m
 <a id="s-122-57-123-85"></a>
 ### `RetrievalSources.source_read.lambda@122`
 
-[源码 122–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L122) · Lambda
+[源码 122–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L122) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -336,7 +336,7 @@ lambda@122(content, page)
 <a id="s-129-57-130-44"></a>
 ### `RetrievalSources.source_read.lambda@129`
 
-[源码 129–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L129) · Lambda
+[源码 129–130 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L129) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -358,7 +358,7 @@ lambda@129(content, page)
 <a id="s-137-57-138-68"></a>
 ### `RetrievalSources.source_read.lambda@137`
 
-[源码 137–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L137) · Lambda
+[源码 137–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L137) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -380,7 +380,7 @@ lambda@137(content, page)
 <a id="s-150-51-152-58"></a>
 ### `RetrievalSources.source_read.lambda@150`
 
-[源码 150–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L150) · Lambda
+[源码 150–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L150) · Lambda
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -402,7 +402,7 @@ lambda@150(content, page)
 <a id="s-160-4-180-117"></a>
 ### `RetrievalSources.source_links`
 
-[源码 160–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/vcontext/retrieval.py#L160) · FunctionDef
+[源码 160–180 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/vcontext/retrieval.py#L160) · FunctionDef
 
 返回固定来源的直接依赖边和继续信息。
 

@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs)
+[全部目录](../../../README.md) · [方法总索引](../../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs)
 
 ## 这个文件解决什么问题
 
@@ -32,7 +32,7 @@
 <a id="s-4-7-38-1"></a>
 ### `createColdReadGate`
 
-[源码 4–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L4) · FunctionDeclaration
+[源码 4–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L4) · FunctionDeclaration
 
 创建冷会话观察队列并管理槽位占用。
 
@@ -55,7 +55,7 @@ createColdReadGate(maxPending = 32)
 <a id="s-7-2-20-3"></a>
 ### `createColdReadGate.pump`
 
-[源码 7–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L7) · FunctionDeclaration
+[源码 7–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L7) · FunctionDeclaration
 
 从队列选择下一项合法工作并启动。
 
@@ -76,7 +76,7 @@ pump()
 <a id="s-14-27-14-72"></a>
 ### `createColdReadGate.pump.回调:Promise.resolve(…).then@14:27`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L14) · ArrowFunctionExpression
 
 处理前一异步操作成功结果。它属于 createColdReadGate.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -97,7 +97,7 @@ pump()
 <a id="s-14-44-14-71"></a>
 ### `createColdReadGate.pump.回调:Promise.resolve(…).then@14:27.回调:entry.work@14:44`
 
-[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L14) · ArrowFunctionExpression
+[源码 14–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L14) · ArrowFunctionExpression
 
 执行 entry.work 在此位置委托的工作。它属于 createColdReadGate.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -118,7 +118,7 @@ pump()
 <a id="s-14-116-19-5"></a>
 ### `createColdReadGate.pump.回调:Promise.resolve(…).then(…).then(…).finally@14:116`
 
-[源码 14–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L14) · ArrowFunctionExpression
+[源码 14–19 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L14) · ArrowFunctionExpression
 
 在异步操作结束时清理。它属于 createColdReadGate.pump 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -139,7 +139,7 @@ async 回调:Promise.resolve(…).then(…).then(…).finally@14:116()
 <a id="s-22-9-36-5"></a>
 ### `createColdReadGate.admit`
 
-[源码 22–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L22) · FunctionExpression
+[源码 22–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L22) · FunctionExpression
 
 在容量允许时登记在线成员；超限拒绝。
 
@@ -163,7 +163,7 @@ admit(signal, work)
 <a id="s-25-25-35-7"></a>
 ### `createColdReadGate.admit.匿名函数@25`
 
-[源码 25–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L25) · ArrowFunctionExpression
+[源码 25–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L25) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -185,7 +185,7 @@ admit(signal, work)
 <a id="s-27-22-31-9"></a>
 ### `createColdReadGate.admit.匿名函数@25.匿名函数@27`
 
-[源码 27–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/session/cold-read-gate.mjs#L27) · ArrowFunctionExpression
+[源码 27–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/session/cold-read-gate.mjs#L27) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 

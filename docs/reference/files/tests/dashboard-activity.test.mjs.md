@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs)
 
 ## 这个文件解决什么问题
 
@@ -49,7 +49,7 @@
 <a id="s-5-90-14-1"></a>
 ### `回调:test@5:90`
 
-[源码 5–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L5) · ArrowFunctionExpression
+[源码 5–14 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L5) · ArrowFunctionExpression
 
 验证场景：confirmed history and automatic receipts are deduplicated with measured reduction。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -70,7 +70,7 @@
 <a id="s-16-97-22-1"></a>
 ### `回调:test@16:97`
 
-[源码 16–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L16) · ArrowFunctionExpression
+[源码 16–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L16) · ArrowFunctionExpression
 
 验证场景：reconciled receipts without embedded before/after use the authoritative host marker once。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -91,7 +91,7 @@
 <a id="s-24-83-32-1"></a>
 ### `回调:test@24:83`
 
-[源码 24–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L24) · ArrowFunctionExpression
+[源码 24–32 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L24) · ArrowFunctionExpression
 
 验证场景：queued, failed and uncertain work never contributes to completed reduction。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -112,7 +112,7 @@
 <a id="s-31-34-31-59"></a>
 ### `回调:test@24:83.回调:result.events.find@31:34`
 
-[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L31) · ArrowFunctionExpression
+[源码 31–31 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L31) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@24:83 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -131,7 +131,7 @@
 <a id="s-34-86-41-1"></a>
 ### `回调:test@34:86`
 
-[源码 34–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L34) · ArrowFunctionExpression
+[源码 34–41 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L34) · ArrowFunctionExpression
 
 验证场景：source size and estimated capacity are not confused with actual context bytes。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -152,7 +152,7 @@
 <a id="s-39-34-39-57"></a>
 ### `回调:test@34:86.回调:result.events.find@39:34`
 
-[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L39) · ArrowFunctionExpression
+[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L39) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@34:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -171,7 +171,7 @@
 <a id="s-40-34-40-66"></a>
 ### `回调:test@34:86.回调:result.events.find@40:34`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L40) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@34:86 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -190,7 +190,7 @@
 <a id="s-43-112-52-1"></a>
 ### `回调:test@43:112`
 
-[源码 43–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L43) · ArrowFunctionExpression
+[源码 43–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L43) · ArrowFunctionExpression
 
 验证场景：automatic open-turn result receipts provide measured L1 changes once without duplicating the result row。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -211,7 +211,7 @@
 <a id="s-54-94-62-1"></a>
 ### `回调:test@54:94`
 
-[源码 54–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L54) · ArrowFunctionExpression
+[源码 54–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L54) · ArrowFunctionExpression
 
 验证场景：zero, negative reduction, missing measurements and no-op receipts keep honest meaning。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -232,7 +232,7 @@
 <a id="s-61-34-61-57"></a>
 ### `回调:test@54:94.回调:result.events.find@61:34`
 
-[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L61) · ArrowFunctionExpression
+[源码 61–61 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L61) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 回调:test@54:94 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -251,7 +251,7 @@
 <a id="s-64-94-69-1"></a>
 ### `回调:test@64:94`
 
-[源码 64–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L64) · ArrowFunctionExpression
+[源码 64–69 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L64) · ArrowFunctionExpression
 
 验证场景：new cold pages are creations rather than claimed migrations; record window is bounded。通过本测试中的断言检查结果，而不是把函数正常返回当成正确性证明。
 
@@ -272,7 +272,7 @@
 <a id="s-65-81-65-186"></a>
 ### `回调:test@64:94.回调:Array.from@65:81`
 
-[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L65) · ArrowFunctionExpression
+[源码 65–65 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L65) · ArrowFunctionExpression
 
 执行 Array.from 在此位置委托的工作。它属于 回调:test@64:94 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -294,7 +294,7 @@
 <a id="s-67-32-67-62"></a>
 ### `回调:test@64:94.回调:result.events.every@67:32`
 
-[源码 67–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/tests/dashboard-activity.test.mjs#L67) · ArrowFunctionExpression
+[源码 67–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/tests/dashboard-activity.test.mjs#L67) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 回调:test@64:94 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

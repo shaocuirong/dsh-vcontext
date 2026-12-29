@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs)
 
 ## 这个文件解决什么问题
 
@@ -116,7 +116,7 @@
 <a id="s-34-13-34-80"></a>
 ### `fail`
 
-[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L34) · ArrowFunctionExpression
+[源码 34–34 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L34) · ArrowFunctionExpression
 
 立即抛出当前模块定义的受控异常。
 
@@ -141,7 +141,7 @@ fail(code)
 <a id="s-35-13-35-83"></a>
 ### `hash`
 
-[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L35) · ArrowFunctionExpression
+[源码 35–35 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L35) · ArrowFunctionExpression
 
 计算内容哈希。
 
@@ -162,7 +162,7 @@ hash(value)
 <a id="s-36-12-36-69"></a>
 ### `sha`
 
-[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L36) · ArrowFunctionExpression
+[源码 36–36 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L36) · ArrowFunctionExpression
 
 计算稳定 SHA 哈希。
 
@@ -183,7 +183,7 @@ sha(value)
 <a id="s-37-25-37-92"></a>
 ### `validContentHash`
 
-[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L37) · ArrowFunctionExpression
+[源码 37–37 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L37) · ArrowFunctionExpression
 
 校验内容哈希格式。
 
@@ -204,7 +204,7 @@ validContentHash(value)
 <a id="s-38-16-38-128"></a>
 ### `validId`
 
-[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L38) · ArrowFunctionExpression
+[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L38) · ArrowFunctionExpression
 
 校验非空、有界且不含禁止字符的身份字符串。
 
@@ -225,7 +225,7 @@ validId(value)
 <a id="s-39-23-39-46"></a>
 ### `validRequestId`
 
-[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L39) · ArrowFunctionExpression
+[源码 39–39 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L39) · ArrowFunctionExpression
 
 校验幂等请求身份。
 
@@ -246,7 +246,7 @@ validRequestId(value)
 <a id="s-40-17-40-67"></a>
 ### `validSeq`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L40) · ArrowFunctionExpression
 
 校验非负安全事件序号。
 
@@ -267,7 +267,7 @@ validSeq(value)
 <a id="s-42-15-42-63"></a>
 ### `refFor`
 
-[源码 42–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L42) · ArrowFunctionExpression
+[源码 42–42 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L42) · ArrowFunctionExpression
 
 构造当前来源的固定引用。
 
@@ -289,7 +289,7 @@ refFor(id, seq)
 <a id="s-43-16-47-1"></a>
 ### `metrics`
 
-[源码 43–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L43) · ArrowFunctionExpression
+[源码 43–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L43) · ArrowFunctionExpression
 
 整理当前模块的大小、时间或计量数据。
 
@@ -314,7 +314,7 @@ metrics(session)
 <a id="s-48-15-52-1"></a>
 ### `textOf`
 
-[源码 48–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L48) · ArrowFunctionExpression
+[源码 48–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L48) · ArrowFunctionExpression
 
 抽取历史消息可展示的文本。
 
@@ -340,7 +340,7 @@ textOf(event)
 <a id="s-51-21-51-86"></a>
 ### `textOf.回调:blocks.find@51:21`
 
-[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L51) · ArrowFunctionExpression
+[源码 51–51 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L51) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 textOf 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -359,7 +359,7 @@ textOf(event)
 <a id="s-55-0-64-1"></a>
 ### `messageSearchText`
 
-[源码 55–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L55) · FunctionDeclaration
+[源码 55–64 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L55) · FunctionDeclaration
 
 提取消息可供有界搜索的文本。
 
@@ -385,7 +385,7 @@ messageSearchText(message)
 <a id="s-67-0-84-1"></a>
 ### `parseArchiveMarker`
 
-[源码 67–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L67) · FunctionDeclaration
+[源码 67–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L67) · FunctionDeclaration
 
 解析并校验历史归档标记。
 
@@ -412,7 +412,7 @@ parseArchiveMarker(event)
 <a id="s-73-25-73-57"></a>
 ### `parseArchiveMarker.回调:lines.find@73:25`
 
-[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L73) · ArrowFunctionExpression
+[源码 73–73 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L73) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 parseArchiveMarker 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -433,7 +433,7 @@ parseArchiveMarker(event)
 <a id="s-75-30-75-63"></a>
 ### `parseArchiveMarker.回调:lines.find@75:30`
 
-[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L75) · ArrowFunctionExpression
+[源码 75–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L75) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 parseArchiveMarker 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -454,7 +454,7 @@ parseArchiveMarker(event)
 <a id="s-90-14-90-92"></a>
 ### `owned`
 
-[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L90) · ArrowFunctionExpression
+[源码 90–90 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L90) · ArrowFunctionExpression
 
 遍历当前声明的内容，同时跳过嵌套声明。
 
@@ -476,7 +476,7 @@ owned(marker, id)
 <a id="s-92-0-98-1"></a>
 ### `findMarkerByRequestId`
 
-[源码 92–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L92) · FunctionDeclaration
+[源码 92–98 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L92) · FunctionDeclaration
 
 按冻结请求身份查找已写入的宿主标记，用于重试对账。
 
@@ -504,7 +504,7 @@ findMarkerByRequestId(events, requestId, id)
 <a id="s-101-0-112-1"></a>
 ### `markerMetadata`
 
-[源码 101–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L101) · FunctionDeclaration
+[源码 101–112 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L101) · FunctionDeclaration
 
 提取归档标记的引用、覆盖和大小元数据。
 
@@ -529,7 +529,7 @@ markerMetadata(marker)
 <a id="s-114-0-122-1"></a>
 ### `firstUserExcerpt`
 
-[源码 114–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L114) · FunctionDeclaration
+[源码 114–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L114) · FunctionDeclaration
 
 提取首条用户消息的有界导航片段。
 
@@ -556,7 +556,7 @@ firstUserExcerpt(events, nodes)
 <a id="s-124-25-128-1"></a>
 ### `collapsedExcerpt`
 
-[源码 124–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L124) · ArrowFunctionExpression
+[源码 124–128 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L124) · ArrowFunctionExpression
 
 将空白折叠成便于展示的短片段。
 
@@ -583,7 +583,7 @@ collapsedExcerpt(value, max = EXCERPT)
 <a id="s-131-0-141-1"></a>
 ### `firstExcerpt`
 
-[源码 131–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L131) · FunctionDeclaration
+[源码 131–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L131) · FunctionDeclaration
 
 从可用消息中选择首个导航片段。
 
@@ -612,7 +612,7 @@ firstExcerpt(events, marker, max = EXCERPT)
 <a id="s-144-0-154-1"></a>
 ### `scanArchives`
 
-[源码 144–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L144) · FunctionDeclaration
+[源码 144–154 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L144) · FunctionDeclaration
 
 在有界日志范围内收集合法归档。
 
@@ -638,7 +638,7 @@ scanArchives(agent, id)
 <a id="s-157-7-159-1"></a>
 ### `unavailableOutline`
 
-[源码 157–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L157) · FunctionDeclaration
+[源码 157–159 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L157) · FunctionDeclaration
 
 生成稳定的历史目录不可用占位值。
 
@@ -661,7 +661,7 @@ unavailableOutline()
 <a id="s-162-7-217-1"></a>
 ### `selectArchiveSpan`
 
-[源码 162–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L162) · FunctionDeclaration
+[源码 162–217 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L162) · FunctionDeclaration
 
 选择允许归档的完整旧回合范围。
 
@@ -688,7 +688,7 @@ selectArchiveSpan(session, keepTurns = 2)
 <a id="s-166-38-166-72"></a>
 ### `selectArchiveSpan.回调:events.filter@166:38`
 
-[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L166) · ArrowFunctionExpression
+[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L166) · ArrowFunctionExpression
 
 筛选保留项。它属于 selectArchiveSpan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -707,7 +707,7 @@ selectArchiveSpan(session, keepTurns = 2)
 <a id="s-166-78-166-102"></a>
 ### `selectArchiveSpan.回调:events.filter(…).map@166:78`
 
-[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L166) · ArrowFunctionExpression
+[源码 166–166 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L166) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 selectArchiveSpan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -726,7 +726,7 @@ selectArchiveSpan(session, keepTurns = 2)
 <a id="s-176-41-176-62"></a>
 ### `selectArchiveSpan.回调:sources.map@176:41`
 
-[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L176) · ArrowFunctionExpression
+[源码 176–176 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L176) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 selectArchiveSpan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -747,7 +747,7 @@ selectArchiveSpan(session, keepTurns = 2)
 <a id="s-182-44-182-65"></a>
 ### `selectArchiveSpan.回调:nodes.map@182:44`
 
-[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L182) · ArrowFunctionExpression
+[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L182) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 selectArchiveSpan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -768,7 +768,7 @@ selectArchiveSpan(session, keepTurns = 2)
 <a id="s-182-74-182-120"></a>
 ### `selectArchiveSpan.回调:nodes.map(…).filter@182:74`
 
-[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L182) · ArrowFunctionExpression
+[源码 182–182 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L182) · ArrowFunctionExpression
 
 筛选保留项。它属于 selectArchiveSpan 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -787,7 +787,7 @@ selectArchiveSpan(session, keepTurns = 2)
 <a id="s-224-0-252-1"></a>
 ### `paginateHistoryRead`
 
-[源码 224–252 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L224) · FunctionDeclaration
+[源码 224–252 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L224) · FunctionDeclaration
 
 按 Unicode 码点和完整 JSON 字节上限切分历史读取响应。
 
@@ -811,7 +811,7 @@ paginateHistoryRead(content, offset, limit, wrap)
 <a id="s-232-15-235-3"></a>
 ### `paginateHistoryRead.make`
 
-[源码 232–235 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L232) · ArrowFunctionExpression
+[源码 232–235 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L232) · ArrowFunctionExpression
 
 组装当前模块的有界响应或固定证据对象。
 
@@ -833,7 +833,7 @@ make(slice, count)
 <a id="s-255-7-791-1"></a>
 ### `createHistoryArchive`
 
-[源码 255–791 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L255) · FunctionDeclaration
+[源码 255–791 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L255) · FunctionDeclaration
 
 创建历史预览、归档、分页换出、恢复读取与对账服务。
 
@@ -857,7 +857,7 @@ createHistoryArchive(ctx, diagnostics, onAccess, { coordinator } = {})
 <a id="s-259-16-262-3"></a>
 ### `createHistoryArchive.check`
 
-[源码 259–262 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L259) · ArrowFunctionExpression
+[源码 259–262 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L259) · ArrowFunctionExpression
 
 检查取消、卸载、服务代次或版本条件，拒绝继续使用失效状态。
 
@@ -878,7 +878,7 @@ check(signal)
 <a id="s-263-2-274-3"></a>
 ### `createHistoryArchive.resolve`
 
-[源码 263–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L263) · FunctionDeclaration
+[源码 263–274 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L263) · FunctionDeclaration
 
 定位当前模块所需的固定来源或合法会话入口。
 
@@ -903,7 +903,7 @@ async resolve(id)
 <a id="s-275-2-280-3"></a>
 ### `createHistoryArchive.flush`
 
-[源码 275–280 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L275) · FunctionDeclaration
+[源码 275–280 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L275) · FunctionDeclaration
 
 提交当前已准备的批次或缓冲。
 
@@ -924,7 +924,7 @@ async flush(agent)
 <a id="s-281-2-292-3"></a>
 ### `createHistoryArchive.mutate`
 
-[源码 281–292 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L281) · FunctionDeclaration
+[源码 281–292 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L281) · FunctionDeclaration
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -946,7 +946,7 @@ async mutate(id, work)
 <a id="s-284-23-288-5"></a>
 ### `createHistoryArchive.mutate.回调:IIFE@284:23`
 
-[源码 284–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L284) · ArrowFunctionExpression
+[源码 284–288 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L284) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createHistoryArchive.mutate 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -967,7 +967,7 @@ async 回调:IIFE@284:23()
 <a id="s-294-17-307-5"></a>
 ### `createHistoryArchive.catalog`
 
-[源码 294–307 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L294) · FunctionExpression
+[源码 294–307 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L294) · FunctionExpression
 
 解析固定历史来源的元数据、范围、大小与source_version。
 
@@ -994,7 +994,7 @@ async catalog(id, { ref, offset = 0, limit = 100 } = {})
 <a id="s-299-42-299-69"></a>
 ### `createHistoryArchive.catalog.回调:events.filter@299:42`
 
-[源码 299–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L299) · ArrowFunctionExpression
+[源码 299–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L299) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHistoryArchive.catalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1013,7 +1013,7 @@ async catalog(id, { ref, offset = 0, limit = 100 } = {})
 <a id="s-299-75-299-104"></a>
 ### `createHistoryArchive.catalog.回调:events.filter(…).map@299:75`
 
-[源码 299–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L299) · ArrowFunctionExpression
+[源码 299–299 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L299) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.catalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1032,7 +1032,7 @@ async catalog(id, { ref, offset = 0, limit = 100 } = {})
 <a id="s-301-36-301-54"></a>
 ### `createHistoryArchive.catalog.回调:markers.find@301:36`
 
-[源码 301–301 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L301) · ArrowFunctionExpression
+[源码 301–301 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L301) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createHistoryArchive.catalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1051,7 +1051,7 @@ async catalog(id, { ref, offset = 0, limit = 100 } = {})
 <a id="s-305-64-305-102"></a>
 ### `createHistoryArchive.catalog.回调:markers.slice(…).map@305:64`
 
-[源码 305–305 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L305) · ArrowFunctionExpression
+[源码 305–305 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L305) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.catalog 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1072,7 +1072,7 @@ async catalog(id, { ref, offset = 0, limit = 100 } = {})
 <a id="s-308-15-312-5"></a>
 ### `createHistoryArchive.pages`
 
-[源码 308–312 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L308) · FunctionExpression
+[源码 308–312 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L308) · FunctionExpression
 
 只读取得当前Surface分页与保护计划，不写宿主日志或数据库。
 
@@ -1098,7 +1098,7 @@ async pages(id, options = {})
 <a id="s-313-17-318-5"></a>
 ### `createHistoryArchive.inspect`
 
-[源码 313–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L313) · FunctionExpression
+[源码 313–318 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L313) · FunctionExpression
 
 组合当前模块的预览、状态和可操作条件。
 
@@ -1124,7 +1124,7 @@ async inspect(id, keepTurns = 2)
 <a id="s-319-17-436-5"></a>
 ### `createHistoryArchive.archive`
 
-[源码 319–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L319) · FunctionExpression
+[源码 319–436 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L319) · FunctionExpression
 
 保存归档依据后在合法宿主维护边界提交历史替换。
 
@@ -1149,7 +1149,7 @@ async archive(id, keepTurns = 2, options = {}, transaction, replayOnly = false)
 <a id="s-326-24-435-7"></a>
 ### `createHistoryArchive.archive.回调:mutate@326:24`
 
-[源码 326–435 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L326) · ArrowFunctionExpression
+[源码 326–435 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L326) · ArrowFunctionExpression
 
 执行 mutate 在此位置委托的工作。它属于 createHistoryArchive.archive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1174,7 +1174,7 @@ async 回调:mutate@326:24(agent)
 <a id="s-329-52-426-11"></a>
 ### `createHistoryArchive.archive.回调:mutate@326:24.回调:agent.runMaintenance@329:52`
 
-[源码 329–426 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L329) · ArrowFunctionExpression
+[源码 329–426 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L329) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 createHistoryArchive.archive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1200,7 +1200,7 @@ async 回调:agent.runMaintenance@329:52(hostSignal)
 <a id="s-387-22-387-47"></a>
 ### `createHistoryArchive.archive.回调:mutate@326:24.回调:agent.runMaintenance@329:52.回调:[...session.surface.nodes].filter@387:22`
 
-[源码 387–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L387) · ArrowFunctionExpression
+[源码 387–387 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L387) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHistoryArchive.archive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1221,7 +1221,7 @@ async 回调:agent.runMaintenance@329:52(hostSignal)
 <a id="s-388-19-388-65"></a>
 ### `createHistoryArchive.archive.回调:mutate@326:24.回调:agent.runMaintenance@329:52.回调:[...session.surface.nodes].filter(…).map@388:19`
 
-[源码 388–388 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L388) · ArrowFunctionExpression
+[源码 388–388 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L388) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.archive 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1242,7 +1242,7 @@ async 回调:agent.runMaintenance@329:52(hostSignal)
 <a id="s-437-18-460-5"></a>
 ### `createHistoryArchive.pageList`
 
-[源码 437–460 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L437) · FunctionExpression
+[源码 437–460 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L437) · FunctionExpression
 
 从合法标记列出已经登记的历史页。
 
@@ -1268,7 +1268,7 @@ async pageList(id, limit = 20)
 <a id="s-442-16-442-102"></a>
 ### `createHistoryArchive.pageList.回调:markers.filter@442:16`
 
-[源码 442–442 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L442) · ArrowFunctionExpression
+[源码 442–442 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L442) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHistoryArchive.pageList 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1287,7 +1287,7 @@ async pageList(id, limit = 20)
 <a id="s-443-13-458-9"></a>
 ### `createHistoryArchive.pageList.回调:markers.filter(…).map@443:13`
 
-[源码 443–458 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L443) · ArrowFunctionExpression
+[源码 443–458 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L443) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.pageList 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1312,7 +1312,7 @@ async pageList(id, limit = 20)
 <a id="s-461-17-597-5"></a>
 ### `createHistoryArchive.pageOut`
 
-[源码 461–597 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L461) · FunctionExpression
+[源码 461–597 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L461) · FunctionExpression
 
 核对预览版本后换出已封口历史页。
 
@@ -1338,7 +1338,7 @@ async pageOut(id, pageId, options = {}, beforeCommit, replayOnly = false, transa
 <a id="s-469-24-596-7"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24`
 
-[源码 469–596 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L469) · ArrowFunctionExpression
+[源码 469–596 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L469) · ArrowFunctionExpression
 
 执行 mutate 在此位置委托的工作。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1363,7 +1363,7 @@ async 回调:mutate@469:24(agent)
 <a id="s-472-52-585-11"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52`
 
-[源码 472–585 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L472) · ArrowFunctionExpression
+[源码 472–585 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L472) · ArrowFunctionExpression
 
 执行 agent.runMaintenance 在此位置委托的工作。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1390,7 +1390,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-477-47-477-89"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52.回调:markers.filter@477:47`
 
-[源码 477–477 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L477) · ArrowFunctionExpression
+[源码 477–477 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L477) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1409,7 +1409,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-478-46-478-87"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52.回调:pageMarkers.find@478:46`
 
-[源码 478–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L478) · ArrowFunctionExpression
+[源码 478–478 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L478) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1428,7 +1428,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-494-51-494-98"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52.回调:pageMarkers.find@494:51`
 
-[源码 494–494 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L494) · ArrowFunctionExpression
+[源码 494–494 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L494) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1447,7 +1447,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-513-42-513-73"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52.回调:plan2.pages.find@513:42`
 
-[源码 513–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L513) · ArrowFunctionExpression
+[源码 513–513 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L513) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1466,7 +1466,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-545-22-545-47"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52.回调:[...session.surface.nodes].filter@545:22`
 
-[源码 545–545 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L545) · ArrowFunctionExpression
+[源码 545–545 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L545) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1487,7 +1487,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-546-19-546-65"></a>
 ### `createHistoryArchive.pageOut.回调:mutate@469:24.回调:agent.runMaintenance@472:52.回调:[...session.surface.nodes].filter(…).map@546:19`
 
-[源码 546–546 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L546) · ArrowFunctionExpression
+[源码 546–546 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L546) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.pageOut 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1508,7 +1508,7 @@ async 回调:agent.runMaintenance@472:52(hostSignal)
 <a id="s-598-14-659-5"></a>
 ### `createHistoryArchive.read`
 
-[源码 598–659 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L598) · FunctionExpression
+[源码 598–659 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L598) · FunctionExpression
 
 核对当前会话拥有的归档引用与正文哈希，按原始JSON或UI阅读投影口径分页。
 
@@ -1537,7 +1537,7 @@ async read(id, ref, offset = 0, limit = MAX_READ, seq = null, expectedContentHas
 <a id="s-612-21-616-7"></a>
 ### `createHistoryArchive.read.finish`
 
-[源码 612–616 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L612) · ArrowFunctionExpression
+[源码 612–616 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L612) · ArrowFunctionExpression
 
 完成读取响应或当前操作结算。
 
@@ -1558,7 +1558,7 @@ async finish(response)
 <a id="s-617-24-622-7"></a>
 ### `createHistoryArchive.read.checkHash`
 
-[源码 617–622 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L617) · ArrowFunctionExpression
+[源码 617–622 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L617) · ArrowFunctionExpression
 
 核对续读所带哈希与固定原文一致。
 
@@ -1579,7 +1579,7 @@ checkHash(content)
 <a id="s-637-66-640-10"></a>
 ### `createHistoryArchive.read.回调:paginateHistoryRead@637:66`
 
-[源码 637–640 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L637) · ArrowFunctionExpression
+[源码 637–640 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L637) · ArrowFunctionExpression
 
 执行 paginateHistoryRead 在此位置委托的工作。它属于 createHistoryArchive.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1599,7 +1599,7 @@ checkHash(content)
 <a id="s-642-48-646-7"></a>
 ### `createHistoryArchive.read.回调:marker.sourceEventSeqs.map@642:48`
 
-[源码 642–646 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L642) · ArrowFunctionExpression
+[源码 642–646 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L642) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1624,7 +1624,7 @@ checkHash(content)
 <a id="s-650-67-654-8"></a>
 ### `createHistoryArchive.read.回调:paginateHistoryRead@650:67`
 
-[源码 650–654 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L650) · ArrowFunctionExpression
+[源码 650–654 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L650) · ArrowFunctionExpression
 
 执行 paginateHistoryRead 在此位置委托的工作。它属于 createHistoryArchive.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1644,7 +1644,7 @@ checkHash(content)
 <a id="s-660-14-665-5"></a>
 ### `createHistoryArchive.list`
 
-[源码 660–665 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L660) · FunctionExpression
+[源码 660–665 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L660) · FunctionExpression
 
 从合法宿主标记列出归档元数据，不读取全部原文。
 
@@ -1670,7 +1670,7 @@ async list(id, limit = 20)
 <a id="s-666-16-698-5"></a>
 ### `createHistoryArchive.search`
 
-[源码 666–698 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L666) · FunctionExpression
+[源码 666–698 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L666) · FunctionExpression
 
 在限定标记数、事件数和文本字节内搜索历史，返回引用与有界片段。
 
@@ -1697,7 +1697,7 @@ async search(id, query, limit = SEARCH_LIMIT_DEFAULT)
 <a id="s-699-17-718-5"></a>
 ### `createHistoryArchive.outline`
 
-[源码 699–718 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L699) · FunctionExpression
+[源码 699–718 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L699) · FunctionExpression
 
 生成有界导航目录，不能替代完整正文。
 
@@ -1719,7 +1719,7 @@ async outline(id, limit = OUTLINE_LIMIT)
 <a id="s-703-35-703-67"></a>
 ### `createHistoryArchive.outline.回调:markers.map@703:35`
 
-[源码 703–703 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L703) · ArrowFunctionExpression
+[源码 703–703 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L703) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1740,7 +1740,7 @@ async outline(id, limit = OUTLINE_LIMIT)
 <a id="s-706-52-708-8"></a>
 ### `createHistoryArchive.outline.回调:metadata.slice(…).map@706:52`
 
-[源码 706–708 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L706) · ArrowFunctionExpression
+[源码 706–708 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L706) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.outline 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1762,7 +1762,7 @@ async outline(id, limit = OUTLINE_LIMIT)
 <a id="s-710-22-711-77"></a>
 ### `createHistoryArchive.outline.bounded`
 
-[源码 710–711 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L710) · ArrowFunctionExpression
+[源码 710–711 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L710) · ArrowFunctionExpression
 
 收缩输出直到满足完整响应大小限制。
 
@@ -1781,7 +1781,7 @@ bounded()
 <a id="s-719-17-749-5"></a>
 ### `createHistoryArchive.summary`
 
-[源码 719–749 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L719) · FunctionExpression
+[源码 719–749 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L719) · FunctionExpression
 
 组合供工作台使用的模块摘要与活动元数据。
 
@@ -1809,7 +1809,7 @@ async summary(id, { includeActivity = false } = {})
 <a id="s-731-42-731-77"></a>
 ### `createHistoryArchive.summary.回调:events.filter@731:42`
 
-[源码 731–731 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L731) · ArrowFunctionExpression
+[源码 731–731 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L731) · ArrowFunctionExpression
 
 筛选保留项。它属于 createHistoryArchive.summary 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1828,7 +1828,7 @@ async summary(id, { includeActivity = false } = {})
 <a id="s-731-83-731-130"></a>
 ### `createHistoryArchive.summary.回调:events.filter(…).map@731:83`
 
-[源码 731–731 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L731) · ArrowFunctionExpression
+[源码 731–731 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L731) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.summary 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1847,7 +1847,7 @@ async summary(id, { includeActivity = false } = {})
 <a id="s-732-56-746-7"></a>
 ### `createHistoryArchive.summary.回调:markers.slice(…).map@732:56`
 
-[源码 732–746 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L732) · ArrowFunctionExpression
+[源码 732–746 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L732) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createHistoryArchive.summary 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1872,7 +1872,7 @@ async summary(id, { includeActivity = false } = {})
 <a id="s-750-17-756-5"></a>
 ### `createHistoryArchive.dispose`
 
-[源码 750–756 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L750) · FunctionExpression
+[源码 750–756 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L750) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -1893,7 +1893,7 @@ async dispose()
 <a id="s-755-25-755-37"></a>
 ### `createHistoryArchive.dispose.回调:recoveries.forEach@755:25`
 
-[源码 755–755 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L755) · ArrowFunctionExpression
+[源码 755–755 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L755) · ArrowFunctionExpression
 
 逐项执行当前副作用。它属于 createHistoryArchive.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1914,7 +1914,7 @@ async dispose()
 <a id="s-761-18-766-114"></a>
 ### `createHistoryArchive.匿名函数@761`
 
-[源码 761–766 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L761) · ArrowFunctionExpression
+[源码 761–766 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L761) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1939,7 +1939,7 @@ async dispose()
 <a id="s-765-72-766-113"></a>
 ### `createHistoryArchive.匿名函数@761.回调:coordinator.execute@765:72`
 
-[源码 765–766 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L765) · ArrowFunctionExpression
+[源码 765–766 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L765) · ArrowFunctionExpression
 
 执行 coordinator.execute 在此位置委托的工作。它属于 createHistoryArchive.匿名函数@761 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1960,7 +1960,7 @@ async dispose()
 <a id="s-767-18-769-110"></a>
 ### `createHistoryArchive.匿名函数@767`
 
-[源码 767–769 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L767) · ArrowFunctionExpression
+[源码 767–769 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L767) · ArrowFunctionExpression
 
 在当前声明内提供一个就地转换、排序或延迟动作。它没有独立公开接口，调用条件由包围它的声明决定；具体输入与返回表达式见下方。
 
@@ -1983,7 +1983,7 @@ async dispose()
 <a id="s-769-7-769-109"></a>
 ### `createHistoryArchive.匿名函数@767.回调:coordinator.execute@769:7`
 
-[源码 769–769 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L769) · ArrowFunctionExpression
+[源码 769–769 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L769) · ArrowFunctionExpression
 
 执行 coordinator.execute 在此位置委托的工作。它属于 createHistoryArchive.匿名函数@767 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -2004,7 +2004,7 @@ async dispose()
 <a id="s-770-20-787-5"></a>
 ### `createHistoryArchive.recover`
 
-[源码 770–787 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L770) · ArrowFunctionExpression
+[源码 770–787 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L770) · ArrowFunctionExpression
 
 恢复或核对先前未完成操作，具体处理由所属模块决定。
 
@@ -2038,7 +2038,7 @@ async recover(id, row, { agent, boundary, signal })
 <a id="s-783-61-783-110"></a>
 ### `createHistoryArchive.recover.回调:seqs.every@783:61`
 
-[源码 783–783 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/history-archive.mjs#L783) · ArrowFunctionExpression
+[源码 783–783 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/history-archive.mjs#L783) · ArrowFunctionExpression
 
 判断是否全部满足条件。它属于 createHistoryArchive.recover 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

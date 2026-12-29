@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs)
 
 ## 这个文件解决什么问题
 
@@ -44,7 +44,7 @@
 <a id="s-8-7-23-1"></a>
 ### `describeContext`
 
-[源码 8–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L8) · FunctionDeclaration
+[源码 8–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L8) · FunctionDeclaration
 
 把宿主上下文观察整理成界面可用的结构。
 
@@ -71,7 +71,7 @@ describeContext(messages, tools = [], route = {})
 <a id="s-11-57-12-101"></a>
 ### `describeContext.回调:JSON.stringify@11:57`
 
-[源码 11–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L11) · ArrowFunctionExpression
+[源码 11–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L11) · ArrowFunctionExpression
 
 执行 JSON.stringify 在此位置委托的工作。它属于 describeContext 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -93,7 +93,7 @@ describeContext(messages, tools = [], route = {})
 <a id="s-25-7-148-1"></a>
 ### `createLiveContext`
 
-[源码 25–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L25) · FunctionDeclaration
+[源码 25–148 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L25) · FunctionDeclaration
 
 订阅真实请求观察，并提供当前与上次请求视图。
 
@@ -119,7 +119,7 @@ createLiveContext(ctx, { diagnostics, contextIntegration = true, access: supplie
 <a id="s-33-2-46-3"></a>
 ### `createLiveContext.remember`
 
-[源码 33–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L33) · FunctionDeclaration
+[源码 33–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L33) · FunctionDeclaration
 
 保存本模块可重用的观察或缓存，并遵守容量边界。
 
@@ -142,7 +142,7 @@ remember(id, view, kind)
 <a id="s-40-34-40-60"></a>
 ### `createLiveContext.remember.回调:history.findLast@40:34`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L40) · ArrowFunctionExpression
 
 找到最后一项匹配项。它属于 createLiveContext.remember 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -161,7 +161,7 @@ remember(id, view, kind)
 <a id="s-49-39-94-3"></a>
 ### `createLiveContext.回调:ctx.on@49:39`
 
-[源码 49–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L49) · ArrowFunctionExpression
+[源码 49–94 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L49) · ArrowFunctionExpression
 
 处理该位置登记的宿主/流事件。它属于 createLiveContext 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -185,7 +185,7 @@ remember(id, view, kind)
 <a id="s-78-12-93-5"></a>
 ### `createLiveContext.回调:ctx.on@49:39.回调:IIFE@78:12`
 
-[源码 78–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L78) · FunctionExpression
+[源码 78–93 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L78) · FunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createLiveContext 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -206,7 +206,7 @@ async *回调:IIFE@78:12()
 <a id="s-88-78-88-126"></a>
 ### `createLiveContext.回调:ctx.on@49:39.回调:IIFE@78:12.回调:captured.window.pages.map@88:78`
 
-[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L88) · ArrowFunctionExpression
+[源码 88–88 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L88) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createLiveContext 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -225,7 +225,7 @@ async *回调:IIFE@78:12()
 <a id="s-95-2-115-3"></a>
 ### `createLiveContext.describe`
 
-[源码 95–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L95) · FunctionDeclaration
+[源码 95–115 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L95) · FunctionDeclaration
 
 生成当前请求或来源的可展示描述。
 
@@ -253,7 +253,7 @@ describe(sessionId, session, source, readError)
 <a id="s-117-14-133-5"></a>
 ### `createLiveContext.read`
 
-[源码 117–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L117) · FunctionExpression
+[源码 117–133 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L117) · FunctionExpression
 
 读取当前模块拥有的内容或状态；分页、版本和权限仍由该入口检查。
 
@@ -276,7 +276,7 @@ async read(sessionId)
 <a id="s-122-8-122-54"></a>
 ### `createLiveContext.read.回调:access.withRead@122:8`
 
-[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L122) · ArrowFunctionExpression
+[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L122) · ArrowFunctionExpression
 
 消费当前合法只读会话视图。它属于 createLiveContext.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -297,7 +297,7 @@ async read(sessionId)
 <a id="s-122-62-129-7"></a>
 ### `createLiveContext.read.回调:access.withRead(…).catch@122:62`
 
-[源码 122–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L122) · ArrowFunctionExpression
+[源码 122–129 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L122) · ArrowFunctionExpression
 
 处理前一异步操作失败。它属于 createLiveContext.read 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -318,7 +318,7 @@ async read(sessionId)
 <a id="s-134-11-146-5"></a>
 ### `createLiveContext.dispose`
 
-[源码 134–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L134) · FunctionExpression
+[源码 134–146 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L134) · FunctionExpression
 
 卸载当前模块，取消订阅并清理排队或在途资源。
 
@@ -339,7 +339,7 @@ dispose()
 <a id="s-140-18-144-7"></a>
 ### `createLiveContext.dispose.回调:IIFE@140:18`
 
-[源码 140–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/adapter/live-context.mjs#L140) · ArrowFunctionExpression
+[源码 140–144 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/adapter/live-context.mjs#L140) · ArrowFunctionExpression
 
 执行 IIFE 在此位置委托的工作。它属于 createLiveContext.dispose 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 

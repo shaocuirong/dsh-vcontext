@@ -2,7 +2,7 @@
 
 > 本页由源码结构与人工中文说明组合生成；修改说明请编辑 scripts/document-notes.mjs，再运行 npm run docs:build。
 
-[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js)
+[全部目录](../../README.md) · [方法总索引](../../SYMBOLS.md) · [固定版本源码](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js)
 
 ## 这个文件解决什么问题
 
@@ -89,7 +89,7 @@
 <a id="s-4-7-157-1"></a>
 ### `createPanels`
 
-[源码 4–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L4) · FunctionDeclaration
+[源码 4–157 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L4) · FunctionDeclaration
 
 创建各类业务面板组件。
 
@@ -112,7 +112,7 @@ createPanels({ React, h, ui, hooks, size, time })
 <a id="s-7-2-15-3"></a>
 ### `createPanels.Activity`
 
-[源码 7–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L7) · FunctionDeclaration
+[源码 7–15 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L7) · FunctionDeclaration
 
 显示有时间和回执依据的活动记录。
 
@@ -133,7 +133,7 @@ Activity({ model })
 <a id="s-10-28-10-50"></a>
 ### `createPanels.Activity.回调:events.find@10:28`
 
-[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L10) · ArrowFunctionExpression
+[源码 10–10 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L10) · ArrowFunctionExpression
 
 找到第一项匹配项。它属于 createPanels.Activity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -152,7 +152,7 @@ Activity({ model })
 <a id="s-12-188-12-303"></a>
 ### `createPanels.Activity.回调:[['已确认缩减', size(model.activity?.confirmed_reduction_bytes)], ['待执行', model.activ.map@12:188`
 
-[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L12) · ArrowFunctionExpression
+[源码 12–12 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L12) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Activity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -173,7 +173,7 @@ Activity({ model })
 <a id="s-13-77-13-224"></a>
 ### `createPanels.Activity.回调:events.slice(…).map@13:77`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L13) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Activity 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -194,7 +194,7 @@ Activity({ model })
 <a id="s-13-122-13-144"></a>
 ### `createPanels.Activity.回调:events.slice(…).map@13:77.onClick`
 
-[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L13) · ArrowFunctionExpression
+[源码 13–13 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L13) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -215,7 +215,7 @@ onClick()
 <a id="s-16-2-24-3"></a>
 ### `createPanels.Preferences`
 
-[源码 16–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L16) · FunctionDeclaration
+[源码 16–24 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L16) · FunctionDeclaration
 
 显示并保存浏览器展示偏好。
 
@@ -236,7 +236,7 @@ Preferences({ value, save })
 <a id="s-18-19-18-88"></a>
 ### `createPanels.Preferences.change`
 
-[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L18) · ArrowFunctionExpression
+[源码 18–18 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L18) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -257,7 +257,7 @@ change(patch)
 <a id="s-20-102-20-213"></a>
 ### `createPanels.Preferences.回调:[['enabled', '启用工作台'], ['showTab', '会话标签页'], ['showPanel', '右侧面板'], ['compact', .map@20:102`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L20) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Preferences 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -278,7 +278,7 @@ change(patch)
 <a id="s-20-173-20-210"></a>
 ### `createPanels.Preferences.回调:[['enabled', '启用工作台'], ['showTab', '会话标签页'], ['showPanel', '右侧面板'], ['compact', .map@20:102.change`
 
-[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L20) · ArrowFunctionExpression
+[源码 20–20 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L20) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -299,7 +299,7 @@ change(checked)
 <a id="s-21-108-21-154"></a>
 ### `createPanels.Preferences.change`
 
-[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L21) · ArrowFunctionExpression
+[源码 21–21 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L21) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -320,7 +320,7 @@ change(n)
 <a id="s-22-109-22-158"></a>
 ### `createPanels.Preferences.change`
 
-[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L22) · ArrowFunctionExpression
+[源码 22–22 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L22) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -341,7 +341,7 @@ change(n)
 <a id="s-23-27-23-49"></a>
 ### `createPanels.Preferences.onClick`
 
-[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L23) · ArrowFunctionExpression
+[源码 23–23 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L23) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -362,7 +362,7 @@ onClick()
 <a id="s-25-2-52-3"></a>
 ### `createPanels.Parameters`
 
-[源码 25–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L25) · FunctionDeclaration
+[源码 25–52 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L25) · FunctionDeclaration
 
 显示预算、水位和调度参数并提交修改。
 
@@ -383,7 +383,7 @@ Parameters({ sessionId, model, reload })
 <a id="s-28-18-28-119"></a>
 ### `createPanels.Parameters.write`
 
-[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L28) · ArrowFunctionExpression
+[源码 28–28 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L28) · ArrowFunctionExpression
 
 提交当前参数/页面的显式写入；具体字段见所在模块签名。
 
@@ -405,7 +405,7 @@ async write(path, body)
 <a id="s-29-22-29-81"></a>
 ### `createPanels.Parameters.configure`
 
-[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L29) · ArrowFunctionExpression
+[源码 29–29 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L29) · ArrowFunctionExpression
 
 校验并更新当前模块支持的策略参数。
 
@@ -427,7 +427,7 @@ configure(key, value)
 <a id="s-37-210-38-162"></a>
 ### `createPanels.Parameters.回调:[['l1_enabled', '自动归档聊天与工具历史'], ['l2_enabled', '自动整理插件在线页'], ['l1_open_results_e.map@37:210`
 
-[源码 37–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L37) · ArrowFunctionExpression
+[源码 37–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L37) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Parameters 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -448,7 +448,7 @@ configure(key, value)
 <a id="s-38-137-38-159"></a>
 ### `createPanels.Parameters.回调:[['l1_enabled', '自动归档聊天与工具历史'], ['l2_enabled', '自动整理插件在线页'], ['l1_open_results_e.map@37:210.change`
 
-[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L38) · ArrowFunctionExpression
+[源码 38–38 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L38) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -469,7 +469,7 @@ change(v)
 <a id="s-40-79-40-241"></a>
 ### `createPanels.Parameters.回调:[65536, 131072, 262144, 0].map@40:79`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L40) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Parameters 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -490,7 +490,7 @@ change(v)
 <a id="s-40-156-40-197"></a>
 ### `createPanels.Parameters.回调:[65536, 131072, 262144, 0].map@40:79.onClick`
 
-[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L40) · ArrowFunctionExpression
+[源码 40–40 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L40) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -511,7 +511,7 @@ onClick()
 <a id="s-44-141-46-113"></a>
 ### `createPanels.Parameters.回调:[['session_max_tokens', '会话容量'], ['project_max_tokens', '项目容量'], ['high_watermar.map@44:141`
 
-[源码 44–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L44) · ArrowFunctionExpression
+[源码 44–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L44) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Parameters 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -532,7 +532,7 @@ onClick()
 <a id="s-46-20-46-110"></a>
 ### `createPanels.Parameters.回调:[['session_max_tokens', '会话容量'], ['project_max_tokens', '项目容量'], ['high_watermar.map@44:141.change`
 
-[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L46) · ArrowFunctionExpression
+[源码 46–46 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L46) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -553,7 +553,7 @@ change(raw)
 <a id="s-47-63-47-193"></a>
 ### `createPanels.Parameters.onClick`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L47) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -574,7 +574,7 @@ onClick()
 <a id="s-47-139-47-158"></a>
 ### `createPanels.Parameters.onClick.回调:Object.entries(…).filter@47:139`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L47) · ArrowFunctionExpression
 
 筛选保留项。它属于 createPanels.Parameters.onClick 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -593,7 +593,7 @@ onClick()
 <a id="s-47-164-47-190"></a>
 ### `createPanels.Parameters.onClick.回调:Object.entries(…).filter(…).map@47:164`
 
-[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L47) · ArrowFunctionExpression
+[源码 47–47 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L47) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Parameters.onClick 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -614,7 +614,7 @@ onClick()
 <a id="s-50-134-50-272"></a>
 ### `createPanels.Parameters.回调:[['contextIntegration', '窗口计量'], ['requestAdmission', '请求准入'], ['nativeEvidence'.map@50:134`
 
-[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L50) · ArrowFunctionExpression
+[源码 50–50 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L50) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Parameters 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -635,7 +635,7 @@ onClick()
 <a id="s-53-2-67-3"></a>
 ### `createPanels.HistoryActions`
 
-[源码 53–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L53) · FunctionDeclaration
+[源码 53–67 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L53) · FunctionDeclaration
 
 预览历史归档并提交用户明确选择的动作。
 
@@ -656,7 +656,7 @@ HistoryActions({ sessionId, reload })
 <a id="s-56-16-62-5"></a>
 ### `createPanels.HistoryActions.run`
 
-[源码 56–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L56) · ArrowFunctionExpression
+[源码 56–62 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L56) · ArrowFunctionExpression
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -677,7 +677,7 @@ async run()
 <a id="s-68-2-84-3"></a>
 ### `createPanels.TaskPanel`
 
-[源码 68–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L68) · FunctionDeclaration
+[源码 68–84 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L68) · FunctionDeclaration
 
 显示当前任务和进度，提交显式任务操作。
 
@@ -698,7 +698,7 @@ TaskPanel({ sessionId, model, reload })
 <a id="s-72-20-72-99"></a>
 ### `createPanels.TaskPanel.回调:React.useEffect@72:20`
 
-[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L72) · ArrowFunctionExpression
+[源码 72–72 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L72) · ArrowFunctionExpression
 
 同步 React 生命周期并清理旧订阅。它属于 createPanels.TaskPanel 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -719,7 +719,7 @@ TaskPanel({ sessionId, model, reload })
 <a id="s-73-19-75-5"></a>
 ### `createPanels.TaskPanel.mutate`
 
-[源码 73–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L73) · ArrowFunctionExpression
+[源码 73–75 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L73) · ArrowFunctionExpression
 
 串行执行一个写意图，并保存明确结果或未确认状态。
 
@@ -741,7 +741,7 @@ async mutate(action, body)
 <a id="s-77-53-77-65"></a>
 ### `createPanels.TaskPanel.回调:state.context.path.map@77:53`
 
-[源码 77–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L77) · ArrowFunctionExpression
+[源码 77–77 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L77) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.TaskPanel 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -760,7 +760,7 @@ async mutate(action, body)
 <a id="s-80-53-80-166"></a>
 ### `createPanels.TaskPanel.onClick`
 
-[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L80) · ArrowFunctionExpression
+[源码 80–80 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L80) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -781,7 +781,7 @@ onClick()
 <a id="s-82-97-82-136"></a>
 ### `createPanels.TaskPanel.onClick`
 
-[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L82) · ArrowFunctionExpression
+[源码 82–82 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L82) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -802,7 +802,7 @@ onClick()
 <a id="s-85-2-110-3"></a>
 ### `createPanels.Sources`
 
-[源码 85–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L85) · FunctionDeclaration
+[源码 85–110 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L85) · FunctionDeclaration
 
 查询来源并保存有明确来源的笔记。
 
@@ -823,7 +823,7 @@ Sources({ sessionId })
 <a id="s-93-17-97-5"></a>
 ### `createPanels.Sources.save`
 
-[源码 93–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L93) · ArrowFunctionExpression
+[源码 93–97 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L93) · ArrowFunctionExpression
 
 保存当前面板或偏好中的显式修改。
 
@@ -844,7 +844,7 @@ async save()
 <a id="s-99-90-99-148"></a>
 ### `createPanels.Sources.onClick`
 
-[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L99) · ArrowFunctionExpression
+[源码 99–99 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L99) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -865,7 +865,7 @@ onClick()
 <a id="s-101-83-101-253"></a>
 ### `createPanels.Sources.回调:list.data?.result?.items ?? [].map@101:83`
 
-[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L101) · ArrowFunctionExpression
+[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L101) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Sources 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -886,7 +886,7 @@ onClick()
 <a id="s-101-127-101-173"></a>
 ### `createPanels.Sources.回调:list.data?.result?.items ?? [].map@101:83.onClick`
 
-[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L101) · ArrowFunctionExpression
+[源码 101–101 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L101) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -907,7 +907,7 @@ onClick()
 <a id="s-102-58-102-103"></a>
 ### `createPanels.Sources.onClick`
 
-[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L102) · ArrowFunctionExpression
+[源码 102–102 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L102) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -928,7 +928,7 @@ onClick()
 <a id="s-105-72-105-111"></a>
 ### `createPanels.Sources.onClick`
 
-[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L105) · ArrowFunctionExpression
+[源码 105–105 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L105) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -949,7 +949,7 @@ onClick()
 <a id="s-106-39-106-160"></a>
 ### `createPanels.Sources.回调:result?.sources ?? [].map@106:39`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L106) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Sources 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -970,7 +970,7 @@ onClick()
 <a id="s-106-87-106-135"></a>
 ### `createPanels.Sources.回调:result?.sources ?? [].map@106:39.onClick`
 
-[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L106) · ArrowFunctionExpression
+[源码 106–106 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L106) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -991,7 +991,7 @@ onClick()
 <a id="s-111-2-124-3"></a>
 ### `createPanels.Operations`
 
-[源码 111–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L111) · FunctionDeclaration
+[源码 111–124 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L111) · FunctionDeclaration
 
 显示历史和工具结果的操作入口及作业状态。
 
@@ -1012,7 +1012,7 @@ Operations({ sessionId, model, reload })
 <a id="s-114-16-114-160"></a>
 ### `createPanels.Operations.run`
 
-[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L114) · ArrowFunctionExpression
+[源码 114–114 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L114) · ArrowFunctionExpression
 
 运行当前模块的工作单元；装饰器中的 run 负责事务封装。
 
@@ -1034,7 +1034,7 @@ async run(path, body = {})
 <a id="s-118-97-118-334"></a>
 ### `createPanels.Operations.回调:results.data?.projection?.candidates ?? [].map@118:97`
 
-[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L118) · ArrowFunctionExpression
+[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L118) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Operations 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1055,7 +1055,7 @@ async run(path, body = {})
 <a id="s-118-209-118-275"></a>
 ### `createPanels.Operations.回调:results.data?.projection?.candidates ?? [].map@118:97.onClick`
 
-[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L118) · ArrowFunctionExpression
+[源码 118–118 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L118) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1076,7 +1076,7 @@ onClick()
 <a id="s-119-97-119-119"></a>
 ### `createPanels.Operations.回调:results.data?.projection?.results ?? [].filter@119:97`
 
-[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L119) · ArrowFunctionExpression
+[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L119) · ArrowFunctionExpression
 
 筛选保留项。它属于 createPanels.Operations 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1095,7 +1095,7 @@ onClick()
 <a id="s-119-125-119-263"></a>
 ### `createPanels.Operations.回调:results.data?.projection?.results ?? [].filter(…).map@119:125`
 
-[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L119) · ArrowFunctionExpression
+[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L119) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Operations 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1116,7 +1116,7 @@ onClick()
 <a id="s-119-191-119-243"></a>
 ### `createPanels.Operations.回调:results.data?.projection?.results ?? [].filter(…).map@119:125.onClick`
 
-[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L119) · ArrowFunctionExpression
+[源码 119–119 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L119) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1137,7 +1137,7 @@ onClick()
 <a id="s-122-141-122-167"></a>
 ### `createPanels.Operations.onClick`
 
-[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L122) · ArrowFunctionExpression
+[源码 122–122 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L122) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1158,7 +1158,7 @@ onClick()
 <a id="s-123-55-123-81"></a>
 ### `createPanels.Operations.onClick`
 
-[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L123) · ArrowFunctionExpression
+[源码 123–123 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L123) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1179,7 +1179,7 @@ onClick()
 <a id="s-125-2-143-3"></a>
 ### `createPanels.Snapshots`
 
-[源码 125–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L125) · FunctionDeclaration
+[源码 125–143 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L125) · FunctionDeclaration
 
 显示资源快照并发起选择、分支或离开固定目标。
 
@@ -1200,7 +1200,7 @@ Snapshots({ sessionId, reload })
 <a id="s-129-16-134-5"></a>
 ### `createPanels.Snapshots.act`
 
-[源码 129–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L129) · ArrowFunctionExpression
+[源码 129–134 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L129) · ArrowFunctionExpression
 
 将用户选择的快照动作交给命令状态机。
 
@@ -1222,7 +1222,7 @@ async act(name, ref)
 <a id="s-137-62-137-81"></a>
 ### `createPanels.Snapshots.onClick`
 
-[源码 137–137 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L137) · ArrowFunctionExpression
+[源码 137–137 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L137) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1243,7 +1243,7 @@ onClick()
 <a id="s-138-90-138-109"></a>
 ### `createPanels.Snapshots.onClick`
 
-[源码 138–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L138) · ArrowFunctionExpression
+[源码 138–138 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L138) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1264,7 +1264,7 @@ onClick()
 <a id="s-139-53-141-110"></a>
 ### `createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@139:53`
 
-[源码 139–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L139) · ArrowFunctionExpression
+[源码 139–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L139) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Snapshots 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1285,7 +1285,7 @@ onClick()
 <a id="s-140-64-140-94"></a>
 ### `createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@139:53.onClick`
 
-[源码 140–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L140) · ArrowFunctionExpression
+[源码 140–140 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L140) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1306,7 +1306,7 @@ onClick()
 <a id="s-141-64-141-92"></a>
 ### `createPanels.Snapshots.回调:data.data?.snapshots?.snapshots ?? [].map@139:53.onClick`
 
-[源码 141–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L141) · ArrowFunctionExpression
+[源码 141–141 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L141) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
@@ -1327,7 +1327,7 @@ onClick()
 <a id="s-144-2-155-3"></a>
 ### `createPanels.Policy`
 
-[源码 144–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L144) · FunctionDeclaration
+[源码 144–155 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L144) · FunctionDeclaration
 
 显示并修改工作页替换策略。
 
@@ -1348,7 +1348,7 @@ Policy()
 <a id="s-149-97-149-146"></a>
 ### `createPanels.Policy.onChange`
 
-[源码 149–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L149) · ArrowFunctionExpression
+[源码 149–149 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L149) · ArrowFunctionExpression
 
 响应此位置的输入变化，更新组件绑定的字段。
 
@@ -1369,7 +1369,7 @@ onChange(e)
 <a id="s-150-133-150-190"></a>
 ### `createPanels.Policy.回调:[['threshold_then_turns', '阈值后按轮次'], ['manual', '手动'], ['turns', '按轮次'], ['thres.map@150:133`
 
-[源码 150–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L150) · ArrowFunctionExpression
+[源码 150–150 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L150) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Policy 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1390,7 +1390,7 @@ onChange(e)
 <a id="s-152-121-152-253"></a>
 ### `createPanels.Policy.回调:[['every_n', '间隔轮次'], ['threshold_pct', '触发占用（%）'], ['target_pct', '目标占用（%）'], [.map@152:121`
 
-[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L152) · ArrowFunctionExpression
+[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L152) · ArrowFunctionExpression
 
 逐项生成新表示。它属于 createPanels.Policy 的内部流程，不是另一个公开 API；参数、返回路径和调用对象见下方。
 
@@ -1411,7 +1411,7 @@ onChange(e)
 <a id="s-152-205-152-250"></a>
 ### `createPanels.Policy.回调:[['every_n', '间隔轮次'], ['threshold_pct', '触发占用（%）'], ['target_pct', '目标占用（%）'], [.map@152:121.change`
 
-[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L152) · ArrowFunctionExpression
+[源码 152–152 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L152) · ArrowFunctionExpression
 
 接收用户输入并更新当前表单或偏好状态。
 
@@ -1432,7 +1432,7 @@ change(n)
 <a id="s-153-98-153-222"></a>
 ### `createPanels.Policy.onClick`
 
-[源码 153–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.0/client/panels.js#L153) · ArrowFunctionExpression
+[源码 153–153 行](https://github.com/shaocuirong/dsh-vcontext/blob/v0.19.1/client/panels.js#L153) · ArrowFunctionExpression
 
 响应此位置的点击事件，调用当前组件绑定的动作。
 
